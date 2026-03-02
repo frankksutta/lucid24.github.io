@@ -1,0 +1,5016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#11" title="11 - SN 11 Sakka Saṃyutta: Connected Discourses with Sakka">SN 11 Sakka</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#11..1.." title="11..1.. - SN 11 vagga 1 Paṭhama: The First Chapter">v1 Paṭhama</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.1" title="11.1 - SN 11.1 Suvīra: With Suvīra">11.1 Suvīra</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.2" title="11.2 - SN 11.2 Susīma: With Susīma">11.2 Susīma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.3" title="11.3 - SN 11.3 Dhajagga: The Banner’s Crest">11.3 Dhajagga</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.4" title="11.4 - SN 11.4 Vepacitti: With Vepacitti">11.4 Vepacitti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.5" title="11.5 - SN 11.5 Subhāsitajaya: Victory by Good Speech">11.5 Subhāsitajaya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.6" title="11.6 - SN 11.6 Kulāvaka: Bird Nests">11.6 Kulāvaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.7" title="11.7 - SN 11.7 Nadubbhiya: Not Betray">11.7 Nadubbhiya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.8" title="11.8 - SN 11.8 Verocanaasurinda: Verocana, Lord of Demons">11.8 Verocanaasurinda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.9" title="11.9 - SN 11.9 Araññāyatanaisi: Hermits in the Wilderness">11.9 Araññāyatanaisi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.10" title="11.10 - SN 11.10 Samuddaka: Hermits by the Ocean">11.10 Samuddaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#11..2.." title="11..2.. - SN 11 vagga 2 Dutiya: The Second Chapter">v2 Dutiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.11" title="11.11 - SN 11.11 Vatapada: Vows">11.11 Vatapada</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.12" title="11.12 - SN 11.12 Sakkanāma: Sakka’s Names">11.12 Sakkanāma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.13" title="11.13 - SN 11.13 Mahāli: With Mahāli">11.13 Mahāli</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.14" title="11.14 - SN 11.14 Dalidda: Poor">11.14 Dalidda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.15" title="11.15 - SN 11.15 Rāmaṇeyyaka: Delightful">11.15 Rāmaṇeyyaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.16" title="11.16 - SN 11.16 Yajamāna: Sponsoring Sacrifice">11.16 Yajamāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.17" title="11.17 - SN 11.17 Buddhavandanā: Homage to the Buddha">11.17 Buddhavandanā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.18" title="11.18 - SN 11.18 Gahaṭṭhavandanā: Who Sakka Worships">11.18 Gahaṭṭhavandanā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.19" title="11.19 - SN 11.19 Satthāravandanā: Who Sakka Worships">11.19 Satthāravandanā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.20" title="11.20 - SN 11.20 Saṅghavandanā: Who Sakka Worships">11.20 Saṅghavandanā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-4" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#11..3.." title="11..3.. - SN 11 vagga 3 Tatiya: The Third Chapter">v3 Tatiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-4">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.21" title="11.21 - SN 11.21 Chetvā: Incinerated">11.21 Chetvā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.22" title="11.22 - SN 11.22 Dubbaṇṇiya: Ugly">11.22 Dubbaṇṇiya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.23" title="11.23 - SN 11.23 Sambarimāyā: The Sambari Sorcery">11.23 Sambarimāyā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.24" title="11.24 - SN 11.24 Accaya: Transgression">11.24 Accaya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11.25" title="11.25 - SN 11.25 Akkodha: Don’t Be Angry">11.25 Akkodha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#..2.." title="..2.. - Nidāna-vaggo: cause chapter (2 of 5)">v2 - Nidāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="11" id="11"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 11 Sakka Saṃyutta: Connected Discourses with Sakka</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1kTlfWZN_ZCDeAzf5XpOlAXNzctk829b_&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst6)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 11</td>
+<td class="eng-col">Linked Discourses 11</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="11..1.." id="11..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="11..1.. - SN 11 vagga 1 Paṭhama: The First Chapter">§</abbr> – SN 11 vagga 1 Paṭhama: The First Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-44b4844edd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.1">11.1 - SN 11.1 Suvīra: With Suvīra</a></li><li class="l24-toc-li" data-l24-node-id="n-15ffaf084f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-6286116e0e">11.2 - SN 11.2 Susīma: With Susīma</a></li><li class="l24-toc-li" data-l24-node-id="n-1463e74932"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ac25e0ec08">11.3 - SN 11.3 Dhajagga: The Banner’s Crest</a></li><li class="l24-toc-li" data-l24-node-id="n-b2eb0b2f6b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-67e655b1c0">11.4 - SN 11.4 Vepacitti: With Vepacitti</a></li><li class="l24-toc-li" data-l24-node-id="n-c7fde6f0aa"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-796201c214">11.5 - SN 11.5 Subhāsitajaya: Victory by Good Speech</a></li><li class="l24-toc-li" data-l24-node-id="n-303b6fdb38"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ad2e046756">11.6 - SN 11.6 Kulāvaka: Bird Nests</a></li><li class="l24-toc-li" data-l24-node-id="n-d93641ab83"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.7">11.7 - SN 11.7 Nadubbhiya: Not Betray</a></li><li class="l24-toc-li" data-l24-node-id="n-ff2b2fb277"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.8">11.8 - SN 11.8 Verocanaasurinda: Verocana, Lord of Demons</a></li><li class="l24-toc-li" data-l24-node-id="n-92f6b4a9b6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-6e1276a7e9">11.9 - SN 11.9 Araññāyatanaisi: Hermits in the Wilderness</a></li><li class="l24-toc-li" data-l24-node-id="n-046a139369"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.10">11.10 - SN 11.10 Samuddaka: Hermits by the Ocean</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamavagga</td>
+<td class="eng-col">1. The First Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.1" id="11.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.1 Suvīra: With Suvīra</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Suvīrasutta</td>
+<td class="eng-col">1. With Suvīra</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, asurā deve abhiyaṃsu.</td>
+<td class="eng-col">   “Once upon a time, monks, the demons marched against the gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo suvīraṃ devaputtaṃ āmantesi:</td>
+<td class="eng-col">Then Sakka, lord of gods, addressed the god Suvīra:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ete, tāta suvīra, asurā deve abhiyanti.</td>
+<td class="eng-col">‘Dear Suvīra, the demons march against the gods!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gaccha, tāta suvīra, asure paccuyyāhī’ti.</td>
+<td class="eng-col">Go, and march against the demons!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, suvīro devaputto sakkassa devānamindassa paṭissutvā pamādaṃ āpādesi.</td>
+<td class="eng-col">‘Yes, lord,’ replied Suvīra. But he fell into negligence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho, bhikkhave, sakko devānamindo suvīraṃ devaputtaṃ āmantesi:</td>
+<td class="eng-col">For a second time Sakka addressed Suvīra:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ete, tāta suvīra, asurā deve abhiyanti.</td>
+<td class="eng-col">‘Dear Suvīra, the demons march against the gods!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gaccha, tāta suvīra, asure paccuyyāhī’ti.</td>
+<td class="eng-col">Go, and march against the demons!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, suvīro devaputto sakkassa devānamindassa paṭissutvā dutiyampi pamādaṃ āpādesi.</td>
+<td class="eng-col">‘Yes, lord,’ replied Suvīra. But for a second time he fell into negligence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatiyampi kho, bhikkhave, sakko devānamindo suvīraṃ devaputtaṃ āmantesi:</td>
+<td class="eng-col">For a third time Sakka addressed Suvīra:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ete, tāta suvīra, asurā deve abhiyanti.</td>
+<td class="eng-col">‘Dear Suvīra, the demons march against the gods!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gaccha, tāta suvīra, asure paccuyyāhī’ti.</td>
+<td class="eng-col">Go, and march against the demons!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, suvīro devaputto sakkassa devānamindassa paṭissutvā tatiyampi pamādaṃ āpādesi.</td>
+<td class="eng-col">‘Yes, lord,’ replied Suvīra. But for a third time he fell into negligence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo suvīraṃ devaputtaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Sakka addressed the god Suvīra in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Anuṭṭhahaṃ avāyāmaṃ,</td>
+<td class="eng-col"> ‘Suvīra, go to that place</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhaṃ yatrādhigacchati;</td>
+<td class="eng-col">where you can achieve happiness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suvīra tattha gacchāhi,</td>
+<td class="eng-col">without working for it or trying hard—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mañca tattheva pāpayā’ti.</td>
+<td class="eng-col">and take me with you!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Alasvassa anuṭṭhātā,</td>
+<td class="eng-col"> ‘That a lazy man who does no work,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na ca kiccāni kāraye;</td>
+<td class="eng-col">and doesn’t do his duty,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbakāmasamiddhassa,</td>
+<td class="eng-col">should fulfill all his desires:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ me sakka varaṃ disā’ti.</td>
+<td class="eng-col">Sakka, grant me this boon!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Yatthālaso anuṭṭhātā,</td>
+<td class="eng-col">  ‘Suvīra, go to that place</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">accantaṃ sukhamedhati;</td>
+<td class="eng-col">where a lazy man who does no work</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suvīra tattha gacchāhi,</td>
+<td class="eng-col">prospers in unending happiness—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mañca tattheva pāpayā’ti.</td>
+<td class="eng-col">and take me with you!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Akammunā devaseṭṭha,</td>
+<td class="eng-col"> ‘O Sakka, best of gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakka vindemu yaṃ sukhaṃ;</td>
+<td class="eng-col">that we might find the happiness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asokaṃ anupāyāsaṃ,</td>
+<td class="eng-col">that’s sorrowless, unstressed:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ me sakka varaṃ disā’ti.</td>
+<td class="eng-col">Sakka, grant me this boon!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sace atthi akammena,</td>
+<td class="eng-col"> ‘If there exists anyone anywhere</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">koci kvaci na jīvati;</td>
+<td class="eng-col">who can can live happily without working,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbānassa hi so maggo,</td>
+<td class="eng-col">that surely would be nirvana’s path!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suvīra tattha gacchāhi;</td>
+<td class="eng-col">Go there, Suvīra,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mañca tattheva pāpayā’ti.</td>
+<td class="eng-col">and take me with you!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So hi nāma, bhikkhave, sakko devānamindo sakaṃ puññaphalaṃ upajīvamāno devānaṃ tāvatiṃsānaṃ issariyādhipaccaṃ rajjaṃ kārento uṭṭhānavīriyassa vaṇṇavādī bhavissati.</td>
+<td class="eng-col">  So, monks, even Sakka, lord of gods—while living off of the fruit of his good and bad deeds, and ruling as sovereign lord over these gods of the Thirty-Three—will speak in praise of initiative and energy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha kho taṃ, bhikkhave, sobhetha, yaṃ tumhe evaṃ svākkhāte dhammavinaye pabbajitā samānā uṭṭhaheyyātha ghaṭeyyātha vāyameyyātha appattassa pattiyā anadhigatassa adhigamāya, asacchikatassa sacchikiriyāyā”ti.</td>
+<td class="eng-col">But since you have gone forth in such a well explained Dharma and Training, it would be truly beautiful for you to try hard, strive, and make an effort to attain the unattained, achieve the unachieved, and realize the unrealized!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.2"></div> <div class="end-of-section" title="end of section [11.1 - SN 11.1 Suvīra: With Suvīra]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-6286116e0e" id="l24h-6286116e0e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.2 Susīma: With Susīma</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Susīmasutta</td>
+<td class="eng-col">2. With Susīma</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, asurā deve abhiyaṃsu.</td>
+<td class="eng-col">   “Once upon a time, monks, the demons marched against the gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo susīmaṃ devaputtaṃ āmantesi:</td>
+<td class="eng-col">Then Sakka, lord of gods, addressed the god Susīma:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ete, tāta susīma, asurā deve abhiyanti.</td>
+<td class="eng-col">‘Dear Susīma, the demons march against the gods!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gaccha, tāta susīma, asure paccuyyāhī’ti.</td>
+<td class="eng-col">Go, and march against the demons!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, susīmo devaputto sakkassa devānamindassa paṭissutvā pamādaṃ āpādesi.</td>
+<td class="eng-col">‘Yes, lord,’ replied Susīma. But he fell into negligence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho, bhikkhave, sakko devānamindo susīmaṃ devaputtaṃ āmantesi … pe …</td>
+<td class="eng-col">For a second time …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dutiyampi pamādaṃ āpādesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatiyampi kho, bhikkhave, sakko devānamindo susīmaṃ devaputtaṃ āmantesi … pe …</td>
+<td class="eng-col">For a third time …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatiyampi pamādaṃ āpādesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo susīmaṃ devaputtaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Sakka addressed the god Susīma in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Anuṭṭhahaṃ avāyāmaṃ,</td>
+<td class="eng-col"> ‘Susīma, go to that place</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhaṃ yatrādhigacchati;</td>
+<td class="eng-col">where you can achieve happiness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Susīma tattha gacchāhi,</td>
+<td class="eng-col">without working for it or trying hard—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mañca tattheva pāpayā’ti.</td>
+<td class="eng-col">and take me with you!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Alasvassa anuṭṭhātā,</td>
+<td class="eng-col"> ‘That a lazy man who does no work,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na ca kiccāni kāraye;</td>
+<td class="eng-col">and doesn’t do his duty,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbakāmasamiddhassa,</td>
+<td class="eng-col">should fulfill all his desires:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ me sakka varaṃ disā’ti.</td>
+<td class="eng-col">Sakka, grant me this boon!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Yatthālaso anuṭṭhātā,</td>
+<td class="eng-col">  ‘Susīma, go to that place</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">accantaṃ sukhamedhati;</td>
+<td class="eng-col">where a lazy man who does no work</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Susīma tattha gacchāhi,</td>
+<td class="eng-col">prospers in unending happiness—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mañca tattheva pāpayā’ti.</td>
+<td class="eng-col">and take me with you!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Akammunā devaseṭṭha,</td>
+<td class="eng-col"> ‘O Sakka, best of gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakka vindemu yaṃ sukhaṃ;</td>
+<td class="eng-col">that we might find the happiness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asokaṃ anupāyāsaṃ,</td>
+<td class="eng-col">that’s sorrowless, unstressed:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ me sakka varaṃ disā’ti.</td>
+<td class="eng-col">Sakka, grant me this boon!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sace atthi akammena,</td>
+<td class="eng-col"> ‘If there exists anywhere a place</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">koci kvaci na jīvati;</td>
+<td class="eng-col">where you can live happily without working,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbānassa hi so maggo,</td>
+<td class="eng-col">that surely would be nirvana’s path!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">susīma tattha gacchāhi;</td>
+<td class="eng-col">Susīma, go to that place</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mañca tattheva pāpayā’ti.</td>
+<td class="eng-col">and take me with you!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So hi nāma, bhikkhave, sakko devānamindo sakaṃ puññaphalaṃ upajīvamāno devānaṃ tāvatiṃsānaṃ issariyādhipaccaṃ rajjaṃ kārento uṭṭhānavīriyassa vaṇṇavādī bhavissati.</td>
+<td class="eng-col"> So, monks, even Sakka, lord of gods—while living off of the fruit of his good and bad deeds, and ruling as sovereign lord over these gods of the Thirty-Three—will speak in praise of initiative and energy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha kho taṃ, bhikkhave, sobhetha, yaṃ tumhe evaṃ svākkhāte dhammavinaye pabbajitā samānā uṭṭhaheyyātha ghaṭeyyātha vāyameyyātha appattassa pattiyā, anadhigatassa adhigamāya, asacchikatassa sacchikiriyāyā”ti.</td>
+<td class="eng-col">But since you have gone forth in such a well explained Dharma and Training, it would be truly beautiful for you to try hard, strive, and make an effort to attain the unattained, achieve the unachieved, and realize the unrealized!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.3"></div> <div class="end-of-section" title="end of section [11.2 - SN 11.2 Susīma: With Susīma]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-ac25e0ec08" id="l24h-ac25e0ec08"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.3 Dhajagga: The Banner’s Crest</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Dhajaggasutta</td>
+<td class="eng-col">3. The Banner’s Crest</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, devāsurasaṅgāmo samupabyūḷho ahosi.</td>
+<td class="eng-col"> “Once upon a time, monks, a battle was fought between the gods and the demons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">Then Sakka, lord of gods, addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sace, mārisā, devānaṃ saṅgāmagatānaṃ uppajjeyya bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, mameva tasmiṃ samaye dhajaggaṃ ullokeyyātha.</td>
+<td class="eng-col">  ‘Good sirs, when the gods are fighting, if you get scared or terrified, just look up at my banner’s crest.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mamañhi vo dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.</td>
+<td class="eng-col">Then your fear and terror will go away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">No ce me dhajaggaṃ ullokeyyātha, atha pajāpatissa devarājassa dhajaggaṃ ullokeyyātha.</td>
+<td class="eng-col"> If you can’t see my banner’s crest, then look up at the banner’s crest of Pajāpati, king of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pajāpatissa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.</td>
+<td class="eng-col">Then your fear and terror will go away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">No ce pajāpatissa devarājassa dhajaggaṃ ullokeyyātha, atha varuṇassa devarājassa dhajaggaṃ ullokeyyātha.</td>
+<td class="eng-col"> If you can’t see his banner’s crest, then look up at the banner’s crest of Varuṇa, king of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Varuṇassa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.</td>
+<td class="eng-col">Then your fear and terror will go away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">No ce varuṇassa devarājassa dhajaggaṃ ullokeyyātha, atha īsānassa devarājassa dhajaggaṃ ullokeyyātha.</td>
+<td class="eng-col"> If you can’t see his banner’s crest, then look up at the banner’s crest of Īsāna, king of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Īsānassa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissatī’ti.</td>
+<td class="eng-col">Then your fear and terror will go away.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kho pana, bhikkhave, sakkassa vā devānamindassa dhajaggaṃ ullokayataṃ, pajāpatissa vā devarājassa dhajaggaṃ ullokayataṃ, varuṇassa vā devarājassa dhajaggaṃ ullokayataṃ, īsānassa vā devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyethāpi nopi pahīyetha.</td>
+<td class="eng-col">  However, when they look up at those banner’s crests their fear and terror might go away or it might not.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col"> Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakko hi, bhikkhave, devānamindo avītarāgo avītadoso avītamoho bhīru chambhī utrāsī palāyīti.</td>
+<td class="eng-col">Because Sakka is not free of greed, hate, and delusion. He gets fearful, scared, terrified, and runs away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ahañca kho, bhikkhave, evaṃ vadāmi:</td>
+<td class="eng-col"> But, monks, I say this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sace tumhākaṃ, bhikkhave, araññagatānaṃ vā rukkhamūlagatānaṃ vā suññāgāragatānaṃ vā uppajjeyya bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, mameva tasmiṃ samaye anussareyyātha:</td>
+<td class="eng-col">If you’ve gone to a wilderness, or to the root of a tree, or to an empty hut and you get scared or terrified, just recollect me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā”ti.</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mamañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.</td>
+<td class="eng-col">Then your fear and terror will go away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">No ce maṃ anussareyyātha, atha dhammaṃ anussareyyātha:</td>
+<td class="eng-col">  If you can’t recollect me, then recollect The Dharma:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhī”ti.</td>
+<td class="eng-col">‘The Dharma is well explained by the Buddha—realizable in this very life, immediately effective, inviting inspection, relevant, so that sensible people can know it for themselves.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.</td>
+<td class="eng-col">Then your fear and terror will go away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">No ce dhammaṃ anussareyyātha, atha saṅghaṃ anussareyyātha:</td>
+<td class="eng-col">  If you can’t recollect The Dharma, then recollect the Saṅgha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“suppaṭipanno bhagavato sāvakasaṅgho ujuppaṭipanno bhagavato sāvakasaṅgho ñāyappaṭipanno bhagavato sāvakasaṅgho sāmīcippaṭipanno bhagavato sāvakasaṅgho, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvakasaṅgho, āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassā”ti.</td>
+<td class="eng-col">‘The Saṅgha of the Buddha’s disciples is practicing the way that’s good, straightforward, methodical, and proper. It consists of the four pairs, the eight individuals. This is the Saṅgha of the Buddha’s disciples that is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a teacher’s offering, worthy of greeting with joined palms, and is the supreme field of merit for the world.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅghañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.</td>
+<td class="eng-col">Then your fear and terror will go away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col"> Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgato hi, bhikkhave, arahaṃ sammāsambuddho vītarāgo vītadoso vītamoho abhīru acchambhī anutrāsī apalāyī’”ti.</td>
+<td class="eng-col">Because the Realized One is free of greed, hate, and delusion. He does not get fearful, scared, terrified, or run away.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Araññe rukkhamūle vā,</td>
+<td class="eng-col"> “In the wilderness, at a tree’s root,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suññāgāreva bhikkhavo;</td>
+<td class="eng-col">or an empty hut, O monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anussaretha sambuddhaṃ,</td>
+<td class="eng-col">recollect the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayaṃ tumhāka no siyā.</td>
+<td class="eng-col">and no fear will come to you.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">No ce buddhaṃ sareyyātha,</td>
+<td class="eng-col"> If you can’t recollect the Buddha—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">lokajeṭṭhaṃ narāsabhaṃ;</td>
+<td class="eng-col">the eldest in the world, the bull of a man—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha dhammaṃ sareyyātha,</td>
+<td class="eng-col">then recollect The Dharma,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyyānikaṃ sudesitaṃ.</td>
+<td class="eng-col">emancipating, well taught.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">No ce dhammaṃ sareyyātha,</td>
+<td class="eng-col"> If you can’t recollect The Dharma—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyyānikaṃ sudesitaṃ;</td>
+<td class="eng-col">emancipating, well taught—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha saṅghaṃ sareyyātha,</td>
+<td class="eng-col">then recollect the Saṅgha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puññakkhettaṃ anuttaraṃ.</td>
+<td class="eng-col">the supreme field of merit.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ buddhaṃ sarantānaṃ,</td>
+<td class="eng-col">  Thus recollecting the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammaṃ saṅghañca bhikkhavo;</td>
+<td class="eng-col">The Dharma, and the Saṅgha, monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhayaṃ vā chambhitattaṃ vā,</td>
+<td class="eng-col">fear and terror</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lomahaṃso na hessatī”ti.</td>
+<td class="eng-col">and goosebumps will be no more.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.4"></div> <div class="end-of-section" title="end of section [11.3 - SN 11.3 Dhajagga: The Banner’s Crest]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-67e655b1c0" id="l24h-67e655b1c0"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.4 Vepacitti: With Vepacitti</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Vepacittisutta</td>
+<td class="eng-col">4. With Vepacitti</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">   At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, devāsurasaṅgāmo samupabyūḷho ahosi.</td>
+<td class="eng-col">“Once upon a time, monks, a battle was fought between the gods and the demons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo asure āmantesi:</td>
+<td class="eng-col">Then Vepacitti, lord of demons, addressed the demons:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sace, mārisā, devānaṃ asurasaṅgāme samupabyūḷhe asurā jineyyuṃ devā parājineyyuṃ, yena naṃ sakkaṃ devānamindaṃ kaṇṭhapañcamehi bandhanehi bandhitvā mama santike āneyyātha asurapuran’ti.</td>
+<td class="eng-col">‘My good sirs, if the demons defeat the gods in this battle, bind Sakka, the lord of gods, by his limbs and neck and bring him to my presence in the castle of demons.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakkopi kho, bhikkhave, devānamindo deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">Meanwhile, Sakka, lord of gods, addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sace, mārisā, devānaṃ asurasaṅgāme samupabyūḷhe devā jineyyuṃ asurā parājineyyuṃ, yena naṃ vepacittiṃ asurindaṃ kaṇṭhapañcamehi bandhanehi bandhitvā mama santike āneyyātha sudhammasabhan’ti.</td>
+<td class="eng-col">‘My good sirs, if the gods defeat the demons in this battle, bind Vepacitti by his limbs and neck and bring him to my presence in the Sudhamma hall of the gods.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiṃ kho pana, bhikkhave, saṅgāme devā jiniṃsu, asurā parājiniṃsu.</td>
+<td class="eng-col">In that battle the gods won and the demons lost.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, devā tāvatiṃsā vepacittiṃ asurindaṃ kaṇṭhapañcamehi bandhanehi bandhitvā sakkassa devānamindassa santike ānesuṃ sudhammasabhaṃ.</td>
+<td class="eng-col">So the gods of the Thirty-Three bound Vepacitti by his limbs and neck and brought him to Sakka’s presence in the Sudhamma hall of the gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra sudaṃ, bhikkhave, vepacitti asurindo kaṇṭhapañcamehi bandhanehi baddho sakkaṃ devānamindaṃ sudhammasabhaṃ pavisantañca nikkhamantañca asabbhāhi pharusāhi vācāhi akkosati paribhāsati.</td>
+<td class="eng-col">And as Sakka was entering and leaving the hall, Vepacitti abused and insulted him with rude, harsh words.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, mātali saṅgāhako sakkaṃ devānamindaṃ gāthāhi ajjhabhāsi:</td>
+<td class="eng-col">So Mātali the charioteer addressed Sakka in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Bhayā nu maghavā sakka,</td>
+<td class="eng-col"> ‘O Maghavā, O Sakka,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dubbalyā no titikkhasi;</td>
+<td class="eng-col">is it from fear or from weakness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suṇanto pharusaṃ vācaṃ,</td>
+<td class="eng-col">that you put up with such harsh words</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammukhā vepacittino’ti.</td>
+<td class="eng-col">in the presence of Vepacitti?’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Nāhaṃ bhayā na dubbalyā,</td>
+<td class="eng-col"> ‘It’s not out of fear or weakness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khamāmi vepacittino;</td>
+<td class="eng-col">that I’m patient with Vepacitti.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathañhi mādiso viññū,</td>
+<td class="eng-col">For how can a sensible person like me</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bālena paṭisaṃyuje’ti.</td>
+<td class="eng-col">get in a fight with a fool?’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Bhiyyo bālā pabhijjeyyuṃ,</td>
+<td class="eng-col"> ‘Fools would vent even more</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">no cassa paṭisedhako;</td>
+<td class="eng-col">if there’s no-one to put a stop to them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā bhusena daṇḍena,</td>
+<td class="eng-col">So a wise one should stop</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhīro bālaṃ nisedhaye’ti.</td>
+<td class="eng-col">a fool with forceful punishment.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Etadeva ahaṃ maññe,</td>
+<td class="eng-col"> ‘I think that this is the only way</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bālassa paṭisedhanaṃ;</td>
+<td class="eng-col">to put a stop to a fool:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paraṃ saṅkupitaṃ ñatvā,</td>
+<td class="eng-col">when you know that the other is upset,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo sato upasammatī’ti.</td>
+<td class="eng-col">be rememberful and stay calm.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Etadeva titikkhāya,</td>
+<td class="eng-col">  ‘I see this flaw, Vāsava,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vajjaṃ passāmi vāsava;</td>
+<td class="eng-col">in just being patient.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā naṃ maññati bālo,</td>
+<td class="eng-col">When a fool thinks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayā myāyaṃ titikkhati;</td>
+<td class="eng-col">“He puts up with me out of fear,”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhāruhati dummedho,</td>
+<td class="eng-col">the idiot will go after you even harder,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gova bhiyyo palāyinan’ti.</td>
+<td class="eng-col">like a cow chasing someone who runs away.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Kāmaṃ maññatu vā mā vā,</td>
+<td class="eng-col">  ‘Let him think this if he wishes, or not—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayā myāyaṃ titikkhati;</td>
+<td class="eng-col">“He puts up with me out of fear.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sadatthaparamā atthā,</td>
+<td class="eng-col">Of goals culminating in one’s own good,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khantyā bhiyyo na vijjati.</td>
+<td class="eng-col">none better than patience is found.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yo have balavā santo,</td>
+<td class="eng-col"> When a strong person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dubbalassa titikkhati;</td>
+<td class="eng-col">puts up with a weakling,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamāhu paramaṃ khantiṃ,</td>
+<td class="eng-col">they call that the ultimate patience,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niccaṃ khamati dubbalo.</td>
+<td class="eng-col">for a weakling must always be patient.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abalaṃ taṃ balaṃ āhu,</td>
+<td class="eng-col"> The strength of folly</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yassa bālabalaṃ balaṃ;</td>
+<td class="eng-col">is really just weakness, they say.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Balassa dhammaguttassa,</td>
+<td class="eng-col">But no-one can challenge a person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṭivattā na vijjati.</td>
+<td class="eng-col">who’s strong because guarded by The Dharma.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tasseva tena pāpiyo,</td>
+<td class="eng-col">  When you get angry at an angry person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo kuddhaṃ paṭikujjhati;</td>
+<td class="eng-col">you just make things worse for yourself.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kuddhaṃ appaṭikujjhanto,</td>
+<td class="eng-col">When you don’t get angry at an angry person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅgāmaṃ jeti dujjayaṃ.</td>
+<td class="eng-col">you win a battle hard to win.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ubhinnamatthaṃ carati,</td>
+<td class="eng-col"> When you know that the other is angry,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">attano ca parassa ca;</td>
+<td class="eng-col">you act for the good of both</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paraṃ saṅkupitaṃ ñatvā,</td>
+<td class="eng-col">yourself and the other</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo sato upasammati.</td>
+<td class="eng-col">if you’re rememberful and stay calm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ubhinnaṃ tikicchantānaṃ,</td>
+<td class="eng-col"> People unfamiliar with The Dharma</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">attano ca parassa ca;</td>
+<td class="eng-col">consider one who heals both</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Janā maññanti bāloti,</td>
+<td class="eng-col">oneself and the other</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye dhammassa akovidā’ti.</td>
+<td class="eng-col">to be a fool.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So hi nāma, bhikkhave, sakko devānamindo sakaṃ puññaphalaṃ upajīvamāno devānaṃ tāvatiṃsānaṃ issariyādhipaccaṃ rajjaṃ kārento khantisoraccassa vaṇṇavādī bhavissati.</td>
+<td class="eng-col"> So, monks, even Sakka, lord of gods—while living off of the fruit of his good and bad deeds, and ruling as sovereign lord over these gods of the Thirty-Three—will speak in praise of patience and gentleness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha kho taṃ, bhikkhave, sobhetha yaṃ tumhe evaṃ svākkhāte dhammavinaye pabbajitā samānā khamā ca bhaveyyātha soratā cā”ti.</td>
+<td class="eng-col">But since you have gone forth in such a well explained Dharma and Training, it would be truly beautiful for you to be patient and gentle!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.5"></div> <div class="end-of-section" title="end of section [11.4 - SN 11.4 Vepacitti: With Vepacitti]"><small><i>end of section [11.4 - SN 11.4 Vepacitti: With Vepacitti]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-796201c214" id="l24h-796201c214"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.5 Subhāsitajaya: Victory by Good Speech</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Subhāsitajayasutta</td>
+<td class="eng-col">5. Victory by Good Speech</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">   At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, devāsurasaṅgāmo samupabyūḷho ahosi.</td>
+<td class="eng-col">“Once upon a time, monks, a battle was fought between the gods and the demons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo sakkaṃ devānamindaṃ etadavoca:</td>
+<td class="eng-col">Then Vepacitti, lord of demons, said to Sakka, lord of gods:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hotu, devānaminda, subhāsitena jayo’ti.</td>
+<td class="eng-col">‘Lord of gods, let there be victory by fine words!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Hotu, vepacitti, subhāsitena jayo’ti.</td>
+<td class="eng-col">‘Vepacitti, let there be victory by fine words!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, devā ca asurā ca pārisajje ṭhapesuṃ:</td>
+<td class="eng-col">Then the gods and the demons appointed a panel of judges, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ime no subhāsitadubbhāsitaṃ ājānissantī’ti.</td>
+<td class="eng-col">‘These will understand our good and bad statements.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo sakkaṃ devānamindaṃ etadavoca:</td>
+<td class="eng-col">Then Vepacitti, lord of demons, said to Sakka, lord of gods:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhaṇa, devānaminda, gāthan’ti.</td>
+<td class="eng-col">‘Lord of gods, recite a verse!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, sakko devānamindo vepacittiṃ asurindaṃ etadavoca:</td>
+<td class="eng-col">When he said this, Sakka said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tumhe khvettha, vepacitti, pubbadevā.</td>
+<td class="eng-col">‘Vepacitti, you are the elder god here.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhaṇa, vepacitti, gāthan’ti.</td>
+<td class="eng-col">Recite a verse.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, vepacitti asurindo imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">So Vepacitti recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Bhiyyo bālā pabhijjeyyuṃ,</td>
+<td class="eng-col"> ‘Fools would vent even more</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">no cassa paṭisedhako;</td>
+<td class="eng-col">if there’s no-one to put a stop to them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā bhusena daṇḍena,</td>
+<td class="eng-col">So an intelligent person should stop</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhīro bālaṃ nisedhaye’ti.</td>
+<td class="eng-col">a fool with forceful punishment.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhāsitāya kho pana, bhikkhave, vepacittinā asurindena gāthāya asurā anumodiṃsu, devā tuṇhī ahesuṃ.</td>
+<td class="eng-col"> The demons applauded Vepacitti’s verse, while the gods remained silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo sakkaṃ devānamindaṃ etadavoca:</td>
+<td class="eng-col">Then Vepacitti said to Sakka:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhaṇa, devānaminda, gāthan’ti.</td>
+<td class="eng-col">‘Lord of gods, recite a verse!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, sakko devānamindo imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">So Sakka recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Etadeva ahaṃ maññe,</td>
+<td class="eng-col">  ‘I think that this is the only way</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bālassa paṭisedhanaṃ;</td>
+<td class="eng-col">to put a stop to a fool:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paraṃ saṅkupitaṃ ñatvā,</td>
+<td class="eng-col">when you know that the other is upset,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo sato upasammatī’ti.</td>
+<td class="eng-col">be rememberful and stay calm.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhāsitāya kho pana, bhikkhave, sakkena devānamindena gāthāya, devā anumodiṃsu, asurā tuṇhī ahesuṃ.</td>
+<td class="eng-col"> The gods applauded Sakka’s verse, while the demons remained silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo vepacittiṃ asurindaṃ etadavoca:</td>
+<td class="eng-col">Then Sakka said to Vepacitti:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhaṇa, vepacitti, gāthan’ti.</td>
+<td class="eng-col">‘Vepacitti, recite a verse!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, vepacitti asurindo imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">So Vepacitti recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Etadeva titikkhāya,</td>
+<td class="eng-col"> ‘I see this flaw, Vāsava,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vajjaṃ passāmi vāsava;</td>
+<td class="eng-col">in just being patient.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā naṃ maññati bālo,</td>
+<td class="eng-col">When a fool thinks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayā myāyaṃ titikkhati;</td>
+<td class="eng-col">“He puts up with me out of fear,”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhāruhati dummedho,</td>
+<td class="eng-col">the idiot will go after you even harder,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gova bhiyyo palāyinan’ti.</td>
+<td class="eng-col">like a cow chasing someone who runs away.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhāsitāya kho pana, bhikkhave, vepacittinā asurindena gāthāya asurā anumodiṃsu, devā tuṇhī ahesuṃ.</td>
+<td class="eng-col"> The demons applauded Vepacitti’s verse, while the gods remained silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo sakkaṃ devānamindaṃ etadavoca:</td>
+<td class="eng-col">Then Vepacitti said to Sakka:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhaṇa, devānaminda, gāthan’ti.</td>
+<td class="eng-col">‘Lord of gods, recite a verse!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, sakko devānamindo imā gāthāyo abhāsi:</td>
+<td class="eng-col">So Sakka recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Kāmaṃ maññatu vā mā vā,</td>
+<td class="eng-col"> ‘Let him think this if he wishes, or not—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayā myāyaṃ titikkhati;</td>
+<td class="eng-col">“He puts up with me out of fear.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sadatthaparamā atthā,</td>
+<td class="eng-col">Of goals culminating in one’s own good,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khantyā bhiyyo na vijjati.</td>
+<td class="eng-col">none better than patience is found.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yo have balavā santo,</td>
+<td class="eng-col">  When a strong person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dubbalassa titikkhati;</td>
+<td class="eng-col">puts up with a weakling,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamāhu paramaṃ khantiṃ,</td>
+<td class="eng-col">they call that the ultimate patience,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niccaṃ khamati dubbalo.</td>
+<td class="eng-col">for a weakling must always be patient.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abalaṃ taṃ balaṃ āhu,</td>
+<td class="eng-col"> The strength of folly</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yassa bālabalaṃ balaṃ;</td>
+<td class="eng-col">is really just weakness, they say.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Balassa dhammaguttassa,</td>
+<td class="eng-col">But no-one can challenge a person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṭivattā na vijjati.</td>
+<td class="eng-col">who’s strong because guarded by The Dharma.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tasseva tena pāpiyo,</td>
+<td class="eng-col"> When you get angry at an angry person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo kuddhaṃ paṭikujjhati;</td>
+<td class="eng-col">you just make things worse for yourself.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kuddhaṃ appaṭikujjhanto,</td>
+<td class="eng-col">When you don’t get angry at an angry person</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅgāmaṃ jeti dujjayaṃ.</td>
+<td class="eng-col">you win a battle hard to win.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ubhinnamatthaṃ carati,</td>
+<td class="eng-col"> When you know that the other is angry,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">attano ca parassa ca;</td>
+<td class="eng-col">you act for the good of both</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paraṃ saṅkupitaṃ ñatvā,</td>
+<td class="eng-col">yourself and the other</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo sato upasammati.</td>
+<td class="eng-col">if you’re rememberful and stay calm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ubhinnaṃ tikicchantānaṃ,</td>
+<td class="eng-col">  People unfamiliar with The Dharma</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">attano ca parassa ca;</td>
+<td class="eng-col">consider one who heals both</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Janā maññanti bāloti,</td>
+<td class="eng-col">oneself and the other</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye dhammassa akovidā’ti.</td>
+<td class="eng-col">to be a fool.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhāsitāsu kho pana, bhikkhave, sakkena devānamindena gāthāsu, devā anumodiṃsu, asurā tuṇhī ahesuṃ.</td>
+<td class="eng-col">  The gods applauded Sakka’s verses, while the demons remained silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, devānañca asurānañca pārisajjā etadavocuṃ:</td>
+<td class="eng-col">Then the panel of judges consisting of both gods and demons said this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhāsitā kho vepacittinā asurindena gāthāyo.</td>
+<td class="eng-col">‘The verses spoken by Vepacitti</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tā ca kho sadaṇḍāvacarā sasatthāvacarā, iti bhaṇḍanaṃ iti viggaho iti kalaho.</td>
+<td class="eng-col">evoke punishment and violence. That’s how you get arguments, quarrels, and disputes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhāsitā kho sakkena devānamindena gāthāyo.</td>
+<td class="eng-col">The verses spoken by Sakka</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tā ca kho adaṇḍāvacarā asatthāvacarā, iti abhaṇḍanaṃ iti aviggaho iti akalaho.</td>
+<td class="eng-col">don’t evoke punishment and violence. That’s how you stay free of arguments, quarrels, and disputes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakkassa devānamindassa subhāsitena jayo’ti.</td>
+<td class="eng-col">Sakka, lord of gods, wins victory by fine words!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, sakkassa devānamindassa subhāsitena jayo ahosī”ti.</td>
+<td class="eng-col">And that’s how Sakka came to win victory by fine words.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.6"></div> <div class="end-of-section" title="end of section [11.5 - SN 11.5 Subhāsitajaya: Victory by Good Speech]"><small><i>end of section [11.5 - SN 11.5 Subhāsitajaya: Victory by Good Speech]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-ad2e046756" id="l24h-ad2e046756"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.6 Kulāvaka: Bird Nests</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Kulāvakasutta</td>
+<td class="eng-col">6. Bird Nests</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, devāsurasaṅgāmo samupabyūḷho ahosi.</td>
+<td class="eng-col">“Once upon a time, monks, a battle was fought between the gods and the demons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiṃ kho pana, bhikkhave, saṅgāme asurā jiniṃsu, devā parājiniṃsu.</td>
+<td class="eng-col">In that battle the demons won and the gods lost.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parājitā ca kho, bhikkhave, devā apāyaṃsveva uttarenamukhā, abhiyaṃsveva ne asurā.</td>
+<td class="eng-col">Defeated, the gods fled north with the demons in pursuit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo mātali saṅgāhakaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Sakka, lord of gods, addressed his charioteer Mātali in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Kulāvakā mātali simbalismiṃ,</td>
+<td class="eng-col">  ‘Mātali, don’t ram the bird nests</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Īsāmukhena parivajjayassu;</td>
+<td class="eng-col">in the red silk-cotton woods with your chariot pole.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāmaṃ cajāma asuresu pāṇaṃ,</td>
+<td class="eng-col">I’d rather give up our lives to the demons</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Māyime dijā vikulāvakā ahesun’ti.</td>
+<td class="eng-col">than deprive these birds of their nests.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, mātali saṅgāhako sakkassa devānamindassa paṭissutvā sahassayuttaṃ ājaññarathaṃ paccudāvattesi.</td>
+<td class="eng-col">  ‘Yes, lord,’ replied Mātali. And he turned the chariot back around, with its team of a thousand thoroughbreds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, asurānaṃ etadahosi:</td>
+<td class="eng-col">Then the demons thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘paccudāvatto kho dāni sakkassa devānamindassa sahassayutto ājaññaratho.</td>
+<td class="eng-col">‘Now Sakka’s chariot has turned back.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho devā asurehi saṅgāmessantī’ti bhītā asurapurameva pāvisiṃsu.</td>
+<td class="eng-col">The demons will have to fight the gods a second time!’ Terrified, they retreated right away to the castle of the demons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, sakkassa devānamindassa dhammena jayo ahosī”ti.</td>
+<td class="eng-col">And that’s how Sakka came to win victory by dharma.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.7" id="11.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.7 Nadubbhiya: Not Betray</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Nadubbhiyasutta</td>
+<td class="eng-col">7. Not Betray</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, sakkassa devānamindassa rahogatassa paṭisallīnassa evaṃ cetaso parivitakko udapādi:</td>
+<td class="eng-col">“Once upon a time, monks, as Sakka, lord of gods, was in private retreat this thought came to his mind:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yopi me assa supaccatthiko tassapāhaṃ na dubbheyyan’ti.</td>
+<td class="eng-col">‘I should never betray even a sworn enemy.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo sakkassa devānamindassa cetasā cetoparivitakkamaññāya yena sakko devānamindo tenupasaṅkami.</td>
+<td class="eng-col">And then Vepacitti, lord of demons, knowing what Sakka was thinking, approached him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho, bhikkhave, sakko devānamindo vepacittiṃ asurindaṃ dūratova āgacchantaṃ.</td>
+<td class="eng-col">Sakka saw Vepacitti coming off in the distance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna vepacittiṃ asurindaṃ etadavoca:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tiṭṭha, vepacitti, gahitosī’ti.</td>
+<td class="eng-col">‘Stop, Vepacitti, you’re caught!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Yadeva te, mārisa, pubbe cittaṃ, tadeva tvaṃ mā pajahāsī’ti.</td>
+<td class="eng-col"> ‘Dear sir, don’t give up the idea you just had!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sapassu ca me, vepacitti, adubbhāyā’ti.</td>
+<td class="eng-col"> ‘Swear, Vepacitti, that you won’t betray me.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Yaṃ musā bhaṇato pāpaṃ,</td>
+<td class="eng-col"> ‘Whatever bad things happen to a liar,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ pāpaṃ ariyūpavādino;</td>
+<td class="eng-col">or to someone who slanders the noble ones,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mittadduno ca yaṃ pāpaṃ,</td>
+<td class="eng-col">or to someone who betrays a friend,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ pāpaṃ akataññuno;</td>
+<td class="eng-col">or to someone who’s ungrateful:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tameva pāpaṃ phusatu,</td>
+<td class="eng-col">the same bad things impact</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo te dubbhe sujampatī’”ti.</td>
+<td class="eng-col">anyone who betrays you, Sujā’s husband.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.8" id="11.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.8 Verocanaasurinda: Verocana, Lord of Demons</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Verocanaasurindasutta</td>
+<td class="eng-col">8. Verocana, Lord of Demons</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col">  Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena bhagavā divāvihāragato hoti paṭisallīno.</td>
+<td class="eng-col">Now at that time the Buddha had retreated to solitude for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko ca devānamindo verocano ca asurindo yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā paccekaṃ dvārabāhaṃ nissāya aṭṭhaṃsu.</td>
+<td class="eng-col">Then Sakka, lord of gods, and Verocana, lord of demons, approached the Buddha and stationed themselves one by each door-post.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho verocano asurindo bhagavato santike imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">Then Verocana recited this verse in the Buddha’s presence:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vāyametheva puriso,</td>
+<td class="eng-col"> “A man should make an effort</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāva atthassa nipphadā;</td>
+<td class="eng-col">until his goal is accomplished.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nipphannasobhano attho,</td>
+<td class="eng-col">When goals are accomplished they shine:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">verocanavaco idan”ti.</td>
+<td class="eng-col">this is the word of Verocana!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vāyametheva puriso,</td>
+<td class="eng-col">  “A man should make an effort</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāva atthassa nipphadā;</td>
+<td class="eng-col">until his goal is accomplished.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nipphannasobhano attho,</td>
+<td class="eng-col">Of goals that shine when accomplished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khantyā bhiyyo na vijjatī”ti.</td>
+<td class="eng-col">none better than patience is found.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sabbe sattā atthajātā,</td>
+<td class="eng-col"> “All beings are goal-orientated,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tattha tattha yathārahaṃ;</td>
+<td class="eng-col">as befits them in each case.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyogaparamā tveva,</td>
+<td class="eng-col">But connection is the ultimate</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sambhogā sabbapāṇinaṃ;</td>
+<td class="eng-col">of pleasures for all living creatures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nipphannasobhano attho,</td>
+<td class="eng-col">When goals are accomplished they shine:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">verocanavaco idan”ti.</td>
+<td class="eng-col">this is the word of Verocana!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sabbe sattā atthajātā,</td>
+<td class="eng-col">  “All beings are goal-orientated,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tattha tattha yathārahaṃ;</td>
+<td class="eng-col">as befits them in each case.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyogaparamā tveva,</td>
+<td class="eng-col">But connection is the ultimate</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sambhogā sabbapāṇinaṃ;</td>
+<td class="eng-col">of pleasures for all living creatures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nipphannasobhano attho,</td>
+<td class="eng-col">Of goals that shine when accomplished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khantyā bhiyyo na vijjatī”ti.</td>
+<td class="eng-col">none better than patience is found.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.9"></div> <div class="end-of-section" title="end of section [11.8 - SN 11.8 Verocanaasurinda: Verocana, Lord of Demons]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-6e1276a7e9" id="l24h-6e1276a7e9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.9 Araññāyatanaisi: Hermits in the Wilderness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Araññāyatanaisisutta</td>
+<td class="eng-col">9. Hermits in the Wilderness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, sambahulā isayo sīlavanto kalyāṇadhammā araññāyatane paṇṇakuṭīsu sammanti.</td>
+<td class="eng-col">“Once upon a time, monks, several hermits who were ethical, of good character, settled in leaf huts in a wilderness region.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko ca devānamindo vepacitti ca asurindo yena te isayo sīlavanto kalyāṇadhammā tenupasaṅkamiṃsu.</td>
+<td class="eng-col">Then Sakka, lord of gods, and Vepacitti, lord of demons, went to those hermits.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo paṭaliyo upāhanā ārohitvā khaggaṃ olaggetvā chattena dhāriyamānena aggadvārena assamaṃ pavisitvā te isayo sīlavante kalyāṇadhamme apabyāmato karitvā atikkami.</td>
+<td class="eng-col">Then Vepacitti put on his boots, strapped on his sword, and, carrying a sunshade, entered the hermitage through the main gate. He walked right past those hermits, keeping them at a distance.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo paṭaliyo upāhanā orohitvā khaggaṃ aññesaṃ datvā chattaṃ apanāmetvā dvāreneva assamaṃ pavisitvā te isayo sīlavante kalyāṇadhamme anuvātaṃ pañjaliko namassamāno aṭṭhāsi.</td>
+<td class="eng-col">Then Sakka took off his boots, gave his sword to others, and, putting down his sunshade, entered the hermitage through a gate he happened upon. He stood downwind of those hermits, revering them with joined palms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, te isayo sīlavanto kalyāṇadhammā sakkaṃ devānamindaṃ gāthāya ajjhabhāsiṃsu:</td>
+<td class="eng-col">Then those hermits addressed Sakka in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Gandho isīnaṃ ciradikkhitānaṃ,</td>
+<td class="eng-col"> ‘When hermits have been long ordained,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāyā cuto gacchati mālutena;</td>
+<td class="eng-col">the odor of their bodies goes with the wind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ito paṭikkamma sahassanetta,</td>
+<td class="eng-col">You’d better leave, O thousand-eyed!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gandho isīnaṃ asuci devarājā’ti.</td>
+<td class="eng-col">The odor of the hermits is unclean, king of gods.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Gandho isīnaṃ ciradikkhitānaṃ,</td>
+<td class="eng-col">  ‘When hermits have been long ordained,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāyā cuto gacchatu mālutena;</td>
+<td class="eng-col">let the odor of their bodies go with the wind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sucitrapupphaṃ sirasmiṃva mālaṃ,</td>
+<td class="eng-col">We yearn for this odor, sirs,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gandhaṃ etaṃ paṭikaṅkhāma bhante;</td>
+<td class="eng-col">like a colorful crown of flowers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na hettha devā paṭikūlasaññino’”ti.</td>
+<td class="eng-col">The gods don’t see it as repulsive.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.10" id="11.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.10 Samuddaka: Hermits by the Ocean</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Samuddakasutta</td>
+<td class="eng-col">10. Hermits by the Ocean</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, sambahulā isayo sīlavanto kalyāṇadhammā samuddatīre paṇṇakuṭīsu sammanti.</td>
+<td class="eng-col">“Once upon a time, monks, several hermits who were ethical, of good character, settled in leaf huts by the ocean.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena devāsurasaṅgāmo samupabyūḷho ahosi.</td>
+<td class="eng-col">Now at that time a battle was fought between the gods and the demons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, tesaṃ isīnaṃ sīlavantānaṃ kalyāṇadhammānaṃ etadahosi:</td>
+<td class="eng-col">Then the hermits thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘dhammikā kho devā, adhammikā asurā.</td>
+<td class="eng-col">‘The gods are Dharmic, the demons are non-Dharmic.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Siyāpi no asurato bhayaṃ.</td>
+<td class="eng-col">We may be at risk from the demons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ sambaraṃ asurindaṃ upasaṅkamitvā abhayadakkhiṇaṃ yāceyyāmā’ti.</td>
+<td class="eng-col">Why don’t we approach Sambara, lord of demons, and beg him for a pledge of safety.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, te isayo sīlavanto kalyāṇadhammā—seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ samiñjeyya; evameva—samuddatīre paṇṇakuṭīsu antarahitā sambarassa asurindassa sammukhe pāturahesuṃ.</td>
+<td class="eng-col">Then, as easily as a strong person would extend or contract their arm, those hermits vanished from those leaf huts by the ocean and reappeared in Sambara’s presence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, te isayo sīlavanto kalyāṇadhammā sambaraṃ asurindaṃ gāthāya ajjhabhāsiṃsu:</td>
+<td class="eng-col">Then those hermits addressed Sambara in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Isayo sambaraṃ pattā,</td>
+<td class="eng-col"> ‘The hermits have come to Sambara</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yācanti abhayadakkhiṇaṃ;</td>
+<td class="eng-col">to beg for a pledge of safety.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāmaṅkaro hi te dātuṃ,</td>
+<td class="eng-col">For you can give them what you wish,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayassa abhayassa vā’ti.</td>
+<td class="eng-col">whether danger or safety.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Isīnaṃ abhayaṃ natthi,</td>
+<td class="eng-col"> ‘There is no safety for hermits,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">duṭṭhānaṃ sakkasevinaṃ;</td>
+<td class="eng-col">the hated associates of Sakka!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhayaṃ yācamānānaṃ,</td>
+<td class="eng-col">Though you beg me for your safety,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayameva dadāmi vo’ti.</td>
+<td class="eng-col">I’ll only give you fear!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Abhayaṃ yācamānānaṃ,</td>
+<td class="eng-col"> ‘Though we beg you for our safety,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayameva dadāsi no;</td>
+<td class="eng-col">you give us only fear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭiggaṇhāma te etaṃ,</td>
+<td class="eng-col">This is what we get from you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">akkhayaṃ hotu te bhayaṃ.</td>
+<td class="eng-col">may endless peril come to you!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yādisaṃ vapate bījaṃ,</td>
+<td class="eng-col"> Whatever kind of seed you sow,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tādisaṃ harate phalaṃ;</td>
+<td class="eng-col">that is the fruit you reap.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kalyāṇakārī kalyāṇaṃ,</td>
+<td class="eng-col">A doer of good gets good,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpakārī ca pāpakaṃ;</td>
+<td class="eng-col">a doer of bad gets bad.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pavuttaṃ tāta te bījaṃ,</td>
+<td class="eng-col">You have sown your own seed, friend,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phalaṃ paccanubhossasī’ti.</td>
+<td class="eng-col">now you’ll experience the fruit.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, te isayo sīlavanto kalyāṇadhammā sambaraṃ asurindaṃ abhisapitvā—seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ samiñjeyya; evameva—sambarassa asurindassa sammukhe antarahitā samuddatīre paṇṇakuṭīsu pāturahesuṃ.</td>
+<td class="eng-col">   Then those hermits, having cursed Sambara, as easily as a strong person would extend or contract their arm, vanished from Sambara’s presence and reappeared in those leaf huts by the ocean.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sambaro asurindo tehi isīhi sīlavantehi kalyāṇadhammehi abhisapito rattiyā sudaṃ tikkhattuṃ ubbijjī”ti.</td>
+<td class="eng-col">But after being cursed by the hermits, Sambara woke in alarm three times that night.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11..2.."></div> <div class="end-of-section" title="end of section [11..1.. - SN 11 vagga 1 Paṭhama: The First Chapter]
+end of section [11.10 - SN 11.10 Samuddaka: Hermits by the Ocean]"><small><i>end of section [11..1.. - SN 11 vagga 1 Paṭhama: The First Chapter]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-1571d151f4" id="l24h-1571d151f4"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="11..2.. - SN 11 vagga 2 Dutiya: The Second Chapter">§</abbr> – SN 11 vagga 2 Dutiya: The Second Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-f8534286ca"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.11">11.11 - SN 11.11 Vatapada: Vows</a></li><li class="l24-toc-li" data-l24-node-id="n-86e800f094"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.12">11.12 - SN 11.12 Sakkanāma: Sakka’s Names</a></li><li class="l24-toc-li" data-l24-node-id="n-46dea369a6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-67b3ed32d0">11.13 - SN 11.13 Mahāli: With Mahāli</a></li><li class="l24-toc-li" data-l24-node-id="n-628d21a8bf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-560f13655b">11.14 - SN 11.14 Dalidda: Poor</a></li><li class="l24-toc-li" data-l24-node-id="n-dd32f5e6f3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f1a307ab48">11.15 - SN 11.15 Rāmaṇeyyaka: Delightful</a></li><li class="l24-toc-li" data-l24-node-id="n-31c7bbf681"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.16">11.16 - SN 11.16 Yajamāna: Sponsoring Sacrifice</a></li><li class="l24-toc-li" data-l24-node-id="n-ed701d433f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.17">11.17 - SN 11.17 Buddhavandanā: Homage to the Buddha</a></li><li class="l24-toc-li" data-l24-node-id="n-222fb69ff8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.18">11.18 - SN 11.18 Gahaṭṭhavandanā: Who Sakka Worships</a></li><li class="l24-toc-li" data-l24-node-id="n-341eef3ea2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2bd8a404a3">11.19 - SN 11.19 Satthāravandanā: Who Sakka Worships</a></li><li class="l24-toc-li" data-l24-node-id="n-09dd2346ec"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ec4bd0a2c9">11.20 - SN 11.20 Saṅghavandanā: Who Sakka Worships</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyavagga</td>
+<td class="eng-col">2. The Second Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.11" id="11.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.11 Vatapada: Vows</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Vatapadasutta</td>
+<td class="eng-col">11. Vows</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sakkassa, bhikkhave, devānamindassa pubbe manussabhūtassa satta vatapadāni samattāni samādinnāni ahesuṃ, yesaṃ samādinnattā sakko sakkattaṃ ajjhagā.</td>
+<td class="eng-col">“monks, in a former life, when Sakka was a human being, he undertook seven vows. And it was because of undertaking these that he achieved the status of Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni satta vatapadāni?</td>
+<td class="eng-col">What seven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvajīvaṃ mātāpettibharo assaṃ,</td>
+<td class="eng-col">As long as I live, may I support my parents.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ kule jeṭṭhāpacāyī assaṃ,</td>
+<td class="eng-col">As long as I live, may I honor the elders in the family.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ saṇhavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I speak gently.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ apisuṇavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I not speak divisively.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ vigatamalamaccherena cetasā agāraṃ ajjhāvaseyyaṃ muttacāgo payatapāṇi vossaggarato yācayogo dānasaṃvibhāgarato,</td>
+<td class="eng-col">As long as I live, may I live at home rid of the stain of stinginess, freely generous, open-handed, loving to let go, committed to charity, loving to give and to share.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ saccavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I speak the truth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ akkodhano assaṃ—sacepi me kodho uppajjeyya, khippameva naṃ paṭivineyyanti.</td>
+<td class="eng-col">As long as I live, may I be free of anger, or should anger arise, may I quickly get rid of it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakkassa, bhikkhave, devānamindassa pubbe manussabhūtassa imāni satta vatapadāni samattāni samādinnāni ahesuṃ, yesaṃ samādinnattā sakko sakkattaṃ ajjhagāti.</td>
+<td class="eng-col">In a former life, when Sakka was a human being, he undertook seven vows. And it was because of undertaking these that he achieved the status of Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mātāpettibharaṃ jantuṃ,</td>
+<td class="eng-col">  A person who respects their parents,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kule jeṭṭhāpacāyinaṃ;</td>
+<td class="eng-col">and honors the elders in the family,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṇhaṃ sakhilasambhāsaṃ,</td>
+<td class="eng-col">whose speech is gentle and courteous,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pesuṇeyyappahāyinaṃ.</td>
+<td class="eng-col">and has given up divisiveness;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Maccheravinaye yuttaṃ,</td>
+<td class="eng-col"> who’s committed to getting rid of stinginess,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saccaṃ kodhābhibhuṃ naraṃ;</td>
+<td class="eng-col">is truthful, and has mastered anger:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ ve devā tāvatiṃsā,</td>
+<td class="eng-col">the gods of the Thirty-Three</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āhu sappuriso itī”ti.</td>
+<td class="eng-col">call them truly a good person.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.12" id="11.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.12 Sakkanāma: Sakka’s Names</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Sakkanāmasutta</td>
+<td class="eng-col">12. Sakka’s Names</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col">  Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū etadavoca:</td>
+<td class="eng-col">There the Buddha said to the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sakko, bhikkhave, devānamindo pubbe manussabhūto samāno magho nāma māṇavo ahosi, tasmā maghavāti vuccati.</td>
+<td class="eng-col">“monks, in a former life, when Sakka was a human being, he was a brahmanical student named Magha. That’s why he’s called Maghavā.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, bhikkhave, devānamindo pubbe manussabhūto samāno pure dānaṃ adāsi, tasmā purindadoti vuccati.</td>
+<td class="eng-col"> In a former life, when Sakka was a human being, he gave gifts in stronghold after stronghold. That’s why he’s called Purindada, the Stronghold-Giver.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, bhikkhave, devānamindo pubbe manussabhūto samāno sakkaccaṃ dānaṃ adāsi, tasmā sakkoti vuccati.</td>
+<td class="eng-col"> In a former life, when Sakka was a human being, he gave gifts carefully. That’s why he’s called Sakka, the Careful.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, bhikkhave, devānamindo pubbe manussabhūto samāno āvasathaṃ adāsi, tasmā vāsavoti vuccati.</td>
+<td class="eng-col">  In a former life, when Sakka was a human being, he gave the gift of a guest house. That’s why he’s called Vāsava, the Houser.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, bhikkhave, devānamindo sahassampi atthānaṃ muhuttena cinteti, tasmā sahassakkhoti vuccati.</td>
+<td class="eng-col"> Sakka thinks of a thousand things in a moment. That’s why he’s called Sahassakkha, the Thousand-Eye.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakkassa, bhikkhave, devānamindassa sujā nāma asurakaññā pajāpati, tasmā sujampatīti vuccati.</td>
+<td class="eng-col"> Sakka’s wife is the demon maiden named Sujā. That’s why he’s called Sujampati, Sujā’s Husband.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, bhikkhave, devānamindo devānaṃ tāvatiṃsānaṃ issariyādhipaccaṃ rajjaṃ kāreti, tasmā devānamindoti vuccati.</td>
+<td class="eng-col"> Sakka rules as sovereign lord over the gods of the Thirty-Three. That’s why he’s called lord of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakkassa, bhikkhave, devānamindassa pubbe manussabhūtassa satta vatapadāni samattāni samādinnāni ahesuṃ, yesaṃ samādinnattā sakko sakkattaṃ ajjhagā.</td>
+<td class="eng-col"> In a former life, when Sakka was a human being, he undertook seven vows. And it was because of undertaking these that he achieved the status of Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni satta vatapadāni?</td>
+<td class="eng-col">What seven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvajīvaṃ mātāpettibharo assaṃ,</td>
+<td class="eng-col">As long as I live, may I support my parents.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ kule jeṭṭhāpacāyī assaṃ,</td>
+<td class="eng-col">As long as I live, may I honor the elders in the family.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ saṇhavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I speak gently.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ apisuṇavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I not speak divisively.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ vigatamalamaccherena cetasā agāraṃ ajjhāvaseyyaṃ muttacāgo payatapāṇi vossaggarato yācayogo dānasaṃvibhāgarato,</td>
+<td class="eng-col">As long as I live, may I live at home rid of the stain of stinginess, freely generous, open-handed, loving to let go, committed to charity, loving to give and to share.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ saccavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I speak the truth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ akkodhano assaṃ—sacepi me kodho uppajjeyya, khippameva naṃ paṭivineyyanti.</td>
+<td class="eng-col">As long as I live, may I be free of anger, or should anger arise, may I quickly get rid of it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakkassa, bhikkhave, devānamindassa pubbe manussabhūtassa imāni satta vatapadāni samattāni samādinnāni ahesuṃ, yesaṃ samādinnattā sakko sakkattaṃ ajjhagāti.</td>
+<td class="eng-col">In a former life, when Sakka was a human being, he undertook seven vows. And it was because of undertaking these that he achieved the status of Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mātāpettibharaṃ jantuṃ,</td>
+<td class="eng-col">   A person who respects their parents,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kule jeṭṭhāpacāyinaṃ;</td>
+<td class="eng-col">and honors the elders in the family,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṇhaṃ sakhilasambhāsaṃ,</td>
+<td class="eng-col">whose speech is gentle and courteous,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pesuṇeyyappahāyinaṃ.</td>
+<td class="eng-col">and has given up divisiveness;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Maccheravinaye yuttaṃ,</td>
+<td class="eng-col"> who’s committed to getting rid of stinginess,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saccaṃ kodhābhibhuṃ naraṃ;</td>
+<td class="eng-col">is truthful, and has mastered anger:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ ve devā tāvatiṃsā,</td>
+<td class="eng-col">the gods of the Thirty-Three</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āhu sappuriso itī”ti.</td>
+<td class="eng-col">call them truly a good person.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.13"></div> <div class="end-of-section" title="end of section [11.12 - SN 11.12 Sakkanāma: Sakka’s Names]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-67b3ed32d0" id="l24h-67b3ed32d0"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.13 Mahāli: With Mahāli</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Mahālisutta</td>
+<td class="eng-col">13. With Mahāli</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">  So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā vesāliyaṃ viharati mahāvane kūṭāgārasālāyaṃ.</td>
+<td class="eng-col">At one time the Buddha was staying near Vesālī, at the Great Wood, in the hall with the peaked roof.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho mahāli licchavī yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho mahāli licchavī bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then Mahāli the Licchavi went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Diṭṭho kho, bhante, bhagavatā sakko devānamindo”ti?</td>
+<td class="eng-col"> “Sir, have you seen Sakka, lord of gods?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Diṭṭho kho me, mahāli, sakko devānamindo”ti.</td>
+<td class="eng-col"> “I have, Mahāli.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“So hi nūna, bhante, sakkapatirūpako bhavissati.</td>
+<td class="eng-col"> “But surely, sir, you must have seen someone who looked like Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Duddaso hi, bhante, sakko devānamindo”ti.</td>
+<td class="eng-col">For Sakka is hard to see.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sakkañca khvāhaṃ, mahāli, pajānāmi sakkakaraṇe ca dhamme, yesaṃ dhammānaṃ samādinnattā sakko sakkattaṃ ajjhagā, tañca pajānāmi.</td>
+<td class="eng-col"> “Mahāli, I understand Sakka. And I understand the things that he undertook and committed to, which enabled him to achieve the status of Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, mahāli, devānamindo pubbe manussabhūto samāno magho nāma māṇavo ahosi, tasmā maghavāti vuccati.</td>
+<td class="eng-col">  In a former life, when Sakka was a human being, he was a brahmanical student named Magha. That’s why he’s called Maghavā.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, mahāli, devānamindo pubbe manussabhūto samāno sakkaccaṃ dānaṃ adāsi, tasmā sakkoti vuccati.</td>
+<td class="eng-col"> In a former life, when Sakka was a human being, he gave gifts carefully. That’s why he’s called Sakka, the careful.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, mahāli, devānamindo pubbe manussabhūto samāno pure dānaṃ adāsi, tasmā purindadoti vuccati.</td>
+<td class="eng-col"> In a former life, when Sakka was a human being, he gave gifts in stronghold after stronghold. That’s why he’s called Purindada, the stronghold-giver.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, mahāli, devānamindo pubbe manussabhūto samāno āvasathaṃ adāsi, tasmā vāsavoti vuccati.</td>
+<td class="eng-col"> In a former life, when Sakka was a human being, he gave the gift of a guest house. That’s why he’s called Vāsava, the houser.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, mahāli, devānamindo sahassampi atthānaṃ muhuttena cinteti, tasmā sahassakkhoti vuccati.</td>
+<td class="eng-col"> Sakka thinks of a thousand things in a moment. That’s why he’s called Sahassakkha, Thousand-Eye.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakkassa, mahāli, devānamindassa sujā nāma asurakaññā pajāpati, tasmā sujampatīti vuccati.</td>
+<td class="eng-col"> Sakka’s wife is the demon maiden named Sujā. That’s why he’s called Sujampati, Sujā’s husband.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakko, mahāli, devānamindo devānaṃ tāvatiṃsānaṃ issariyādhipaccaṃ rajjaṃ kāreti, tasmā devānamindoti vuccati.</td>
+<td class="eng-col">  Sakka rules as sovereign lord over the gods of the Thirty-Three. That’s why he’s called lord of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakkassa, mahāli, devānamindassa pubbe manussabhūtassa satta vatapadāni samattāni samādinnāni ahesuṃ, yesaṃ samādinnattā sakko sakkattaṃ ajjhagā.</td>
+<td class="eng-col">  In a former life, when Sakka was a human being, he undertook seven vows. And it was because of undertaking these that he achieved the status of Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni satta vatapadāni?</td>
+<td class="eng-col">What seven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvajīvaṃ mātāpettibharo assaṃ,</td>
+<td class="eng-col">As long as I live, may I support my parents.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ kule jeṭṭhāpacāyī assaṃ,</td>
+<td class="eng-col">As long as I live, may I honor the elders in the family.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ saṇhavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I speak gently.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ apisuṇavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I not speak divisively.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ vigatamalamaccherena cetasā agāraṃ ajjhāvaseyyaṃ muttacāgo payatapāṇi vossaggarato yācayogo dānasaṃvibhāgarato,</td>
+<td class="eng-col">As long as I live, may I live at home rid of the stain of stinginess, freely generous, open-handed, loving to let go, committed to charity, loving to give and to share.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ saccavāco assaṃ,</td>
+<td class="eng-col">As long as I live, may I speak the truth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvajīvaṃ akkodhano assaṃ—sacepi me kodho uppajjeyya, khippameva naṃ paṭivineyyanti.</td>
+<td class="eng-col">As long as I live, may I be free of anger, or should anger arise, may I quickly get rid of it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakkassa, mahāli, devānamindassa pubbe manussabhūtassa imāni satta vatapadāni samattāni samādinnāni ahesuṃ, yesaṃ samādinnattā sakko sakkattaṃ ajjhagāti.</td>
+<td class="eng-col">In a former life, when Sakka was a human being, he undertook seven vows. And it was because of undertaking these that he achieved the status of Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mātāpettibharaṃ jantuṃ,</td>
+<td class="eng-col"> A person who respects their parents,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kule jeṭṭhāpacāyinaṃ;</td>
+<td class="eng-col">and honors the elders in the family,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṇhaṃ sakhilasambhāsaṃ,</td>
+<td class="eng-col">whose speech is gentle and courteous,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pesuṇeyyappahāyinaṃ.</td>
+<td class="eng-col">and has given up divisiveness;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Maccheravinaye yuttaṃ,</td>
+<td class="eng-col"> who’s committed to getting rid of stinginess,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saccaṃ kodhābhibhuṃ naraṃ;</td>
+<td class="eng-col">is truthful, and has mastered anger:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ ve devā tāvatiṃsā,</td>
+<td class="eng-col">the gods of the Thirty-Three</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āhu sappuriso itī”ti.</td>
+<td class="eng-col">call them truly a good person.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.14"></div> <div class="end-of-section" title="end of section [11.13 - SN 11.13 Mahāli: With Mahāli]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-560f13655b" id="l24h-560f13655b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.14 Dalidda: Poor</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Daliddasutta</td>
+<td class="eng-col">14. Poor</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.</td>
+<td class="eng-col"> At one time the Buddha was staying near Rājagaha, in the Bamboo Grove, the squirrels’ feeding ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, aññataro puriso imasmiṃyeva rājagahe manussadaliddo ahosi manussakapaṇo manussavarāko.</td>
+<td class="eng-col">   “Once upon a time, monks, there was a poor person, impoverished and pitiful.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tathāgatappavedite dhammavinaye saddhaṃ samādiyi, sīlaṃ samādiyi, sutaṃ samādiyi, cāgaṃ samādiyi, paññaṃ samādiyi.</td>
+<td class="eng-col">They took up faith, ethics, learning, generosity, and wisdom in The Dharma and training proclaimed by the Realized One.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tathāgatappavedite dhammavinaye saddhaṃ samādiyitvā sīlaṃ samādiyitvā sutaṃ samādiyitvā cāgaṃ samādiyitvā paññaṃ samādiyitvā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajji devānaṃ tāvatiṃsānaṃ sahabyataṃ.</td>
+<td class="eng-col">After undertaking these things, when their body broke up, after death, they were reborn in a good place, a heavenly realm, in the company of the gods of the Thirty-Three.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So aññe deve atirocati vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col">There they outshone the other gods in beauty and glory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra sudaṃ, bhikkhave, devā tāvatiṃsā ujjhāyanti khiyyanti vipācenti:</td>
+<td class="eng-col">But the gods of the Thirty-Three complained, grumbled, and objected:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘acchariyaṃ vata bho, abbhutaṃ vata bho.</td>
+<td class="eng-col">‘It’s incredible, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayañhi devaputto pubbe manussabhūto samāno manussadaliddo ahosi manussakapaṇo manussavarāko;</td>
+<td class="eng-col">For when this god was a human being in their past life they were poor, impoverished, and pitiful.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapanno devānaṃ tāvatiṃsānaṃ sahabyataṃ.</td>
+<td class="eng-col">And when their body broke up, after death, they were reborn in a good place, a heavenly realm, in the company of the gods of the Thirty-Three.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So aññe deve atirocati vaṇṇena ceva yasasā cā’ti.</td>
+<td class="eng-col">Here they outshine the other gods in beauty and glory.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo deve tāvatiṃse āmantesi:</td>
+<td class="eng-col"> Then Sakka, lord of gods, addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mā kho tumhe, mārisā, etassa devaputtassa ujjhāyittha.</td>
+<td class="eng-col">‘Good sirs, don’t complain about this god.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Eso kho, mārisā, devaputto pubbe manussabhūto samāno tathāgatappavedite dhammavinaye saddhaṃ samādiyi, sīlaṃ samādiyi, sutaṃ samādiyi, cāgaṃ samādiyi, paññaṃ samādiyi.</td>
+<td class="eng-col">When this god was a human being in their past life they took up faith, ethics, learning, generosity, and wisdom in The Dharma and training proclaimed by the Realized One.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tathāgatappavedite dhammavinaye saddhaṃ samādiyitvā sīlaṃ samādiyitvā sutaṃ samādiyitvā cāgaṃ samādiyitvā paññaṃ samādiyitvā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapanno devānaṃ tāvatiṃsānaṃ sahabyataṃ.</td>
+<td class="eng-col">After undertaking these things, when their body broke up, after death, they’ve been reborn in a good place, a heavenly realm, in the company of the gods of the Thirty-Three.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So aññe deve atirocati vaṇṇena ceva yasasā cā’ti.</td>
+<td class="eng-col">Here they outshine the other gods in beauty and glory.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo deve tāvatiṃse anunayamāno tāyaṃ velāyaṃ imā gāthāyo abhāsi:</td>
+<td class="eng-col">Then Sakka, lord of gods, guiding the gods of the Thirty-Three, recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Yassa saddhā tathāgate,</td>
+<td class="eng-col">  ‘Whoever has faith in the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">acalā suppatiṭṭhitā;</td>
+<td class="eng-col">unwavering and well established;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlañca yassa kalyāṇaṃ,</td>
+<td class="eng-col">whose ethical conduct is good,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ariyakantaṃ pasaṃsitaṃ.</td>
+<td class="eng-col">praised and loved by the noble ones;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṅghe pasādo yassatthi,</td>
+<td class="eng-col"> who has confidence in the Saṅgha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ujubhūtañca dassanaṃ;</td>
+<td class="eng-col">and correct view:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adaliddoti taṃ āhu,</td>
+<td class="eng-col">they’re said to be prosperous,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">amoghaṃ tassa jīvitaṃ.</td>
+<td class="eng-col">their life is not in vain.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tasmā saddhañca sīlañca,</td>
+<td class="eng-col"> So let the wise devote themselves</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pasādaṃ dhammadassanaṃ;</td>
+<td class="eng-col">to faith, ethical behaviour,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anuyuñjetha medhāvī,</td>
+<td class="eng-col">confidence, and insight into The Dharma,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saraṃ buddhāna sāsanan’”ti.</td>
+<td class="eng-col">remembering the instructions of the Buddhas.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.15"></div> <div class="end-of-section" title="end of section [11.14 - SN 11.14 Dalidda: Poor]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f1a307ab48" id="l24h-f1a307ab48"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.15 Rāmaṇeyyaka: Delightful</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Rāmaṇeyyakasutta</td>
+<td class="eng-col">15. Delightful</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col"> Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhito kho sakko devānamindo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">And then Sakka, lord of gods, went up to the Buddha, bowed, stood to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bhante, bhūmirāmaṇeyyakan”ti?</td>
+<td class="eng-col">“Sir, what is a delightful place?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ārāmacetyā vanacetyā,</td>
+<td class="eng-col">   “Shrines in parks and forests,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pokkharañño sunimmitā;</td>
+<td class="eng-col">well-made lotus ponds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Manussarāmaṇeyyassa,</td>
+<td class="eng-col">are not worth a sixteenth part</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kalaṃ nāgghanti soḷasiṃ.</td>
+<td class="eng-col">of a delightful human being.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gāme vā yadi vāraññe,</td>
+<td class="eng-col"> Whether in village or wilderness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ninne vā yadi vā thale;</td>
+<td class="eng-col">in a valley or the uplands,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha arahanto viharanti,</td>
+<td class="eng-col">wherever the perfected ones live</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ bhūmirāmaṇeyyakan”ti.</td>
+<td class="eng-col">is a delightful place.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.16" id="11.16"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.16 Yajamāna: Sponsoring Sacrifice</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">16. Yajamānasutta</td>
+<td class="eng-col">16. Sponsoring Sacrifice</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe pabbate.</td>
+<td class="eng-col"> At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi.</td>
+<td class="eng-col">And then Sakka, lord of gods, went up to the Buddha, bowed, stood to one side,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ ṭhito kho sakko devānamindo bhagavantaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yajamānānaṃ manussānaṃ,</td>
+<td class="eng-col"> “For humans, those merit-seeking creatures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puññapekkhāna pāṇinaṃ;</td>
+<td class="eng-col">who sponsor sacrifices,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karotaṃ opadhikaṃ puññaṃ,</td>
+<td class="eng-col">making merit with attachments,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kattha dinnaṃ mahapphalan”ti.</td>
+<td class="eng-col">where is a gift very fruitful?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Cattāro ca paṭipannā,</td>
+<td class="eng-col">  “Four practicing the path,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattāro ca phale ṭhitā;</td>
+<td class="eng-col">and four established in the fruit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esa saṅgho ujubhūto,</td>
+<td class="eng-col">This is the upright Saṅgha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paññāsīlasamāhito.</td>
+<td class="eng-col">with wisdom, ethics, and undistractible-lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yajamānānaṃ manussānaṃ,</td>
+<td class="eng-col"> For humans, those merit-seeking creatures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puññapekkhāna pāṇinaṃ;</td>
+<td class="eng-col">who sponsor sacrifices,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karotaṃ opadhikaṃ puññaṃ,</td>
+<td class="eng-col">making merit with attachments,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅghe dinnaṃ mahapphalan”ti.</td>
+<td class="eng-col">what is given to the Saṅgha is very fruitful.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.17" id="11.17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.17 Buddhavandanā: Homage to the Buddha</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">17. Buddhavandanāsutta</td>
+<td class="eng-col">17. Homage to the Buddha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col"> Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena bhagavā divāvihāragato hoti paṭisallīno.</td>
+<td class="eng-col">Now at that time the Buddha had retreated to solitude for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko ca devānamindo brahmā ca sahampati yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā paccekaṃ dvārabāhaṃ nissāya aṭṭhaṃsu.</td>
+<td class="eng-col">Then Sakka, lord of gods, and Brahmā Sahampati approached the Buddha and stationed themselves one by each door-post.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo bhagavato santike imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">Then Sakka recited this verse in the Buddha’s presence:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Uṭṭhehi vīra vijitasaṅgāma,</td>
+<td class="eng-col"> “Rise, hero! Victor in battle, with burden put down,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pannabhāra anaṇa vicara loke;</td>
+<td class="eng-col">wander the world without obligation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cittañca te suvimuttaṃ,</td>
+<td class="eng-col">Your mind is fully liberated,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cando yathā pannarasāya rattin”ti.</td>
+<td class="eng-col">like the moon on the fifteenth night.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na kho, devānaminda, tathāgatā evaṃ vanditabbā.</td>
+<td class="eng-col">  “Lord of gods, that’s not how to pay homage to the Realized Ones.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañca kho, devānaminda, tathāgatā vanditabbā:</td>
+<td class="eng-col">This is how it should be done:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Uṭṭhehi vīra vijitasaṅgāma,</td>
+<td class="eng-col">  ‘Rise, hero! Victor in battle, leader of the caravan,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Satthavāha anaṇa vicara loke;</td>
+<td class="eng-col">wander the world without obligation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Desassu bhagavā dhammaṃ,</td>
+<td class="eng-col">Let the Blessed One teach the Dhamma!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññātāro bhavissantī’”ti.</td>
+<td class="eng-col">There will be those who understand!’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.18" id="11.18"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.18 Gahaṭṭhavandanā: Who Sakka Worships</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">18. Gahaṭṭhavandanāsutta</td>
+<td class="eng-col">18. Who Sakka Worships</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra … pe … etadavoca:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhūtapubbaṃ, bhikkhave, sakko devānamindo mātaliṃ saṅgāhakaṃ āmantesi:</td>
+<td class="eng-col">“Once upon a time, monks, Sakka, lord of gods, addressed his charioteer Mātali:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yojehi, samma mātali, sahassayuttaṃ ājaññarathaṃ. Uyyānabhūmiṃ gacchāma subhūmiṃ dassanāyā’ti.</td>
+<td class="eng-col">‘My dear Mātali, harness the chariot with its team of a thousand thoroughbreds. We will go to a park and see the nice scenery.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, mātali saṅgāhako sakkassa devānamindassa paṭissutvā sahassayuttaṃ ājaññarathaṃ yojetvā sakkassa devānamindassa paṭivedesi:</td>
+<td class="eng-col">‘Yes, lord,’ replied Mātali. He harnessed the chariot and informed Sakka:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yutto kho te, mārisa, sahassayutto ājaññaratho.</td>
+<td class="eng-col">‘Good sir, the chariot with its team of a thousand thoroughbreds has been harnessed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassadāni kālaṃ maññasī’ti.</td>
+<td class="eng-col">Please go at your convenience.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo vejayantapāsādā orohanto añjaliṃ katvā sudaṃ puthuddisā namassati.</td>
+<td class="eng-col">Then Sakka descended from the Palace of Victory, raised his joined palms, and revered the different quarters.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, mātali saṅgāhako sakkaṃ devānamindaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">So Mātali the charioteer addressed Sakka in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Taṃ namassanti tevijjā,</td>
+<td class="eng-col">  ‘Those expert in the three Vedas worship you,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe bhummā ca khattiyā;</td>
+<td class="eng-col">as do all the warrior-nobles on earth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāro ca mahārājā,</td>
+<td class="eng-col">the Four Great Kings,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tidasā ca yasassino;</td>
+<td class="eng-col">and the glorious Thirty.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha ko nāma so yakkho,</td>
+<td class="eng-col">So what’s the name of the spirit</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ tvaṃ sakka namassasī’ti.</td>
+<td class="eng-col">that you worship, Sakka?’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Maṃ namassanti tevijjā,</td>
+<td class="eng-col"> ‘Those expert in the three Vedas worship me,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe bhummā ca khattiyā;</td>
+<td class="eng-col">as do all the warrior-nobles on earth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāro ca mahārājā,</td>
+<td class="eng-col">the Four Great Kings,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tidasā ca yasassino.</td>
+<td class="eng-col">and the glorious Thirty.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ahañca sīlasampanne,</td>
+<td class="eng-col"> But I revere those accomplished in ethics,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cirarattasamāhite;</td>
+<td class="eng-col">who have long trained in undistractible-lucidity,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammāpabbajite vande,</td>
+<td class="eng-col">who have rightly gone forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmacariyaparāyane.</td>
+<td class="eng-col">to complete the spiritual life.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye gahaṭṭhā puññakarā,</td>
+<td class="eng-col"> I also worship those householders,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sīlavanto upāsakā;</td>
+<td class="eng-col">the ethical lay followers</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammena dāraṃ posenti,</td>
+<td class="eng-col">who make merit, Mātali,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te namassāmi mātalī’ti.</td>
+<td class="eng-col">supporting a partner in a Dharmic manner.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Seṭṭhā hi kira lokasmiṃ,</td>
+<td class="eng-col"> ‘Those who you worship</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye tvaṃ sakka namassasi;</td>
+<td class="eng-col">seem to be the best in the world, Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahampi te namassāmi,</td>
+<td class="eng-col">I too will worship</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye namassasi vāsavā’ti.</td>
+<td class="eng-col">those who you worship, Sakka.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ vatvāna maghavā,</td>
+<td class="eng-col">  After saying this, Maghavā the chief,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devarājā sujampati;</td>
+<td class="eng-col">king of gods, Sujā’s husband,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puthuddisā namassitvā,</td>
+<td class="eng-col">having worshipped the quarters</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pamukho rathamāruhī”ti.</td>
+<td class="eng-col">climbed into his chariot.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.19"></div> <div class="end-of-section" title="end of section [11.18 - SN 11.18 Gahaṭṭhavandanā: Who Sakka Worships]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-2bd8a404a3" id="l24h-2bd8a404a3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.19 Satthāravandanā: Who Sakka Worships</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">19. Satthāravandanāsutta</td>
+<td class="eng-col">19. Who Sakka Worships</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col">  Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhūtapubbaṃ, bhikkhave, sakko devānamindo mātaliṃ saṅgāhakaṃ āmantesi:</td>
+<td class="eng-col">“Once upon a time, monks, Sakka, lord of gods, addressed his charioteer Mātali:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yojehi, samma mātali, sahassayuttaṃ ājaññarathaṃ, uyyānabhūmiṃ gacchāma subhūmiṃ dassanāyā’ti.</td>
+<td class="eng-col">‘My dear Mātali, harness the chariot with its team of a thousand thoroughbreds. We will go to a park and see the scenery.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, mātali saṅgāhako sakkassa devānamindassa paṭissutvā sahassayuttaṃ ājaññarathaṃ yojetvā sakkassa devānamindassa paṭivedesi:</td>
+<td class="eng-col">‘Yes, lord,’ replied Mātali. He harnessed the chariot and informed Sakka:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yutto kho te, mārisa, sahassayutto ājaññaratho.</td>
+<td class="eng-col">‘Good sir, the chariot with its team of a thousand thoroughbreds has been harnessed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassadāni kālaṃ maññasī’ti.</td>
+<td class="eng-col">Please go at your convenience.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo vejayantapāsādā orohanto añjaliṃ katvā sudaṃ bhagavantaṃ namassati.</td>
+<td class="eng-col">Then Sakka descended from the Palace of Victory, raised his joined palms, and revered the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, mātali saṅgāhako sakkaṃ devānamindaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">So Mātali the charioteer addressed Sakka in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Yañhi devā manussā ca,</td>
+<td class="eng-col"> ‘Gods and men</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ namassanti vāsava;</td>
+<td class="eng-col">worship you, Vāsava.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha ko nāma so yakkho,</td>
+<td class="eng-col">So what’s the name of the spirit</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ tvaṃ sakka namassasī’ti.</td>
+<td class="eng-col">that you worship, Sakka?’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Yo idha sammāsambuddho,</td>
+<td class="eng-col">  ‘It’s the fully awakened Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asmiṃ loke sadevake;</td>
+<td class="eng-col">the Teacher of peerless name</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anomanāmaṃ satthāraṃ,</td>
+<td class="eng-col">in this world with its gods—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ namassāmi mātali.</td>
+<td class="eng-col">that’s who I worship, Mātali.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yesaṃ rāgo ca doso ca,</td>
+<td class="eng-col"> Those who have discarded</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">avijjā ca virājitā;</td>
+<td class="eng-col">greed, hate, and ignorance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khīṇāsavā arahanto,</td>
+<td class="eng-col">the perfected ones with defilements ended—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te namassāmi mātali.</td>
+<td class="eng-col">they're who I worship, Mātali.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye rāgadosavinayā,</td>
+<td class="eng-col"> The trainees who take pleasure in decreasing suffering,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">avijjāsamatikkamā;</td>
+<td class="eng-col">assiduously pursuing the training</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sekkhā apacayārāmā,</td>
+<td class="eng-col">for getting rid of greed and hate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appamattānusikkhare;</td>
+<td class="eng-col">and going past ignorance—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te namassāmi mātalī’ti.</td>
+<td class="eng-col">they’re who I worship, Mātali.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Seṭṭhā hi kira lokasmiṃ,</td>
+<td class="eng-col"> ‘Those who you worship</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye tvaṃ sakka namassasi;</td>
+<td class="eng-col">seem to be the best in the world, Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahampi te namassāmi,</td>
+<td class="eng-col">I too will worship</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye namassasi vāsavā’ti.</td>
+<td class="eng-col">those who you worship, Sakka.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ vatvāna maghavā,</td>
+<td class="eng-col"> After saying this, Maghavā the chief,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devarājā sujampati;</td>
+<td class="eng-col">king of gods, Sujā’s husband,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavantaṃ namassitvā,</td>
+<td class="eng-col">having worshipped the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pamukho rathamāruhī”ti.</td>
+<td class="eng-col">climbed into his chariot.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.20"></div> <div class="end-of-section" title="end of section [11.19 - SN 11.19 Satthāravandanā: Who Sakka Worships]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-ec4bd0a2c9" id="l24h-ec4bd0a2c9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.20 Saṅghavandanā: Who Sakka Worships</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">20. Saṅghavandanāsutta</td>
+<td class="eng-col">20. Who Sakka Worships</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col">   Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho … pe … etadavoca:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhūtapubbaṃ, bhikkhave, sakko devānamindo mātaliṃ saṅgāhakaṃ āmantesi:</td>
+<td class="eng-col">“Once upon a time, monks, Sakka, lord of gods, addressed his charioteer Mātali:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yojehi, samma mātali, sahassayuttaṃ ājaññarathaṃ, uyyānabhūmiṃ gacchāma subhūmiṃ dassanāyā’ti.</td>
+<td class="eng-col">‘My dear Mātali, harness the chariot with its team of a thousand thoroughbreds. We will go to a park and see the scenery.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bhaddantavā’ti kho, bhikkhave, mātali saṅgāhako sakkassa devānamindassa paṭissutvā, sahassayuttaṃ ājaññarathaṃ yojetvā sakkassa devānamindassa paṭivedesi:</td>
+<td class="eng-col">‘Yes, lord,’ replied Mātali. He harnessed the chariot and informed Sakka:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yutto kho te, mārisa, sahassayutto ājaññaratho,</td>
+<td class="eng-col">‘Good sir, the chariot with its team of a thousand thoroughbreds has been harnessed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yassadāni kālaṃ maññasī’ti.</td>
+<td class="eng-col">Please go at your convenience.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo vejayantapāsādā orohanto añjaliṃ katvā sudaṃ bhikkhusaṃghaṃ namassati.</td>
+<td class="eng-col">Then Sakka descended from the Palace of Victory, raised his joined palms, and revered the monk Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, mātali saṅgāhako sakkaṃ devānamindaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">So Mātali the charioteer addressed Sakka in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Tañhi ete namasseyyuṃ,</td>
+<td class="eng-col"> ‘It’s these who should worship you,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pūtidehasayā narā;</td>
+<td class="eng-col">namely the humans stuck in their putrid bodies,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nimuggā kuṇapamhete,</td>
+<td class="eng-col">sunk in a corpse,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khuppipāsasamappitā.</td>
+<td class="eng-col">struck down by hunger and thirst.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kiṃ nu tesaṃ pihayasi,</td>
+<td class="eng-col"> Why then do you envy those</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anāgārāna vāsava;</td>
+<td class="eng-col">who are homeless, Vāsava?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ācāraṃ isinaṃ brūhi,</td>
+<td class="eng-col">Relate the hermits’ way of life,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ suṇoma vaco tavā’ti.</td>
+<td class="eng-col">let us hear what you have to say.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Etaṃ tesaṃ pihayāmi,</td>
+<td class="eng-col">  ‘This is why I envy the</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anāgārāna mātali;</td>
+<td class="eng-col">homeless, Mātali.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yamhā gāmā pakkamanti,</td>
+<td class="eng-col">When they leave a village,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anapekkhā vajanti te.</td>
+<td class="eng-col">they go without concern.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Na tesaṃ koṭṭhe openti,</td>
+<td class="eng-col"> They hoard no goods in storerooms,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na kumbhi na kaḷopiyaṃ;</td>
+<td class="eng-col">nor in pots or baskets.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paraniṭṭhitamesānā,</td>
+<td class="eng-col">They seek food prepared by others,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tena yāpenti subbatā.</td>
+<td class="eng-col">and, true to their vows, live on that.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sumantamantino dhīrā,</td>
+<td class="eng-col"> The wise whose words are full of wisdom,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tuṇhībhūtā samañcarā;</td>
+<td class="eng-col">live peacefully and quietly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Devā viruddhā asurehi,</td>
+<td class="eng-col">Gods fight with demons,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puthu maccā ca mātali.</td>
+<td class="eng-col">and mortals fight each other, Mātali.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aviruddhā viruddhesu,</td>
+<td class="eng-col"> Not fighting among those who fight,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">attadaṇḍesu nibbutā;</td>
+<td class="eng-col">they’re nirvana'd among those who’ve taken up arms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādānesu anādānā,</td>
+<td class="eng-col">Not grasping among those who grasp,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te namassāmi mātalī’ti.</td>
+<td class="eng-col">they’re who I worship, Mātali.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Seṭṭhā hi kira lokasmiṃ,</td>
+<td class="eng-col"> ‘Those who you worship</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye tvaṃ sakka namassasi;</td>
+<td class="eng-col">seem to be the best in the world, Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahampi te namassāmi,</td>
+<td class="eng-col">I too will worship</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye namassasi vāsavā’”ti.</td>
+<td class="eng-col">those who you worship, Vāsava.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ vatvāna maghavā,</td>
+<td class="eng-col">  After saying this, Maghavā the chief,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devarājā sujampati;</td>
+<td class="eng-col">king of gods, Sujā’s husband,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhikkhusaṅghaṃ namassitvā,</td>
+<td class="eng-col">having worshipped the monk Saṅgha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pamukho rathamāruhīti.</td>
+<td class="eng-col">climbed into his chariot.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11..3.."></div> <div class="end-of-section" title="end of section [11..2.. - SN 11 vagga 2 Dutiya: The Second Chapter]
+end of section [11.20 - SN 11.20 Saṅghavandanā: Who Sakka Worships]"><small><i>end of section [11..2.. - SN 11 vagga 2 Dutiya: The Second Chapter]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-4cd6fb1eb6" id="l24h-4cd6fb1eb6"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="11..3.. - SN 11 vagga 3 Tatiya: The Third Chapter">§</abbr> – SN 11 vagga 3 Tatiya: The Third Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-ed8d199ad7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.21">11.21 - SN 11.21 Chetvā: Incinerated</a></li><li class="l24-toc-li" data-l24-node-id="n-2cc090111d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.22">11.22 - SN 11.22 Dubbaṇṇiya: Ugly</a></li><li class="l24-toc-li" data-l24-node-id="n-14b0b644d6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1cb55fceb8">11.23 - SN 11.23 Sambarimāyā: The Sambari Sorcery</a></li><li class="l24-toc-li" data-l24-node-id="n-a974e263f6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.24">11.24 - SN 11.24 Accaya: Transgression</a></li><li class="l24-toc-li" data-l24-node-id="n-9a7bd6a4b2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.25">11.25 - SN 11.25 Akkodha: Don’t Be Angry</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">3. Tatiyavagga</td>
+<td class="eng-col">3. The Third Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.21" id="11.21"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.21 Chetvā: Incinerated</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21. Chetvāsutta</td>
+<td class="eng-col">21. Incinerated</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col">  Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi.</td>
+<td class="eng-col">And then Sakka, lord of gods, went up to the Buddha, bowed, stood to one side,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ ṭhito kho sakko devānamindo bhagavantaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃsu chetvā sukhaṃ seti,</td>
+<td class="eng-col">  “When what is incinerated do you sleep at ease?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kiṃsu chetvā na socati;</td>
+<td class="eng-col">When what is incinerated is there no sorrow?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kissassu ekadhammassa,</td>
+<td class="eng-col">What is the one thing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vadhaṃ rocesi gotamā”ti.</td>
+<td class="eng-col">whose killing you approve?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kodhaṃ chetvā sukhaṃ seti,</td>
+<td class="eng-col"> “When anger’s incinerated you sleep at ease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kodhaṃ chetvā na socati;</td>
+<td class="eng-col">When anger’s incinerated there is no sorrow.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kodhassa visamūlassa,</td>
+<td class="eng-col">O Vāsava, anger has a poisoned root</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">madhuraggassa vāsava;</td>
+<td class="eng-col">and a honey tip.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vadhaṃ ariyā pasaṃsanti,</td>
+<td class="eng-col">The noble ones praise its killing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tañhi chetvā na socatī”ti.</td>
+<td class="eng-col">for when it’s incinerated there is no sorrow.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.22" id="11.22"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.22 Dubbaṇṇiya: Ugly</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">22. Dubbaṇṇiyasutta</td>
+<td class="eng-col">22. Ugly</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ jetavane.</td>
+<td class="eng-col">  Near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho … pe … etadavoca:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhūtapubbaṃ, bhikkhave, aññataro yakkho dubbaṇṇo okoṭimako sakkassa devānamindassa āsane nisinno ahosi.</td>
+<td class="eng-col">“Once upon a time, monks, there was a native spirit who was ugly and deformed. He sat on the throne of Sakka, lord of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra sudaṃ, bhikkhave, devā tāvatiṃsā ujjhāyanti khiyyanti vipācenti:</td>
+<td class="eng-col">But the gods of the Thirty-Three complained, grumbled, and objected:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘acchariyaṃ vata bho, abbhutaṃ vata bho.</td>
+<td class="eng-col">‘It’s incredible, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ yakkho dubbaṇṇo okoṭimako sakkassa devānamindassa āsane nisinno’ti.</td>
+<td class="eng-col">This ugly and deformed spirit is sitting on the throne of Sakka, the lord of gods.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā yathā kho, bhikkhave, devā tāvatiṃsā ujjhāyanti khiyyanti vipācenti tathā tathā so yakkho abhirūpataro ceva hoti dassanīyataro ca pāsādikataro ca.</td>
+<td class="eng-col">But the more the gods complained, the more attractive, good-looking, and lovely that spirit became.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, devā tāvatiṃsā yena sakko devānamindo tenupasaṅkamiṃsu; upasaṅkamitvā sakkaṃ devānamindaṃ etadavocuṃ:</td>
+<td class="eng-col">  So the gods went up to Sakka and told him what had happened, adding:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha te, mārisa, aññataro yakkho dubbaṇṇo okoṭimako sakkassa devānamindassa āsane nisinno.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra sudaṃ, mārisa, devā tāvatiṃsā ujjhāyanti khiyyanti vipācenti:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“acchariyaṃ vata bho, abbhutaṃ vata bho.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ yakkho dubbaṇṇo okoṭimako sakkassa devānamindassa āsane nisinno”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā yathā kho, mārisa, devā ujjhāyanti khiyyanti vipācenti tathā tathā so yakkho abhirūpataro ceva hoti dassanīyataro ca pāsādikataro cāti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So hi nūna, mārisa, kodhabhakkho yakkho bhavissatī’ti.</td>
+<td class="eng-col">‘Surely, good sir, that must be the anger-eating spirit!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo yena so kodhabhakkho yakkho tenupasaṅkami; upasaṅkamitvā ekaṃsaṃ uttarāsaṅgaṃ karitvā dakkhiṇajāṇumaṇḍalaṃ pathaviyaṃ nihantvā yena so kodhabhakkho yakkho tenañjaliṃ paṇāmetvā tikkhattuṃ nāmaṃ sāveti:</td>
+<td class="eng-col">  Then Sakka went up to that spirit, arranged his robe over one shoulder, knelt with his right knee on the ground, raised his joined palms toward the anger-eating spirit, and pronounced his name three times:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkohaṃ, mārisa, devānamindo, sakkohaṃ, mārisa, devānamindo’ti.</td>
+<td class="eng-col">‘Good sir, I am Sakka, lord of gods! Good sir, I am Sakka, the lord of gods!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā yathā kho, bhikkhave, sakko devānamindo nāmaṃ sāvesi tathā tathā so yakkho dubbaṇṇataro ceva ahosi okoṭimakataro ca.</td>
+<td class="eng-col">But the more Sakka pronounced his name, the uglier and more deformed the spirit became.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dubbaṇṇataro ceva hutvā okoṭimakataro ca tatthevantaradhāyīti.</td>
+<td class="eng-col">Until eventually it vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo sake āsane nisīditvā deve tāvatiṃse anunayamāno tāyaṃ velāyaṃ imā gāthāyo abhāsi:</td>
+<td class="eng-col">Then Sakka, lord of gods, guiding the gods of the Thirty-Three, recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Na sūpahatacittomhi,</td>
+<td class="eng-col"> ‘My mind isn’t easily upset;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāvattena suvānayo;</td>
+<td class="eng-col">I’m not easily drawn into the maelstrom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na vo cirāhaṃ kujjhāmi,</td>
+<td class="eng-col">I don’t get angry for long,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kodho mayi nāvatiṭṭhati.</td>
+<td class="eng-col">anger doesn’t last in me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kuddhāhaṃ na pharusaṃ brūmi,</td>
+<td class="eng-col">  When I do get angry I don’t speak harshly,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca dhammāni kittaye;</td>
+<td class="eng-col">nor do I advertise my own virtues.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sanniggaṇhāmi attānaṃ,</td>
+<td class="eng-col">I carefully restrain myself</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sampassaṃ atthamattano’”ti.</td>
+<td class="eng-col">out of regard for my own welfare.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="11.23"></div> <div class="end-of-section" title="end of section [11.22 - SN 11.22 Dubbaṇṇiya: Ugly]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-1cb55fceb8" id="l24h-1cb55fceb8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.23 Sambarimāyā: The Sambari Sorcery</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">23. Sambarimāyāsutta</td>
+<td class="eng-col">23. The Sambari Sorcery</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ … pe …</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhūtapubbaṃ, bhikkhave, vepacitti asurindo ābādhiko ahosi dukkhito bāḷhagilāno.</td>
+<td class="eng-col">“Once upon a time, monks, Vepacitti, lord of demons, was sick, suffering, gravely ill.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, sakko devānamindo yena vepacitti asurindo tenupasaṅkami gilānapucchako.</td>
+<td class="eng-col">Then Sakka went to see him to ask after his illness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho, bhikkhave, vepacitti asurindo sakkaṃ devānamindaṃ dūratova āgacchantaṃ.</td>
+<td class="eng-col">Vepacitti saw Sakka coming off in the distance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna sakkaṃ devānamindaṃ etadavoca:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tikiccha maṃ, devānamindā’ti.</td>
+<td class="eng-col">‘Heal me, lord of gods!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Vācehi maṃ, vepacitti, sambarimāyan’ti.</td>
+<td class="eng-col">‘Teach me, Vepacitti, the Sambari sorcery.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na tāvāhaṃ vācemi, yāvāhaṃ, mārisa, asure paṭipucchāmī’ti.</td>
+<td class="eng-col">‘I can’t do that, good sir, until I have consulted with the demons.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo asure paṭipucchi:</td>
+<td class="eng-col">Then Vepacitti, lord of demons, asked the demons:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘vācemahaṃ, mārisā, sakkaṃ devānamindaṃ sambarimāyan’ti?</td>
+<td class="eng-col">‘Good sirs, may I teach the Sambari sorcery to Sakka, lord of gods?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Mā kho tvaṃ, mārisa, vācesi sakkaṃ devānamindaṃ sambarimāyan’ti.</td>
+<td class="eng-col">‘Do not, good sir, teach the Sambari sorcery to Sakka!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, vepacitti asurindo sakkaṃ devānamindaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">So Vepacitti addressed Sakka in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Māyāvī maghavā sakka,</td>
+<td class="eng-col">  ‘O Maghavā, O Sakka,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devarāja sujampati;</td>
+<td class="eng-col">king of gods, Sujā’s husband,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upeti nirayaṃ ghoraṃ,</td>
+<td class="eng-col">a sorceror falls into the terrible hell—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sambarova sataṃ saman’”ti.</td>
+<td class="eng-col">like Sambara, for a hundred years.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.24" id="11.24"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.24 Accaya: Transgression</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">24. Accayasutta</td>
+<td class="eng-col">24. Transgression</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ … pe … ārāme.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena dve bhikkhū sampayojesuṃ.</td>
+<td class="eng-col">Now at that time two monks were overly attached,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatreko bhikkhu accasarā.</td>
+<td class="eng-col">and one of them transgressed against the other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho so bhikkhu tassa bhikkhuno santike accayaṃ accayato deseti;</td>
+<td class="eng-col">The transgressor confessed to the other monk,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so bhikkhu nappaṭiggaṇhāti.</td>
+<td class="eng-col">but they didn’t accept it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ:</td>
+<td class="eng-col">Then several monks went up to the Buddha, bowed, sat down to one side, and told him what had happened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idha, bhante, dve bhikkhū sampayojesuṃ, tatreko bhikkhu accasarā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho so, bhante, bhikkhu tassa bhikkhuno santike accayaṃ accayato deseti, so bhikkhu nappaṭiggaṇhātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Dveme, bhikkhave, bālā.</td>
+<td class="eng-col">  “monks, there are two fools.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca accayaṃ accayato na passati, yo ca accayaṃ desentassa yathādhammaṃ nappaṭiggaṇhāti—</td>
+<td class="eng-col">One who doesn’t recognize when they’ve made a mistake. And one who doesn’t properly accept the confession of someone who’s made a mistake.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ime kho, bhikkhave, dve bālā.</td>
+<td class="eng-col">These are the two fools.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dveme, bhikkhave, paṇḍitā.</td>
+<td class="eng-col">There are two who are astute.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca accayaṃ accayato passati, yo ca accayaṃ desentassa yathādhammaṃ paṭiggaṇhāti—</td>
+<td class="eng-col">One who recognizes when they’ve made a mistake. And one who properly accepts the confession of someone who’s made a mistake.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ime kho, bhikkhave, dve paṇḍitā.</td>
+<td class="eng-col">These are the two who are astute.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhūtapubbaṃ, bhikkhave, sakko devānamindo sudhammāyaṃ sabhāyaṃ deve tāvatiṃse anunayamāno tāyaṃ velāyaṃ imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col"> Once upon a time, monks, Sakka, lord of gods, guiding the gods of the Thirty-Three, recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Kodho vo vasamāyātu,</td>
+<td class="eng-col">  ‘Control your anger;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā ca mittehi vo jarā;</td>
+<td class="eng-col">don’t let friendships decay.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Agarahiyaṃ mā garahittha,</td>
+<td class="eng-col">Don’t blame the blameless,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā ca bhāsittha pesuṇaṃ;</td>
+<td class="eng-col">and don’t say divisive things.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha pāpajanaṃ kodho,</td>
+<td class="eng-col">For anger crushes bad people</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbatovābhimaddatī’”ti.</td>
+<td class="eng-col">like a mountain.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.25" id="11.25"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 11.25 Akkodha: Don’t Be Angry</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">25. Akkodhasutta</td>
+<td class="eng-col">25. Don’t Be Angry</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">  So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū … pe … bhagavā etadavoca:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhūtapubbaṃ, bhikkhave, sakko devānamindo sudhammāyaṃ sabhāyaṃ deve tāvatiṃse anunayamāno tāyaṃ velāyaṃ imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">“Once upon a time, monks, Sakka, lord of gods, guiding the gods of the Thirty-Three, recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Mā vo kodho ajjhabhavi,</td>
+<td class="eng-col">  “Don’t let anger be your master,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mā ca kujjhittha kujjhataṃ;</td>
+<td class="eng-col">don’t get angry at angry people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akkodho avihiṃsā ca,</td>
+<td class="eng-col">Kindness and harmlessness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ariyesu ca paṭipadā;</td>
+<td class="eng-col">are always present in the noble ones.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha pāpajanaṃ kodho,</td>
+<td class="eng-col">For anger crushes bad people</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbatovābhimaddatī’”ti.</td>
+<td class="eng-col">like a mountain.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakkasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses with Sakka are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sagāthāvaggasaṃyuttapāḷi niṭṭhitā.</td>
+<td class="eng-col">The Book With Verses is finished.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="..2.."></div> <div class="end-of-section" title="end of section [11..3.. - SN 11 vagga 3 Tatiya: The Third Chapter]"><small><i>end of section [11..3.. - SN 11 vagga 3 Tatiya: The Third Chapter]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="l24h-d3eb4cf1a0" id="l24h-d3eb4cf1a0"><div class="l24-acc-summary"><h1 class="l24-acc-heading"><abbr title="..2.. - Nidāna-vaggo: cause chapter (2 of 5)">§</abbr> – Nidāna-vaggo: cause chapter (2 of 5)</h1></div></div>
+<a href="../../../sn/esq/frn/index.html#12">SN‍-q <sup>12</sup></a> - SN 12 Nidāna Saṃyutta: Connected Discourses on Causation<br/>
+<a href="../../../sn/esq/frn/index.html#13">SN‍-q <sup>13</sup></a> - SN 13 Abhisamaya Saṃyutta: Connected Discourses on Realization<br/>
+<a href="../../../sn/esq/frn/index.html#14">SN‍-q <sup>14</sup></a> - SN 14 Dhātu Saṃyutta: Connected Discourses on Elements<br/>
+<a href="../../../sn/esq/frn/index.html#15">SN‍-q <sup>15</sup></a> - SN 15 Anamatagga Saṃyutta: Connected Discourses on the Conceit ‘I Am’<br/>
+<a href="../../../sn/esq/frn/index.html#16">SN‍-q <sup>16</sup></a> - SN 16 Kassapa Saṃyutta: Connected Discourses with Kassapa<br/>
+<a href="../../../sn/esq/frn/index.html#17">SN‍-q <sup>17</sup></a> - SN 17 Lābhasakkāra Saṃyutta: Connected Discourses on Gains and Honour<br/>
+<a href="../../../sn/esq/frn/index.html#18">SN‍-q <sup>18</sup></a> - SN 18 Rāhula Saṃyutta: Connected Discourses with Rāhula<br/>
+<a href="../../../sn/esq/frn/index.html#19">SN‍-q <sup>19</sup></a> - SN 19 Lakkhaṇa Saṃyutta: Connected Discourses with Lakkhaṇa<br/>
+<a href="../../../sn/esq/frn/index.html#20">SN‍-q <sup>20</sup></a> - SN 20 Opamma Saṃyutta: Connected Discourses on Comparisons<br/>
+<a href="../../../sn/esq/frn/index.html#21">SN‍-q <sup>21</sup></a> - SN 21 Bhikkhu Saṃyutta: Connected Discourses with Monks<br/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

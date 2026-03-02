@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#4" title="4 – DN 4 Soṇadaṇḍa: with Soṇadaṇḍa">4 Soṇadaṇḍa</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.1" title="4.1 -  The Brahmins and Householders of Campā">4.1 -  The Brahmins and Householders of Campā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.2" title="4.2 -  The Qualities of Soṇadaṇḍa">4.2 -  The Qualities of Soṇadaṇḍa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3" title="4.3 -  The Qualities of the Buddha">4.3 -  The Qualities of the Buddha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.4" title="4.4 -  Soṇadaṇḍa’s Second Thoughts">4.4 -  Soṇadaṇḍa’s Second Thoughts</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.5" title="4.5 -  What Makes a Brahmin">4.5 -  What Makes a Brahmin</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.6" title="4.6 -  The Discussion of Ethics and Wisdom">4.6 -  The Discussion of Ethics and Wisdom</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="(7sb awakening sequence)">(7sb awakening sequence)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.7" title="4.7 -  Soṇadaṇḍa Declares Himself a Lay Follower">4.7 -  Soṇadaṇḍa Declares Himself a Lay Follower</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="4" id="4"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 4 Soṇadaṇḍa: with Soṇadaṇḍa</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-0e6839a76b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#4.1">4.1 - The Brahmins and Householders of Campā</a></li><li class="l24-toc-li" data-l24-node-id="n-428cdd5531"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-fe5932b174">4.2 - The Qualities of Soṇadaṇḍa</a></li><li class="l24-toc-li" data-l24-node-id="n-556b5dea2d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-5487aa2642">4.3 - The Qualities of the Buddha</a></li><li class="l24-toc-li" data-l24-node-id="n-81439765f1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-e9b53d3b61">4.4 - Soṇadaṇḍa’s Second Thoughts</a></li><li class="l24-toc-li" data-l24-node-id="n-72175924ec"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-488a249894">4.5 - What Makes a Brahmin</a></li><li class="l24-toc-li" data-l24-node-id="n-7e42f7b13f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-07d740397d">4.6 - The Discussion of Ethics and Wisdom</a></li><li class="l24-toc-li" data-l24-node-id="n-0b9ab1dd99"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-a6f877c93e">(7sb awakening sequence)</a></li><li class="l24-toc-li" data-l24-node-id="n-71cd57c055"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#4.7">4.7 - Soṇadaṇḍa Declares Himself a Lay Follower</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglBySqDDgjkslnZqXen_umHcFQyBFjXtI0CyvFPg19WqB3eIQUmfu8hdZOUnTOfzlubtt3Ch3mrAmU730rBUaiB2SX_YWj0nmHLNG3amfGMWVXbcNXGtipQU2RiuTPE_1R3L7wqCSvbQ4F8il8oCHA4zE9dbjvMFQMt2Hq7pebb_tNaNwsyNNVAJdCjz0/s320/g2.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dīgha Nikāya 4</td>
+<td class="eng-col">Long Discourses 4</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="4.1" id="4.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4.1 – The Brahmins and Householders of Campā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Soṇadaṇḍasutta</td>
+<td class="eng-col">With Soṇadaṇḍa</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">1. Campeyyakabrāhmaṇagahapatikā</td>
+<td class="eng-col">1. The Brahmins and Householders of Campā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā aṅgesu cārikaṃ caramāno mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi yena campā tadavasari.</td>
+<td class="eng-col">At one time the Buddha was wandering in the land of the Aṅgas together with a large Saṅgha of around five hundred monks when he arrived at Campā,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra sudaṃ bhagavā campāyaṃ viharati gaggarāya pokkharaṇiyā tīre.</td>
+<td class="eng-col">where he stayed by the banks of the Gaggarā Lotus Pond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena soṇadaṇḍo brāhmaṇo campaṃ ajjhāvasati sattussadaṃ satiṇakaṭṭhodakaṃ sadhaññaṃ rājabhoggaṃ raññā māgadhena seniyena bimbisārena dinnaṃ rājadāyaṃ brahmadeyyaṃ.</td>
+<td class="eng-col">Now at that time the brahmin Soṇadaṇḍa was living in Campā. It was a crown property given by King Seniya Bimbisāra of Magadha, teeming with living creatures, full of hay, wood, water, and grain, a royal endowment of the highest quality.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Assosuṃ kho campeyyakā brāhmaṇagahapatikā:</td>
+<td class="eng-col">   The brahmins and householders of Campā heard:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“samaṇo khalu bho gotamo sakyaputto sakyakulā pabbajito aṅgesu cārikaṃ caramāno mahatā bhikkhusaṃghena saddhiṃ pañcamattehi bhikkhusatehi campaṃ anuppatto campāyaṃ viharati gaggarāya pokkharaṇiyā tīre.</td>
+<td class="eng-col">“It seems the ascetic Gotama—a Sakyan, gone forth from a Sakyan family—has arrived at Campā and is staying on the banks of the Gaggarā Lotus Pond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kho pana bhavantaṃ gotamaṃ evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col">He has this good reputation:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’.</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ sassamaṇabrāhmaṇiṃ pajaṃ sadevamanussaṃ sayaṃ abhiññā sacchikatvā pavedeti.</td>
+<td class="eng-col">He has realized with his own insight this world—with its gods, Māras and Brahmās, this population with its ascetics and brahmins, gods and humans—and he makes it known to others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So dhammaṃ deseti ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ sātthaṃ sabyañjanaṃ kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāseti.</td>
+<td class="eng-col">He teaches Dhamma that’s good in the beginning, good in the middle, and good in the end, meaningful and well-phrased. And he reveals a spiritual practice that’s entirely full and pure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu kho pana tathārūpānaṃ arahataṃ dassanaṃ hotī”ti.</td>
+<td class="eng-col">It’s good to see such perfected ones.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho campeyyakā brāhmaṇagahapatikā campāya nikkhamitvā saṅghasaṅghī gaṇībhūtā yena gaggarā pokkharaṇī tenupasaṅkamanti.</td>
+<td class="eng-col">Then, having departed Campā, they formed into companies and headed to the Gaggarā Lotus Pond.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena soṇadaṇḍo brāhmaṇo uparipāsāde divāseyyaṃ upagato hoti.</td>
+<td class="eng-col">   Now at that time the brahmin Soṇadaṇḍa had retired to the upper floor of his stilt longhouse for his midday nap.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho soṇadaṇḍo brāhmaṇo campeyyake brāhmaṇagahapatike campāya nikkhamitvā saṅghasaṅghī gaṇībhūte yena gaggarā pokkharaṇī tenupasaṅkamante.</td>
+<td class="eng-col">He saw the brahmins and householders heading for the lotus pond,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvā khattaṃ āmantesi:</td>
+<td class="eng-col">and addressed his steward:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bho khatte, campeyyakā brāhmaṇagahapatikā campāya nikkhamitvā saṅghasaṅghī gaṇībhūtā yena gaggarā pokkharaṇī tenupasaṅkamantī”ti?</td>
+<td class="eng-col">“My steward, why are the brahmins and householders headed for the Gaggarā Lotus Pond?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Atthi kho, bho, samaṇo gotamo sakyaputto sakyakulā pabbajito aṅgesu cārikaṃ caramāno mahatā bhikkhusaṃghena saddhiṃ pañcamattehi bhikkhusatehi campaṃ anuppatto campāyaṃ viharati gaggarāya pokkharaṇiyā tīre.</td>
+<td class="eng-col">“The ascetic Gotama has arrived at Campā and is staying on the banks of the Gaggarā Lotus Pond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kho pana bhavantaṃ gotamaṃ evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col">He has this good reputation:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti.</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamete bhavantaṃ gotamaṃ dassanāya upasaṅkamantī”ti.</td>
+<td class="eng-col">They’re going to see that Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, bho khatte, yena campeyyakā brāhmaṇagahapatikā tenupasaṅkama, upasaṅkamitvā campeyyake brāhmaṇagahapatike evaṃ vadehi:</td>
+<td class="eng-col">“Well then, go to the brahmins and householders and say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘soṇadaṇḍo, bho, brāhmaṇo evamāha—</td>
+<td class="eng-col">‘Sirs, the brahmin Soṇadaṇḍa asks</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āgamentu kira bhavanto, soṇadaṇḍopi brāhmaṇo samaṇaṃ gotamaṃ dassanāya upasaṅkamissatī’”ti.</td>
+<td class="eng-col">you to wait, as he will also go to see the ascetic Gotama.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho so khattā soṇadaṇḍassa brāhmaṇassa paṭissutvā yena campeyyakā brāhmaṇagahapatikā tenupasaṅkami; upasaṅkamitvā campeyyake brāhmaṇagahapatike etadavoca:</td>
+<td class="eng-col">“Yes, sir,” replied the steward, and did as he was asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“soṇadaṇḍo bho brāhmaṇo evamāha:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘āgamentu kira bhavanto, soṇadaṇḍopi brāhmaṇo samaṇaṃ gotamaṃ dassanāya upasaṅkamissatī’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="4.2"></div> <div class="end-of-section" title="end of section [4.1 -  The Brahmins and Householders of Campā]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-fe5932b174" id="l24h-fe5932b174"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4.2 – The Qualities of Soṇadaṇḍa</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Soṇadaṇḍaguṇakathā</td>
+<td class="eng-col">2. The Qualities of Soṇadaṇḍa</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena nānāverajjakānaṃ brāhmaṇānaṃ pañcamattāni brāhmaṇasatāni campāyaṃ paṭivasanti kenacideva karaṇīyena.</td>
+<td class="eng-col">  Now at that time around five hundred brahmins from abroad were residing in Campā on some business.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assosuṃ kho te brāhmaṇā:</td>
+<td class="eng-col">They heard that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“soṇadaṇḍo kira brāhmaṇo samaṇaṃ gotamaṃ dassanāya upasaṅkamissatī”ti.</td>
+<td class="eng-col">the brahmin Soṇadaṇḍa was going to see the ascetic Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te brāhmaṇā yena soṇadaṇḍo brāhmaṇo tenupasaṅkamiṃsu; upasaṅkamitvā soṇadaṇḍaṃ brāhmaṇaṃ etadavocuṃ:</td>
+<td class="eng-col">They approached Soṇadaṇḍa and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saccaṃ kira bhavaṃ soṇadaṇḍo samaṇaṃ gotamaṃ dassanāya upasaṅkamissatī”ti?</td>
+<td class="eng-col">“Is it really true that you are going to see the ascetic Gotama?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ kho me, bho, hoti:</td>
+<td class="eng-col">“Yes, gentlemen, it is true.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahampi samaṇaṃ gotamaṃ dassanāya upasaṅkamissāmī’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Mā bhavaṃ soṇadaṇḍo samaṇaṃ gotamaṃ dassanāya upasaṅkami.</td>
+<td class="eng-col">  “Please don’t, master Soṇadaṇḍa!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na arahati bhavaṃ soṇadaṇḍo samaṇaṃ gotamaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">It’s not appropriate for you to go to see the ascetic Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace bhavaṃ soṇadaṇḍo samaṇaṃ gotamaṃ dassanāya upasaṅkamissati, bhoto soṇadaṇḍassa yaso hāyissati, samaṇassa gotamassa yaso abhivaḍḍhissati.</td>
+<td class="eng-col">For if you do so, your reputation will diminish and his will increase.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi bhoto soṇadaṇḍassa yaso hāyissati, samaṇassa gotamassa yaso abhivaḍḍhissati, imināpaṅgena na arahati bhavaṃ soṇadaṇḍo samaṇaṃ gotamaṃ dassanāya upasaṅkamituṃ;</td>
+<td class="eng-col">For this reason it’s not appropriate for you to go to see the ascetic Gotama;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇo tveva gotamo arahati bhavantaṃ soṇadaṇḍaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">it’s appropriate that he comes to see you.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo ubhato sujāto mātito ca pitito ca, saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena.</td>
+<td class="eng-col"> You are well born on both your mother’s and father’s side, of pure descent, irrefutable and impeccable in questions of ancestry back to the seventh paternal generation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi bhavaṃ soṇadaṇḍo ubhato sujāto mātito ca pitito ca, saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena, imināpaṅgena na arahati bhavaṃ soṇadaṇḍo samaṇaṃ gotamaṃ dassanāya upasaṅkamituṃ;</td>
+<td class="eng-col">For this reason it’s not appropriate for you to go to see the ascetic Gotama;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇo tveva gotamo arahati bhavantaṃ soṇadaṇḍaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">it’s appropriate that he comes to see you.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo aḍḍho mahaddhano mahābhogo … pe …</td>
+<td class="eng-col"> You’re rich, affluent, and wealthy. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo ajjhāyako mantadharo tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo, lokāyatamahāpurisalakkhaṇesu anavayo … pe …</td>
+<td class="eng-col">  You recite and remember the hymns, and are an expert in the three Vedas, together with their vocabularies, ritual, phonology and etymology, and the testament as fifth. You know philology and grammar, and are well versed in cosmology and the marks of a great man. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato brahmavaṇṇī brahmavacchasī akhuddāvakāso dassanāya … pe …</td>
+<td class="eng-col"> You are attractive, good-looking, lovely, of surpassing beauty. You are magnificent, splendid, remarkable to behold. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo sīlavā vuddhasīlī vuddhasīlena samannāgato … pe …</td>
+<td class="eng-col"> You are ethical, mature in ethical conduct. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo kalyāṇavāco kalyāṇavākkaraṇo poriyā vācāya samannāgato vissaṭṭhāya anelagalāya atthassa viññāpaniyā … pe …</td>
+<td class="eng-col"> You’re a good speaker, with a polished, clear, and articulate voice that expresses the meaning. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo bahūnaṃ ācariyapācariyo tīṇi māṇavakasatāni mante vāceti. Bahū kho pana nānādisā nānājanapadā māṇavakā āgacchanti bhoto soṇadaṇḍassa santike mantatthikā mante adhiyitukāmā … pe …</td>
+<td class="eng-col"> You teach the teachers of many, and teach three hundred students to recite the hymns. Many students come from various districts and countries for the sake of the hymns, wishing to learn the hymns. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo jiṇṇo vuddho mahallako addhagato vayoanuppatto;</td>
+<td class="eng-col"> You’re old, elderly and senior, advanced in years, and have reached the final stage of life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇo gotamo taruṇo ceva taruṇapabbajito ca … pe …</td>
+<td class="eng-col">The ascetic Gotama is young, and has newly gone forth. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo rañño māgadhassa seniyassa bimbisārassa sakkato garukato mānito pūjito apacito … pe …</td>
+<td class="eng-col"> You’re honored, respected, revered, venerated, and esteemed by King Bimbisāra of Magadha …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo brāhmaṇassa pokkharasātissa sakkato garukato mānito pūjito apacito … pe …</td>
+<td class="eng-col"> and the brahmin Pokkharasāti. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavañhi soṇadaṇḍo campaṃ ajjhāvasati sattussadaṃ satiṇakaṭṭhodakaṃ sadhaññaṃ rājabhoggaṃ, raññā māgadhena seniyena bimbisārena dinnaṃ, rājadāyaṃ brahmadeyyaṃ.</td>
+<td class="eng-col"> You live in Campā, a crown property given by King Seniya Bimbisāra of Magadha, teeming with living creatures, full of hay, wood, water, and grain, a royal endowment of the highest quality.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi bhavaṃ soṇadaṇḍo campaṃ ajjhāvasati sattussadaṃ satiṇakaṭṭhodakaṃ sadhaññaṃ rājabhoggaṃ, raññā māgadhena seniyena bimbisārena dinnaṃ, rājadāyaṃ brahmadeyyaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imināpaṅgena na arahati bhavaṃ soṇadaṇḍo samaṇaṃ gotamaṃ dassanāya upasaṅkamituṃ;</td>
+<td class="eng-col">For this reason, too, it’s not appropriate for you to go to see the ascetic Gotama;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇo tveva gotamo arahati bhavantaṃ soṇadaṇḍaṃ dassanāya upasaṅkamitun”ti.</td>
+<td class="eng-col">it’s appropriate that he comes to see you.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="4.3"></div> <div class="end-of-section" title="end of section [4.2 -  The Qualities of Soṇadaṇḍa]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-5487aa2642" id="l24h-5487aa2642"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4.3 – The Qualities of the Buddha</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Buddhaguṇakathā</td>
+<td class="eng-col">3. The Qualities of the Buddha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, soṇadaṇḍo brāhmaṇo te brāhmaṇe etadavoca:</td>
+<td class="eng-col">  When they had spoken, Soṇadaṇḍa said to those brahmins:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tena hi, bho, mamapi suṇātha, yathā mayameva arahāma taṃ bhavantaṃ gotamaṃ dassanāya upasaṅkamituṃ;</td>
+<td class="eng-col">  “Well then, gentlemen, listen to why it’s appropriate for me to go to see the ascetic Gotama,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na tveva arahati so bhavaṃ gotamo amhākaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">and it’s not appropriate for him to come to see me.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo ubhato sujāto mātito ca pitito ca, saṃsuddhagahaṇiko yāva sattamā pitāmahayugā, akkhitto anupakkuṭṭho jātivādena.</td>
+<td class="eng-col">He is well born on both his mother’s and father’s side, of pure descent, irrefutable and impeccable in questions of ancestry back to the seventh paternal generation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, bho, samaṇo gotamo ubhato sujāto mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā, akkhitto anupakkuṭṭho jātivādena, imināpaṅgena na arahati so bhavaṃ gotamo amhākaṃ dassanāya upasaṅkamituṃ;</td>
+<td class="eng-col">For this reason it’s not appropriate for the ascetic Gotama to come to see me;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho mayameva arahāma taṃ bhavantaṃ gotamaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">rather, it’s appropriate for me to go to see him.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo mahantaṃ ñātisaṅghaṃ ohāya pabbajito … pe …</td>
+<td class="eng-col"> When he went forth he abandoned a large family circle. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo pahūtaṃ hiraññasuvaṇṇaṃ ohāya pabbajito bhūmigatañca vehāsaṭṭhaṃ ca … pe …</td>
+<td class="eng-col"> When he went forth he abandoned abundant gold coin and bullion stored in dungeons and towers. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo daharova samāno yuvā susukāḷakeso bhadrena yobbanena samannāgato paṭhamena vayasā agārasmā anagāriyaṃ pabbajito … pe …</td>
+<td class="eng-col"> He went forth from the lay life to homelessness while still a youth, young, black-haired, blessed with youth, in the prime of life. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo akāmakānaṃ mātāpitūnaṃ assumukhānaṃ rudantānaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajito … pe …</td>
+<td class="eng-col"> Though his mother and father wished otherwise, weeping with tearful faces, he shaved off his hair and beard, dressed in ocher robes, and went forth from the lay life to homelessness. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato, brahmavaṇṇī, brahmavacchasī, akhuddāvakāso dassanāya … pe …</td>
+<td class="eng-col"> He is attractive, good-looking, lovely, of surpassing beauty. He is magnificent, splendid, remarkable to behold. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo sīlavā ariyasīlī kusalasīlī kusalasīlena samannāgato … pe …</td>
+<td class="eng-col"> He is ethical, possessing ethical conduct that is noble and skillful. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo kalyāṇavāco kalyāṇavākkaraṇo poriyā vācāya samannāgato vissaṭṭhāya anelagalāya atthassa viññāpaniyā … pe …</td>
+<td class="eng-col"> He’s a good speaker, with a polished, clear, and articulate voice that expresses the meaning. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo bahūnaṃ ācariyapācariyo … pe …</td>
+<td class="eng-col"> He’s a teacher of teachers. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo khīṇakāmarāgo vigatacāpallo … pe …</td>
+<td class="eng-col"> He has ended sensual desire, and is rid of caprice. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo kammavādī kiriyavādī apāpapurekkhāro brahmaññāya pajāya … pe …</td>
+<td class="eng-col"> He teaches the efficacy of deeds and action. He doesn’t wish any harm upon the community of brahmins. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo uccā kulā pabbajito asambhinnakhattiyakulā … pe …</td>
+<td class="eng-col"> He went forth from an eminent family of unbroken aristocratic lineage. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo aḍḍhā kulā pabbajito mahaddhanā mahābhogā … pe …</td>
+<td class="eng-col"> He went forth from a rich, affluent, and wealthy family. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇaṃ khalu, bho, gotamaṃ tiroraṭṭhā tirojanapadā pañhaṃ pucchituṃ āgacchanti … pe …</td>
+<td class="eng-col">  People come from distant lands and distant countries to question him. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇaṃ khalu, bho, gotamaṃ anekāni devatāsahassāni pāṇehi saraṇaṃ gatāni … pe …</td>
+<td class="eng-col"> Many thousands of deities have gone for refuge for life to him. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇaṃ khalu, bho, gotamaṃ evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col"> He has this good reputation:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti … pe …</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo dvattiṃsamahāpurisalakkhaṇehi samannāgato … pe …</td>
+<td class="eng-col"> He has the thirty-two marks of a great man. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo ehisvāgatavādī sakhilo sammodako abbhākuṭiko uttānamukho pubbabhāsī … pe …</td>
+<td class="eng-col"> He is welcoming, congenial, polite, smiling, open, the first to speak. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo catunnaṃ parisānaṃ sakkato garukato mānito pūjito apacito … pe …</td>
+<td class="eng-col"> He’s honored, respected, revered, venerated, and esteemed by the four assemblies. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇe khalu, bho, gotame bahū devā ca manussā ca abhippasannā … pe …</td>
+<td class="eng-col"> Many gods and humans are devoted to him. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo yasmiṃ gāme vā nigame vā paṭivasati, na tasmiṃ gāme vā nigame vā amanussā manusse viheṭhenti … pe …</td>
+<td class="eng-col"> While he is residing in a village or town, non-human entities do not harass them. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo saṅghī gaṇī gaṇācariyo puthutitthakarānaṃ aggamakkhāyati. Yathā kho pana, bho, etesaṃ samaṇabrāhmaṇānaṃ yathā vā tathā vā yaso samudāgacchati, na hevaṃ samaṇassa gotamassa yaso samudāgato.</td>
+<td class="eng-col"> He leads an order and a community, and teaches a community, and is said to be the best of the various religious founders. He didn’t come by his fame in the same ways as those other ascetics and brahmins.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho anuttarāya vijjācaraṇasampadāya samaṇassa gotamassa yaso samudāgato … pe …</td>
+<td class="eng-col">Rather, he came by his fame due to his supreme knowledge and conduct. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇaṃ khalu, bho, gotamaṃ rājā māgadho seniyo bimbisāro saputto sabhariyo sapariso sāmacco pāṇehi saraṇaṃ gato … pe …</td>
+<td class="eng-col"> King Seniya Bimbisāra of Magadha and his wives and children have gone for refuge for life to the ascetic Gotama. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇaṃ khalu, bho, gotamaṃ rājā pasenadi kosalo saputto sabhariyo sapariso sāmacco pāṇehi saraṇaṃ gato … pe …</td>
+<td class="eng-col"> King Pasenadi of Kosala and his wives and children have gone for refuge for life to the ascetic Gotama. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇaṃ khalu, bho, gotamaṃ brāhmaṇo pokkharasāti saputto sabhariyo sapariso sāmacco pāṇehi saraṇaṃ gato … pe …</td>
+<td class="eng-col"> The brahmin Pokkharasāti and his wives and children have gone for refuge for life to the ascetic Gotama. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo rañño māgadhassa seniyassa bimbisārassa sakkato garukato mānito pūjito apacito … pe …</td>
+<td class="eng-col"> He’s honored, respected, revered, venerated, and esteemed by King Bimbisāra of Magadha …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo rañño pasenadissa kosalassa sakkato garukato mānito pūjito apacito … pe …</td>
+<td class="eng-col"> King Pasenadi of Kosala …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo brāhmaṇassa pokkharasātissa sakkato garukato mānito pūjito apacito … pe …</td>
+<td class="eng-col"> and the brahmin Pokkharasāti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samaṇo khalu, bho, gotamo campaṃ anuppatto, campāyaṃ viharati gaggarāya pokkharaṇiyā tīre.</td>
+<td class="eng-col">  The ascetic Gotama has arrived at Campā and is staying at the Gaggarā Lotus Pond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, bho, keci samaṇā vā brāhmaṇā vā amhākaṃ gāmakhettaṃ āgacchanti atithī no te honti.</td>
+<td class="eng-col">Any ascetic or brahmin who comes to stay in our village district is our guest,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atithī kho panamhehi sakkātabbā garukātabbā mānetabbā pūjetabbā apacetabbā.</td>
+<td class="eng-col">and should be honored and respected as such.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, bho, samaṇo gotamo campaṃ anuppatto campāyaṃ viharati gaggarāya pokkharaṇiyā tīre, atithimhākaṃ samaṇo gotamo;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atithi kho panamhehi sakkātabbo garukātabbo mānetabbo pūjetabbo apacetabbo.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imināpaṅgena na arahati so bhavaṃ gotamo amhākaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">For this reason, too, it’s not appropriate for Master Gotama to come to see me;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho mayameva arahāma taṃ bhavantaṃ gotamaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">rather, it’s appropriate for me to go to see him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettake kho ahaṃ, bho, tassa bhoto gotamassa vaṇṇe pariyāpuṇāmi, no ca kho so bhavaṃ gotamo ettakavaṇṇo.</td>
+<td class="eng-col">This is the extent of Master Gotama’s praise that I have learned. But his praises are not confined to this,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aparimāṇavaṇṇo hi so bhavaṃ gotamo”ti.</td>
+<td class="eng-col">for the praise of Master Gotama is limitless.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, te brāhmaṇā soṇadaṇḍaṃ brāhmaṇaṃ etadavocuṃ:</td>
+<td class="eng-col">  When he had spoken, those brahmins said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yathā kho bhavaṃ soṇadaṇḍo samaṇassa gotamassa vaṇṇe bhāsati ito cepi so bhavaṃ gotamo yojanasate viharati, alameva saddhena kulaputtena dassanāya upasaṅkamituṃ api puṭosenā”ti.</td>
+<td class="eng-col">“According to Soṇadaṇḍa’s praises, if Master Gotama were staying within a hundred leagues, it’d be worthwhile for a faithful person of good family to go to see him, even if they had to carry their own provisions in a shoulder bag.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, bho, sabbeva mayaṃ samaṇaṃ gotamaṃ dassanāya upasaṅkamissāmā”ti.</td>
+<td class="eng-col">“Well then, gentlemen, let’s all go to see the ascetic Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="4.4"></div> <div class="end-of-section" title="end of section [4.3 -  The Qualities of the Buddha]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-e9b53d3b61" id="l24h-e9b53d3b61"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4.4 – Soṇadaṇḍa’s Second Thoughts</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Soṇadaṇḍaparivitakka</td>
+<td class="eng-col">4. Soṇadaṇḍa’s Second Thoughts</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo mahatā brāhmaṇagaṇena saddhiṃ yena gaggarā pokkharaṇī tenupasaṅkami.</td>
+<td class="eng-col">  Then Soṇadaṇḍa together with a large group of brahmins went to see the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍassa brāhmaṇassa tirovanasaṇḍagatassa evaṃ cetaso parivitakko udapādi:</td>
+<td class="eng-col">But as he reached the far side of the forest, this thought came to mind:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ahañceva kho pana samaṇaṃ gotamaṃ pañhaṃ puccheyyaṃ;</td>
+<td class="eng-col">“Suppose I was to ask the ascetic Gotama a question.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatra ce maṃ samaṇo gotamo evaṃ vadeyya:</td>
+<td class="eng-col">He might say to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho esa, brāhmaṇa, pañho evaṃ pucchitabbo, evaṃ nāmesa, brāhmaṇa, pañho pucchitabbo’ti, tena maṃ ayaṃ parisā paribhaveyya:</td>
+<td class="eng-col">‘Brahmin, you shouldn’t ask your question like that. This is how you should ask it.’ And the assembly might disparage me for that:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bālo soṇadaṇḍo brāhmaṇo abyatto, nāsakkhi samaṇaṃ gotamaṃ yoniso pañhaṃ pucchitun’ti.</td>
+<td class="eng-col">‘Soṇadaṇḍa is foolish and incompetent. He’s not able to properly ask the ascetic Gotama a question.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho panāyaṃ parisā paribhaveyya, yasopi tassa hāyetha.</td>
+<td class="eng-col">And when you’re disparaged by the assembly, your reputation diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana yaso hāyetha, bhogāpi tassa hāyeyyuṃ.</td>
+<td class="eng-col">When your reputation diminishes, your wealth also diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasoladdhā kho panamhākaṃ bhogā.</td>
+<td class="eng-col">But my wealth relies on my reputation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mamañceva kho pana samaṇo gotamo pañhaṃ puccheyya, tassa cāhaṃ pañhassa veyyākaraṇena cittaṃ na ārādheyyaṃ;</td>
+<td class="eng-col">Or if the ascetic Gotama asks me a question, I might not satisfy him with my answer.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatra ce maṃ samaṇo gotamo evaṃ vadeyya:</td>
+<td class="eng-col">He might say to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho esa, brāhmaṇa, pañho evaṃ byākātabbo, evaṃ nāmesa, brāhmaṇa, pañho byākātabbo’ti, tena maṃ ayaṃ parisā paribhaveyya:</td>
+<td class="eng-col">‘Brahmin, you shouldn’t answer the question like that. This is how you should answer it.’ And the assembly might disparage me for that:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bālo soṇadaṇḍo brāhmaṇo abyatto, nāsakkhi samaṇassa gotamassa pañhassa veyyākaraṇena cittaṃ ārādhetun’ti.</td>
+<td class="eng-col">‘Soṇadaṇḍa is foolish and incompetent. He’s not able to satisfy the ascetic Gotama’s mind with his answer.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho panāyaṃ parisā paribhaveyya, yasopi tassa hāyetha.</td>
+<td class="eng-col">And when you’re disparaged by the assembly, your reputation diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana yaso hāyetha, bhogāpi tassa hāyeyyuṃ.</td>
+<td class="eng-col">When your reputation diminishes, your wealth also diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasoladdhā kho panamhākaṃ bhogā.</td>
+<td class="eng-col">But my wealth relies on my reputation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana evaṃ samīpagato samāno adisvāva samaṇaṃ gotamaṃ nivatteyyaṃ, tena maṃ ayaṃ parisā paribhaveyya:</td>
+<td class="eng-col">On the other hand, if I were to turn back after having come so far without having seen the ascetic Gotama, the assembly might disparage me for that:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bālo soṇadaṇḍo brāhmaṇo abyatto mānathaddho bhīto ca, no visahati samaṇaṃ gotamaṃ dassanāya upasaṅkamituṃ, kathañhi nāma evaṃ samīpagato samāno adisvā samaṇaṃ gotamaṃ nivattissatī’ti.</td>
+<td class="eng-col">‘Soṇadaṇḍa is foolish and incompetent. He’s stuck-up and scared. He doesn’t dare to go and see the ascetic Gotama. For how on earth can he turn back after having come so far without having seen the ascetic Gotama!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho panāyaṃ parisā paribhaveyya, yasopi tassa hāyetha.</td>
+<td class="eng-col">And when you’re disparaged by the assembly, your reputation diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana yaso hāyetha, bhogāpi tassa hāyeyyuṃ,</td>
+<td class="eng-col">When your reputation diminishes, your wealth also diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yasoladdhā kho panamhākaṃ bhogā”ti.</td>
+<td class="eng-col">But my wealth relies on my reputation.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṃ sammodi.</td>
+<td class="eng-col">  Then Soṇadaṇḍa went up to the Buddha, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi.</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Campeyyakāpi kho brāhmaṇagahapatikā appekacce bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu; appekacce bhagavatā saddhiṃ sammodiṃsu; sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdiṃsu; appekacce yena bhagavā tenañjaliṃ paṇāmetvā ekamantaṃ nisīdiṃsu; appekacce nāmagottaṃ sāvetvā ekamantaṃ nisīdiṃsu; appekacce tuṇhībhūtā ekamantaṃ nisīdiṃsu.</td>
+<td class="eng-col">Before sitting down to one side, some of the brahmins and householders of Campā bowed, some exchanged greetings and polite conversation, some held up their joined palms toward the Buddha, some announced their name and clan, while some kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrapi sudaṃ soṇadaṇḍo brāhmaṇo etadeva bahulamanuvitakkento nisinno hoti:</td>
+<td class="eng-col">   But while sitting there, Soṇadaṇḍa continued to be plagued by many second thoughts. He thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ahañceva kho pana samaṇaṃ gotamaṃ pañhaṃ puccheyyaṃ;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatra ce maṃ samaṇo gotamo evaṃ vadeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho esa, brāhmaṇa, pañho evaṃ pucchitabbo, evaṃ nāmesa, brāhmaṇa, pañho pucchitabbo’ti, tena maṃ ayaṃ parisā paribhaveyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bālo soṇadaṇḍo brāhmaṇo abyatto, nāsakkhi samaṇaṃ gotamaṃ yoniso pañhaṃ pucchitun’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho panāyaṃ parisā paribhaveyya, yasopi tassa hāyetha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana yaso hāyetha, bhogāpi tassa hāyeyyuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasoladdhā kho panamhākaṃ bhogā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mamañceva kho pana samaṇo gotamo pañhaṃ puccheyya, tassa cāhaṃ pañhassa veyyākaraṇena cittaṃ na ārādheyyaṃ;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatra ce maṃ samaṇo gotamo evaṃ vadeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho esa, brāhmaṇa, pañho evaṃ byākātabbo, evaṃ nāmesa, brāhmaṇa, pañho byākātabbo’ti, tena maṃ ayaṃ parisā paribhaveyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bālo soṇadaṇḍo brāhmaṇo abyatto, nāsakkhi samaṇassa gotamassa pañhassa veyyākaraṇena cittaṃ ārādhetun’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho panāyaṃ parisā paribhaveyya, yasopi tassa hāyetha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana yaso hāyetha, bhogāpi tassa hāyeyyuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasoladdhā kho panamhākaṃ bhogā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aho vata maṃ samaṇo gotamo sake ācariyake tevijjake pañhaṃ puccheyya, addhā vatassāhaṃ cittaṃ ārādheyyaṃ pañhassa veyyākaraṇenā”ti.</td>
+<td class="eng-col">“If only the ascetic Gotama would ask me about my own teacher’s scriptural heritage of the three Vedas! Then I could definitely satisfy his mind with my answer.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="4.5"></div> <div class="end-of-section" title="end of section [4.4 -  Soṇadaṇḍa’s Second Thoughts]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-488a249894" id="l24h-488a249894"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4.5 – What Makes a Brahmin</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Brāhmaṇapaññatti</td>
+<td class="eng-col">5. What Makes a Brahmin</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavato soṇadaṇḍassa brāhmaṇassa cetasā cetoparivitakkamaññāya etadahosi:</td>
+<td class="eng-col">  Then the Buddha, knowing what Soṇadaṇda was thinking, thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“vihaññati kho ayaṃ soṇadaṇḍo brāhmaṇo sakena cittena.</td>
+<td class="eng-col">“This brahmin Soṇadaṇḍa is worried by his own thoughts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ soṇadaṇḍaṃ brāhmaṇaṃ sake ācariyake tevijjake pañhaṃ puccheyyan”ti.</td>
+<td class="eng-col">Why don’t I ask him about his own teacher’s scriptural heritage of the three Vedas?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā soṇadaṇḍaṃ brāhmaṇaṃ etadavoca:</td>
+<td class="eng-col">So he said to Soṇadaṇḍa:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“katihi pana, brāhmaṇa, aṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti;</td>
+<td class="eng-col">“Brahmin, how many factors must a brahmin possess for the brahmins to describe him as a brahmin;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti?</td>
+<td class="eng-col">and so that when he says ‘I am a brahmin’ he speaks rightly, without falling into falsehood?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍassa brāhmaṇassa etadahosi:</td>
+<td class="eng-col">   Then Soṇadaṇḍa thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yaṃ vata no ahosi icchitaṃ, yaṃ ākaṅkhitaṃ, yaṃ adhippetaṃ, yaṃ abhipatthitaṃ:</td>
+<td class="eng-col">“The ascetic Gotama has asked me about exactly what I wanted, what I wished for, what I desired, what I yearned for; that is, my own scriptural heritage.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aho vata maṃ samaṇo gotamo sake ācariyake tevijjake pañhaṃ puccheyya, addhā vatassāhaṃ cittaṃ ārādheyyaṃ pañhassa veyyākaraṇenā’ti, tatra maṃ samaṇo gotamo sake ācariyake tevijjake pañhaṃ pucchati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addhā vatassāhaṃ cittaṃ ārādhessāmi pañhassa veyyākaraṇenā”ti.</td>
+<td class="eng-col">I can definitely satisfy his mind with my answer.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo abbhunnāmetvā kāyaṃ anuviloketvā parisaṃ bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  Then Soṇadaṇḍa straightened his back, looked around the assembly, and said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“pañcahi, bho gotama, aṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti;</td>
+<td class="eng-col">“Master Gotama, a brahmin must possess five factors for the brahmins to describe him as a brahmin;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyya.</td>
+<td class="eng-col">and so that when he says ‘I am a brahmin’ he speaks rightly, without falling into falsehood.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bho gotama, brāhmaṇo ubhato sujāto hoti mātito ca pitito ca, saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena;</td>
+<td class="eng-col">It’s when a brahmin is well born on both his mother’s and father’s side, of pure descent, irrefutable and impeccable in questions of ancestry back to the seventh paternal generation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhāyako hoti mantadharo tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo;</td>
+<td class="eng-col">He recites and remembers the hymns, and is an expert in the three Vedas, together with their vocabularies, ritual, phonology and etymology, and the testament as fifth. He knows philology and grammar, and is well versed in cosmology and the marks of a great man.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">abhirūpo hoti dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato brahmavaṇṇī brahmavacchasī akhuddāvakāso dassanāya;</td>
+<td class="eng-col">He is attractive, good-looking, lovely, of surpassing beauty. He is magnificent, splendid, remarkable to behold.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sīlavā hoti vuddhasīlī vuddhasīlena samannāgato;</td>
+<td class="eng-col">He is ethical, mature in ethical conduct.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ.</td>
+<td class="eng-col">He’s astute and clever, being the first or second to hold the sacrificial ladle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bho gotama, pañcahi aṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti;</td>
+<td class="eng-col">These are the five factors which a brahmin must possess for the brahmins to describe him as a brahmin;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti.</td>
+<td class="eng-col">and so that when he says ‘I am a brahmin’ he speaks rightly, without falling into falsehood.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Imesaṃ pana, brāhmaṇa, pañcannaṃ aṅgānaṃ sakkā ekaṃ aṅgaṃ ṭhapayitvā catūhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapetuṃ;</td>
+<td class="eng-col">   “But brahmin, is it possible to set aside one of these five factors and still rightly describe someone as a brahmin?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sakkā, bho gotama.</td>
+<td class="eng-col">“It is possible, Master Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañhi, bho gotama, pañcannaṃ aṅgānaṃ vaṇṇaṃ ṭhapayāma.</td>
+<td class="eng-col">We could leave appearance out of the five factors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiñhi vaṇṇo karissati?</td>
+<td class="eng-col">For what does appearance matter?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho, bho gotama, brāhmaṇo ubhato sujāto hoti mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhāyako ca hoti mantadharo ca tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sīlavā ca hoti vuddhasīlī vuddhasīlena samannāgato;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bho gotama, catūhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti;</td>
+<td class="eng-col">A brahmin must possess the remaining four factors for the brahmins to rightly describe him as a brahmin.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Imesaṃ pana, brāhmaṇa, catunnaṃ aṅgānaṃ sakkā ekaṃ aṅgaṃ ṭhapayitvā tīhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapetuṃ;</td>
+<td class="eng-col">  “But brahmin, is it possible to set aside one of these four factors and still rightly describe someone as a brahmin?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sakkā, bho gotama.</td>
+<td class="eng-col">“It is possible, Master Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañhi, bho gotama, catunnaṃ aṅgānaṃ mante ṭhapayāma.</td>
+<td class="eng-col">We could leave the hymns out of the five factors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiñhi mantā karissanti?</td>
+<td class="eng-col">For what do the hymns matter?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho, bho gotama, brāhmaṇo ubhato sujāto hoti mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sīlavā ca hoti vuddhasīlī vuddhasīlena samannāgato;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bho gotama, tīhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti;</td>
+<td class="eng-col">A brahmin must possess the remaining three factors for the brahmins to rightly describe him as a brahmin.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Imesaṃ pana, brāhmaṇa, tiṇṇaṃ aṅgānaṃ sakkā ekaṃ aṅgaṃ ṭhapayitvā dvīhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapetuṃ;</td>
+<td class="eng-col">  “But brahmin, is it possible to set aside one of these three factors and still rightly describe someone as a brahmin?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sakkā, bho gotama.</td>
+<td class="eng-col">“It is possible, Master Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañhi, bho gotama, tiṇṇaṃ aṅgānaṃ jātiṃ ṭhapayāma.</td>
+<td class="eng-col">We could leave birth out of the five factors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiñhi jāti karissati?</td>
+<td class="eng-col">For what does birth matter?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho, bho gotama, brāhmaṇo sīlavā hoti vuddhasīlī vuddhasīlena samannāgato;</td>
+<td class="eng-col">It’s when a brahmin is ethical, mature in ethical conduct;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ.</td>
+<td class="eng-col">and he’s astute and clever, being the first or second to hold the sacrificial ladle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bho gotama, dvīhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti;</td>
+<td class="eng-col">A brahmin must possess these two factors for the brahmins to rightly describe him as a brahmin.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, te brāhmaṇā soṇadaṇḍaṃ brāhmaṇaṃ etadavocuṃ:</td>
+<td class="eng-col">   When he had spoken, those brahmins said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mā bhavaṃ soṇadaṇḍo evaṃ avaca, mā bhavaṃ soṇadaṇḍo evaṃ avaca.</td>
+<td class="eng-col">“Please don’t say that, Master Soṇadaṇda, please don’t say that!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apavadateva bhavaṃ soṇadaṇḍo vaṇṇaṃ, apavadati mante, apavadati jātiṃ, ekaṃsena bhavaṃ soṇadaṇḍo samaṇasseva gotamassa vādaṃ anupakkhandatī”ti.</td>
+<td class="eng-col">You’re just condemning appearance, the hymns, and birth! You’re totally going over to the ascetic Gotama’s doctrine!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā te brāhmaṇe etadavoca:</td>
+<td class="eng-col">  So the Buddha said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sace kho tumhākaṃ brāhmaṇānaṃ evaṃ hoti:</td>
+<td class="eng-col">“Well, brahmins, if you think that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘appassuto ca soṇadaṇḍo brāhmaṇo, akalyāṇavākkaraṇo ca soṇadaṇḍo brāhmaṇo, duppañño ca soṇadaṇḍo brāhmaṇo, na ca pahoti soṇadaṇḍo brāhmaṇo samaṇena gotamena saddhiṃ asmiṃ vacane paṭimantetun’ti, tiṭṭhatu soṇadaṇḍo brāhmaṇo, tumhe mayā saddhiṃ mantavho asmiṃ vacane.</td>
+<td class="eng-col">Soṇadaṇḍa is uneducated, a poor speaker, witless, and not capable of having a dialogue with me about this, then leave him aside and you can have a dialogue with me.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace pana tumhākaṃ brāhmaṇānaṃ evaṃ hoti:</td>
+<td class="eng-col">But if you think that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bahussuto ca soṇadaṇḍo brāhmaṇo, kalyāṇavākkaraṇo ca soṇadaṇḍo brāhmaṇo, paṇḍito ca soṇadaṇḍo brāhmaṇo, pahoti ca soṇadaṇḍo brāhmaṇo samaṇena gotamena saddhiṃ asmiṃ vacane paṭimantetun’ti, tiṭṭhatha tumhe, soṇadaṇḍo brāhmaṇo mayā saddhiṃ paṭimantetū”ti.</td>
+<td class="eng-col">he’s learned, a good speaker, astute, and capable of having a dialogue with me about this, then you should stand aside and let him have a dialogue with me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, soṇadaṇḍo brāhmaṇo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">   When he said this, Soṇadaṇḍa said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“tiṭṭhatu bhavaṃ gotamo, tuṇhī bhavaṃ gotamo hotu, ahameva tesaṃ sahadhammena paṭivacanaṃ karissāmī”ti.</td>
+<td class="eng-col">“Let it be, Master Gotama, be silent. I myself will respond to them in a legitimate manner.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo te brāhmaṇe etadavoca:</td>
+<td class="eng-col">Then he said to those brahmins:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mā bhavanto evaṃ avacuttha, mā bhavanto evaṃ avacuttha:</td>
+<td class="eng-col">“Don’t say this, gentlemen, don’t say this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘apavadateva bhavaṃ soṇadaṇḍo vaṇṇaṃ, apavadati mante, apavadati jātiṃ, ekaṃsena bhavaṃ soṇadaṇḍo samaṇasseva gotamassa vādaṃ anupakkhandatī’ti.</td>
+<td class="eng-col">‘You’re just condemning appearance, the hymns, and birth! You’re totally going over to the ascetic Gotama’s doctrine!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nāhaṃ, bho, apavadāmi vaṇṇaṃ vā mante vā jātiṃ vā”ti.</td>
+<td class="eng-col">I’m not condemning appearance, hymns, or birth.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena soṇadaṇḍassa brāhmaṇassa bhāgineyyo aṅgako nāma māṇavako tassaṃ parisāyaṃ nisinno hoti.</td>
+<td class="eng-col">  Now at that time Soṇadaṇḍa’s nephew, the student Aṅgaka was sitting in that assembly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo te brāhmaṇe etadavoca:</td>
+<td class="eng-col">Then Soṇadaṇḍa said to those brahmins:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“passanti no bhonto imaṃ aṅgakaṃ māṇavakaṃ amhākaṃ bhāgineyyan”ti?</td>
+<td class="eng-col">“Gentlemen, do you see my nephew, the student Aṅgaka?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”.</td>
+<td class="eng-col">“Yes, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aṅgako kho, bho, māṇavako abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato brahmavaṇṇī brahmavacchasī akhuddāvakāso dassanāya, nāssa imissaṃ parisāyaṃ samasamo atthi vaṇṇena ṭhapetvā samaṇaṃ gotamaṃ.</td>
+<td class="eng-col">“Aṅgaka is attractive, good-looking, lovely, of surpassing beauty. He is magnificent, splendid, remarkable to behold. There’s no-one in this assembly so good-looking, apart from the ascetic Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aṅgako kho māṇavako ajjhāyako mantadharo, tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo.</td>
+<td class="eng-col">Aṅgaka recites and remembers the hymns, and is an expert in the three Vedas, together with their vocabularies, ritual, phonology and etymology, and the testament as fifth. He knows philology and grammar, and is well versed in cosmology and the marks of a great man.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahamassa mante vācetā.</td>
+<td class="eng-col">And I am the one who teaches him the hymns.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aṅgako kho māṇavako ubhato sujāto mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena.</td>
+<td class="eng-col">Aṅgaka is well born on both his mother’s and father’s side, of pure descent, irrefutable and impeccable in questions of ancestry back to the seventh paternal generation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahamassa mātāpitaro jānāmi.</td>
+<td class="eng-col">And I know his mother and father.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aṅgako kho māṇavako pāṇampi haneyya, adinnampi ādiyeyya, paradārampi gaccheyya, musāvādampi bhaṇeyya, majjampi piveyya, ettha dāni, bho, kiṃ vaṇṇo karissati, kiṃ mantā, kiṃ jāti?</td>
+<td class="eng-col">But if Aṅgaka were to kill living creatures, steal, commit adultery, lie, and drink alcohol, then what’s the use of his appearance, his hymns, or his birth?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho, bho, brāhmaṇo sīlavā ca hoti vuddhasīlī vuddhasīlena samannāgato,</td>
+<td class="eng-col">It’s when a brahmin is ethical, mature in ethical conduct;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ.</td>
+<td class="eng-col">and he’s astute and clever, being the first or second to hold the sacrificial ladle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bho, dvīhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti;</td>
+<td class="eng-col">A brahmin must possess these two factors for the brahmins to rightly describe him as a brahmin.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="4.6"></div> <div class="end-of-section" title="end of section [4.5 -  What Makes a Brahmin]"><small><i>end of section [4.5 -  What Makes a Brahmin]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-07d740397d" id="l24h-07d740397d"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4.6 – The Discussion of Ethics and Wisdom</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Sīlapaññākathā</td>
+<td class="eng-col">6. The Discussion of Ethics and Wisdom</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesaṃ pana, brāhmaṇa, dvinnaṃ aṅgānaṃ sakkā ekaṃ aṅgaṃ ṭhapayitvā ekena aṅgena samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapetuṃ;</td>
+<td class="eng-col">   “But brahmin, is it possible to set aside one of these two factors and still rightly describe someone as a brahmin?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hidaṃ, bho gotama.</td>
+<td class="eng-col">“No, Master Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlaparidhotā hi, bho gotama, paññā; paññāparidhotaṃ sīlaṃ.</td>
+<td class="eng-col">For wisdom is cleansed by ethics, and ethics are cleansed by wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha sīlaṃ tattha paññā, yattha paññā tattha sīlaṃ.</td>
+<td class="eng-col">Ethics and wisdom always go together.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlavato paññā, paññavato sīlaṃ.</td>
+<td class="eng-col">An ethical person is wise, and a wise person ethical.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlapaññāṇañca pana lokasmiṃ aggamakkhāyati.</td>
+<td class="eng-col">And ethics and wisdom are said to be the best things in the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bho gotama, hatthena vā hatthaṃ dhoveyya, pādena vā pādaṃ dhoveyya;</td>
+<td class="eng-col">It’s just like when you clean one hand with the other, or clean one foot with the other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bho gotama, sīlaparidhotā paññā, paññāparidhotaṃ sīlaṃ.</td>
+<td class="eng-col">In the same way, wisdom is cleansed by ethics, and ethics are cleansed by wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha sīlaṃ tattha paññā, yattha paññā tattha sīlaṃ.</td>
+<td class="eng-col">Ethics and wisdom always go together.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlavato paññā, paññavato sīlaṃ.</td>
+<td class="eng-col">An ethical person is wise, and a wise person ethical.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlapaññāṇañca pana lokasmiṃ aggamakkhāyatī”ti.</td>
+<td class="eng-col">And ethics and wisdom are said to be the best things in the world.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evametaṃ, brāhmaṇa, evametaṃ, brāhmaṇa, sīlaparidhotā hi, brāhmaṇa, paññā, paññāparidhotaṃ sīlaṃ.</td>
+<td class="eng-col">“That’s so true, brahmin, that’s so true! For wisdom is cleansed by ethics, and ethics are cleansed by wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha sīlaṃ tattha paññā, yattha paññā tattha sīlaṃ.</td>
+<td class="eng-col">Ethics and wisdom always go together.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlavato paññā, paññavato sīlaṃ.</td>
+<td class="eng-col">An ethical person is wise, and a wise person ethical.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlapaññāṇañca pana lokasmiṃ aggamakkhāyati.</td>
+<td class="eng-col">And ethics and wisdom are said to be the best things in the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, brāhmaṇa, hatthena vā hatthaṃ dhoveyya, pādena vā pādaṃ dhoveyya;</td>
+<td class="eng-col">It’s just like when you clean one hand with the other, or clean one foot with the other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, brāhmaṇa, sīlaparidhotā paññā, paññāparidhotaṃ sīlaṃ.</td>
+<td class="eng-col">In the same way, wisdom is cleansed by ethics, and ethics are cleansed by wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha sīlaṃ tattha paññā, yattha paññā tattha sīlaṃ.</td>
+<td class="eng-col">Ethics and wisdom always go together.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlavato paññā, paññavato sīlaṃ.</td>
+<td class="eng-col">An ethical person is wise, and a wise person ethical.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlapaññāṇañca pana lokasmiṃ aggamakkhāyati.</td>
+<td class="eng-col">And ethics and wisdom are said to be the best things in the world.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamaṃ pana taṃ, brāhmaṇa, sīlaṃ?</td>
+<td class="eng-col"> But what, brahmin, is that ethical conduct?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamā sā paññā”ti?</td>
+<td class="eng-col">And what is that wisdom?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ettakaparamāva mayaṃ, bho gotama, etasmiṃ atthe.</td>
+<td class="eng-col">“That’s all I know about this matter, Master Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu vata bhavantaṃyeva gotamaṃ paṭibhātu etassa bhāsitassa attho”ti.</td>
+<td class="eng-col">May Master Gotama himself please clarify the meaning of this.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, brāhmaṇa, suṇohi, sādhukaṃ manasikarohi, bhāsissāmī”ti.</td>
+<td class="eng-col">“Well then, brahmin, listen and pay close attention, I will speak.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho soṇadaṇḍo brāhmaṇo bhagavato paccassosi.</td>
+<td class="eng-col">“Yes sir,” Soṇadaṇḍa replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idha, brāhmaṇa, tathāgato loke uppajjati arahaṃ sammāsambuddho … pe …</td>
+<td class="eng-col">“It’s when a Realized One arises in the world, perfected, a fully awakened Buddha …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, brāhmaṇa, bhikkhu sīlasampanno hoti.</td>
+<td class="eng-col">That’s how a monk is accomplished in ethics.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho taṃ, brāhmaṇa, sīlaṃ … pe …</td>
+<td class="eng-col">This, brahmin, is that ethical conduct. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="end-of-section" title="end of section [4.6 -  The Discussion of Ethics and Wisdom]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-a6f877c93e" id="l24h-a6f877c93e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">(7sb awakening sequence)</h2></div></div>
+<!-- File ../../../dn/dn02/7sb-hdr1.txt not found --><br/>
+…<br/>
+<table>
+<tr>
+<td class="pali-col">paṭhamaṃ jhānaṃ upasampajja viharati …</td>
+<td class="eng-col">They enter and remain in the first jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dutiyaṃ jhānaṃ …</td>
+<td class="eng-col">second jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatiyaṃ jhānaṃ …</td>
+<td class="eng-col">third jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">catutthaṃ jhānaṃ upasampajja viharati … pe …</td>
+<td class="eng-col">fourth jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ñāṇadassanāya cittaṃ abhinīharati, abhininnāmeti … pe …</td>
+<td class="eng-col">They extend and project the mind toward knowledge and vision …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idampissa hoti paññāya … pe …</td>
+<td class="eng-col">This pertains to their wisdom. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānāti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idampissa hoti paññāya</td>
+<td class="eng-col">This pertains to their wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ kho sā, brāhmaṇa, paññā”ti.</td>
+<td class="eng-col">This, brahmin, is that wisdom.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="4.7" id="4.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4.7 – Soṇadaṇḍa Declares Himself a Lay Follower</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Soṇadaṇḍaupāsakattapaṭivedanā</td>
+<td class="eng-col">7. Soṇadaṇḍa Declares Himself a Lay Follower</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, soṇadaṇḍo brāhmaṇo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">   When he had spoken, Soṇadaṇḍa said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“abhikkantaṃ, bho gotama, abhikkantaṃ, bho gotama.</td>
+<td class="eng-col">“Excellent, Master Gotama! Excellent!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bho gotama, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya: ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito.</td>
+<td class="eng-col">As if he were righting the overturned, or revealing the hidden, or pointing out the path to the lost, or lighting a lamp in the dark so people with good eyes can see what’s there, Master Gotama has made the Teaching clear in many ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esāhaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi, dhammañca, bhikkhusaṅghañca.</td>
+<td class="eng-col">I go for refuge to Master Gotama, to the teaching, and to the monk Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upāsakaṃ maṃ bhavaṃ gotamo dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gataṃ.</td>
+<td class="eng-col">From this day forth, may Master Gotama remember me as a lay follower who has gone for refuge for life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhivāsetu ca me bhavaṃ gotamo svātanāya bhattaṃ saddhiṃ bhikkhusaṅghenā”ti.</td>
+<td class="eng-col">Would you and the Order of monks please accept a meal from me tomorrow?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhivāsesi bhagavā tuṇhībhāvena.</td>
+<td class="eng-col">The Buddha consented in silence.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo bhagavato adhivāsanaṃ viditvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā pakkāmi.</td>
+<td class="eng-col"> Then, knowing that the Buddha had accepted, Soṇadaṇḍa got up from his seat, bowed, and respectfully circled the Buddha, keeping him on his right, before leaving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo tassā rattiyā accayena sake nivesane paṇītaṃ khādanīyaṃ bhojanīyaṃ paṭiyādāpetvā bhagavato kālaṃ ārocāpesi:</td>
+<td class="eng-col">And when the night had passed Soṇadaṇḍa had a variety of delicious foods prepared in his own home. Then he had the Buddha informed of the time, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kālo, bho gotama, niṭṭhitaṃ bhattan”ti.</td>
+<td class="eng-col">“Itʼs time, Master Gotama, the meal is ready.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya saddhiṃ bhikkhusaṅghena yena soṇadaṇḍassa brāhmaṇassa nivesanaṃ tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi.</td>
+<td class="eng-col">Then the Buddha robed up in the morning and, taking his bowl and robe, went to the home of Soṇadaṇḍa together with the monk Saṅgha, where he sat on the seat spread out.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo buddhappamukhaṃ bhikkhusaṅghaṃ paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi.</td>
+<td class="eng-col">Then Soṇadaṇḍa served and satisfied the monk Saṅgha headed by the Buddha with his own hands with a variety of delicious foods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho soṇadaṇḍo brāhmaṇo bhagavantaṃ bhuttāviṃ onītapattapāṇiṃ aññataraṃ nīcaṃ āsanaṃ gahetvā ekamantaṃ nisīdi.</td>
+<td class="eng-col">   When the Buddha had eaten and washed his hand and bowl, Soṇadaṇḍa took a low seat and sat to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho soṇadaṇḍo brāhmaṇo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side he said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ahañceva kho pana, bho gotama, parisagato samāno āsanā vuṭṭhahitvā bhavantaṃ gotamaṃ abhivādeyyaṃ, tena maṃ sā parisā paribhaveyya.</td>
+<td class="eng-col">“Master Gotama, if, when I have gone to an assembly, I rise from my seat and bow to the Buddha, that assembly might disparage me for that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana sā parisā paribhaveyya, yasopi tassa hāyetha.</td>
+<td class="eng-col">And when you’re disparaged by the assembly, your reputation diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana yaso hāyetha, bhogāpi tassa hāyeyyuṃ.</td>
+<td class="eng-col">When your reputation diminishes, your wealth also diminishes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasoladdhā kho panamhākaṃ bhogā.</td>
+<td class="eng-col">But my wealth relies on my reputation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana, bho gotama, parisagato samāno añjaliṃ paggaṇheyyaṃ, āsanā me taṃ bhavaṃ gotamo paccuṭṭhānaṃ dhāretu.</td>
+<td class="eng-col">If, when I have gone to an assembly, I raise my joined palms, please take it that I have risen from my seat.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana, bho gotama, parisagato samāno veṭhanaṃ omuñceyyaṃ, sirasā me taṃ bhavaṃ gotamo abhivādanaṃ dhāretu.</td>
+<td class="eng-col">And if I undo my turban, please take it that I have bowed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana, bho gotama, yānagato samāno yānā paccorohitvā bhavantaṃ gotamaṃ abhivādeyyaṃ, tena maṃ sā parisā paribhaveyya.</td>
+<td class="eng-col">And Master Gotama, if, when I am in a carriage, I rise from my seat and bow to the Buddha, that assembly might disparage me for that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana sā parisā paribhaveyya, yasopi tassa hāyetha, yassa kho pana yaso hāyetha, bhogāpi tassa hāyeyyuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasoladdhā kho panamhākaṃ bhogā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana, bho gotama, yānagato samāno patodalaṭṭhiṃ abbhunnāmeyyaṃ, yānā me taṃ bhavaṃ gotamo paccorohanaṃ dhāretu.</td>
+<td class="eng-col">If, when I am in a carriage, I hold up my goad, please take it that I have got down from my carriage.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana, bho gotama, yānagato samāno chattaṃ apanāmeyyaṃ, sirasā me taṃ bhavaṃ gotamo abhivādanaṃ dhāretū”ti.</td>
+<td class="eng-col">And if I lower my sunshade, please take it that I have bowed.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">  Then the Buddha educated, encouraged, fired up, and inspired the brahmin Soṇadaṇḍa with a Dhamma talk, after which he got up from his seat and left.</td>
+<td class="eng-col">  Then the Buddha educated, encouraged, fired up, and inspired the brahmin Soṇadaṇḍa with a Dhamma talk, after which he got up from his seat and left.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā soṇadaṇḍaṃ brāhmaṇaṃ dhammiyā kathāya sandassetvā samādapetvā samuttejetvā sampahaṃsetvā uṭṭhāyāsanā pakkāmīti.</td>
+<td class="eng-col">Atha kho bhagavā soṇadaṇḍaṃ brāhmaṇaṃ dhammiyā kathāya sandassetvā samādapetvā samuttejetvā sampahaṃsetvā uṭṭhāyāsanā pakkāmīti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [4 – DN 4 Soṇadaṇḍa: with Soṇadaṇḍa]
+end of section [4.7 -  Soṇadaṇḍa Declares Himself a Lay Follower]"><small><i>end of section [4 – DN 4 Soṇadaṇḍa: with Soṇadaṇḍa]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

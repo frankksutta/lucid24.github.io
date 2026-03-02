@@ -1,0 +1,3466 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+   <title>AN</title>
+
+   <meta charset="UTF-8">
+
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!-- CSS and theme system will be automatically added by Python script -->
+
+   <style>
+
+    body { 
+
+        font-family: "Lato", sans-serif; margin: 0; 
+
+        background-color: var(--main-bg); color: var(--main-text);
+
+    }
+
+    
+
+	/* ADD THIS - Offset for sticky navbar when jumping to anchors */
+
+	html {
+
+		scroll-padding-top: 60px; /* Adjust this value to match your sticky navbar height + spacing */
+
+	}
+
+	
+
+    /* Language-specific text styling */
+
+    .pali-text { color: var(--pali-text); }
+
+    .english-text { color: var(--english-text); }
+
+    .chinese-text { color: var(--chinese-text); }
+
+
+
+    /* Table column styling for 4 columns */
+
+    .pali-col { 
+
+        color: var(--pali-text, #8B4513); 
+
+        font-style: italic;
+
+    }
+
+    .eng-col { 
+
+        color: var(--english-text, #000080); 
+
+    }
+
+    .markup-col {
+
+        color: var(--markup-text, #666);
+
+        font-family: monospace;
+
+        font-size: 0.9em;
+
+    }
+
+    .chinese-col { 
+
+        color: var(--chinese-text, #8B0000); 
+
+        font-family: "Microsoft YaHei", "SimSun", serif;
+
+    }
+
+
+
+    /* Language visibility controls for 4 columns */
+
+    body.hide-english .english-text, body.hide-english .eng-col { display: none; }
+
+    body.hide-pali .pali-text, body.hide-pali .pali-col { display: none; }
+
+    body.hide-markup .markup-col { display: none; }
+
+    body.hide-chinese .chinese-text, body.hide-chinese .chinese-col { display: none; }
+
+
+
+    /* Table styling - clean borderless design */
+
+    table { 
+
+        border-collapse: collapse; 
+
+        width: 100%; 
+
+        margin: 20px 0;
+
+    }
+
+    
+
+    td, th { 
+
+        border: none; /* Remove ugly borders */
+
+        text-align: left; 
+
+        padding: 4px 8px; /* Reduced padding - 4px vertical, 8px horizontal */
+
+        vertical-align: top;
+
+    }
+
+    
+
+    th {
+
+        background-color: var(--header-bg, #e8e8e8);
+
+        font-weight: bold;
+
+        position: sticky;
+
+        top: 0;
+
+        z-index: 10;
+
+    }
+
+    
+
+    /* Row styling - 4px spacing between rows */
+
+    tr {
+
+        margin-bottom: 4px; /* Space between rows */
+
+    }
+
+    
+
+    tr:hover {
+
+        background-color: var(--hover-bg, rgba(0,0,0,0.05));
+
+    }
+
+    
+
+    /* Remove alternating row colors since no borders - cleaner look */
+
+    /* tr:nth-child(even) {
+
+        background-color: var(--alt-row-bg, rgba(0,0,0,0.02));
+
+    } */
+
+
+
+    div.sticky { 
+
+        position: -webkit-sticky; position: sticky; top: 0; 
+
+        background-color: var(--header-bg); color: var(--header-text);
+
+        padding: 2px 8px; font-size: 18px; z-index: 999; 
+
+        transition: margin-left .3s; /* Add transition for smooth movement */
+
+        backdrop-filter: blur(8px); /* Modern blur effect behind the bar */
+
+        background: rgba(255, 255, 255, 0.85); /* 85% opacity white background */
+
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1); /* Subtle border */
+
+    }
+
+    
+
+    /* Dark theme support for sticky nav */
+
+    [data-theme*="dark"] div.sticky,
+
+    [data-theme="tokyo-storm"] div.sticky,
+
+    [data-theme="catppuccin-mocha"] div.sticky {
+
+        background: rgba(30, 30, 30, 0.85); /* 85% opacity dark background */
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    }
+
+    .sidebar { 
+
+        height: 100%; width: 0; position: fixed; z-index: 1001; top: 0; left: 0; 
+
+        background-color: var(--sidebar-bg); color: var(--sidebar-text);
+
+        overflow-y: auto; transition: 0.3s; padding-top: 0; 
+
+    }
+
+    .sidebar-nav { 
+
+        position: -webkit-sticky; position: sticky; top: 0; 
+
+        background-color: #333; 
+
+        padding: 8px 10px; box-sizing: border-box; text-align: right; z-index: 10; 
+
+    }
+
+    .sidebar-nav-btn, .settings-btn { 
+
+        background: var(--button-bg); border: 1px solid var(--button-border); color: var(--button-text); 
+
+        font-size: 1.1em; cursor: pointer; margin-left: 8px; vertical-align: middle;
+
+    }
+
+    .openbtn { font-size: 20px; cursor: pointer; background-color: var(--sidebar-bg); color: var(--sidebar-text); padding: 10px 15px; border: none; }
+
+    .openbtn:hover { background-color: var(--button-bg); }
+
+    a { color: var(--link-color); text-decoration: none; }
+
+    a:hover { color: var(--link-hover); text-decoration: underline; }
+
+    a:visited { color: var(--link-visited); }
+
+    #main { transition: margin-left .3s; padding: 16px; }
+
+    
+
+    /* FIXED COLLAPSIBLE HEADER STYLING */
+
+    .collapsible-header, .samyutta-header, .sutta-group-header { 
+
+        padding-top: 2.0px; padding-bottom: 2.0px; padding-right: 8px;
+
+        text-decoration: none; display: block; cursor: pointer; text-align: left; 
+
+        background-color: var(--sidebar-bg); color: var(--sidebar-text);
+
+        border: none; width: 100%; 
+
+        position: relative; /* ADDED for arrow positioning */
+
+        transition: background-color 0.3s; /* ADDED for smooth hover */
+
+    }
+
+    .collapsible-header { font-size: 20px; font-weight: bold; color: #f1f1f1; padding-left: 32px; }
+
+    .samyutta-header { font-size: 18px; color: #ccc; padding-left: 40px; }
+
+    .sutta-group-header { font-size: 16px; color: #a0a0a0; padding-left: 48px; }
+
+    
+
+    /* FIXED HOVER AND ACTIVE STATES */
+
+    .collapsible-header:hover,
+
+    .collapsible-header.active {
+
+        background-color: #555; /* Darker on hover/active */
+
+    }
+
+    
+
+    /* FIXED ARROW INDICATORS */
+
+    .collapsible-header::after {
+
+        content: "▶"; /* Right arrow */
+
+        position: absolute;
+
+        right: 16px;
+
+        transition: transform 0.3s;
+
+        font-size: 14px;
+
+        font-weight: bold;
+
+    }
+
+    
+
+    .collapsible-header.active::after {
+
+        transform: rotate(90deg); /* Down arrow when active */
+
+    }
+
+    
+
+    .sutta-list a { 
+
+        display: block; padding-top: 2.0px; padding-bottom: 2.0px;
+
+        padding-right: 8px; padding-left: 56px;
+
+        color: #ddd; text-decoration: none; font-size: 15px; 
+
+    }
+
+    .sutta-list a:hover { background-color: #333; }
+
+    
+
+    /* FIXED COLLAPSIBLE CONTENT */
+
+    .collapsible-content, .samyutta-content { 
+
+        display: none; 
+
+        background-color: var(--sidebar-bg); 
+
+        overflow: visible; 
+
+    }
+
+    
+
+    /* ACTIVE STATE FOR CONTENT */
+
+    .collapsible-content.active {
+
+        display: block;
+
+    }
+
+    
+
+    /* SUTTA LIST SHOULD ALWAYS BE VISIBLE WHEN PARENT IS ACTIVE */
+
+    .sutta-list {
+
+        display: block; /* Always visible when parent .collapsible-content is shown */
+
+        background-color: var(--sidebar-bg); 
+
+        overflow: visible;
+
+        padding: 0;
+
+    }
+
+    
+
+    .menu-container { position: relative; display: inline-block; vertical-align: middle; }
+
+    .menu-button { font-size: 1em; cursor: pointer; background-color: transparent; border: none; padding: 0 10px; vertical-align: middle; }
+
+    .menu-button:hover { background-color: #ddd; }
+
+    .menu-content { 
+
+        display: none; position: absolute; right: 0; 
+
+        background-color: #f9f9f9; min-width: 180px; 
+
+        max-height: 70vh; overflow-y: auto;
+
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); 
+
+        z-index: 1002; border-radius: 4px;
+
+        scrollbar-width: thin;
+
+    }
+
+    .menu-content.show { display: block; }
+
+    .menu-content a, .menu-content .theme-item { color: black; padding: 12px 16px; text-decoration: none; display: block; cursor: pointer; }
+
+    .menu-content a:hover, .menu-content .theme-item:hover { background-color: #f1f1f1; }
+
+
+
+
+
+/* Submenu styling */
+
+.submenu-content {
+
+    background-color: var(--sidebar-bg, #f9f9f9);
+
+    border: 1px solid #ddd;
+
+    border-radius: 4px;
+
+    margin: 4px 0;
+
+    max-height: 300px;
+
+    overflow-y: auto;
+
+}
+
+
+
+.submenu-content .theme-item {
+
+    padding: 8px 16px;
+
+    cursor: pointer;
+
+    display: block;
+
+}
+
+
+
+.submenu-content .theme-item:hover {
+
+    background-color: #f1f1f1;
+
+}
+
+
+
+
+
+
+
+/* ==========   CLICKABLE THUMBNAIL LINK STYLES  ============================================ */
+
+
+
+
+
+/* Base link item container */
+
+.link-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    transition: background 0.2s ease;
+
+}
+
+
+
+
+
+
+
+.link-item:hover {
+
+    background: rgba(0, 0, 0, 0.03);
+
+}
+
+/* Title is NEVER a link */
+
+.link-title {
+
+    cursor: default;
+
+    text-decoration: none;
+
+    color: var(--main-text);
+
+}
+
+
+
+/* Kill ALL hover/link inheritance */
+
+.link-item:hover .link-title,
+
+.link-title:hover {
+
+    text-decoration: none !important;
+
+    color: var(--main-text) !important;
+
+}
+
+
+
+.thumb-wrapper {
+
+    cursor: pointer;
+
+}
+
+
+
+
+
+
+
+
+
+/* Dark theme hover */
+
+[data-theme*="dark"] .link-item:hover,
+
+[data-theme="tokyo-storm"] .link-item:hover,
+
+[data-theme="catppuccin-mocha"] .link-item:hover {
+
+    background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+
+/* Thumbnail wrapper - Style 1: Corner Arrow (DEFAULT) */
+
+.thumb-wrapper {
+
+    position: relative;
+
+    flex-shrink: 0;
+
+    cursor: pointer;
+
+}
+
+
+
+.thumb-wrapper img {
+
+    width: 80px;
+
+    height: 80px;
+
+    object-fit: cover;
+
+    border-radius: 4px;
+
+    display: block;
+
+    transition: opacity 0.2s ease;
+
+}
+
+
+
+.thumb-wrapper:hover img {
+
+    opacity: 0.8;
+
+}
+
+
+
+
+
+
+
+.thumb-wrapper::after {
+
+    content: '↗';
+
+    position: absolute;
+
+    bottom: 4%;
+
+    right: 4%;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    color: white;
+
+    width: 25%;
+
+    height: 25%;
+
+    max-width: 24px;
+
+    max-height: 24px;
+
+    min-width: 14px;
+
+    min-height: 14px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: clamp(9px, 2.5vw, 14px);
+
+    font-weight: bold;
+
+}
+
+
+
+/* Link content area */
+
+.link-content {
+
+    flex: 1;
+
+    min-width: 0; /* Prevents text overflow issues */
+
+}
+
+
+
+.link-title {
+
+    font-weight: 600;
+
+    color: var(--link-color); /* Uses your existing link color */
+
+    margin-bottom: 5px;
+
+    font-size: 16px;
+
+}
+
+
+
+.link-item:hover .link-title {
+
+    text-decoration: underline;
+
+    color: var(--link-hover); /* Uses your existing hover color */
+
+}
+
+
+
+.link-desc {
+
+    color: var(--main-text); /* Uses theme text color */
+
+    opacity: 0.7; /* Makes it slightly dimmer */
+
+    font-size: 14px;
+
+    line-height: 1.4;
+
+}
+
+
+
+.code-label {
+
+    display: inline-block;
+
+    background: rgba(0, 0, 0, 0.08);
+
+    padding: 2px 8px;
+
+    border-radius: 3px;
+
+    font-size: 12px;
+
+    font-family: monospace;
+
+    color: var(--main-text);
+
+    margin-bottom: 5px;
+
+}
+
+
+
+/* Dark theme adjustments */
+
+[data-theme*="dark"] .code-label,
+
+[data-theme="tokyo-storm"] .code-label,
+
+[data-theme="catppuccin-mocha"] .code-label {
+
+    background: rgba(255, 255, 255, 0.1);
+
+}
+
+
+
+/* Alternative Style 2: Border hover (add .style-2 class to use) */
+
+.link-item.style-2 .thumb-wrapper img {
+
+    border: 2px solid var(--button-border, #ddd);
+
+    transition: border-color 0.2s ease;
+
+}
+
+
+
+.link-item.style-2:hover {
+
+    background: rgba(0, 123, 255, 0.05);
+
+    transform: translateX(5px);
+
+}
+
+
+
+.link-item.style-2:hover .thumb-wrapper img {
+
+    border-color: var(--link-color);
+
+}
+
+
+
+/* Alternative Style 3: Badge (add .style-3 class to use) */
+
+.link-item.style-3 .thumb-wrapper::before {
+
+    content: 'VIEW';
+
+    position: absolute;
+
+    top: 3px;
+
+    right: 3px;
+
+    background: var(--link-color);
+
+    color: white;
+
+    padding: 2px 6px;
+
+    border-radius: 3px;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+
+.link-item.style-3 .thumb-wrapper::after {
+
+    display: none; /* Hide arrow when using badge */
+
+}
+
+
+
+/* =====  NEW: Arrow Corner Card Style (from clickable2.html) ===== */
+
+/* This is a CARD-BASED layout, different from the horizontal .link-item style */
+
+
+
+.arrow-card {
+
+    background: var(--main-bg, white);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.arrow-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+.arrow-card h3 {
+
+    padding: 12px 15px;
+
+    background: var(--header-bg, #333);
+
+    color: var(--header-text, white);
+
+    font-size: 14px;
+
+    text-align: center;
+
+    margin: 0;
+
+}
+
+
+
+.arrow-image-wrapper {
+
+    position: relative;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    aspect-ratio: 4 / 3;
+
+}
+
+
+
+.arrow-image-wrapper img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+
+.arrow-image-wrapper:hover img {
+
+    transform: scale(1.05);
+
+}
+
+
+
+
+
+/* Arrow indicator for card style - scales with card size */
+
+.arrow-image-wrapper::after {
+
+    content: '↗';
+
+    position: absolute;
+
+    bottom: 6%;
+
+    right: 6%;
+
+    background: rgba(0,0,0,0.7);
+
+    color: white;
+
+    width: 18%;
+
+    height: 18%;
+
+    max-width: 36px;
+
+    max-height: 36px;
+
+    min-width: 16px;
+
+    min-height: 16px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: clamp(10px, 3vw, 18px);
+
+    font-weight: bold;
+
+}
+
+
+
+
+
+/* Dark theme for arrow cards */
+
+[data-theme*="dark"] .arrow-card,
+
+[data-theme="tokyo-storm"] .arrow-card,
+
+[data-theme="catppuccin-mocha"] .arrow-card {
+
+    background: var(--sidebar-bg, #2a2a2a);
+
+}
+
+
+
+[data-theme*="dark"] .arrow-image-wrapper::after,
+
+[data-theme="tokyo-storm"] .arrow-image-wrapper::after,
+
+[data-theme="catppuccin-mocha"] .arrow-image-wrapper::after {
+
+    background: rgba(255,255,255,0.85);
+
+    color: #333;
+
+}
+
+
+
+.arrow-card-description {
+
+    padding: 15px;
+
+    font-size: 13px;
+
+    color: var(--main-text);
+
+    opacity: 0.8;
+
+    line-height: 1.5;
+
+}
+
+
+
+/* Optional: Grid layout for arrow cards */
+
+.arrow-card-grid {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 4px;
+
+    margin: 20px 0;
+
+}
+
+
+
+/* ==========   END CLICKABLE THUMBNAIL LINK STYLES  ============================================ */
+
+
+
+
+
+</style>
+
+
+    <link rel="stylesheet" href="..\style.css">
+    <script>
+/* === INLINED themes.js === */
+﻿// Balanced Themes: Pleasant light themes + High contrast dark themes + Pali column differentiation
+
+// Utility functions for color manipulation
+function hexToRgb(hex) {
+    const result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+    return result ? {
+        r: parseInt(result[1], 16),
+        g: parseInt(result[2], 16),
+        b: parseInt(result[3], 16)
+    } : null;
+}
+
+function rgbToHex(r, g, b) {
+    return "#" + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
+}
+
+function adjustBrightness(hex, percent) {
+    const rgb = hexToRgb(hex);
+    if (!rgb) return hex;
+    
+    // Adjust brightness: negative percent = darker, positive = lighter
+    const factor = 1 + (percent / 100);
+    
+    const newR = Math.max(0, Math.min(255, Math.round(rgb.r * factor)));
+    const newG = Math.max(0, Math.min(255, Math.round(rgb.g * factor)));
+    const newB = Math.max(0, Math.min(255, Math.round(rgb.b * factor)));
+    
+    return rgbToHex(newR, newG, newB);
+}
+
+function createPaliBackground(mainBg, shadePercent = -3) {
+    // Create a slightly darker/different shade for Pali column
+    return adjustBrightness(mainBg, shadePercent);
+}
+
+window.themes = {
+    'sepia': {
+        "--main-bg": "#fbf0d9",
+        "--main-text": "#5b4636",
+        "--pali-text": "#4a3a2a",
+        "--pali-bg": "#f5e8cd", // 3% darker sepia for Pali column
+        "--english-text": "#5b4636",
+        "--chinese-text": "#8B0000",
+        // Pleasant original sepia sidebar colors restored
+        "--sidebar-bg": "#efe8d3",
+        "--sidebar-text": "#5b4636",
+        "--header-bg": "#efe8d3",
+        "--header-text": "#5b4636",
+        "--link-color": "#856637",
+        "--link-visited": "#7d5c2a",
+        "--link-hover": "#000000",
+        "--button-bg": "#d8c8a9",
+        "--button-text": "#5b4636",
+        "--button-border": "#b8a889",
+        "--hover-bg": "rgba(0,0,0,0.1)",
+    },
+    'light': {
+        "--main-bg": "#ffffff",
+        "--main-text": "#000000",
+        "--pali-text": "#000000",
+        "--pali-bg": "#f7f7f7", // Very subtle gray for Pali column
+        "--english-text": "#000000",
+        "--chinese-text": "#8B0000",
+        // Pleasant original light sidebar colors restored
+        "--sidebar-bg": "#f8f8f8",
+        "--sidebar-text": "#000000",
+        "--header-bg": "#f0f0f0",
+        "--header-text": "#000000",
+        "--link-color": "#0066cc",
+        "--link-visited": "#6600cc",
+        "--link-hover": "#004499",
+        "--button-bg": "#e0e0e0",
+        "--button-text": "#000000",
+        "--button-border": "#cccccc",
+        "--hover-bg": "rgba(0,0,0,0.05)",
+    },
+    'cream': {
+        "--main-bg": "#fefdf7",
+        "--main-text": "#2c2c2c",
+        "--pali-text": "#2c2c2c",
+        "--pali-bg": "#f8f6f0", // Slightly warmer cream for Pali
+        "--english-text": "#2c2c2c",
+        "--chinese-text": "#8B0000",
+        // Pleasant original cream sidebar colors restored
+        "--sidebar-bg": "#f7f6f0",
+        "--sidebar-text": "#2c2c2c",
+        "--header-bg": "#f7f6f0",
+        "--header-text": "#2c2c2c",
+        "--link-color": "#8b6914",
+        "--link-visited": "#6b4e10",
+        "--link-hover": "#2c2c2c",
+        "--button-bg": "#ede9d5",
+        "--button-text": "#2c2c2c",
+        "--button-border": "#d4c5a0",
+        "--hover-bg": "rgba(0,0,0,0.08)",
+    },
+    'tokyo-storm': {
+        "--main-bg": "#24283b",
+        "--main-text": "#a9b1d6",
+        "--pali-text": "#a9b1d6",
+        "--pali-bg": "#1f2335", // Darker blue for Pali column
+        "--english-text": "#a9b1d6",
+        "--chinese-text": "#f7768e",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#1f2335",
+        "--sidebar-text": "#c0caf5",
+        "--header-bg": "#1f2335",
+        "--header-text": "#c0caf5",
+        "--link-color": "#7aa2f7",
+        "--link-visited": "#bb9af7",
+        "--link-hover": "#2ac3de",
+        "--button-bg": "#292e42",
+        "--button-text": "#c0caf5",
+        "--button-border": "#414868",
+        "--hover-bg": "rgba(192,202,245,0.15)",
+        "--sidebar-header-text": "#ffffff",
+        "--sidebar-link-text": "#c0caf5",
+        "--sidebar-link-hover": "#ffffff",
+        "--sidebar-active-bg": "#414868",
+    },
+    'dracula': {
+        "--main-bg": "#282a36",
+        "--main-text": "#f8f8f2",
+        "--pali-text": "#f8f8f2",
+        "--pali-bg": "#21222C", // Darker purple for Pali column
+        "--english-text": "#f8f8f2",
+        "--chinese-text": "#ff5555",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#21222C",
+        "--sidebar-text": "#f8f8f2",
+        "--header-bg": "#21222C",
+        "--header-text": "#f8f8f2",
+        "--link-color": "#8be9fd",
+        "--link-visited": "#ff79c6",
+        "--link-hover": "#50fa7b",
+        "--button-bg": "#44475a",
+        "--button-text": "#f8f8f2",
+        "--button-border": "#6272a4",
+        "--hover-bg": "rgba(248,248,242,0.1)",
+        "--sidebar-header-text": "#ffffff",
+        "--sidebar-link-text": "#f8f8f2",
+        "--sidebar-link-hover": "#ffffff",
+        "--sidebar-active-bg": "#44475a",
+    },
+    'catppuccin-mocha': {
+        "--main-bg": "#1e1e2e",
+        "--main-text": "#cdd6f4",
+        "--pali-text": "#cdd6f4",
+        "--pali-bg": "#181825", // Darker base for Pali column
+        "--english-text": "#cdd6f4",
+        "--chinese-text": "#f38ba8",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#181825",
+        "--sidebar-text": "#cdd6f4",
+        "--header-bg": "#181825",
+        "--header-text": "#cdd6f4",
+        "--link-color": "#89b4fa",
+        "--link-visited": "#cba6f7",
+        "--link-hover": "#74c7ec",
+        "--button-bg": "#313244",
+        "--button-text": "#cdd6f4",
+        "--button-border": "#6c7086",
+        "--hover-bg": "rgba(205,214,244,0.1)",
+        "--sidebar-header-text": "#f5e0dc",
+        "--sidebar-link-text": "#cdd6f4",
+        "--sidebar-link-hover": "#f5e0dc",
+        "--sidebar-active-bg": "#313244",
+    },
+    'material-dark': {
+        "--main-bg": "#121212",
+        "--main-text": "#ffffff",
+        "--pali-text": "#ffffff",
+        "--pali-bg": "#0a0a0a", // Darker gray for Pali column
+        "--english-text": "#ffffff",
+        "--chinese-text": "#f48fb1",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#1e1e1e",
+        "--sidebar-text": "#ffffff",
+        "--header-bg": "#1e1e1e",
+        "--header-text": "#ffffff",
+        "--link-color": "#90caf9",
+        "--link-visited": "#ce93d8",
+        "--link-hover": "#64b5f6",
+        "--button-bg": "#2c2c2c",
+        "--button-text": "#ffffff",
+        "--button-border": "#424242",
+        "--hover-bg": "rgba(255,255,255,0.08)",
+        "--sidebar-header-text": "#ffffff",
+        "--sidebar-link-text": "#ffffff",
+        "--sidebar-link-hover": "#ffffff",
+        "--sidebar-active-bg": "#424242",
+    },
+    'github-dark': {
+        "--main-bg": "#0d1117",
+        "--main-text": "#e6edf3",
+        "--pali-text": "#e6edf3",
+        "--pali-bg": "#010409", // Darker GitHub bg for Pali column
+        "--english-text": "#e6edf3",
+        "--chinese-text": "#ff7b72",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#161b22",
+        "--sidebar-text": "#e6edf3",
+        "--header-bg": "#161b22",
+        "--header-text": "#e6edf3",
+        "--link-color": "#2f81f7",
+        "--link-visited": "#bc8cff",
+        "--link-hover": "#58a6ff",
+        "--button-bg": "#21262d",
+        "--button-text": "#e6edf3",
+        "--button-border": "#30363d",
+        "--hover-bg": "rgba(230,237,243,0.08)",
+        "--sidebar-header-text": "#f0f6fc",
+        "--sidebar-link-text": "#e6edf3",
+        "--sidebar-link-hover": "#f0f6fc",
+        "--sidebar-active-bg": "#21262d",
+    }
+};
+
+// Enhanced setTheme function
+function setTheme(themeName) {
+    const theme = window.themes[themeName];
+    if (!theme) return false;
+    
+    const root = document.documentElement;
+    
+    // Apply all CSS variables
+    Object.entries(theme).forEach(([key, value]) => {
+        root.style.setProperty(key, value);
+    });
+    
+    // Set data-theme attribute
+    root.setAttribute('data-theme', themeName);
+    
+    // Apply sidebar-specific contrast fixes for dark themes only
+    if (['tokyo-storm', 'dracula', 'catppuccin-mocha', 'material-dark', 'github-dark'].includes(themeName)) {
+        applySidebarContrastFixes(theme);
+    }
+    
+    // Save to localStorage
+    try {
+        localStorage.setItem('theme', themeName);
+    } catch (e) {
+        // Silently handle localStorage errors
+    }
+    
+    return true;
+}
+
+function applySidebarContrastFixes(theme) {
+    // Apply enhanced contrast for sidebar elements in dark themes only
+    const headerElements = document.querySelectorAll('.collapsible-header');
+    const linkElements = document.querySelectorAll('.sutta-list a, .samyutta-header, .sutta-group-header');
+    
+    // Force high contrast colors for headers in dark themes
+    headerElements.forEach(el => {
+        el.style.color = theme['--sidebar-header-text'] || '#ffffff';
+    });
+    
+    // Force high contrast colors for links in dark themes
+    linkElements.forEach(el => {
+        el.style.color = theme['--sidebar-link-text'] || theme['--sidebar-text'];
+        
+        // Remove existing event listeners to prevent duplication
+        el.removeEventListener('mouseenter', el._hoverIn);
+        el.removeEventListener('mouseleave', el._hoverOut);
+        
+        // Add hover effect
+        el._hoverIn = function() {
+            this.style.color = theme['--sidebar-link-hover'] || '#ffffff';
+            this.style.backgroundColor = theme['--sidebar-active-bg'] || 'rgba(255,255,255,0.1)';
+        };
+        
+        el._hoverOut = function() {
+            this.style.color = theme['--sidebar-link-text'] || theme['--sidebar-text'];
+            this.style.backgroundColor = '';
+        };
+        
+        el.addEventListener('mouseenter', el._hoverIn);
+        el.addEventListener('mouseleave', el._hoverOut);
+    });
+}
+
+// Fast getCurrentTheme function
+function getCurrentTheme() {
+    const attr = document.documentElement.getAttribute('data-theme');
+    if (attr && attr !== 'null') return attr;
+    
+    try {
+        const saved = localStorage.getItem('theme');
+        if (saved && saved !== 'null') return saved;
+    } catch (e) {
+        // Silently handle localStorage errors
+    }
+    
+    return 'sepia';
+}
+
+// Immediate initialization
+function initTheme() {
+    const theme = getCurrentTheme();
+    setTheme(theme);
+}
+
+// Export functions globally
+window.setTheme = setTheme;
+window.getCurrentTheme = getCurrentTheme;
+
+// Initialize immediately
+initTheme();
+/* === END themes.js === */
+    </script>
+</head>
+
+<body>
+
+
+
+<div id="mySidebar" class="sidebar">
+
+    <div class="sidebar-nav">
+
+        <button class="sidebar-nav-btn" onclick="expandAll()">⊞</button>
+
+        <button class="sidebar-nav-btn" onclick="collapseAll()">⊟</button>
+
+        <button class="sidebar-nav-btn" onclick="closeNav()">×</button>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#1" title="No TOC">1 No TOC</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="sticky">
+
+        <button class="openbtn" onclick="toggleNav()" title="toggle on/off SN Table of contents">☰</button>&emsp; 
+
+<span class="monochrome-emoji">
+
+   <a href="../index.html"><abbr title="4 noble truths, Lucid24.org home page">4👑☸</abbr></a> > <a href="../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> >  <b> <abbr title=AN collection> <span id="sutta-nav-hijack-target">AN</span>  </abbr>  </b> 
+
+
+
+&emsp;&emsp; 
+
+        <form  style="display: inline;" onsubmit="load_sutta(document.getElementById('fname').value); return false;">
+
+            <label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+
+            <input type="text" id="fname" value="1" style="max-width:50px;">
+
+        </form>
+
+		<a href="#top"><abbr title="Jump to top of page, table of contents">🔝</abbr></a> &emsp;
+
+</span> 
+
+        <div class="menu-container">
+
+            <button onclick="toggleLangMenu()" class="menu-button" title="Toggle languages">🌐</button>
+
+            <div id="langMenu" class="menu-content">
+
+                <a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+
+                <a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+
+                <a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+
+                <a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+
+                <div style="border-top: 1px solid #ddd; margin: 4px 0;"></div>
+
+                <a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+
+                <a href="#" onclick="showEnglish(); return false;">English only</a>
+
+                <a href="#" onclick="showChinese(); return false;">Chinese only</a>
+
+            </div>
+
+        </div>
+
+
+
+<!-- Enhanced Settings Menu with Font Preferences -->
+
+<div class="menu-container">
+
+     <button onclick="toggleSettingsMenu()" class="settings-btn" title="Settings">⚙️</button>
+
+     <div id="settingsMenu" class="menu-content">
+
+        <a href="#" id="themes-menu-link">🎨 Themes</a>
+
+        <a href="#" id="font-size-menu-link">📝 Font Size</a>
+
+        <a href="#" id="font-family-menu-link">🔤 Font Families</a>
+
+        <a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+
+        <a href="#" id="margins-menu-link">📏 Margins</a>
+
+        <div style="border-top: 1px solid #ddd; margin: 4px 0;"></div>
+
+        <a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+
+     </div>
+
+     
+
+     <!-- Themes Submenu -->
+
+     <div id="themesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; background: #f0f0f0; font-weight: bold; font-size: 12px;">Light Themes</div>
+
+        <div class="theme-item" data-theme="sepia">📜 Sepia</div>
+
+        <div class="theme-item" data-theme="light">☀️ Light</div>
+
+        <div class="theme-item" data-theme="cream">🥛 Cream</div>
+
+        
+
+        <div style="padding: 8px 16px; background: #333; color: white; font-weight: bold; font-size: 12px;">Dark Themes</div>
+
+        <div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+
+        <div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+
+        <div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+
+        <div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+
+        <div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+
+     </div>
+
+     
+
+     <!-- Font Size Submenu -->
+
+     <div id="fontSizeSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+
+            <button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+
+            <span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+
+            <button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+
+            <button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+
+        </div>
+
+     </div>
+
+
+
+     <!-- Font Family Submenu -->
+
+      <div id="fontFamilySubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+
+        <div style="padding: 12px 16px; background: #f0f0f0; font-weight: bold; font-size: 12px; text-align: center;">
+
+            🔤 Font Family Preferences
+
+        </div>
+
+        
+
+        <!-- Pali Font Selection -->
+
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+
+            <select id="pali-font-select" onchange="updatePaliFont(this.value)" 
+
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+
+                <option value="default">Default (System)</option>
+
+                <option value="times">Times New Roman</option>
+
+                <option value="georgia">Georgia (Serif)</option>
+
+                <option value="garamond">Garamond</option>
+
+                <option value="palatino">Palatino</option>
+
+                <option value="bookantiqua">Book Antiqua</option>
+
+                <option value="liberation">Liberation Serif</option>
+
+            </select>
+
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+
+            </div>
+
+        </div>
+
+        
+
+        <!-- English Font Selection -->
+
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+
+            <select id="english-font-select" onchange="updateEnglishFont(this.value)"
+
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+
+                <option value="default">Default (System)</option>
+
+                <option value="arial">Arial</option>
+
+                <option value="helvetica">Helvetica</option>
+
+                <option value="verdana">Verdana</option>
+
+                <option value="tahoma">Tahoma</option>
+
+                <option value="trebuchet">Trebuchet MS</option>
+
+                <option value="opensans">Open Sans</option>
+
+                <option value="lato">Lato</option>
+
+                <option value="roboto">Roboto</option>
+
+                <option value="times">Times New Roman</option>
+
+                <option value="georgia">Georgia</option>
+
+                <option value="cambria">Cambria</option>
+
+            </select>
+
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+
+            </div>
+
+        </div>
+
+        
+
+        <!-- Chinese Font Selection -->
+
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+
+            
+
+            <!-- Chinese Script Type -->
+
+            <div style="margin-bottom: 6px;">
+
+                <label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+
+                <div style="margin-top: 2px;">
+
+                    <label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+
+                        <input type="radio" name="chinese-script" value="traditional" checked onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+
+                        繁體 Traditional
+
+                    </label>
+
+                    <label style="display: inline-block; font-size: 10px; cursor: pointer;">
+
+                        <input type="radio" name="chinese-script" value="simplified" onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+
+                        简体 Simplified  
+
+                    </label>
+
+                </div>
+
+            </div>
+
+            
+
+            <!-- Font Family Selection -->
+
+            <select id="chinese-font-select" onchange="updateChineseFont(this.value)"
+
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+
+                <option value="default-traditional">Default Traditional</option>
+
+                <option value="default-simplified">Default Simplified</option>
+
+                <option value="mingti">明體 Ming Ti (Traditional)</option>
+
+                <option value="kaiti">楷體 Kai Ti (Traditional)</option>
+
+                <option value="yahei">微軟雅黑 Microsoft YaHei</option>
+
+                <option value="simhei">SimHei 黑體</option>
+
+                <option value="simsun">SimSun 宋體</option>
+
+                <option value="pingfang">蘋方 PingFang</option>
+
+                <option value="noto">Noto CJK</option>
+
+            </select>
+
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+
+            </div>
+
+        </div>
+
+        
+
+        <!-- Reset and Close -->
+
+        <div style="padding: 8px 16px; text-align: center;">
+
+            <button onclick="resetAllFontFamilies()" 
+
+                    style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+
+                Reset All Fonts
+
+            </button>
+
+            <button onclick="hideAllSubmenus()" 
+
+                    style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+     
+
+     <!-- Line Spacing Submenu -->
+
+     <div id="lineSpacingSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+
+            <button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+
+            <span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+
+            <button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+
+            <button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+
+        </div>
+
+     </div>
+
+     
+
+     <!-- Margins Submenu -->
+
+     <div id="marginsSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+
+            <button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+
+            <span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+
+            <button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+
+            <button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+
+        </div>
+
+     </div>
+
+
+
+     <!-- Reset Preferences Submenu -->
+
+     <div id="resetPreferencesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 280px;">
+
+        <div style="padding: 12px 16px; background: #f0f0f0; font-weight: bold; font-size: 12px; text-align: center;">
+
+            🔄 Reset Visual Preferences
+
+        </div>
+
+        
+
+        <div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+
+            <button onclick="resetAllPreferences()" 
+
+                    style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+
+                🚨 Reset Everything to Defaults
+
+            </button>
+
+            <div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+
+                Theme, fonts, size, spacing, margins
+
+            </div>
+
+        </div>
+
+        
+
+        <div style="padding: 8px 16px;">
+
+            <div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetThemeOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    🎨 Reset Theme (to Sepia)
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetFontFamiliesOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    🔤 Reset Font Families
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetFontOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    📝 Reset Font Size (to 16px)
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetSpacingOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    📐 Reset Line Spacing (to 1.2)
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetMarginsOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    📏 Reset Margins (to 20px)
+
+                </button>
+
+            </div>
+
+        </div>
+
+        
+
+        <div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+
+            
+
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+
+                <input type="radio" name="prefScope" value="page" checked style="margin-right: 4px;">
+
+                📄 This page only
+
+            </label>
+
+            
+
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+
+                <input type="radio" name="prefScope" value="global" style="margin-right: 4px;">
+
+                🌐 All Lucid24 pages
+
+            </label>
+
+            
+
+            <div style="font-size: 10px; color: #666; margin-top: 4px;">
+
+                Global preferences sync across all pages
+
+            </div>
+
+        </div>
+
+        
+
+        <div style="text-align: center; padding: 8px;">
+
+            <button onclick="hideAllSubmenus()" 
+
+                    style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+
+                Close
+
+            </button>
+
+        </div>
+
+     </div>
+
+</div>
+
+
+
+<!-- end of menu container -->
+
+
+
+    </div>
+
+
+
+<script>
+
+console.log('🚀 Loading FIXED working navigation system...');
+
+
+
+// Immediate theme fallback
+
+(function() {
+
+    const fallbackTheme = {
+
+        "--main-bg": "#fbf0d9", "--main-text": "#5b4636", "--pali-text": "#4a3a2a",
+
+        "--english-text": "#5b4636", "--chinese-text": "#8B0000", "--header-bg": "#efe8d3",
+
+        "--header-text": "#5b4636", "--button-bg": "#d8c8a9", "--button-text": "#5b4636",
+
+        "--button-border": "#b8a889"
+
+    };
+
+    
+
+    Object.entries(fallbackTheme).forEach(([key, value]) => {
+
+        document.documentElement.style.setProperty(key, value);
+
+    });
+
+    
+
+    try {
+
+        const savedTheme = localStorage.getItem('theme') || 'sepia';
+
+        document.documentElement.setAttribute('data-theme', savedTheme);
+
+    } catch (e) {}
+
+})();
+
+
+
+// =============================================================================
+
+// FIXED SIDEBAR COLLAPSE/EXPAND FUNCTIONALITY - NO JQUERY
+
+// =============================================================================
+
+
+
+function toggleVagga(header) {
+
+    console.log('🔄 Toggling vagga:', header.textContent);
+
+    
+
+    const content = header.nextElementSibling;
+
+    const isActive = header.classList.contains('active');
+
+    
+
+    console.log('Content element:', content);
+
+    console.log('Current display:', window.getComputedStyle(content).display);
+
+    console.log('Is active:', isActive);
+
+    
+
+    if (isActive) {
+
+        // Close this vagga
+
+        header.classList.remove('active');
+
+        content.classList.remove('active');
+
+        content.style.display = 'none';
+
+        console.log('✅ Vagga closed');
+
+    } else {
+
+        // Open this vagga
+
+        header.classList.add('active');
+
+        content.classList.add('active');
+
+        content.style.display = 'block';
+
+        
+
+        // FORCE the sutta-list to be visible
+
+        const suttaList = content.querySelector('.sutta-list');
+
+        if (suttaList) {
+
+            suttaList.style.display = 'block';
+
+            console.log('🔧 Forced sutta-list to display: block');
+
+        }
+
+        
+
+        console.log('✅ Vagga opened');
+
+        console.log('New display:', window.getComputedStyle(content).display);
+
+    }
+
+}
+
+
+
+function expandAll() {
+
+    console.log('📖 Expanding all vaggas');
+
+    const headers = document.querySelectorAll('.collapsible-header');
+
+    const contents = document.querySelectorAll('.collapsible-content');
+
+    
+
+    headers.forEach(header => header.classList.add('active'));
+
+    contents.forEach(content => {
+
+        content.classList.add('active');
+
+        content.style.display = 'block';
+
+        
+
+        // FORCE all sutta-lists to be visible
+
+        const suttaList = content.querySelector('.sutta-list');
+
+        if (suttaList) {
+
+            suttaList.style.display = 'block';
+
+        }
+
+    });
+
+    console.log('✅ All vaggas expanded');
+
+}
+
+
+
+function collapseAll() {
+
+    console.log('📕 Collapsing all vaggas');
+
+    const headers = document.querySelectorAll('.collapsible-header');
+
+    const contents = document.querySelectorAll('.collapsible-content');
+
+    
+
+    headers.forEach(header => header.classList.remove('active'));
+
+    contents.forEach(content => {
+
+        content.classList.remove('active');
+
+        content.style.display = 'none';
+
+    });
+
+    console.log('✅ All vaggas collapsed');
+
+}
+
+
+
+// =============================================================================
+
+// COMPLETE FUNCTION DEFINITIONS - All functions needed for the HTML to work
+
+// =============================================================================
+
+
+
+// Global variables
+
+let currentFontSize = 16;
+
+let currentLineSpacing = 1.2;
+
+let currentMargins = 20;
+
+
+
+// Navigation functions
+
+function toggleNav() {
+
+    console.log('🍔 Hamburger clicked');
+
+    const sb = document.getElementById("mySidebar");
+
+    const main = document.getElementById("main");
+
+    const sticky = document.querySelector("div.sticky");
+
+    
+
+    if (sb && main) {
+
+        const isOpen = sb.style.width === "300px";
+
+        const newWidth = isOpen ? "0px" : "300px";
+
+        
+
+        sb.style.width = newWidth;
+
+        main.style.marginLeft = newWidth;
+
+        if (sticky) sticky.style.marginLeft = newWidth;
+
+        
+
+        console.log(`Sidebar ${isOpen ? 'closed' : 'opened'}`);
+
+    }
+
+}
+
+
+
+function closeNav() { 
+
+    const sb = document.getElementById("mySidebar");
+
+    const main = document.getElementById("main");
+
+    const sticky = document.querySelector("div.sticky");
+
+    
+
+    if (sb && main) {
+
+        sb.style.width = "0"; 
+
+        main.style.marginLeft = "0"; 
+
+        if (sticky) sticky.style.marginLeft = "0";
+
+    }
+
+}
+
+
+
+function load_sutta(sutta) { 
+
+    window.location.hash = sutta; 
+
+}
+
+
+
+// Menu control functions
+
+function closeAllMenus(except) {
+
+    const menus = ['langMenu', 'settingsMenu'];
+
+    const submenus = ['themesSubmenu', 'fontSizeSubmenu', 'fontFamilySubmenu', 'lineSpacingSubmenu', 'marginsSubmenu', 'resetPreferencesSubmenu'];
+
+    
+
+    menus.forEach(menuId => {
+
+        if (menuId !== except) {
+
+            const menu = document.getElementById(menuId);
+
+            if (menu) {
+
+                menu.classList.remove('show');
+
+                menu.style.display = 'none';
+
+            }
+
+        }
+
+    });
+
+    
+
+    submenus.forEach(submenuId => {
+
+        const submenu = document.getElementById(submenuId);
+
+        if (submenu) submenu.style.display = 'none';
+
+    });
+
+}
+
+
+
+function toggleLangMenu() {
+
+    console.log('🌐 Language menu clicked');
+
+    closeAllMenus('langMenu');
+
+    const menu = document.getElementById("langMenu");
+
+    if (menu) {
+
+        const isVisible = menu.classList.contains('show') || menu.style.display === 'block';
+
+        if (isVisible) {
+
+            menu.classList.remove('show');
+
+            menu.style.display = 'none';
+
+        } else {
+
+            menu.classList.add('show');
+
+            menu.style.display = 'block';
+
+        }
+
+        console.log('Language menu toggled:', !isVisible);
+
+    }
+
+}
+
+
+
+function toggleSettingsMenu() {
+
+    console.log('⚙️ Settings menu clicked');
+
+    closeAllMenus('settingsMenu');
+
+    const menu = document.getElementById("settingsMenu");
+
+    if (menu) {
+
+        const isVisible = menu.classList.contains('show') || menu.style.display === 'block';
+
+        if (isVisible) {
+
+            menu.classList.remove('show');
+
+            menu.style.display = 'none';
+
+        } else {
+
+            menu.classList.add('show');
+
+            menu.style.display = 'block';
+
+        }
+
+        console.log('Settings menu toggled:', !isVisible);
+
+    }
+
+}
+
+
+
+// Language control functions
+
+function showAllLangs() {
+
+    document.body.classList.remove('hide-pali', 'hide-english', 'hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing all languages');
+
+}
+
+
+
+function showPaliEng() {
+
+    document.body.classList.add('hide-chinese');
+
+    document.body.classList.remove('hide-pali', 'hide-english');
+
+    closeAllMenus();
+
+    console.log('Showing Pali + English');
+
+}
+
+
+
+function showPaliChi() {
+
+    document.body.classList.add('hide-english');
+
+    document.body.classList.remove('hide-pali', 'hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing Pali + Chinese');
+
+}
+
+
+
+function showEngChi() {
+
+    document.body.classList.add('hide-pali');
+
+    document.body.classList.remove('hide-english', 'hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing English + Chinese');
+
+}
+
+
+
+function showPali() {
+
+    document.body.classList.add('hide-english', 'hide-chinese');
+
+    document.body.classList.remove('hide-pali');
+
+    closeAllMenus();
+
+    console.log('Showing Pali only');
+
+}
+
+
+
+function showEnglish() {
+
+    document.body.classList.add('hide-pali', 'hide-chinese');
+
+    document.body.classList.remove('hide-english');
+
+    closeAllMenus();
+
+    console.log('Showing English only');
+
+}
+
+
+
+function showChinese() {
+
+    document.body.classList.add('hide-pali', 'hide-english');
+
+    document.body.classList.remove('hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing Chinese only');
+
+}
+
+
+
+// Submenu functions
+
+function hideAllSubmenus() {
+
+    closeAllMenus();
+
+}
+
+
+
+function showSubmenu(submenuId) {
+
+    console.log('📋 Opening submenu:', submenuId);
+
+    
+
+    // Close settings menu
+
+    const settingsMenu = document.getElementById('settingsMenu');
+
+    if (settingsMenu) {
+
+        settingsMenu.classList.remove('show');
+
+        settingsMenu.style.display = 'none';
+
+    }
+
+    
+
+    // Close all submenus first
+
+    closeAllMenus();
+
+    
+
+    // Show requested submenu
+
+    const submenu = document.getElementById(submenuId);
+
+    if (submenu) {
+
+        submenu.style.display = 'block';
+
+        console.log('Submenu opened:', submenuId);
+
+    }
+
+}
+
+
+
+// Font/spacing controls
+
+function adjustFontSize(delta) {
+
+    currentFontSize = Math.max(10, Math.min(24, currentFontSize + delta));
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.fontSize = currentFontSize + 'px';
+
+    
+
+    const display = document.getElementById('font-size-display');
+
+    if (display) display.textContent = currentFontSize + 'px';
+
+    
+
+    try { localStorage.setItem('fontSize', currentFontSize); } catch (e) {}
+
+    console.log('Font size:', currentFontSize + 'px');
+
+}
+
+
+
+function resetFontSize() {
+
+    currentFontSize = 16;
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.fontSize = '16px';
+
+    
+
+    const display = document.getElementById('font-size-display');
+
+    if (display) display.textContent = '16px';
+
+    
+
+    try { localStorage.removeItem('fontSize'); } catch (e) {}
+
+}
+
+
+
+function adjustLineSpacing(delta) {
+
+    currentLineSpacing = Math.max(0.8, Math.min(2.0, currentLineSpacing + (delta * 0.1)));
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.lineHeight = currentLineSpacing;
+
+    
+
+    const display = document.getElementById('line-spacing-display');
+
+    if (display) display.textContent = currentLineSpacing.toFixed(1);
+
+    
+
+    try { localStorage.setItem('lineSpacing', currentLineSpacing); } catch (e) {}
+
+}
+
+
+
+function resetLineSpacing() {
+
+    currentLineSpacing = 1.2;
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.lineHeight = '1.2';
+
+    
+
+    const display = document.getElementById('line-spacing-display');
+
+    if (display) display.textContent = '1.2';
+
+    
+
+    try { localStorage.removeItem('lineSpacing'); } catch (e) {}
+
+}
+
+
+
+function adjustMargins(delta) {
+
+    currentMargins = Math.max(5, Math.min(50, currentMargins + delta));
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) {
+
+        mainEl.style.paddingLeft = currentMargins + 'px';
+
+        mainEl.style.paddingRight = currentMargins + 'px';
+
+    }
+
+    
+
+    const display = document.getElementById('margin-display');
+
+    if (display) display.textContent = currentMargins + 'px';
+
+    
+
+    try { localStorage.setItem('margins', currentMargins); } catch (e) {}
+
+}
+
+
+
+function resetMargins() {
+
+    currentMargins = 20;
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) {
+
+        mainEl.style.paddingLeft = '20px';
+
+        mainEl.style.paddingRight = '20px';
+
+    }
+
+    
+
+    const display = document.getElementById('margin-display');
+
+    if (display) display.textContent = '20px';
+
+    
+
+    try { localStorage.removeItem('margins'); } catch (e) {}
+
+}
+
+
+
+// Font family functions - ACTUALLY IMPLEMENTED
+
+function updatePaliFont(fontKey) { 
+
+    console.log('updatePaliFont:', fontKey);
+
+    const paliElements = document.querySelectorAll('.pali-col, .pali-text');
+
+    let fontFamily = '';
+
+    
+
+    switch(fontKey) {
+
+        case 'times': fontFamily = '"Times New Roman", serif'; break;
+
+        case 'georgia': fontFamily = 'Georgia, serif'; break;
+
+        case 'garamond': fontFamily = 'Garamond, serif'; break;
+
+        case 'palatino': fontFamily = '"Palatino Linotype", Palatino, serif'; break;
+
+        case 'bookantiqua': fontFamily = '"Book Antiqua", serif'; break;
+
+        case 'liberation': fontFamily = '"Liberation Serif", serif'; break;
+
+        default: fontFamily = ''; break;
+
+    }
+
+    
+
+    paliElements.forEach(el => {
+
+        if (fontFamily) {
+
+            el.style.fontFamily = fontFamily;
+
+        } else {
+
+            el.style.fontFamily = '';
+
+        }
+
+    });
+
+    
+
+    try { localStorage.setItem('paliFont', fontKey); } catch(e) {}
+
+}
+
+
+
+function updateEnglishFont(fontKey) { 
+
+    console.log('updateEnglishFont:', fontKey);
+
+    const englishElements = document.querySelectorAll('.eng-col, .english-text');
+
+    let fontFamily = '';
+
+    
+
+    switch(fontKey) {
+
+        case 'arial': fontFamily = 'Arial, sans-serif'; break;
+
+        case 'helvetica': fontFamily = 'Helvetica, sans-serif'; break;
+
+        case 'verdana': fontFamily = 'Verdana, sans-serif'; break;
+
+        case 'tahoma': fontFamily = 'Tahoma, sans-serif'; break;
+
+        case 'trebuchet': fontFamily = '"Trebuchet MS", sans-serif'; break;
+
+        case 'opensans': fontFamily = '"Open Sans", sans-serif'; break;
+
+        case 'lato': fontFamily = 'Lato, sans-serif'; break;
+
+        case 'roboto': fontFamily = 'Roboto, sans-serif'; break;
+
+        case 'times': fontFamily = '"Times New Roman", serif'; break;
+
+        case 'georgia': fontFamily = 'Georgia, serif'; break;
+
+        case 'cambria': fontFamily = 'Cambria, serif'; break;
+
+        default: fontFamily = ''; break;
+
+    }
+
+    
+
+    englishElements.forEach(el => {
+
+        if (fontFamily) {
+
+            el.style.fontFamily = fontFamily;
+
+        } else {
+
+            el.style.fontFamily = '';
+
+        }
+
+    });
+
+    
+
+    try { localStorage.setItem('englishFont', fontKey); } catch(e) {}
+
+}
+
+
+
+function updateChineseFont(fontKey) { 
+
+    console.log('updateChineseFont:', fontKey);
+
+    const chineseElements = document.querySelectorAll('.chinese-col, .chinese-text');
+
+    let fontFamily = '';
+
+    
+
+    switch(fontKey) {
+
+        case 'default-traditional': fontFamily = '"Microsoft YaHei", "SimSun", serif'; break;
+
+        case 'default-simplified': fontFamily = '"SimHei", "Microsoft YaHei", sans-serif'; break;
+
+        case 'mingti': fontFamily = '"MingLiU", "PMingLiU", serif'; break;
+
+        case 'kaiti': fontFamily = '"KaiTi", "DFKai-SB", serif'; break;
+
+        case 'yahei': fontFamily = '"Microsoft YaHei", sans-serif'; break;
+
+        case 'simhei': fontFamily = 'SimHei, sans-serif'; break;
+
+        case 'simsun': fontFamily = 'SimSun, serif'; break;
+
+        case 'pingfang': fontFamily = '"PingFang SC", "PingFang TC", sans-serif'; break;
+
+        case 'noto': fontFamily = '"Noto Sans CJK SC", "Noto Sans CJK TC", sans-serif'; break;
+
+        default: fontFamily = '"Microsoft YaHei", "SimSun", serif'; break;
+
+    }
+
+    
+
+    chineseElements.forEach(el => {
+
+        el.style.fontFamily = fontFamily;
+
+    });
+
+    
+
+    try { localStorage.setItem('chineseFont', fontKey); } catch(e) {}
+
+}
+
+
+
+function updateChineseScript(scriptType) { 
+
+    console.log('updateChineseScript:', scriptType);
+
+    // This would typically change the content, but for now just log it
+
+    try { localStorage.setItem('chineseScript', scriptType); } catch(e) {}
+
+}
+
+
+
+function resetAllFontFamilies() { 
+
+    console.log('resetAllFontFamilies called');
+
+    
+
+    // Reset all font selects to default
+
+    const paliSelect = document.getElementById('pali-font-select');
+
+    const englishSelect = document.getElementById('english-font-select');
+
+    const chineseSelect = document.getElementById('chinese-font-select');
+
+    
+
+    if (paliSelect) {
+
+        paliSelect.value = 'default';
+
+        updatePaliFont('default');
+
+    }
+
+    if (englishSelect) {
+
+        englishSelect.value = 'default';
+
+        updateEnglishFont('default');
+
+    }
+
+    if (chineseSelect) {
+
+        chineseSelect.value = 'default-traditional';
+
+        updateChineseFont('default-traditional');
+
+    }
+
+    
+
+    // Clear localStorage
+
+    try { 
+
+        localStorage.removeItem('paliFont');
+
+        localStorage.removeItem('englishFont');
+
+        localStorage.removeItem('chineseFont');
+
+        localStorage.removeItem('chineseScript');
+
+    } catch(e) {}
+
+    
+
+    console.log('All font families reset to defaults');
+
+}
+
+
+
+// Reset functions
+
+function resetAllPreferences() {
+
+    if (confirm('Reset all preferences to defaults?')) {
+
+        document.documentElement.setAttribute('data-theme', 'sepia');
+
+        try { localStorage.setItem('theme', 'sepia'); } catch(e) {}
+
+        resetFontSize();
+
+        resetLineSpacing();
+
+        resetMargins();
+
+        console.log('All preferences reset');
+
+    }
+
+}
+
+
+
+function resetThemeOnly() {
+
+    if (confirm('Reset theme to Sepia?')) {
+
+        document.documentElement.setAttribute('data-theme', 'sepia');
+
+        try { localStorage.setItem('theme', 'sepia'); } catch(e) {}
+
+    }
+
+}
+
+
+
+function resetFontOnly() { if (confirm('Reset font size to 16px?')) resetFontSize(); }
+
+function resetSpacingOnly() { if (confirm('Reset line spacing to 1.2?')) resetLineSpacing(); }
+
+function resetMarginsOnly() { if (confirm('Reset margins to 20px?')) resetMargins(); }
+
+function resetFontFamiliesOnly() { if (confirm('Reset font families to defaults?')) resetAllFontFamilies(); }
+
+
+
+// Theme fallback
+
+window.setTheme = window.setTheme || function(themeName) {
+
+    document.documentElement.setAttribute('data-theme', themeName);
+
+    try { localStorage.setItem('theme', themeName); } catch(e) {}
+
+    console.log('Theme set to:', themeName);
+
+};
+
+
+
+// =============================================================================
+
+// INITIALIZATION AND EVENT HANDLERS
+
+// =============================================================================
+
+
+
+function loadSavedPreferences() {
+
+    try {
+
+        // Load font size
+
+        const savedFontSize = localStorage.getItem('fontSize');
+
+        if (savedFontSize) {
+
+            currentFontSize = parseInt(savedFontSize);
+
+            const mainEl = document.getElementById('main');
+
+            if (mainEl) mainEl.style.fontSize = currentFontSize + 'px';
+
+            const fontDisplay = document.getElementById('font-size-display');
+
+            if (fontDisplay) fontDisplay.textContent = currentFontSize + 'px';
+
+        }
+
+        
+
+        // Load line spacing
+
+        const savedLineSpacing = localStorage.getItem('lineSpacing');
+
+        if (savedLineSpacing) {
+
+            currentLineSpacing = parseFloat(savedLineSpacing);
+
+            const mainEl = document.getElementById('main');
+
+            if (mainEl) mainEl.style.lineHeight = currentLineSpacing;
+
+            const spacingDisplay = document.getElementById('line-spacing-display');
+
+            if (spacingDisplay) spacingDisplay.textContent = currentLineSpacing.toFixed(1);
+
+        }
+
+        
+
+        // Load margins
+
+        const savedMargins = localStorage.getItem('margins');
+
+        if (savedMargins) {
+
+            currentMargins = parseInt(savedMargins);
+
+            const mainEl = document.getElementById('main');
+
+            if (mainEl) {
+
+                mainEl.style.paddingLeft = currentMargins + 'px';
+
+                mainEl.style.paddingRight = currentMargins + 'px';
+
+            }
+
+            const marginDisplay = document.getElementById('margin-display');
+
+            if (marginDisplay) marginDisplay.textContent = currentMargins + 'px';
+
+        }
+
+        
+
+        // Load font families
+
+        const savedPaliFont = localStorage.getItem('paliFont');
+
+        if (savedPaliFont) {
+
+            const paliSelect = document.getElementById('pali-font-select');
+
+            if (paliSelect) paliSelect.value = savedPaliFont;
+
+            updatePaliFont(savedPaliFont);
+
+        }
+
+        
+
+        const savedEnglishFont = localStorage.getItem('englishFont');
+
+        if (savedEnglishFont) {
+
+            const englishSelect = document.getElementById('english-font-select');
+
+            if (englishSelect) englishSelect.value = savedEnglishFont;
+
+            updateEnglishFont(savedEnglishFont);
+
+        }
+
+        
+
+        const savedChineseFont = localStorage.getItem('chineseFont');
+
+        if (savedChineseFont) {
+
+            const chineseSelect = document.getElementById('chinese-font-select');
+
+            if (chineseSelect) chineseSelect.value = savedChineseFont;
+
+            updateChineseFont(savedChineseFont);
+
+        }
+
+        
+
+        const savedChineseScript = localStorage.getItem('chineseScript');
+
+        if (savedChineseScript) {
+
+            const scriptRadios = document.querySelectorAll('input[name="chinese-script"]');
+
+            scriptRadios.forEach(radio => {
+
+                if (radio.value === savedChineseScript) {
+
+                    radio.checked = true;
+
+                }
+
+            });
+
+        }
+
+        
+
+        // Load theme
+
+        const savedTheme = localStorage.getItem('theme');
+
+        if (savedTheme && window.setTheme) {
+
+            window.setTheme(savedTheme);
+
+        }
+
+    } catch (e) {
+
+        console.warn('Could not load some preferences:', e);
+
+    }
+
+}
+
+
+
+function initializeNavigation() {
+
+    console.log('🔧 Initializing FIXED navigation system...');
+
+    
+
+    // Initialize submenu links using event delegation
+
+    document.addEventListener('click', function(e) {
+
+        const target = e.target;
+
+        
+
+        // Handle submenu links
+
+        if (target.id === 'themes-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('themesSubmenu');
+
+        } else if (target.id === 'font-size-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('fontSizeSubmenu');
+
+        } else if (target.id === 'font-family-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('fontFamilySubmenu');
+
+        } else if (target.id === 'line-spacing-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('lineSpacingSubmenu');
+
+        } else if (target.id === 'margins-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('marginsSubmenu');
+
+        } else if (target.id === 'reset-preferences-link') {
+
+            e.preventDefault();
+
+            showSubmenu('resetPreferencesSubmenu');
+
+        }
+
+        
+
+        // Handle theme selection
+
+        if (target.classList.contains('theme-item')) {
+
+            const themeName = target.getAttribute('data-theme');
+
+            if (themeName && window.setTheme) {
+
+                window.setTheme(themeName);
+
+                closeAllMenus();
+
+                console.log('Theme changed to:', themeName);
+
+            }
+
+        }
+
+        
+
+        // Close menus when clicking outside
+
+        if (!target.matches('.menu-button, .settings-btn, .openbtn') &&
+
+            !target.closest('.menu-content') &&
+
+            !target.closest('#settingsMenu') &&
+
+            !target.closest('#langMenu') &&
+
+            !target.closest('[id$="Submenu"]')) {
+
+            closeAllMenus();
+
+        }
+
+    });
+
+    
+
+    // Load saved preferences
+
+    loadSavedPreferences();
+
+    
+
+    // Initialize all vaggas as closed
+
+    setTimeout(function() {
+
+        collapseAll();
+
+    }, 100);
+
+    
+
+    console.log('✅ FIXED navigation system initialized');
+
+}
+
+
+
+// Initialize immediately if DOM is ready, otherwise wait
+
+if (document.readyState === 'loading') {
+
+    document.addEventListener('DOMContentLoaded', initializeNavigation);
+
+} else {
+
+    initializeNavigation();
+
+}
+
+
+
+// Backup initialization on window load
+
+window.addEventListener('load', function() {
+
+    setTimeout(initializeNavigation, 100);
+
+});
+
+
+
+console.log('✅ FIXED working navigation system loaded!');
+
+console.log('🧪 Test: Click hamburger (☰), language (🌐), or settings (⚙️)');
+
+console.log('🧪 Test: Click any Vagga header to expand/collapse individual sections');
+
+</script>
+
+
+
+</div>
+
+
+<div style="display: flex; gap: 20px; align-items: start;">
+  <img class="img1" alt="pic for POJ" 
+      src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwQ4dlc0uAIZuHPuspmRG5dLCutDZxLxt2a7Qvo0KoqrsWIUarMpPh_5eE7uxY00bEtfsKGtBTu7SH2vYWwHEc5BRW98V_lYxwUeARgAUte6eHEnlyx3mfHGfeEe3Gh1Q7-RbOSx3bZ41VZw7dpqiCq8Cu3-Yz6P8lspZFtkBThUNgEGP-ilfux7VswTs/s320/m1.jpg" style="float:left;width:320px;height:320px;margin:5px 5px;"
+       style="width: 320px; height: 320px; flex-shrink: 0;" />
+  <div>
+    <h2>Aṅguttara Nikāya (AN)</h2>
+    <h4> numbered collection</h4>
+    <p>Eleven Nipāta's (books), thousands of suttas.</p>
+  </div>
+</div>
+
+
+
+
+
+
+<!-- AN 1–11 converted faithfully to new thumb style (sources preserved exactly) -->
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an01/index.html">
+      <img alt="an 1 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha3FvqtKKBQhWKqhk8j_d4ZaPQkhHiCeGrJLTNIhUBeqFQq84akj79GX2vcNrKc03Yi9LfxIRA0p7ge8Muy7pGegxfXdL0diyuZAImXf6yssf7PnpLfI-pljQguYT-MMxuT9_QYLeuMGYui8SJSs2gEVz7mOtN9NIgdhyphenhyphenHIFeQwiaq3mThZc85TiGFU3o/w400-h400/an1.1-an1.10.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 1</div>
+    <div class="link-title">Ekaka Nipāta — Ones</div>
+    <div class="link-desc">20 (or 31) vaggas, 627 suttas total</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an02/index.html">
+      <img alt="an 2 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimxCdNSeOwp5MslvORA4354WR1QNz_V9uobkmhYfHoGx9gd4y2zUSmjBBKpEpr_tTJML-EDASL-BAZ6MZCi9RtuGSPy1_M2jEJPBlqsDV7jt7MxDmtRbvvspXoX0uX6LPUfMdcL7TnVOyQgzegvZhc9IRYY4JeU1ZzK9D3vPovi-uD0XqFjJgF9eW70ao/s1024/_3e85ce61-ab4a-4a7f-bfba-ae5b0a0e208c.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 2</div>
+    <div class="link-title">Duka Nipāta — Twos</div>
+    <div class="link-desc">19 vaggas, 479 suttas; 180–479 are repetition series</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an03/index.html">
+      <img alt="an 3 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwQfch2Cl9x81qXQsIVSqfTS3tq2ZyvvPGxTnRBSgq9wit63-6BhscbLz5LDOk192kepMjiSwEc3hvIcT4o4J2KlQYj7pO4AWor-6Ib7faEc5JajYWLfxYC2X2ifSiNqNOs8Yx3RTUqc2hDg-xKwyDsstUUPR7MwlsdujmPzPJiZeE_xq1fnUbJajO6lY/s320/_d035dcff-b765-440b-892a-3e9127bfb863.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 3</div>
+    <div class="link-title">Tika Nipāta — Threes</div>
+    <div class="link-desc">18 vaggas, 352 suttas; repetition series from AN 3.156</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an04/index.html">
+      <img alt="an 4 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5X1YRrcBswYniLRs7n0U6AMJnhDC8sYiyAOaojjTQ7glmkvd9f2QfxrkszFJ09JCQApjPH7FcUodwAjvDxe6KEv-1po1VykHzzcZKakz39TJktY0AwOQq18M4NSzhA2W0mFZDgCcXGouiGYHpOI2OFca3dQH8ITUa2uhgog_Gsb69EurvmgSuDqkToHc/w640-h640/_f5f6ca68-19c6-412b-beb0-e6ba0d16b29d.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 4</div>
+    <div class="link-title">Catukka Nipāta — Fours</div>
+    <div class="link-desc">28 vaggas, 783 suttas; very short or repetition series from 201</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an05/index.html">
+      <img alt="an 5 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQiBuUFoAK8eYG-Kk8ZnzBsxMCKq5Dn0aCkrexXFnuGnjVQ7W3av9p2qeWif_YIKNQh2gwryeToK4lqv1RbuynZvwhzd4J2jJuQM75gbOeF9Mx2uwBFshIH4SIiKvjPFWQeE2gPm5x9NzSB7u4bgSMny4U2vSWqh7OujNFtuP9AGCY3qjpRQUx_mdGYpk/w640-h640/_d32883f9-ac49-4ec0-a3e1-c8f567597324.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 5</div>
+    <div class="link-title">Pañcaka Nipāta — Fives</div>
+    <div class="link-desc">26 vaggas, 1152 suttas; after 250 mostly repetition series</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an06/index.html">
+      <img alt="an 6 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1ZEJKpzlLnTjHVkcODErNnoJo7qmvcWIkrAN1L20Crptn-MAjzhmw3c6ZXGyop3eBB6HOwmaiNs_umtRTx4Q9sOOe6yo86NA_P8GHqJ7iQbtNHznk-pqkKpeqhApWGyQUi7AykNVPhAo5E9LjY2LMHodESqYJAPW_58t207PrVK4JMXgsEJTCxf-_ZmQ/w400-h400/grim%20reaper%20spoon%20feeding%20monk.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 6</div>
+    <div class="link-title">Chakka Nipāta — Sixes</div>
+    <div class="link-desc">12 vaggas, 649 suttas; repetition series from 120</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an07/index.html">
+      <img alt="an 7 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJpiNt0qid6SmhoNS9vY-TEej3VYhF9WP_856FUb6xwLWzpiJuEW93sAusbSGBlJ8mPcnGvheybiWamklMGfnO9KLh4Q6RUBKFlpkcsZCLnUkCJtkD4nwEQefAzPdpVn_Ma8pTwJWu9j4z9tEHF7hSFXW-sSvYeDIV5YXSSwHkYxExi0iHx1tv1JYRZgo/s320/_7edccec4-0d46-4cf8-ac61-32d2a31d84aa.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 7</div>
+    <div class="link-title">Sattaka Nipāta — Sevens</div>
+    <div class="link-desc">94 unique suttas; remainder (1124) repetition series</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an08/index.html">
+      <img alt="an 8 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuuyszdlFunuhYIhfEUDqvWtnMTxjjhPZOG9oe5nG9fXPclfShbnkTlKTQeeMO1rplan8jQs_z3GbIYboMXgCB0Broyf_HavsszuQTa3i6kzw57-R4SRexO-uBYtuMhYTcqfGFehLxwkPJqT71a5Ee2NIRPH6c9wScxcHPti4OIhyXbytBXhG13UO7Mvc/s320/bed%20monk.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 8</div>
+    <div class="link-title">Aṭṭhaka Nipāta — Eights</div>
+    <div class="link-desc">~90 unique suttas; remainder repetition series up to #627</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an09/index.html">
+      <img alt="an 9 pic" src="https://blogger.googleusercontent.com/img/a/AVvXsEhDhW575ZOtqGf1JpfAeLrbs5grA3zDwruy0o0uO0ISWBTyZeiLbTiItbCpmd14LpkFO0sCG2N39v2qdhp4wXW9GY8xvjvnhMja7bw0qp6Jr5tTpYquam3jTYIM5MMIrjCWcXo8kPUDi2_pRkPNss8qA0OHSKwJkc7laAZBrfhTIbWBEkN9iJaNnqN-ISY" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 9</div>
+    <div class="link-title">Navaka Nipāta — Nines</div>
+    <div class="link-desc">432 suttas; 92 unique, remainder repetition series</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an10/index.html">
+      <img alt="an 10 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJAzzJXuK_Uii-V2ZkvsPHjc9YnUUi8RouQ17bbny8qAE50erclIufj4TSorBiKM3Np471cJs4dgVuSQ3UFG71GCzWzKFNaLA6-A_rV470OjNXntudMAGR2nFjEXaq2dE5BhfZun57OMZv4QZEttHnx9UtgR8PajrjMcGryW94Er9x5JelVR20NZj-0M0/s320/good1.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 10</div>
+    <div class="link-title">Dasaka Nipāta — Tens</div>
+    <div class="link-desc">746 suttas; after ~220 are repetition series</div>
+  </div>
+</div>
+
+<div class="link-item">
+  <div class="thumb-wrapper">
+    <a href="../an/main/an11/index.html">
+      <img alt="an 11 pic" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju3vtiFhHyxdy7-neI8KuWEH5QIELSqVPslSh9LARikWTWqL7ehCZaUSs5ByuiI-tOuPq61_3Dp_DwFhcSNhQQeJE3X8BVLpeQG-RiMwzt0fIjB5s6DDgVHZY8iENKkRgMRBLmmAhjrpiIoKO1GTurbdNkrNKpq5sshK8DDw639PwjJhnxdUDTULMmQzE/s320/_7e0564e2-d9a2-4cc8-801b-abe190caae71.jpg" />
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN 11</div>
+    <div class="link-title">Ekādasaka Nipāta — Elevens</div>
+    <div class="link-desc">1151 suttas; after 21 are repetition series</div>
+  </div>
+</div>
+
+
+<div id="main">
+
+
+<!-- JavaScript for Custom Sidebar Collapse Functionality -->
+<script>
+// Custom collapsible functionality for vagga groups
+$(document).ready(function() {
+    console.log('Custom sidebar JavaScript initialized');
+    
+    // Add click handlers for collapsible headers
+    $('.collapsible-header').on('click', function() {
+        var content = $(this).next('.collapsible-content');
+        var isOpen = content.hasClass('active');
+        
+        if (isOpen) {
+            // Close this vagga
+            content.removeClass('active').slideUp(300);
+            $(this).removeClass('active');
+        } else {
+            // Open this vagga
+            content.addClass('active').slideDown(300);
+            $(this).addClass('active');
+        }
+        
+        console.log('Toggled vagga:', $(this).text());
+    });
+    
+    // Initialize all vaggas as closed
+    $('.collapsible-content').hide().removeClass('active');
+    $('.collapsible-header').removeClass('active');
+});
+
+// Function to expand all vaggas
+function expandAll() {
+    $('.collapsible-content').addClass('active').slideDown(300);
+    $('.collapsible-header').addClass('active');
+    console.log('Expanded all vaggas');
+}
+
+// Function to collapse all vaggas
+function collapseAll() {
+    $('.collapsible-content').removeClass('active').slideUp(300);
+    $('.collapsible-header').removeClass('active');
+    console.log('Collapsed all vaggas');
+}
+
+// Function to close sidebar
+function closeNav() {
+    $('#mySidebar').hide();
+    console.log('Sidebar closed');
+}
+
+// Function to open sidebar (if you need it)
+function openNav() {
+    $('#mySidebar').show();
+    console.log('Sidebar opened');
+}
+
+// Add CSS for active states
+$('<style>').text(`
+    .collapsible-header {
+        cursor: pointer;
+        padding: 10px;
+        background: #f1f1f1;
+        border: none;
+        width: 100%;
+        text-align: left;
+        outline: none;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+    
+    .collapsible-header:hover,
+    .collapsible-header.active {
+        background: #ddd;
+    }
+    
+    .collapsible-header.active:after {
+        content: "\25BC"; /* Down arrow */
+        float: right;
+        font-weight: bold;
+    }
+    
+    .collapsible-header:after {
+        content: "\25B6"; /* Right arrow */
+        float: right;
+        font-weight: bold;
+    }
+    
+    .collapsible-content {
+        padding: 0;
+        overflow: hidden;
+        background-color: #f9f9f9;
+        border-left: 3px solid #ddd;
+    }
+    
+    .sutta-list {
+        padding: 10px;
+    }
+    
+    .sutta-list a {
+        display: block;
+        padding: 5px 10px;
+        text-decoration: none;
+        color: #333;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .sutta-list a:hover {
+        background-color: #e1e1e1;
+        color: #000;
+    }
+    
+    .sidebar-nav {
+        padding: 10px;
+        background: #333;
+        color: white;
+    }
+    
+    .sidebar-nav-btn {
+        background: #555;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        margin: 2px;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+    
+    .sidebar-nav-btn:hover {
+        background: #777;
+    }
+`).appendTo('head');
+
+console.log('Custom sidebar system fully initialized');
+</script>
+
+</div>

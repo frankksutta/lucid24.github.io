@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>KN Menu</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../css/base.css" rel="stylesheet"/>
+<link href="../css/layout.css" rel="stylesheet"/>
+<link href="../css/components.css" rel="stylesheet"/>
+<link href="../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../js/utils.js"></script>
+<script defer="" src="../js/themes.js"></script>
+<script defer="" src="../js/page-init.js"></script>
+<link href="../css/base.css" rel="stylesheet"/>
+<link href="../css/layout.css" rel="stylesheet"/>
+<link href="../css/components.css" rel="stylesheet"/>
+<link href="../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../js/utils.js"></script>
+<script defer="" src="../js/sidebar.js"></script>
+<script defer="" src="../js/toc.js"></script>
+<script defer="" src="../js/page-init.js"></script>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="true" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="Khuddaka Nikāya (KN): Minor collection">Khuddaka Nikāya (KN): Minor…</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#1" title="1 -  Kp = Khuddaka-pāṭha: short-reading">1 -  Kp = Khuddaka-pāṭha: short-readi…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#2" title="2 - Dhp = Dhammapada: a line or stanza of the Norm. (nt.)">2 - Dhp = Dhammapada: a line or stanz…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#3" title="3 - Ud = Udāna: [inspired] Utterances">3 - Ud = Udāna: [inspired] Utterances</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4" title="4 - Iti = Iti-vuttaka: Thus (was it) said">4 - Iti = Iti-vuttaka: Thus (was it)…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5" title="5 - Snp = Sutta Nipāta: discourse - section, falling down, descending">5 - Snp = Sutta Nipāta: discourse - s…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#6" title="6 - Vv = Vimāna-vatthu: mansion, heavenly palace - story">6 - Vv = Vimāna-vatthu: mansion, heav…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7" title="7 -  Pv = Peta-vatthu : ghost - story">7 -  Pv = Peta-vatthu : ghost - story</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8" title="8 -  Thag = Thera-gāthā: Elder [monk] - verses">8 -  Thag = Thera-gāthā: Elder [monk]…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9" title="9 -  Thig = Therī-gāthā: Elder [nun] - verses">9 -  Thig = Therī-gāthā: Elder [nun]…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#10" title="10 -  Tha-Ap = Therāpadāna: Past life legends of Senior Monks">10 -  Tha-Ap = Therāpadāna: Past life…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11" title="11 -  Thi-Ap = Therīapadāna: Past life legends of Senior Nuns">11 -  Thi-Ap = Therīapadāna: Past lif…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#12" title="12 - Bv =   Buddhavaṁsa : Chronicle of the Buddhas">12 - Bv =   Buddhavaṁsa : Chronicle o…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#13" title="13 -   Cp = Cariyāpiṭaka: Canon of Conduct">13 -   Cp = Cariyāpiṭaka: Canon of Co…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#14" title="14 -  Ja = Jātaka: Bogus Birth stories [of Buddha and friends]">14 -  Ja = Jātaka: Bogus Birth storie…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#15" title="15 -  Mnd = Mahā-niddesa: great - description, analytic explanation">15 -  Mnd = Mahā-niddesa: great - des…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#16" title="16 - Cnd = Cūḷa-niddesa: lesser - description, analytic explanation">16 - Cnd = Cūḷa-niddesa: lesser - des…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17" title="17 - Ps = Paṭi-sambhidā-magga: Path of Discrimination">17 - Ps = Paṭi-sambhidā-magga: Path o…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a ..="" class="side-toc-link side-toc-text side-toc-leaf" href="#18" title="18 - &lt;a href="><abbr title="Netti-p-pakarana: The Guidebook">Ne</abbr></a> = Netti: guide, conduit"&gt;18 - <a href="../kn/kn-ne/index.html"><abbr title="Netti-p-pakarana: The Guidebook">Ne</abbr></a> = Netti: guide, condu…
+
+          <span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19" title="19 - Pe = Peṭako-padesa: Pitaka disclosure">19 - Pe = Peṭako-padesa: Pitaka discl…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#20" title="20 - Mil = Milinda-pañha: [King] Milinda's - questions">20 - Mil = Milinda-pañha: [King] Mili…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr menu="" title="KN"> <span id="sutta-nav-hijack-target">KN Menu</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"><div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg90UWO5kteFKrZbUNK3VqXUNEZDZIPrORl64fPI5BtTdqY8OIirDfTJjKyRJhIo8ilGgj9eATiudV6moT38VfCGIgRtPyhvboaKZ07jwJmTzUyBxqqpN6ovZrCj7Xv8SALyWUQj_PXmhjqK_U_SRrZVM5SnQkrKxkdP4Ffumd6AKpoDyKdO3TA_u3t060/w400-h400/m1.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<details class="l24-acc l24-h2" data-l24-acc-id="l24h-1716274505" id="l24h-1716274505"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">Khuddaka Nikāya (KN)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-2e43049437"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0cfdc65e60">Minor collection (of suttas)</a></li></ul></div></details>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-0cfdc65e60" id="l24h-0cfdc65e60"><div class="l24-acc-summary"><h4 class="l24-acc-heading">Minor collection (of suttas)</h4></div></div>
+<p></p>
+</div>
+</div><br/>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-92d9edbad0" id="l24h-92d9edbad0"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">Khuddaka Nikāya (KN): Minor collection</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-6405e3070d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#1">1 - Kp = Khuddaka-pāṭha: short-reading</a></li><li class="l24-toc-li" data-l24-node-id="n-833d42d139"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#2">2 - Dhp = Dhammapada: a line or stanza of the Norm. (nt.)</a></li><li class="l24-toc-li" data-l24-node-id="n-05271b80b2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#3">3 - Ud = Udāna: [inspired] Utterances</a></li><li class="l24-toc-li" data-l24-node-id="n-92e642a41f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#4">4 - Iti = Iti-vuttaka: Thus (was it) said</a></li><li class="l24-toc-li" data-l24-node-id="n-dd0ed336b8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#5">5 - Snp = Sutta Nipāta: discourse - section, falling down, descending</a></li><li class="l24-toc-li" data-l24-node-id="n-f7b62f089e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#6">6 - Vv = Vimāna-vatthu: mansion, heavenly palace - story</a></li><li class="l24-toc-li" data-l24-node-id="n-4c8c45e26a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#7">7 - Pv = Peta-vatthu : ghost - story</a></li><li class="l24-toc-li" data-l24-node-id="n-d4515ee400"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#8">8 - Thag = Thera-gāthā: Elder [monk] - verses</a></li><li class="l24-toc-li" data-l24-node-id="n-9930e7958a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9">9 - Thig = Therī-gāthā: Elder [nun] - verses</a></li><li class="l24-toc-li" data-l24-node-id="n-55c1815a4f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#10">10 - Tha-Ap = Therāpadāna: Past life legends of Senior Monks</a></li><li class="l24-toc-li" data-l24-node-id="n-7bb7bc5a46"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11">11 - Thi-Ap = Therīapadāna: Past life legends of Senior Nuns</a></li><li class="l24-toc-li" data-l24-node-id="n-688304f9c2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#12">12 - Bv = Buddhavaṁsa : Chronicle of the Buddhas</a></li><li class="l24-toc-li" data-l24-node-id="n-8c6a940d47"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#13">13 - Cp = Cariyāpiṭaka: Canon of Conduct</a></li><li class="l24-toc-li" data-l24-node-id="n-f12665e003"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#14">14 - Ja = Jātaka: Bogus Birth stories [of Buddha and friends]</a></li><li class="l24-toc-li" data-l24-node-id="n-8d4ed55b05"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#15">15 - Mnd = Mahā-niddesa: great - description, analytic explanation</a></li><li class="l24-toc-li" data-l24-node-id="n-de6e7feab9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#16">16 - Cnd = Cūḷa-niddesa: lesser - description, analytic explanation</a></li><li class="l24-toc-li" data-l24-node-id="n-1a785b8867"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17">17 - Ps = Paṭi-sambhidā-magga: Path of Discrimination</a></li><li class="l24-toc-li" data-l24-node-id="n-c9aad73136"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18">18 - Ne = Netti: guide, conduit</a></li><li class="l24-toc-li" data-l24-node-id="n-5fa55b94c3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19">19 - Pe = Peṭako-padesa: Pitaka disclosure</a></li><li class="l24-toc-li" data-l24-node-id="n-730434ea33"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#20">20 - Mil = Milinda-pañha: [King] Milinda's - questions</a></li></ul></div></details>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="1" id="1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">1 – Kp = Khuddaka-pāṭha: short-reading</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhilNtiJJrWBbAk3gvG5hFmk-JvewJHm0dUbJcKwvCzoD4is82I4_E8hNZ3XOJwR3QUuD2eXTQ2c3VM-1btFQhwo-9APKJLN8Zsl0R3HRr0ovSac-c5R8ebvewgdP7YT0Olk2oQgIEoLERtjMaVfox1gjyoEfUorri1BugimQNn6FroUvAgXXwyA57aHOQ/s320/kp.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/kn-kp/index.html"><abbr title="KN (1) Kp = Khuddaka-pāṭha: short-reading">Kp</abbr></a>  Khuddaka-pāṭha: 9 short discourses, including 10 precepts<br/>
+One of the fifteen books of the Khuddaka Nikāya, generally mentioned first in this list (E.g., DA.i.17).<br/>
+Its rightful claim to be included as part of the Tipitaka<br/>
+was disputed both by the Dīghabhānakas and the Majjhimabhānakas (DA.i.15).<br/>
+It is generally acknowledged (for a discussion see Law, Pāli Lit., i.7f; 34f)<br/>
+that the work is of later composition and that it contains extracts from earlier works.<br/>
+It may have been composed in Ceylon,<br/>
+and it is significant that its first mention as a canonical book should occur only in the commentaries.<br/>
+It is not mentioned even in the Milindapañha.<br/>
+The book consists of nine sections on texts:<br/>
+Saranattaya, Dasasikkhā-pada, Dvattimsākāra, Kumārapañha, and five suttas:<br/>
+Mangala, Ratana, Tirokudda, Nidhikanda, and Metta - all found elsewhere in the canon.<br/>
+According to the Commentary the book derives its name from the first four texts,<br/>
+which are shorter than the remaining five.<br/>
+KhpA.13. The Commentary was written by Buddhaghosa.<br/>
+See also Gv.59, 68.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="2" id="2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">2 – Dhp = Dhammapada: a line or stanza of the Norm. (nt.)</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4lQmq3zwhGRCpffl2-x9xgEmnvLJ9A5Oxn2qwGwEivjfH6z9nQHXensdQvpsA8f9UnQoEUmrqqoNo8cO8xtiDWfaxYw77Is35irko_UcpcGSY89FxFR0QiSol1vEQLWwNFeEH2BwBv3J8s5v7lR5nt3mer-ACkXxgDbElt4Xyu5kcoDsmyKV46K6YFcM/w400-h400/_889951a6-1a3c-409b-9aaf-0359721371d8.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/kn-dhp/kn-dhp-v01/index.html"><abbr title="KN (2) Dhp = Dhammapada">Dhp</abbr></a> | commentary: <a href="../kn/kn-dhp/atthakatha/index.html">Dhp-a‍</a> |  bodhi-esque: <a href="../kn/esq/bodhi/dhp/index.html">Dhp-qb</a> | thānissaro-esque: <a href="../kn/esq/than/dhp/index.html">Dhp-qt</a><br/>
+The second book of the Khuddaka Nikāya of the Sutta Pitaka.<br/>
+It is probably a later anthology than the Thera-Therī-Gāthā, and its earliest mention by name is in the Milinda-pañha (p.408).<br/>
+It includes gāthas collected together from various books in the Canon,<br/>
+but contains hardly any from the Jātaka collection, or directly derived from the Sutta Nipāta.<br/>
+The present text of the Dhammapada contains four hundred and twenty-three verses<br/>
+divided into twenty-six vaggas.<br/>
+So far, five recensions of the Dhammapada have been discovered.<br/>
+(For details see Law: Pāli Lit., pp.215f).<br/>
+A commentary on it exists called the Dhammapadattha-kathā.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="3" id="3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">3 – Ud = Udāna: [inspired] Utterances</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjjp23yrkhvaOk29Q_9K0VawLKQZXy6b2woiOHNh3PLI_4KSjqx-hhopHHL23fwDYwTkXufsJEUClsa7ppFcf1RVmERzlCY5jFlcDNi_yP8JcsU2G4ktBoYncfwhKPHU3na0WXij12_aoSCqZ8itR2BtKxDchVjVjxQye8IS0nbChCoRag0V_yTSBZrEI/w400-h400/m3.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/kn-ud/index.html"><abbr title="KN (3) Ud = Udāna: (emotional) utterance">Ud</abbr></a> Udāna:<br/>
+A short collection of eighty stories, in eight vaggas, containing solemn utterances of the Buddha, made on special occasions.<br/>
+The Udāna proper, comprising the Buddha's utterances, is mostly in verse, in ordinary metres (Sloka, Tristubh, Jagatī), seldom in prose (E.g., iii.10; viii.1, 3, 4).<br/>
+Each Udāna is accompanied by a prose account of the circumstances in which it was uttered.<br/>
+The book forms the third division of the Khudda-kanikāya (DA.i.17; but see p.15, where it is the seventh).<br/>
+Udāna is also the name of a portion of the Pitakas in their arrangement according to matter (anga).<br/>
+Thus divided, into this category fall eighty-two suttas, containing verses uttered in a state of joy (DA.i.23-4; see also UdA. pp.2-3).<br/>
+The prose-and-verse stories of the Udāna seem to have formed the model for the Dhammapada Commentary (See Bud. Legends, i.28).<br/>
+The Udāna is also the source of twelve stories of the same Commentary and contains parallels for three others.<br/>
+About one-third of the Udāna is embodied in these stories.<br/>
+See, ibid., i.47-8, for details.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="4" id="4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">4 – Iti = Iti-vuttaka: Thus (was it) said</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhc7gfjWpezoPd6h4Prt4uKVy3tjk0_S7IMmGI2JyrQ8Hf6Vmpj1SBCHfsV0kFs7foU8NVjdyfKRlFDD3fg77gSaySWNXYG-kqKAI_fIagYaZ9WUWj5-bfVdP1lgX5k4Uu2aC3L10oTrV6eejjZheeNxYnFaVGXxPRH_DTpA64ZxOVIdhgyG9IJAJgiwlQ/w400-h400/g1.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/kn-iti/index.html"><abbr title="KN (4) Iti = Iti-vuttaka: Thus (was it) said">Iti</abbr></a> Iti-vuttaka:<br/>
+The fourth book of the Khuddaka Nikāya, containing 110 suttas,<br/>
+each of which begins with the words:<br/>
+vuttam h'etam Bhagavatā.<br/>
+According to Dhammapāla (ItA.24ff),<br/>
+the suttas were preached from time to time by the Buddha to Khujjuttarā at Kosambī.<br/>
+She then repeated them to the five hundred women of Udena's palace, chief of whom was Sāmāvatī.<br/>
+In order to emphasise to her audience the fact that she was reporting the Buddha's words and not her own, she prefaced each sutta with the phrase quoted above.<br/>
+There was no need to describe any special circumstances in which the suttas were preached, because they were familiar to Khujjuttarā's audience.<br/>
+At the Rājagaha Council, Ananda repeated the suttas to the Assembly and they were gathered into this collection.<br/>
+Itivuttaka is also the name given to one of the nine divisions (anga) into which the Buddha's preaching is divided and it is defined as follows:<br/>
+vuttam h'etam Bhagavatā ti ādinayappavattā dasuttarasatam suttantā Itivuttakam ti veditabbam (DA.i.24).<br/>
+In the scholiast of the Kummāsapinda Jātaka (J.iii.409; l.21)),<br/>
+the Itivuttaka is mentioned in the plural (Itivuttakesu) and a sutta is quoted from it,<br/>
+extolling the virtues of generosity.<br/>
+Perhaps, the Itivuttaka was compiled as a result of a critical study of the authentic teachings of the Buddha,<br/>
+considered in a certain light and made for a specific purpose.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="5" id="5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">5 – Snp = Sutta Nipāta: discourse - section, falling down, descending</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6SEelDG2klG_jtJxDjqNOlKUiDKPhYtHAikDJ3mZq885jOMYifaDY_S2_UpR83fEKmTfcy-_aImnAuN5VCIpzkanOpxe7tAtead9ANAdLnxs9oaKL3TmZw8Klan_NsmzRxgQ5IJtCjmS6OY5aMqEaCkGfCyYujpNfX3xW9-jgS8GRqqrv-Uss2TRZIeI/w400-h400/_9110399e-7271-48e4-abe5-f3e0b421d3be.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/esq/frn/snp/index.html"><abbr title="KN Sutta Nipāta">Snp‍</abbr></a> Sutta Nipāta:<br/>
+One of the books, generally the fifth, of the Khuddaka Nikāya.<br/>
+It consists of five Vaggas - Uraga, Cūla, Mahā, Atthaka and Pārāyana -<br/>
+the first four consisting of fifty four short lyrics, while the fifth contains sixteen suttas.<br/>
+Of the thirty eight poems in the first three cantos,<br/>
+six are found in other books of the canon,<br/>
+showing that they had probably existed separately, as popular poems,<br/>
+before being incorporated in the Sutta Nipāta.<br/>
+The fourth canto is referred to in the Samyutta Nikaya,<br/>
+the Vinaya Pitaka and the Udāna, as a separate work,<br/>
+and this canto was probably very closely associated with the last, because the Niddesa is obviously an old Commentary on them and takes no notice of the remaining cantos.<br/>
+(For a detailed account see Law, Pāli Literature i.232f.)<br/>
+The Dīghabhānakas included the Sutta Nipāta in the Abhidhamma Pitaka (DA.i.15).<br/>
+A Commentary exists on the Sutta Nipāta, written by Buddhaghosa, and called the Paramatthajotikā (q.v.).<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="6" id="6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">6 – Vv = Vimāna-vatthu: mansion, heavenly palace - story</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikxmC30fra9l2vXz5C1Vt2ExFdwqFJKMI8qikYsF2BGhUGxstkClk2BHqILHRGvjOIe0xJsGpnMKRvU9NJVqESpsWN-J-E7waDucivEvNBxXVtc70k_b6xF0Ivrr2uw7PXvjWJeNgKUoviqjHL_gjlv5UixQ3-9ptYA9O1yfVuRTT7L5UuzlB5Sy5IQmk/s320/devamansion.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+It describes the splendour of various celestial abodes belonging to different devas,<br/>
+obtained by them as reward for some meritorious act performed in a previous life.<br/>
+The stories were learnt from the devas themselves, by Moggallāna, Vangīsa and others,<br/>
+during their sojourn in the deva-worlds, and reported by them to the Buddha.<br/>
+A Commentary on the work exists by Dhammapāla,<br/>
+forming part of the Paramatthadīpanī, and sometimes called Vimalatthavilāsinī (q.v.).<br/>
+Stories from the Vimāna Vatthu were related by Mahinda in Ceylon in his first sermon to Anulā and her five hundred companions. Mhv.xiv.58.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="7" id="7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">7 – Pv = Peta-vatthu : ghost - story</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgptthyphenhyphenbf8K9NA3-H9QjZZGRCcIXErEwr4Dt323rxP5dh5QFnBFygr2dmFTMSposAOiSGshMDxMg61rtro8F_i4BXkQARr-Q9XRUbfsNteUYyif-tiIDOwEfrjehAHpYa3vef56v3sbSzs1IkYeQgVffiJPB9iNk6Mk9KyaGU9BJKOrMS93fkW0jr8V2as/s320/peta.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+It consists of stories of persons born in the peta world owing to various misdeeds.<br/>
+Dhammapāla wrote on it a Commentary, called the Petavatthuvannanā, or Petavatthu Atthakathā, and forming a part of the Vimalavīlāsinī (GV.60).<br/>
+Mahinda preached the Peta Vatthu to Anulā and her companions on the day of his entry into Anurādhapura.<br/>
+Mhv.xiv.58.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="8" id="8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">8 – Thag = Thera-gāthā: Elder [monk] - verses</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3773XcxAa2tL08ftM1z2L9IwST8mMRzMGezf-1IVU7S6j5fqj8wrKxrMD_SQpDNw-Ld1NuY8tjaj1QYCcSdsR1dLbfa6mAg98mmZd2cyZznJyleH1dsBhwacEMvXVmcsA_padeN_JcrgN3E1Nax-COjYv6z5E5rSEaC3NS3Nz7Q5dcBDT0_qvgwPhsSE/w400-h400/g1.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/kn-thag/kn-thag-v01/index.html"><abbr title="KN (8) Thag = Thera-gāthā: Elder [monk] - verses">Thag</abbr></a> Thera-gāthā:<br/>
+The eighth book of the Khuddaka-Nikāya, a collection of poems,<br/>
+most of which are believed to have been composed by theras during the lifetime of the Buddha.<br/>
+Some poems contain life-histories of the theras, while others are paeans of joy, extolling their new-found freedom.<br/>
+Dhammapāla wrote a commentary on the Theragāthā, as part of the Paramatthadīpanī.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9" id="9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">9 – Thig = Therī-gāthā: Elder [nun] - verses</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjsXv7y-TZJ0guZzWEpwAzaYhX3SODy9pVCIOfnP4mfkevKKYcPPVHal6XnWlkCg8651x4nWgtS94GMFR_V3pWVpt03LDongHcvVDk_MPIvm_Hr1DK4san7IwLXidYfuNvtbapWJZkdwcIKP7xt-7jebH54ZHGr_d5g2AcFrNrHoO3BBZ4X7c5r-IICCg/w400-h400/g1.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/kn-thig/kn-thig-v01/index.html"><abbr title="KN (9) Thig = Therī-gāthā: Elder [nun] - verses">Thig</abbr></a> Therī-gāthā:<br/>
+The ninth book of the Khuddaka-Nikāya.<br/>
+It corresponds to the Theragāthā and is a unique collection in the literature of the world.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="10" id="10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">10 – Tha-Ap = Therāpadāna: Past life legends of Senior Monks</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb1Jqdcl5DzpWBGpWOsSwE6QZIJWSqChnAH430UnDc41ibfOg5bASiyByWR70TMAoYFuNCCBuILd3AHkO_OLy752-Wkq-sKB8ckmt0D-9t42OiyvQb4FITs2Hrlf98gBGnN0LFYbAQMc2CJ4Ef7NrEoz2NOqhyphenhyphenqxp4_bjxRFNHj8q4lebY6GISIO_Fjjw/s320/senior-monks-bio.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+It is a Buddhist Vitae Sanctorum and contains 547 biographies of monks and forty biographies of nuns, all mentioned as having lived in the time of the Buddha.<br/>
+The Cy. gives details of eleven more theras not found in the text:<br/>
+Yasa, Nadīkassapa, Gayākassapa, Kimbila, Vajjiputta, Uttara, Apara-Uttara, Bhaddaji, Sivika, Upavāna and Ralthapāla.<br/>
+In addition to these, there are two introductory chapters, the Buddhā-padāna and the Paccekabuddhā-padāna, dealing with the Buddha and the Pacceka Buddhas respectively.<br/>
+It is worth noting that the Buddhā-padāna contains no account of the Buddha's life,<br/>
+either as Gotama or earlier, as Bodhisatta (see, however, Pubbakammapiloti).<br/>
+Nor does the Paccekabuddhā-padāna contain any life-histories.<br/>
+The stanzas are what might be more appropriately described as udāna, and appear in the Khaggavisāna Sutta of the Sutta Nipāta.<br/>
+Cp. the Mahāpadāna Sutta (D.ii.1ff),<br/>
+where the word Apadāna is used as meaning the legend or life-story of a Buddha or a Great One -<br/>
+in this case the seven Buddhas.<br/>
+Or does Mahāpadāna mean the Great Story, i.e. the story of the Dhamma<br/>
+and its bearers and promulgation:<br/>
+cp. the title of the Mahāvastu (Dial.ii.3).<br/>
+Most of the stories are found in the Paramatthadīpanī,<br/>
+the Commentary to the Thera- and Therīgāthā,<br/>
+extracted from the Apadāna with the introductory words, "tena vuttam Apadāne."<br/>
+But in numerous instances the names under which the verses appear in the Paramatthadīpanī differ from those subjoined to the verses in the Apadāna.<br/>
+In several cases it is a matter of the Commentary giving a name while the Apadāna gives only a title.<br/>
+E.g., Usabha Thera (ThagA.i.320), called Kosumbaphaliya (Ap.ii.449);<br/>
+and Isidinna (ThagA.i.312), called (Ap.ii.415) Sumanavījaniya.<br/>
+Sometimes the stories are duplicated in the Apadāna itself,<br/>
+the same story occurring in two places with a very slight alteration in words,<br/>
+even the name of the person spoken of being the same.<br/>
+Most often no reason can be assigned for this, except, perhaps, careless editing.<br/>
+E.g., Annasamsāvaka i Ap.i.78 and again i.261;<br/>
+see also the Introduction to the P.T.S. Edition.<br/>
+The Apadāna is regarded as one of the very latest books in the Canon,<br/>
+one reason for this view being that while later books like the Buddhavamsa mention only twenty-four Buddhas previous to Gotama,<br/>
+the Apadāna contains the names of thirty-five.<br/>
+It is very probable that the different legends in the collection are of different dates.<br/>
+On these and other matters connected with the Apadāna, see Rhys Davids article in ERE.<br/>
+and Muller's Les Apadānas du Sud (Congress of Orientalists, Leyden, 1895).<br/>
+According to the Sumangala Vilāsinī (i.15. See also Przyluski: La Legende de l'Empereur Acoka, pp.<br/>
+viii f., 214),<br/>
+the Dīghabhānakas, who included the Khuddaka Nikāya in the Abhidhammapitaka, did not recognise the Apadāna.<br/>
+The Majjhimabhānakas included it in the Khuddaka Nikāya, which they regarded as belonging to the Suttapitaka.<br/>
+There is a Commentary to the Apadāna called the Visuddhajanavilāsinī.<br/>
+According to Gv. (p. 69) the Commentary on the Apadāna was written by Buddhaghosa at the request of five monks.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11" id="11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">11 – Thi-Ap = Therīapadāna: Past life legends of Senior Nuns</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0Iq9_aiEkNxX9AuDuhsQz-XT1_AOV5Aq7dT2oRTx5yTnp4hTphbUa71wotOhXTnIbdNhSz9bLRq4SaBHPCbwrF9S81Bhk3PaeFggMSrsBCxj9W8fyrEFLxGjTzEu9TOnZTBQsA5rcKyswvUXcjNYQ3RtXYHxTApw_PKR1mcp0pD-NMOLeT_3pzHAQRqM/s320/senior-nun-bios.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+See Therā-(a)padāna, this is part of that book.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="12" id="12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">12 – Bv =   Buddhavaṁsa : Chronicle of the Buddhas</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2oNR6wov9QP9cDDayHEQjRUHaFHMJpWq-5GWK1qRIgRkWIe72kYCGibkYMcdJyXr_VS6Mf9PoeJ9HKCGRlaWVLCulyGBw-3U93KeQy99uACN1VVfg-zmPYYYNs5T4cXZtUtnZOayb2J5PVNM9W5Fg_6N_6dhcmSQr_UlVzF_jpbxcNIJDo2D0KoRPBfM/s320/buddha-vamsa.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+Buddha - race, lineage, family<br/>
+The fourteenth book of the Khuddaka Nikāya (DA.i.17).<br/>
+The Dīgha-bhānakas excluded it from the canon,<br/>
+but it was accepted by the Majjhima-bhānakas (DA.i.17).<br/>
+It contains, in verse, the lives of the twenty five Buddhas, of whom Gotama was the last.<br/>
+The name of the Bodhisatta under each Buddha is also given.<br/>
+The last chapter deals with the distribution of Gotama's relics.<br/>
+It is said (Bu.i.74) that the Buddhavamsa was preached, at Sāriputta's request,<br/>
+at the Nigrodhārāma in Kapilavatthu, after the Buddha had performed the miracle of the Ratanacankama.<br/>
+The Commentary on the Buddhavamsa is known as the Madhurattha-vilāsinī (q.v.).<br/>
+The Gandhavamsa (p.61) speaks of a Buddhavamsa written by an author named Kassapa.<br/>
+This is probably not the same work.<br/>
+Mention is also made (Gv.60) of a Tīkā to the Buddhavamsa, Paramatthadīpāni by name.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="13" id="13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">13 – Cp = Cariyāpiṭaka: Canon of Conduct</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkSlzDja4VjZHAkG3PkjqVttuQB4bs0iTMqXx7G4SvrPeg8QrEmVnRu-1cNCVkZ8ZXUb9xLXhkLTo_bvCVBvT1gjUhOjtiSUznGPiNiT5HFZe1nV_LmJzpYeughIIfr_u_ueZho5-hnsiPAyGPo5qfXpMSMppZnHrMDBAEfCNkDBgxPxyqLvaYZZ_PcnE/s320/cp-cariyapitkaa.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+conduct, behavior - basket, container<br/>
+One of the fifteen books of the Khuddaka Nikāya, generally placed last in the list.<br/>
+It contains tales in metrical verse of the Buddha's previous births, chiefly setting forth the ten pāramī, by which he attained Enlightenment.<br/>
+Each story is called a Cariyā.<br/>
+The stories told here in verse are parallel to the corresponding Jātaka stories in prose, and pre-suppose a familiar acquaintance with all the incidents of the prose tales.<br/>
+The first two pāramī are illustrated by ten stories each, while the remaining pāramī have only fifteen stories between them.<br/>
+The Dīgha-bhānakas refused to include the Cariyāpitaka in their canonical books, but it was accepted by the Majjhima-bhānakas (DA.i.15, 23).<br/>
+There exists a Commentary on the Cariyāpitaka which is ascribed to Dhammapāla and which forms a part of the Paramathadīpanī.<br/>
+(Published in the Hewavitarane Bequest Series, vol.xxvi.; 1929).<br/>
+According to the Commentary (CypA.1, 2), the Cariyāpitaka was preached by the Buddha at the Nigrodhārāma,<br/>
+after the conclusion of the Buddhavamsa and at the request of Sāriputta.<br/>
+It was preached by Mahinda at the Nandanavana in Anurādhapura,<br/>
+soon after his arrival in Ceylon (Dpv.xiv.45; but see Mhv.xv.179).<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="14" id="14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">14 – Ja = Jātaka: Bogus Birth stories [of Buddha and friends]</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgC-yxgpq3Hau9nyagvPucdXCg-D8ltZimYymdjEJWMpxzkU7jl7JGNjQ_tmVGHxGKc467YWbBsdjyZqNDS6dSYUkR1B4kahYjyV2zUD0xyi84OQl3RgimkGuFCUFTQpcDgj0KJ9AEjzXyIwHXewUPu74WLPiRtLqlBW_OarI4S7d3GNahsQqrBdr3UM5o/w400-h400/_0eb48689-af98-469f-9ca8-ebd1c909b97d.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+The tenth book of Khuddaka Nikāya of the Sutta Pitaka containing tales of the former births of the Buddha.<br/>
+The Jātaka also forms one of the nine angas or divisions of the Buddha's teachings, grouped according to the subject matter (DA.i.15, 24).<br/>
+The canonical book of the Jātakas (so far unpublished) contains only the verses,<br/>
+but it is almost certain that from the first there must have been handed down an oral commentary giving the stories in prose.<br/>
+This commentary later developed into the Jātakatthakathā.<br/>
+Some of the Jātakas have been included in a separate compilation, called the Cariyā Pitaka.<br/>
+It is not possible to say when the Jātakas in their present form came into existence nor how many of these were among the original number.<br/>
+In the time of the Culla Niddesa, there seem to have been five hundred Jātakas, because reference is made to pañcajātakasatāni (p.80; five hundred was the number seen by Fa Hsien in Ceylon (p.71)).<br/>
+Bas-reliefs of the third century have been found illustrating a number of Jātaka stories,<br/>
+and they presuppose the existence of a prose collection.<br/>
+Several Jātakas exist in the canonical books which are not included in the Jātaka collection.<br/>
+For a discussion on the Jātakas in all their aspects, see Rhys Davids Buddhist India, pp.189ff.<br/>
+The Dīghabhānakas included the Jātaka in the Abhidhamma Pitaka. (DA.i.15; the Samantapāsādikā (i.251) contains a reference to a Jātakanikāya).<br/>
+The Jātaka consists of twenty-two sections or nipātas.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="15" id="15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">15 – Mnd = Mahā-niddesa: great - description, analytic explanation</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAh1D41y7yTk6p2SD_3ahxc2HdSmojn6UUeI3v7hpyhfLvEsEv_bmjznNzq71LyJ_TQJodDo3YCdRFqqah5XMkupdcQ_iYNXh9eQF0W9msppDLuEupJII1VSWunVrHlVvrGnj4E1afRXD201Z32Hsu-Cb5QYCS1zzApAY562FZPJj89kT6ydecpcVUmic/s320/_c3616cec-c293-4ac7-af17-51ccda4f7469.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<a href="../kn/kn-mnd/index.html"><abbr title="KN Mnd = Mahā-niddesa: great - description, analytic explanation">Mnd</abbr></a><br/>
+A commentarial work included in the Canon as part of the Khuddaka Nikāya.<br/>
+It is generally divided into two books:<br/>
+the Culla-Niddesa and the Mahā Niddesa.<br/>
+The Culla Niddesa contains comments on the Khaggavisāna Sutta and the sixteen suttas of the Parāyana Vagga of the Sutta Nipāta,<br/>
+while the Mahā Niddesa deals with the sixteen suttas of the Atthaka Vagga.<br/>
+It is significant that the Culla Niddesa contains no comments on the fifty six (Vatthugāthā) introductory stanzas,<br/>
+which preface the Parāyana Vagga as at present found in the Sutta Nipāta.<br/>
+This lends support to the suggestion that at the time the Culla Niddesa was written the Parāyana Vagga,<br/>
+was a separate anthology, and that the Khaggavisāna Sutta did not belong to any particular group.<br/>
+Similarly with the Mahā Niddesa and the Atthaka Vagga.<br/>
+The comments in the Niddesa seem to have been modeled on exegetical explanations such as are attributed here and there in the Pitakas to Mahā Kaccāna (E.g., Madhupindika Sutta (M.i.110f);<br/>
+also S.iii.9) and to Sāriputta (E.g., Sangitī Sutta, D.iii.207f).<br/>
+There is a tradition (NidA. p.1), which ascribes the authorship of the Niddesa to Sāriputta.<br/>
+There exists a Commentary on it, called the Saddhammapajjotikā, by Upasena.<br/>
+It was written in Ceylon at the request of a monk called Deva Thera.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="16" id="16"><div class="l24-acc-summary"><h2 class="l24-acc-heading">16 – Cnd = Cūḷa-niddesa: lesser - description, analytic explanation</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl2viE3O-uwSY-yjLX0PsE-QFRTlS-QbRRAXmsj161o0xewuSx_cyThdxLh_7WH5rSEcxuQezBsKgaQe9hHq1Jk_KIljG_cxFjKip1f0HTVuNiiVmpzqtFiwOxIpp3GkmMimoVovrP1vHDOkfFH872_EdwtXBOLE5Uc7f5oORhKkEXz01Yp6UhT5oChSU/s1024/m4.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<a href="../kn/kn-cnd/index.html"><abbr title="KN Cnd = Cūḷa-niddesa: lesser - description, analytic explanation">Cnd</abbr></a><br/>
+see māha-niddesa description.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17" id="17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">17 – Ps = Paṭi-sambhidā-magga: Path of Discrimination</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxX3F__BA6BXMcgOKQV-og2EF3RfghyphenhyphencSly0HL7beWjx6oauCMlzY3B4rbuVGFKBirI5NNsDJMSjgPESx2ktyuHe0BhDgIpHAxhA0FeB6cDGM4d78AfH8JX5bAsG2wudsTQzrdSZSIlMt-m32j_NcEcdcGdHleFBcw0qE-cIrr_5LVg_346_7u4xV5roM/w400-h400/_97c5cf1e-94fc-4098-b6f0-c6cf1a0367df.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+Discrimination-path<br/>
+<a href="../kn/kn-ps/index.html"><abbr title="KN (12) Ps = Paṭi-sambhidā-magga: Discrimination-path">Ps</abbr></a> KN Ps = Paṭi-sambhidā-magga:<br/>
+The twelfth "book" of the Khuddaka Nikāya.<br/>
+It really belongs to the literature of the Abhidhamma type, and describes how analytical knowledge can be acquired by an arahant.<br/>
+It presents a systematic exposition of certain important topics of Buddhism.<br/>
+It is possible that, before the development of the extant Abhidhamma Pitaka, it passed as one of the Abhidhamma treatises.<br/>
+The book consists of three Vaggas:<br/>
+Mahā Vagga, Yuganaddha Vagga Paññā Vagga and each Vagga contains ten topics (kathā).<br/>
+The treatment of the various topics is essentially scholastic in character, and whole passages are taken verbatim from the Vinaya and from various collections of the Sutta Pitaka, while a general acquaintance with the early Buddhist legends is assumed.<br/>
+(Published by the P.T.S. There is an index in J.R.A.S., 1908).<br/>
+A commentary exists, written by Mahānāma, a Thera of Ceylon, and called Saddhammappakāsinī.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18" id="18"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18 – Ne = Netti: guide, conduit</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgs3f1BJOhbjvZOzD3cqlrfUVr0Xb7IkllT8oqCYIlOdClkpA6VHggS9gW3NJfBYfdcO9I2_ODgDw4gf12Ezfc_PyE2JrcLVUynXirtWVtB9ud2gFrqFUfzT_bO33ugtc7tYzTQE-7ASf_YJKbSBq4SbDFETK9KuOk0vafuoEo1Uh0btGi_AGCiaJ75dVc/s320/netti.jpeg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+old version (incomplete, nanomli trans. Line up by hand): <a href="../kn/kn-ne/nanamoli/index.html">KN Ne</a><br/>
+<a href="../kn/kn-ne/index.html"><abbr title="Netti-p-pakarana: The Guidebook">Ne</abbr></a>  Netti-p-pakarana.<br/>
+pakaraṇa = an occasion;<br/>
+a literary work or exposition.<br/>
+(nt.)<br/>
+Also called Netti-gantha.<br/>
+gantha = bond;<br/>
+fetter;<br/>
+a composition;<br/>
+a text.<br/>
+(m.)<br/>
+An exegetical work on the Pitakas, traditionally ascribed to Mahā Kaccāna.<br/>
+There exists a Commentary on it by Dhammapāla (Gv.<br/>
+59, 60;<br/>
+SadS.<br/>
+65). Ñanābhivamsa wrote a tīkā on it.<br/>
+Svd.1215.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19" id="19"><div class="l24-acc-summary"><h2 class="l24-acc-heading">19 – Pe = Peṭako-padesa: Pitaka disclosure</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjP0Nq1r6W36OBetrZ6V5iH3WwrGERfJ69uatNkoe0C_Jfz_0aBacd6obBCjLqhVtaySzR6LztASz4TMitr8xKK54t5UgbQUm9r2HqC9PHtSMrzXx__Hiz5bR-OUDWSlj-AR3X1fYMvym1XyUMtrAk5CajDZj-KkyT9fVKuh7CUmvI9opLUXplBP5KLpW0/w400-h400/_d43073a2-03cc-48fd-b46a-4b3b7b1ce55e.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<br/>
+<a href="../kn/kn-pe/index.html"><abbr title="KN: Pe = Peṭako-padesa: Pitaka disclosure ">Pe</abbr></a>  Peṭako-padesa:<br/>
+Peṭaka (adj.) [fr. piṭaka] "what belongs to the Piṭaka,"<br/>
+as title of a non -- canonical book for the usual Peṭak' opadesa "instruction in the Piṭaka."<br/>
+dating from the beginning of our era (cp. Geiger, P.Gr. p. 18),<br/>
+mentioned at Vism 141 DhsA 165. Cp. tipeṭaka, see also piṭaka.<br/>
+<br/>
+Padesa [fr. pa+diś, cp. late Sk. pradeśa] indication, location, range, district;<br/>
+region, spot, place<br/>
+<br/>
+Pitaka disclosure:<br/>
+Not EBT, “composed probably in India beore 100 BCE”.<br/>
+Has valuable word commentary on STED four jhāna formula.<br/>
+<br/>
+A treatise on textual and exegetical methodology, generally ascribed to Mahā Kaccāyana (Gv.59)<br/>
+and included (by the Burmese) in the Khuddaka Nikāya (Bode, op. cit., 5).<br/>
+A tīkā on this work is ascribed to a teacher named Udumbara (?). Gv.65.<br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="20" id="20"><div class="l24-acc-summary"><h2 class="l24-acc-heading">20 – Mil = Milinda-pañha: [King] Milinda's - questions</h2></div></div>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmJrhuUpcKbfm6ZCuk8owZj7jkUlQbDn6OdX90ReEKaGhFoQqwTT8i2_zj39rzwUO4ipKq5Of_BBYpvSBSlmI-EBd_u0vu_p3HtAv-yRlxYqWj4F0Fs6N-1zVocFtCnsUSfk72qTqrfXL2-C-3R3ClR_hbFqE56ZtZY2Cm4dHSUl255lvkx7zlfFotNzA/w400-h400/_c8cd42e8-a725-4b0f-b5b5-66dbb3709631.jpg" style="width: 160px; height: 160px; flex-shrink: 0;"/> <div><p></p></div></div><br/>
+<a href="../kn/kn-mil/index.html">KN: Milinda-pañha</a><br/>
+Records the conversation between Milinda and Nāgasena.<br/>
+It is believed that the book was compiled later than the time of the conversation and that many of the recorded conversations are spurious.<br/>
+For a discussion see Question of King Milinda, vol.i.xxv f.<br/>
+There is a Singhalese translation to it, which is called the Saddharmādāsaya,<br/>
+written in the eighteenth century by a monk named Sumangala. P.L.C.274.<br/>
+<script defer="" src="../js/utils.js"></script>
+<script defer="" src="../js/themes.js"></script>
+<script defer="" src="../js/page-init.js"></script>
+</div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../js/autotoc-thumbs.js"></script></body></html>

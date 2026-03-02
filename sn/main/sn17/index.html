@@ -1,0 +1,2633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#17" title="17 - SN 17 Lābhasakkāra Saṃyutta: Connected Discourses on Gains and Honour">SN 17 Lābhasakkāra</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#17..1.." title="17..1.. - SN 17 vagga 1 Paṭhama: The First Chapter">v1 Paṭhama</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.1" title="17.1 - SN 17.1 Dāruṇa: Brutal">17.1 Dāruṇa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.2" title="17.2 - SN 17.2 Baḷisa: A Hook">17.2 Baḷisa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.3" title="17.3 - SN 17.3 Kumma: A Turtle">17.3 Kumma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.4" title="17.4 - SN 17.4 Dīghalomika: A Fleecy Sheep">17.4 Dīghalomika</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.5" title="17.5 - SN 17.5 Mīḷhaka: A Dung Beetle">17.5 Mīḷhaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.6" title="17.6 - SN 17.6 Asani: A Bolt of Lightning">17.6 Asani</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.7" title="17.7 - SN 17.7 Diddha: A Poisoned Arrow">17.7 Diddha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.8" title="17.8 - SN 17.8 Siṅgāla: A Jackal">17.8 Siṅgāla</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.9" title="17.9 - SN 17.9 Verambha: Gale-force Winds">17.9 Verambha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.10" title="17.10 - SN 17.10 Sagāthaka: With Verses">17.10 Sagāthaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#17..2.." title="17..2.. - SN 17 vagga 2 Dutiya: The Second Chapter">v2 Dutiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.11" title="17.11 - SN 17.11 Suvaṇṇapāti: A Golden Bowl">17.11 Suvaṇṇapāti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.12" title="17.12 - SN 17.12 Rūpiyapāti: A Silver Bowl">17.12 Rūpiyapāti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-4" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#17..3.." title="17..3.. - SN 17 vagga 3 Tatiya: The Third Chapter">v3 Tatiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-4">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.21" title="17.21 - SN 17.21 Mātugāma: A Female">17.21 Mātugāma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.22" title="17.22 - SN 17.22 Kalyāṇī: The Finest Lady in the Land">17.22 Kalyāṇī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.23" title="17.23 - SN 17.23 Ekaputtaka: An Only Son">17.23 Ekaputtaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.24" title="17.24 - SN 17.24 Ekadhītu: An Only Daughter">17.24 Ekadhītu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.25" title="17.25 - SN 17.25 Samaṇabrāhmaṇa: Ascetics and Brahmins">17.25 Samaṇabrāhmaṇa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.26" title="17.26 - SN 17.26 Dutiyasamaṇabrāhmaṇa: Ascetics and Brahmins (2nd)">17.26 Dutiyasamaṇabrāhmaṇa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.27" title="17.27 - SN 17.27 Tatiyasamaṇabrāhmaṇa: Ascetics and Brahmins (3rd)">17.27 Tatiyasamaṇabrāhmaṇa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.28" title="17.28 - SN 17.28 Chavi: Skin">17.28 Chavi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.29" title="17.29 - SN 17.29 Rajju: A Rope">17.29 Rajju</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.30" title="17.30 - SN 17.30 Bhikkhu: A monk With Defilements Ended">17.30 Bhikkhu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.31" title="17.31 - SN 17.31 Bhindi: Schism">17.31 Bhindi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-5" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#17..4.." title="17..4.. - SN 17 vagga 4 Catuttha: The Fourth Chapter">v4 Catuttha</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-5">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.32" title="17.32 - SN 17.32 Kusalamūla: Skillful Root">17.32 Kusalamūla</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.33" title="17.33 - SN 17.33 Kusaladhamma: Skillful Quality">17.33 Kusaladhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.34" title="17.34 - SN 17.34 Sukkadhamma: Bright Quality">17.34 Sukkadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.35" title="17.35 - SN 17.35 Acirapakkanta: Shortly After He Left">17.35 Acirapakkanta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.36" title="17.36 - SN 17.36 Pañcarathasata: Five Hundred Carts">17.36 Pañcarathasata</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#17.37" title="17.37 - SN 17.37 Mātu: Mother">17.37 Mātu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="17" id="17"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 17 Lābhasakkāra Saṃyutta: Connected Discourses on Gains and Honour</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju2r50WG86pTq5qUU3R5kqdmM5yq776Ux7EJU_SMqw4e7FN3yLD9kzUJtLtkHod7QBSINIfSlk8-DQLliPQnofpz3QbYPjmRcIn08g3CJ_tHSb42SxJm27DCPM5tdUNWEeIA5_hyphenhyphenWdsyX25L2CzJg90-wphOzVAqQMP44xtMZUVCdN8Zh2zs7S16Xcdtk/s320/s17.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst6)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 17</td>
+<td class="eng-col">Linked Discourses 17</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="17..1.." id="17..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="17..1.. - SN 17 vagga 1 Paṭhama: The First Chapter">§</abbr> – SN 17 vagga 1 Paṭhama: The First Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-d080c6c852"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.1">17.1 - SN 17.1 Dāruṇa: Brutal</a></li><li class="l24-toc-li" data-l24-node-id="n-cde607f104"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.2">17.2 - SN 17.2 Baḷisa: A Hook</a></li><li class="l24-toc-li" data-l24-node-id="n-094f4df4b1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.3">17.3 - SN 17.3 Kumma: A Turtle</a></li><li class="l24-toc-li" data-l24-node-id="n-3a3ab3d2e1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.4">17.4 - SN 17.4 Dīghalomika: A Fleecy Sheep</a></li><li class="l24-toc-li" data-l24-node-id="n-775e6be96d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.5">17.5 - SN 17.5 Mīḷhaka: A Dung Beetle</a></li><li class="l24-toc-li" data-l24-node-id="n-05383c5000"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.6">17.6 - SN 17.6 Asani: A Bolt of Lightning</a></li><li class="l24-toc-li" data-l24-node-id="n-7976465743"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.7">17.7 - SN 17.7 Diddha: A Poisoned Arrow</a></li><li class="l24-toc-li" data-l24-node-id="n-978120dd11"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.8">17.8 - SN 17.8 Siṅgāla: A Jackal</a></li><li class="l24-toc-li" data-l24-node-id="n-779482210d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.9">17.9 - SN 17.9 Verambha: Gale-force Winds</a></li><li class="l24-toc-li" data-l24-node-id="n-2747eeb08e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.10">17.10 - SN 17.10 Sagāthaka: With Verses</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamavagga</td>
+<td class="eng-col">1. The First Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.1" id="17.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.1 Dāruṇa: Brutal</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Dāruṇasutta</td>
+<td class="eng-col">1. Brutal</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">   So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col"> “Possessions, honor, and popularity are brutal, bitter, and harsh. They’re an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha, bhikkhave, evaṃ sikkhitabbaṃ:</td>
+<td class="eng-col">So you should train like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘uppannaṃ lābhasakkārasilokaṃ pajahissāma, na ca no uppanno lābhasakkārasiloko cittaṃ pariyādāya ṭhassatī’ti.</td>
+<td class="eng-col">‘We will give up arisen possessions, honor, and popularity, and we won’t let them occupy our minds.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col">That’s how you should train.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.2" id="17.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.2 Baḷisa: A Hook</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Baḷisasutta</td>
+<td class="eng-col">2. A Hook</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal, bitter, and harsh. They’re an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, bāḷisiko āmisagataṃ baḷisaṃ gambhīre udakarahade pakkhipeyya.</td>
+<td class="eng-col">Suppose a fisherman was to cast a baited hook into a deep lake.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aññataro āmisacakkhu maccho gileyya.</td>
+<td class="eng-col">Seeing the bait, a fish would swallow it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhi so, bhikkhave, maccho gilabaḷiso bāḷisikassa anayaṃ āpanno byasanaṃ āpanno yathākāmakaraṇīyo bāḷisikassa.</td>
+<td class="eng-col">And so the fish that swallowed the hook would meet with tragedy and disaster, and the fisherman can do what he wants with it.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bāḷisikoti kho, bhikkhave, mārassetaṃ pāpimato adhivacanaṃ.</td>
+<td class="eng-col"> ‘Fisherman’ is a term for Māra the Wicked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Baḷisanti kho, bhikkhave, lābhasakkārasilokassetaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘Hook’ is a term for possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo hi koci, bhikkhave, bhikkhu uppannaṃ lābhasakkārasilokaṃ assādeti nikāmeti, ayaṃ vuccati, bhikkhave, bhikkhu gilabaḷiso mārassa anayaṃ āpanno byasanaṃ āpanno yathākāmakaraṇīyo pāpimato.</td>
+<td class="eng-col">Whoever enjoys and likes arisen possessions, honor, and popularity is called a monk who has swallowed Māra’s hook. They’ve met with tragedy and disaster, and the Wicked One can do what he wants with them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity—bitter and harsh, an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha, bhikkhave, evaṃ sikkhitabbaṃ:</td>
+<td class="eng-col">So you should train like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘uppannaṃ lābhasakkārasilokaṃ pajahissāma, na ca no uppanno lābhasakkārasiloko cittaṃ pariyādāya ṭhassatī’ti.</td>
+<td class="eng-col">‘We will give up arisen possessions, honor, and popularity, and we won’t let them occupy our minds.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col">That’s how you should train.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.3" id="17.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.3 Kumma: A Turtle</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Kummasutta</td>
+<td class="eng-col">3. A Turtle</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhūtapubbaṃ, bhikkhave, aññatarasmiṃ udakarahade mahākummakulaṃ ciranivāsi ahosi.</td>
+<td class="eng-col">Once upon a time in a certain lake there was a large family of turtles that had lived there for a long time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, aññataro kummo aññataraṃ kummaṃ etadavoca:</td>
+<td class="eng-col">Then one of the turtles said to another:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mā kho tvaṃ, tāta kumma, etaṃ padesaṃ agamāsī’ti.</td>
+<td class="eng-col">‘My dear turtle, don’t you go to that place.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Agamāsi kho, bhikkhave, so kummo taṃ padesaṃ.</td>
+<td class="eng-col">But that turtle did go to that place,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ luddo papatāya vijjhi.</td>
+<td class="eng-col">and a hunter pierced her with a harpoon.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, so kummo yena so kummo tenupasaṅkami.</td>
+<td class="eng-col">Then that turtle went back to the other turtle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho, bhikkhave, so kummo taṃ kummaṃ dūratova āgacchantaṃ.</td>
+<td class="eng-col">When the other turtle saw her coming off in the distance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna taṃ kummaṃ etadavoca:</td>
+<td class="eng-col">he said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kacci tvaṃ, tāta kumma, na taṃ padesaṃ agamāsī’ti?</td>
+<td class="eng-col">‘My dear turtle, I hope you didn’t go to that place!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Agamāsiṃ khvāhaṃ, tāta kumma, taṃ padesan’ti.</td>
+<td class="eng-col">‘I did.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kacci panāsi, tāta kumma, akkhato anupahato’ti?</td>
+<td class="eng-col">‘But my dear turtle, I hope you’re not hurt or injured!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Akkhato khomhi, tāta kumma, anupahato, atthi ca me idaṃ suttakaṃ piṭṭhito piṭṭhito anubandhan’ti.</td>
+<td class="eng-col">‘I’m not hurt or injured. But this cord keeps dragging behind me.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Tagghasi, tāta kumma, khato, taggha upahato.</td>
+<td class="eng-col">‘Indeed, my dear turtle, you’re hurt and injured!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etena hi te, tāta kumma, suttakena pitaro ca pitāmahā ca anayaṃ āpannā byasanaṃ āpannā.</td>
+<td class="eng-col">Your father and grandfather met with tragedy and disaster because of such a cord.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gaccha dāni tvaṃ, tāta kumma, na dāni tvaṃ amhākan’ti.</td>
+<td class="eng-col">Go now, you are no longer one of us.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Luddoti kho, bhikkhave, mārassetaṃ pāpimato adhivacanaṃ.</td>
+<td class="eng-col">  ‘Hunter’ is a term for Māra the Wicked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Papatāti kho, bhikkhave, lābhasakkārasilokassetaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘Harpoon’ is a term for possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suttakanti kho, bhikkhave, nandīrāgassetaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘Cord’ is a term for desire with relishing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo hi koci, bhikkhave, bhikkhu uppannaṃ lābhasakkārasilokaṃ assādeti nikāmeti—</td>
+<td class="eng-col">Whoever enjoys and likes arisen possessions, honor, and popularity is called a monk who has been pierced with a harpoon. They’ve met with tragedy and disaster, and the Wicked One can treat them however he wants.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, bhikkhu giddho papatāya anayaṃ āpanno byasanaṃ āpanno yathākāmakaraṇīyo pāpimato.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.4" id="17.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.4 Dīghalomika: A Fleecy Sheep</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Dīghalomikasutta</td>
+<td class="eng-col">4. A Fleecy Sheep</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, dīghalomikā eḷakā kaṇṭakagahanaṃ paviseyya.</td>
+<td class="eng-col">Suppose a fleecy sheep was to enter a briar patch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā tatra tatra sajjeyya, tatra tatra gayheyya, tatra tatra bajjheyya, tatra tatra anayabyasanaṃ āpajjeyya.</td>
+<td class="eng-col">She’d get caught, snagged, and trapped at every turn, coming to ruin.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, bhikkhave, idhekacco bhikkhu lābhasakkārasilokena abhibhūto pariyādiṇṇacitto pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya gāmaṃ vā nigamaṃ vā piṇḍāya pavisati.</td>
+<td class="eng-col">In the same way, take a certain monk whose mind is overcome and overwhelmed by possessions, honor, and popularity. They robe up in the morning and, taking their bowl and robe, enter the village or town for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tatra tatra sajjati, tatra tatra gayhati, tatra tatra bajjhati, tatra tatra anayabyasanaṃ āpajjati.</td>
+<td class="eng-col">They get caught, snagged, and trapped at every turn, coming to ruin.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.5" id="17.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.5 Mīḷhaka: A Dung Beetle</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Mīḷhakasutta</td>
+<td class="eng-col">5. A Dung Beetle</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, mīḷhakā gūthādī gūthapūrā puṇṇā gūthassa. Purato cassa mahāgūthapuñjo.</td>
+<td class="eng-col">Suppose there was a dung-eating beetle full of dung, stuffed with dung, and before her was a huge pile of dung.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā tena aññā mīḷhakā atimaññeyya:</td>
+<td class="eng-col">She’d look down on other beetles, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahamhi gūthādī gūthapūrā puṇṇā gūthassa, purato ca myāyaṃ mahāgūthapuñjo’ti.</td>
+<td class="eng-col">‘For I am a dung-eating beetle full of dung, stuffed with dung, and before me is a huge pile of dung.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, bhikkhave, idhekacco bhikkhu lābhasakkārasilokena abhibhūto pariyādiṇṇacitto pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya gāmaṃ vā nigamaṃ vā piṇḍāya pavisati.</td>
+<td class="eng-col">In the same way, take a certain monk whose mind is overcome and overwhelmed by possessions, honor, and popularity. They robe up in the morning and, taking their bowl and robe, enter the village or town for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha bhuttāvī ca hoti yāvadattho, nimantito ca svātanāya, piṇḍapāto cassa pūro.</td>
+<td class="eng-col">There they eat as much as they like, get invited back tomorrow, and have plenty of alms-food.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ārāmaṃ gantvā bhikkhugaṇassa majjhe vikatthati:</td>
+<td class="eng-col">When they get back to the monastery, they boast in the middle of a group of monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhuttāvī camhi yāvadattho, nimantito camhi svātanāya, piṇḍapāto ca myāyaṃ pūro, lābhī camhi cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānaṃ, ime panaññe bhikkhū appapuññā appesakkhā na lābhino cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānan’ti.</td>
+<td class="eng-col">‘I ate as much as I liked, got invited back tomorrow, and had plenty of alms-food. I get robes, alms-food, lodgings, and medicines and supplies for the sick. But these other monks have little merit or significance, so they don’t get these things.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tena lābhasakkārasilokena abhibhūto pariyādiṇṇacitto aññe pesale bhikkhū atimaññati.</td>
+<td class="eng-col">With a mind overcome and overwhelmed by possessions, honor, and popularity, they look down on other good-hearted monks.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tañhi tassa, bhikkhave, moghapurisassa hoti dīgharattaṃ ahitāya dukkhāya.</td>
+<td class="eng-col">This will be for their lasting harm and suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.6" id="17.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.6 Asani: A Bolt of Lightning</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Asanisutta</td>
+<td class="eng-col">6. A Bolt of Lightning</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kaṃ, bhikkhave, asanivicakkaṃ āgacchatu, sekhaṃ appattamānasaṃ lābhasakkārasiloko anupāpuṇātu.</td>
+<td class="eng-col">Who should be struck by lightning? A trainee who comes into possessions, honor, and popularity before they achieve their heart’s desire.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Asanivicakkanti kho, bhikkhave, lābhasakkārasilokassetaṃ adhivacanaṃ.</td>
+<td class="eng-col"> ‘Lightning strike’ is a term for possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.7" id="17.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.7 Diddha: A Poisoned Arrow</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Diddhasutta</td>
+<td class="eng-col">7. A Poisoned Arrow</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kaṃ, bhikkhave, diddhagatena visallena sallena vijjhatu, sekhaṃ appattamānasaṃ lābhasakkārasiloko anupāpuṇātu.</td>
+<td class="eng-col">Who should be pierced by a poisoned arrow? A trainee who comes into possessions, honor, and popularity before they achieve their heart’s desire.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sallanti kho, bhikkhave, lābhasakkārasilokassetaṃ adhivacanaṃ.</td>
+<td class="eng-col"> ‘Arrow’ is a term for possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.8" id="17.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.8 Siṅgāla: A Jackal</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Siṅgālasutta</td>
+<td class="eng-col">8. A Jackal</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assuttha no tumhe, bhikkhave, rattiyā paccūsasamayaṃ jarasiṅgālassa vassamānassā”ti?</td>
+<td class="eng-col">monks, did you hear an old jackal howling at the crack of dawn?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”.</td>
+<td class="eng-col">“Yes, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Eso kho, bhikkhave, jarasiṅgālo ukkaṇḍakena nāma rogajātena phuṭṭho neva bilagato ramati, na rukkhamūlagato ramati, na ajjhokāsagato ramati;</td>
+<td class="eng-col">“That old jackal has the disease called mange. He’s not happy in his den, or at the root of a tree, or out in the open.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yena yena gacchati, yattha yattha tiṭṭhati, yattha yattha nisīdati, yattha yattha nipajjati; tattha tattha anayabyasanaṃ āpajjati.</td>
+<td class="eng-col">Wherever he goes, stands, sits, or lies down he meets with tragedy and disaster.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, bhikkhave, idhekacco bhikkhu lābhasakkārasilokena abhibhūto pariyādiṇṇacitto neva suññāgāragato ramati, na rukkhamūlagato ramati, na ajjhokāsagato ramati;</td>
+<td class="eng-col">In the same way, take a certain monk whose mind is overcome and overwhelmed by possessions, honor, and popularity. They’re not happy in an empty hut, at the root of a tree, or out in the open.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yena yena gacchati, yattha yattha tiṭṭhati, yattha yattha nisīdati, yattha yattha nipajjati; tattha tattha anayabyasanaṃ āpajjati.</td>
+<td class="eng-col">Wherever they go, stand, sit, or lie down they meet with tragedy and disaster.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.9" id="17.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.9 Verambha: Gale-force Winds</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Verambhasutta</td>
+<td class="eng-col">9. Gale-force Winds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upari, bhikkhave, ākāse verambhā nāma vātā vāyanti.</td>
+<td class="eng-col">High in the sky there are gale-force winds blowing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tattha yo pakkhī gacchati tamenaṃ verambhā vātā khipanti.</td>
+<td class="eng-col">Any bird that flies there is flung about by those gale-force winds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa verambhavātakkhittassa aññeneva pādā gacchanti, aññena pakkhā gacchanti, aññena sīsaṃ gacchati, aññena kāyo gacchati.</td>
+<td class="eng-col">Their feet go one way, their wings another, their head another, and their body another.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, bhikkhave, idhekacco bhikkhu lābhasakkārasilokena abhibhūto pariyādiṇṇacitto pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya gāmaṃ vā nigamaṃ vā piṇḍāya pavisati arakkhiteneva kāyena arakkhitāya vācāya arakkhitena cittena, anupaṭṭhitāya satiyā, asaṃvutehi indriyehi.</td>
+<td class="eng-col">In the same way, take a certain monk whose mind is overcome and overwhelmed by possessions, honor, and popularity. He robes up in the morning and, taking his bowl and robe, enters the village or town for alms without guarding body, speech, and mind, without establishing rememberfulness, and without restraining the sense faculties.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha passati mātugāmaṃ dunnivatthaṃ vā duppārutaṃ vā.</td>
+<td class="eng-col">There he sees a female scantily clad, with revealing clothes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mātugāmaṃ disvā dunnivatthaṃ vā duppārutaṃ vā rāgo cittaṃ anuddhaṃseti.</td>
+<td class="eng-col">Lust infects his mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So rāgānuddhaṃsitena cittena sikkhaṃ paccakkhāya hīnāyāvattati.</td>
+<td class="eng-col">He rejects the training and returns to a lesser life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa aññe cīvaraṃ haranti, aññe pattaṃ haranti, aññe nisīdanaṃ haranti, aññe sūcigharaṃ haranti, verambhavātakkhittasseva sakuṇassa.</td>
+<td class="eng-col">Some take his robe, others his bowl, others his sitting cloth, others his needle case, just like the bird flung about by the gale-force winds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.10" id="17.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.10 Sagāthaka: With Verses</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Sagāthakasutta</td>
+<td class="eng-col">10. With Verses</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, bhikkhave, ekaccaṃ puggalaṃ passāmi sakkārena abhibhūtaṃ pariyādiṇṇacittaṃ, kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapannaṃ.</td>
+<td class="eng-col">Take a case where I see a certain person whose mind is overcome and overwhelmed by honor. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha panāhaṃ, bhikkhave, ekaccaṃ puggalaṃ passāmi asakkārena abhibhūtaṃ pariyādiṇṇacittaṃ, kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapannaṃ.</td>
+<td class="eng-col">Take another case where I see a certain person whose mind is overcome and overwhelmed by lack of honor. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha panāhaṃ, bhikkhave, ekaccaṃ puggalaṃ passāmi sakkārena ca asakkārena ca tadubhayena abhibhūtaṃ pariyādiṇṇacittaṃ, kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapannaṃ.</td>
+<td class="eng-col">And take another case where I see a certain person whose mind is overcome and overwhelmed by both honor and lack of honor. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yassa sakkariyamānassa,</td>
+<td class="eng-col"> “Whether they’re honored</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asakkārena cūbhayaṃ;</td>
+<td class="eng-col">or not honored, or both,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samādhi na vikampati,</td>
+<td class="eng-col">their undistractible-lucidity doesn’t waver</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appamāṇavihārino.</td>
+<td class="eng-col">as they live assiduously.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ jhāyinaṃ sātatikaṃ,</td>
+<td class="eng-col"> They regularly practice jhāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhumaṃ diṭṭhivipassakaṃ;</td>
+<td class="eng-col">with subtle view and discernment.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upādānakkhayārāmaṃ,</td>
+<td class="eng-col">Rejoicing in the ending of grasping,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āhu sappuriso itī”ti.</td>
+<td class="eng-col">they’re said to be a good person.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="17..2.."></div> <div class="end-of-section" title="end of section [17..1.. - SN 17 vagga 1 Paṭhama: The First Chapter]"><small><i>end of section [17..1.. - SN 17 vagga 1 Paṭhama: The First Chapter]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-11a43d1350" id="l24h-11a43d1350"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="17..2.. - SN 17 vagga 2 Dutiya: The Second Chapter">§</abbr> – SN 17 vagga 2 Dutiya: The Second Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-e83b180e4a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.11">17.11 - SN 17.11 Suvaṇṇapāti: A Golden Bowl</a></li><li class="l24-toc-li" data-l24-node-id="n-2586706cb8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.12">17.12 - SN 17.12 Rūpiyapāti: A Silver Bowl</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyavagga</td>
+<td class="eng-col">2. The Second Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.11" id="17.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.11 Suvaṇṇapāti: A Golden Bowl</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Suvaṇṇapātisutta</td>
+<td class="eng-col">11. A Golden Bowl</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe … adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, bhikkhave, ekaccaṃ puggalaṃ evaṃ cetasā ceto paricca pajānāmi:</td>
+<td class="eng-col">When I’ve comprehended the mind of a certain person, I understand:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na cāyamāyasmā suvaṇṇapātiyāpi rūpiyacuṇṇaparipūrāya hetu sampajānamusā bhāseyyā’ti.</td>
+<td class="eng-col">‘This venerable would not tell a deliberate lie even for the sake of a golden bowl filled with silver powder.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ passāmi aparena samayena lābhasakkārasilokena abhibhūtaṃ pariyādiṇṇacittaṃ sampajānamusā bhāsantaṃ.</td>
+<td class="eng-col">But some time later I see them tell a deliberate lie because their mind is overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.12" id="17.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.12 Rūpiyapāti: A Silver Bowl</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Rūpiyapātisutta</td>
+<td class="eng-col">12. A Silver Bowl</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idhāhaṃ, bhikkhave, ekaccaṃ puggalaṃ evaṃ cetasā ceto paricca pajānāmi:</td>
+<td class="eng-col">When I’ve comprehended the mind of a certain person, I understand:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na cāyamāyasmā rūpiyapātiyāpi suvaṇṇacuṇṇaparipūrāya hetu sampajānamusā bhāseyyā’ti.</td>
+<td class="eng-col">‘This venerable would not tell a deliberate lie even for the sake of a silver bowl filled with gold powder.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ passāmi aparena samayena lābhasakkārasilokena abhibhūtaṃ pariyādiṇṇacittaṃ sampajānamusā bhāsantaṃ.</td>
+<td class="eng-col">But some time later I see them tell a deliberate lie because their mind is overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">13–​20. Suvaṇṇanikkhasuttādiaṭṭhaka</td>
+<td class="eng-col">13–20. A Gold Coin, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, bhikkhave, ekaccaṃ puggalaṃ evaṃ cetasā ceto paricca pajānāmi:</td>
+<td class="eng-col">“monks, when I’ve comprehended the mind of a certain person, I understand:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na cāyamāyasmā suvaṇṇanikkhassāpi hetu … pe …</td>
+<td class="eng-col">‘This venerable would not tell a deliberate lie even for the sake of a gold coin.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suvaṇṇanikkhasatassāpi hetu …</td>
+<td class="eng-col">‘… for the sake of a hundred gold coins.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">siṅgīnikkhassāpi hetu …</td>
+<td class="eng-col">‘… for the sake of a gold doubloon.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">siṅgīnikkhasatassāpi hetu …</td>
+<td class="eng-col">‘… for the sake of a hundred gold doubloons.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pathaviyāpi jātarūpaparipūrāya hetu …</td>
+<td class="eng-col">‘… for the sake of the whole earth full of gold.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āmisakiñcikkhahetupi …</td>
+<td class="eng-col">‘… for any kind of material reward.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jīvitahetupi …</td>
+<td class="eng-col">‘… for the sake of life.’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">janapadakalyāṇiyāpi hetu sampajānamusā bhāseyyā’ti.</td>
+<td class="eng-col">‘… for the sake of the finest lady in the land.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ passāmi aparena samayena lābhasakkārasilokena abhibhūtaṃ pariyādiṇṇacittaṃ sampajānamusā bhāsantaṃ.</td>
+<td class="eng-col">But some time later I see them tell a deliberate lie because their mind is overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="17..3.."></div> <div class="end-of-section" title="end of section [17..2.. - SN 17 vagga 2 Dutiya: The Second Chapter]"><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-57da17a4f0" id="l24h-57da17a4f0"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="17..3.. - SN 17 vagga 3 Tatiya: The Third Chapter">§</abbr> – SN 17 vagga 3 Tatiya: The Third Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3c0b2fd1aa"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.21">17.21 - SN 17.21 Mātugāma: A Female</a></li><li class="l24-toc-li" data-l24-node-id="n-309f8ceb73"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.22">17.22 - SN 17.22 Kalyāṇī: The Finest Lady in the Land</a></li><li class="l24-toc-li" data-l24-node-id="n-186abc90c6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.23">17.23 - SN 17.23 Ekaputtaka: An Only Son</a></li><li class="l24-toc-li" data-l24-node-id="n-0b53aab770"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.24">17.24 - SN 17.24 Ekadhītu: An Only Daughter</a></li><li class="l24-toc-li" data-l24-node-id="n-df17698d4b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.25">17.25 - SN 17.25 Samaṇabrāhmaṇa: Ascetics and Brahmins</a></li><li class="l24-toc-li" data-l24-node-id="n-fc8876f504"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.26">17.26 - SN 17.26 Dutiyasamaṇabrāhmaṇa: Ascetics and Brahmins (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-54e22496ee"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.27">17.27 - SN 17.27 Tatiyasamaṇabrāhmaṇa: Ascetics and Brahmins (3rd)</a></li><li class="l24-toc-li" data-l24-node-id="n-d9fae1f998"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.28">17.28 - SN 17.28 Chavi: Skin</a></li><li class="l24-toc-li" data-l24-node-id="n-697d3baff9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.29">17.29 - SN 17.29 Rajju: A Rope</a></li><li class="l24-toc-li" data-l24-node-id="n-e6897fc017"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.30">17.30 - SN 17.30 Bhikkhu: A monk With Defilements Ended</a></li><li class="l24-toc-li" data-l24-node-id="n-5a280efa2a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.31">17.31 - SN 17.31 Bhindi: Schism</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">3. Tatiyavagga</td>
+<td class="eng-col">3. The Third Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.21" id="17.21"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.21 Mātugāma: A Female</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21. Mātugāmasutta</td>
+<td class="eng-col">21. A Female</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na tassa, bhikkhave, mātugāmo eko ekassa cittaṃ pariyādāya tiṭṭhati yassa lābhasakkārasiloko cittaṃ pariyādāya tiṭṭhati.</td>
+<td class="eng-col">Even if you’re alone with a female she might not occupy your mind, but possessions, honor and popularity would still occupy your mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.22" id="17.22"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.22 Kalyāṇī: The Finest Lady in the Land</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">22. Kalyāṇīsutta</td>
+<td class="eng-col">22. The Finest Lady in the Land</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na tassa, bhikkhave, janapadakalyāṇī ekā ekassa cittaṃ pariyādāya tiṭṭhati yassa lābhasakkārasiloko cittaṃ pariyādāya tiṭṭhati.</td>
+<td class="eng-col">Even if you’re alone with the finest lady in the land she might not occupy your mind, but possessions, honor and popularity would still occupy your mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.23" id="17.23"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.23 Ekaputtaka: An Only Son</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">23. Ekaputtakasutta</td>
+<td class="eng-col">23. An Only Son</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddhā, bhikkhave, upāsikā ekaputtakaṃ piyaṃ manāpaṃ evaṃ sammā āyācamānā āyāceyya:</td>
+<td class="eng-col">A faithful laywoman with a dear and beloved only son would rightly appeal to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tādiso, tāta, bhavāhi yādiso citto ca gahapati hatthako ca āḷavako’ti.</td>
+<td class="eng-col">‘My darling, please be like the householder Citta and Hatthaka of Aḷavī.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esā, bhikkhave, tulā etaṃ pamāṇaṃ mama sāvakānaṃ upāsakānaṃ, yadidaṃ citto ca gahapati hatthako ca āḷavako.</td>
+<td class="eng-col">These are a standard and a measure for my male lay disciples, that is, the householder Citta and Hatthaka of Aḷavī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho tvaṃ, tāta, agārasmā anagāriyaṃ pabbajasi;</td>
+<td class="eng-col">‘But my darling, if you go forth from the lay life to homelessness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tādiso, tāta, bhavāhi yādisā sāriputtamoggallānāti.</td>
+<td class="eng-col">please be like Sāriputta and Moggallāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esā, bhikkhave, tulā etaṃ pamāṇaṃ mama sāvakānaṃ bhikkhūnaṃ, yadidaṃ sāriputtamoggalānā.</td>
+<td class="eng-col">These are a standard and a measure for my monk disciples, that is, Sāriputta and Moggallāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā ca kho tvaṃ, tāta, sekhaṃ appattamānasaṃ lābhasakkārasiloko anupāpuṇātūti.</td>
+<td class="eng-col">‘And my darling, may you not come into possessions, honor, and popularity while you’re still a trainee and haven’t achieved your heart’s desire.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tañce, bhikkhave, bhikkhuṃ sekhaṃ appattamānasaṃ lābhasakkārasiloko anupāpuṇāti, so tassa hoti antarāyāya.</td>
+<td class="eng-col">If a trainee who hasn’t achieved their heart’s desire comes into possessions, honor, and popularity it’s an obstacle for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.24" id="17.24"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.24 Ekadhītu: An Only Daughter</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">24. Ekadhītusutta</td>
+<td class="eng-col">24. An Only Daughter</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddhā bhikkhave upāsikā ekaṃ dhītaraṃ piyaṃ manāpaṃ evaṃ sammā āyācamānā āyāceyya:</td>
+<td class="eng-col">A faithful laywoman with a dear and beloved only daughter would rightly appeal to her:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tādisā, ayye, bhavāhi yādisā khujjuttarā ca upāsikā veḷukaṇḍakiyā ca nandamātā’ti.</td>
+<td class="eng-col">‘My darling, please be like the laywomen Khujjuttarā and Veḷukaṇṭakī, Nanda’s mother.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esā, bhikkhave, tulā etaṃ pamāṇaṃ mama sāvikānaṃ upāsikānaṃ, yadidaṃ khujjuttarā ca upāsikā veḷukaṇḍakiyā ca nandamātā.</td>
+<td class="eng-col">These are a standard and a measure for my female lay disciples, that is, the laywomen Khujjuttarā and Veḷukaṇṭakī, Nanda’s mother.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho tvaṃ, ayye, agārasmā anagāriyaṃ pabbajasi;</td>
+<td class="eng-col">‘But my darling, if you go forth from the lay life to homelessness, please be like the nuns Khemā and Uppalavaṇṇā.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tādisā, ayye, bhavāhi yādisā khemā ca bhikkhunī uppalavaṇṇā cāti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esā, bhikkhave, tulā etaṃ pamāṇaṃ mama sāvikānaṃ bhikkhunīnaṃ, yadidaṃ khemā ca bhikkhunī uppalavaṇṇā ca.</td>
+<td class="eng-col">These are a standard and a measure for my nun disciples, that is, the nuns Khemā and Uppalavaṇṇā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā ca kho tvaṃ, ayye, sekhaṃ appattamānasaṃ lābhasakkārasiloko anupāpuṇātūti.</td>
+<td class="eng-col">‘And my darling, may you not come into possessions, honor, and popularity while you’re still a trainee and haven’t achieved your heart’s desire.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tañce, bhikkhave, bhikkhuniṃ sekhaṃ appattamānasaṃ lābhasakkārasiloko anupāpuṇāti, so tassā hoti antarāyāya.</td>
+<td class="eng-col">If a trainee who hasn’t achieved their heart’s desire comes into possessions, honor, and popularity it’s an obstacle for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.25" id="17.25"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.25 Samaṇabrāhmaṇa: Ascetics and Brahmins</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">25. Samaṇabrāhmaṇasutta</td>
+<td class="eng-col">25. Ascetics and Brahmins</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā lābhasakkārasilokassa assādañca ādīnavañca nissaraṇañca yathābhūtaṃ nappajānanti,</td>
+<td class="eng-col">“monks, there are ascetics and brahmins who don’t truly understand the gratification, drawback, and escape when it comes to possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca pana te āyasmantā sāmaññatthaṃ vā brahmaññatthaṃ vā diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharanti.</td>
+<td class="eng-col">I don’t regard them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā lābhasakkārasilokassa assādañca ādīnavañca nissaraṇañca yathābhūtaṃ pajānanti,</td>
+<td class="eng-col">There are ascetics and brahmins who do truly understand the gratification, drawback, and escape when it comes to possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te ca kho me, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu ceva samaṇasammatā brāhmaṇesu ca brāhmaṇasammatā, te ca panāyasmanto sāmaññatthañca brahmaññatthañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharantī”ti.</td>
+<td class="eng-col">I regard them as true ascetics and brahmins. Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.26" id="17.26"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.26 Dutiyasamaṇabrāhmaṇa: Ascetics and Brahmins (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">26. Dutiyasamaṇabrāhmaṇasutta</td>
+<td class="eng-col">26. Ascetics and Brahmins (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā lābhasakkārasilokassa samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ nappajānanti … pe …</td>
+<td class="eng-col">“There are ascetics and brahmins who don’t truly understand the origin, ending, gratification, drawback, and escape when it comes to possessions, honor, and popularity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānanti … pe …</td>
+<td class="eng-col">There are ascetics and brahmins who do truly understand …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃ abhiññā sacchikatvā upasampajja viharantī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.27" id="17.27"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.27 Tatiyasamaṇabrāhmaṇa: Ascetics and Brahmins (3rd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">27. Tatiyasamaṇabrāhmaṇasutta</td>
+<td class="eng-col">27. Ascetics and Brahmins (3rd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā lābhasakkārasilokaṃ yathābhūtaṃ nappajānanti, lābhasakkārasilokasamudayaṃ nappajānanti, lābhasakkārasilokanirodhaṃ nappajānanti, lābhasakkārasilokanirodhagāminiṃ paṭipadaṃ nappajānanti … pe …</td>
+<td class="eng-col">“There are ascetics and brahmins who don’t truly understand possessions, honor, and popularity, their origin, their cessation, and the path that leads to their cessation …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānanti … pe …</td>
+<td class="eng-col">There are ascetics and brahmins who do truly understand …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃ abhiññā sacchikatvā upasampajja viharantī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.28" id="17.28"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.28 Chavi: Skin</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">28. Chavisutta</td>
+<td class="eng-col">28. Skin</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhasakkārasiloko, bhikkhave, chaviṃ chindati, chaviṃ chetvā cammaṃ chindati, cammaṃ chetvā maṃsaṃ chindati, maṃsaṃ chetvā nhāruṃ chindati, nhāruṃ chetvā aṭṭhiṃ chindati, aṭṭhiṃ chetvā aṭṭhimiñjaṃ āhacca tiṭṭhati.</td>
+<td class="eng-col">They cut through the outer skin, the inner skin, the flesh, sinews, and bones, until they reach the marrow and stay pressing there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.29" id="17.29"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.29 Rajju: A Rope</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">29. Rajjusutta</td>
+<td class="eng-col">29. A Rope</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhasakkārasiloko, bhikkhave, chaviṃ chindati, chaviṃ chetvā cammaṃ chindati, cammaṃ chetvā maṃsaṃ chindati, maṃsaṃ chetvā nhāruṃ chindati, nhāruṃ chetvā aṭṭhiṃ chindati, aṭṭhiṃ chetvā aṭṭhimiñjaṃ āhacca tiṭṭhati.</td>
+<td class="eng-col">They cut through the outer skin, the inner skin, the flesh, sinews, and bones, until they reach the marrow and stay pressing there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, balavā puriso daḷhāya vāḷarajjuyā jaṅghaṃ veṭhetvā ghaṃseyya.</td>
+<td class="eng-col"> Suppose a strong man was to twist a tough horse-hair rope around your shin and tighten it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā chaviṃ chindeyya, chaviṃ chetvā cammaṃ chindeyya, cammaṃ chetvā maṃsaṃ chindeyya, maṃsaṃ chetvā nhāruṃ chindeyya, nhāruṃ chetvā aṭṭhiṃ chindeyya, aṭṭhiṃ chetvā aṭṭhimiñjaṃ āhacca tiṭṭheyya.</td>
+<td class="eng-col">It would cut through the outer skin, the inner skin, the flesh, sinews, and bones, until it reached the marrow and stayed pressing there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, bhikkhave, lābhasakkārasiloko chaviṃ chindati, chaviṃ chetvā cammaṃ chindati, cammaṃ chetvā maṃsaṃ chindati, maṃsaṃ chetvā nhāruṃ chindati, nhāruṃ chetvā aṭṭhiṃ chindati, aṭṭhiṃ chetvā aṭṭhimiñjaṃ āhacca tiṭṭhati.</td>
+<td class="eng-col">In the same way, possessions, honor, and popularity cut through the outer skin, the inner skin, the flesh, sinews, and bones, until they reach the marrow and stay pressing there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.30" id="17.30"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.30 Bhikkhu: A monk With Defilements Ended</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">30. Bhikkhusutta</td>
+<td class="eng-col">30. A monk With Defilements Ended</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yopi so, bhikkhave, bhikkhu arahaṃ khīṇāsavo tassapāhaṃ lābhasakkārasiloko antarāyāya vadāmī”ti.</td>
+<td class="eng-col">“monks, possessions, honor, and popularity are an obstacle even for a monk who is perfected, with defilements ended.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, āyasmā ānando bhagavantaṃ etadavoca:</td>
+<td class="eng-col">When he said this, Venerable Ānanda said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kissa pana, bhante, khīṇāsavassa bhikkhuno lābhasakkārasiloko antarāyāyā”ti?</td>
+<td class="eng-col">“Sir, what do possessions, honor, and popularity obstruct for a monk with defilements ended?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yā hissa sā, ānanda, akuppā cetovimutti nāhaṃ tassā lābhasakkārasilokaṃ antarāyāya vadāmi.</td>
+<td class="eng-col">“Ānanda, I don’t say that possessions, honor, and popularity obstruct the unshakable freedom of heart.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye ca khvassa, ānanda, appamattassa ātāpino pahitattassa viharato diṭṭhadhammasukhavihārā adhigatā tesāhamassa lābhasakkārasilokaṃ antarāyāya vadāmi.</td>
+<td class="eng-col">But I do say that possessions, honor, and popularity obstruct the achievement of pleasureful meditations in this very life for a meditator who is assiduous, ardent, and resolute.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, ānanda, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity—bitter and harsh, an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātihānanda, evaṃ sikkhitabbaṃ:</td>
+<td class="eng-col">So you should train like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘uppannaṃ lābhasakkārasilokaṃ pajahissāma, na ca no uppanno lābhasakkārasiloko cittaṃ pariyādāya ṭhassatī’ti.</td>
+<td class="eng-col">‘We will give up arisen possessions, honor, and popularity, and we won’t let them occupy our minds.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhi vo, ānanda, sikkhitabban”ti.</td>
+<td class="eng-col">That’s how you should train.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.31" id="17.31"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.31 Bhindi: Schism</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">31. Bhindisutta</td>
+<td class="eng-col">31. Schism</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhasakkārasilokena abhibhūto pariyādiṇṇacitto, bhikkhave, devadatto saṃghaṃ bhindi.</td>
+<td class="eng-col">Devadatta caused a schism in the Saṅgha because his mind was overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="17..4.."></div> <div class="end-of-section" title="end of section [17..3.. - SN 17 vagga 3 Tatiya: The Third Chapter]"><small><i>end of section [17..3.. - SN 17 vagga 3 Tatiya: The Third Chapter]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-1412a400cf" id="l24h-1412a400cf"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="17..4.. - SN 17 vagga 4 Catuttha: The Fourth Chapter">§</abbr> – SN 17 vagga 4 Catuttha: The Fourth Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-1006ae0171"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.32">17.32 - SN 17.32 Kusalamūla: Skillful Root</a></li><li class="l24-toc-li" data-l24-node-id="n-cc053e9be0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.33">17.33 - SN 17.33 Kusaladhamma: Skillful Quality</a></li><li class="l24-toc-li" data-l24-node-id="n-9b91e6fecd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.34">17.34 - SN 17.34 Sukkadhamma: Bright Quality</a></li><li class="l24-toc-li" data-l24-node-id="n-ebbc5934aa"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.35">17.35 - SN 17.35 Acirapakkanta: Shortly After He Left</a></li><li class="l24-toc-li" data-l24-node-id="n-6155edf40f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.36">17.36 - SN 17.36 Pañcarathasata: Five Hundred Carts</a></li><li class="l24-toc-li" data-l24-node-id="n-a6d6e5ffa3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#17.37">17.37 - SN 17.37 Mātu: Mother</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">4. Catutthavagga</td>
+<td class="eng-col">4. The Fourth Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.32" id="17.32"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.32 Kusalamūla: Skillful Root</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">32. Kusalamūlasutta</td>
+<td class="eng-col">32. Skillful Root</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhasakkārasilokena abhibhūtassa pariyādiṇṇacittassa, bhikkhave, devadattassa kusalamūlaṃ samucchedamagamā.</td>
+<td class="eng-col">Devadatta cut off his skillful root because his mind was overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.33" id="17.33"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.33 Kusaladhamma: Skillful Quality</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">33. Kusaladhammasutta</td>
+<td class="eng-col">33. Skillful Quality</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhasakkārasilokena abhibhūtassa pariyādiṇṇacittassa, bhikkhave, devadattassa kusalo dhammo samucchedamagamā.</td>
+<td class="eng-col">Devadatta cut off his skillful quality because his mind was overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.34" id="17.34"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.34 Sukkadhamma: Bright Quality</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">34. Sukkadhammasutta</td>
+<td class="eng-col">34. Bright Quality</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhasakkārasilokena abhibhūtassa pariyādiṇṇacittassa, bhikkhave, devadattassa sukko dhammo samucchedamagamā.</td>
+<td class="eng-col">Devadatta cut off his bright quality because his mind was overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.35" id="17.35"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.35 Acirapakkanta: Shortly After He Left</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">35. Acirapakkantasutta</td>
+<td class="eng-col">35. Shortly After He Left</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe pabbate acirapakkante devadatte.</td>
+<td class="eng-col">  At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain, not long after Devadatta had left.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā devadattaṃ ārabbha bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha spoke to the monks about Devadatta:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“attavadhāya, bhikkhave, devadattassa lābhasakkārasiloko udapādi, parābhavāya devadattassa lābhasakkārasiloko udapādi.</td>
+<td class="eng-col">“Possessions, honor, and popularity came to Devadatta for his own ruin and downfall.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, kadalī attavadhāya phalaṃ deti, parābhavāya phalaṃ deti;</td>
+<td class="eng-col"> It’s like a banana tree …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhikkhave, attavadhāya devadattassa lābhasakkārasiloko udapādi, parābhavāya devadattassa lābhasakkārasiloko udapādi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, veḷu attavadhāya phalaṃ deti, parābhavāya phalaṃ deti;</td>
+<td class="eng-col"> or a bamboo …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhikkhave, attavadhāya devadattassa lābhasakkārasiloko udapādi, parābhavāya devadattassa lābhasakkārasiloko udapādi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, naḷo attavadhāya phalaṃ deti, parābhavāya phalaṃ deti;</td>
+<td class="eng-col"> or a reed, all of which bear fruit to their own ruin and downfall …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhikkhave, attavadhāya devadattassa lābhasakkārasiloko udapādi, parābhavāya devadattassa lābhasakkārasiloko udapādi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, assatarī attavadhāya gabbhaṃ gaṇhāti, parābhavāya gabbhaṃ gaṇhāti;</td>
+<td class="eng-col"> It’s like a mule, which becomes pregnant to its own ruin and downfall.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhikkhave, attavadhāya devadattassa lābhasakkārasiloko udapādi, parābhavāya devadattassa lābhasakkārasiloko udapādi.</td>
+<td class="eng-col">In the same way, possessions, honor, and popularity came to Devadatta for his own ruin and downfall.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko.</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col">That’s how you should train.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Phalaṃ ve kadaliṃ hanti,</td>
+<td class="eng-col"> “The banana tree is destroyed by its own fruit,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phalaṃ veḷuṃ phalaṃ naḷaṃ;</td>
+<td class="eng-col">as are the bamboo and the reed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakkāro kāpurisaṃ hanti,</td>
+<td class="eng-col">Honor destroys a corrupt person,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gabbho assatariṃ yathā”ti.</td>
+<td class="eng-col">as pregnancy destroys a mule.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.36" id="17.36"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.36 Pañcarathasata: Five Hundred Carts</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">36. Pañcarathasatasutta</td>
+<td class="eng-col">36. Five Hundred Carts</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājagahe viharati veḷuvane kalandakanivāpe.</td>
+<td class="eng-col">  Near Rājagaha, in the Bamboo Grove, the squirrels’ feeding ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena devadattassa ajātasattukumāro pañcahi rathasatehi sāyaṃ pātaṃ upaṭṭhānaṃ gacchati, pañca ca thālipākasatāni bhattābhihāro abhiharīyati.</td>
+<td class="eng-col">Now at that time Prince Ajātasattu was going with five hundred carts in the morning and the evening to attend on Devadatta, presenting him with an offering of five hundred servings of food.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ:</td>
+<td class="eng-col">Then several monks went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“devadattassa, bhante, ajātasattukumāro pañcahi rathasatehi sāyaṃ pātaṃ upaṭṭhānaṃ gacchati, pañca ca thālipākasatāni bhattābhihāro abhiharīyatī”ti.</td>
+<td class="eng-col">“Sir, Prince Ajātasattu is going with five hundred carts in the morning and the evening to attend on Devadatta, presenting him with an offering of five hundred servings of food.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Mā, bhikkhave, devadattassa lābhasakkārasilokaṃ pihayittha.</td>
+<td class="eng-col">“monks, don’t envy Devadatta’s possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvakīvañca, bhikkhave, devadattassa ajātasattukumāro pañcahi rathasatehi sāyaṃ pātaṃ upaṭṭhānaṃ gamissati, pañca ca thālipākasatāni bhattābhihāro āharīyissati, hāniyeva, bhikkhave, devadattassa pāṭikaṅkhā kusalesu dhammesu, no vuddhi.</td>
+<td class="eng-col">As long as Prince Ajātasattu goes with five hundred carts in the morning and the evening to attend on Devadatta, presenting him with an offering of five hundred servings of food, Devadatta can expect decline, not growth, in skillful Dharmas.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, caṇḍassa kukkurassa nāsāya pittaṃ bhindeyyuṃ, evañhi so, bhikkhave, kukkuro bhiyyoso mattāya caṇḍataro assa;</td>
+<td class="eng-col"> If bile were to burst from a wild dog’s nose, it would become even wilder.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva, bhikkhave, yāvakīvañca devadattassa ajātasattukumāro pañcahi rathasatehi sāyaṃ pātaṃ upaṭṭhānaṃ gamissati, pañca ca thālipākasatāni bhattābhihāro āharīyissati, hāniyeva, bhikkhave, devadattassa pāṭikaṅkhā kusalesu dhammesu, no vuddhi.</td>
+<td class="eng-col">In the same way, as long as Prince Ajātasattu goes with five hundred carts in the morning and the evening to attend on Devadatta, presenting him with an offering of five hundred servings of food, Devadatta can expect decline, not growth, in skillful Dharmas.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko … pe …</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="17.37" id="17.37"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 17.37 Mātu: Mother</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">37. Mātusutta</td>
+<td class="eng-col">37. Mother</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal, bitter, and harsh. They’re an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, bhikkhave, ekaccaṃ puggalaṃ evaṃ cetasā ceto paricca pajānāmi:</td>
+<td class="eng-col">When I’ve comprehended the mind of a certain person, I understand:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na cāyamāyasmā mātupi hetu sampajānamusā bhāseyyā’ti.</td>
+<td class="eng-col">‘This venerable would not tell a deliberate lie even for the sake of their mother.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ passāmi aparena samayena lābhasakkārasilokena abhibhūtaṃ pariyādiṇṇacittaṃ sampajānamusā bhāsantaṃ.</td>
+<td class="eng-col">But some time later I see them tell a deliberate lie because their mind is overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity—bitter and harsh, an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha, bhikkhave, evaṃ sikkhitabbaṃ:</td>
+<td class="eng-col">So you should train like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘uppannaṃ lābhasakkārasilokaṃ pajahissāma.</td>
+<td class="eng-col">‘We will give up arisen possessions, honor, and popularity, and we won’t let them occupy our minds.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca no uppanno lābhasakkārasiloko cittaṃ pariyādāya ṭhassatī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col">That’s how you should train.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">38–​43. Pitusuttādichakka</td>
+<td class="eng-col">38–43. Father, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dāruṇo, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col">“Possessions, honor, and popularity are brutal, bitter, and harsh. They’re an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, bhikkhave, ekaccaṃ puggalaṃ evaṃ cetasā ceto paricca pajānāmi:</td>
+<td class="eng-col">When I’ve comprehended the mind of a certain person, I understand:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na cāyamāyasmā pitupi hetu … pe …</td>
+<td class="eng-col">‘This venerable would not tell a deliberate lie even for the sake of their father. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(vitthāretabbaṃ) …</td>
+<td class="eng-col">(To be expanded as in SN 17.37.)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhātupi hetu …</td>
+<td class="eng-col">brother …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhaginiyāpi hetu …</td>
+<td class="eng-col">sister …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puttassapi hetu …</td>
+<td class="eng-col">son …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhītuyāpi hetu …</td>
+<td class="eng-col">daughter …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajāpatiyāpi hetu sampajānamusā bhāseyyā’ti.</td>
+<td class="eng-col">wife.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ passāmi aparena samayena lābhasakkārasilokena abhibhūtaṃ pariyādiṇṇacittaṃ sampajānamusā bhāsantaṃ.</td>
+<td class="eng-col">But some time later I see them tell a deliberate lie because their mind is overcome and overwhelmed by possessions, honor, and popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dāruṇo kho, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.</td>
+<td class="eng-col">So brutal are possessions, honor, and popularity—bitter and harsh, an obstacle to reaching the supreme sanctuary.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha, bhikkhave, evaṃ sikkhitabbaṃ:</td>
+<td class="eng-col">So you should train like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘uppannaṃ lābhasakkārasilokaṃ pajahissāma, na ca no uppanno lābhasakkārasiloko cittaṃ pariyādāya ṭhassatī’ti.</td>
+<td class="eng-col">‘We will give up arisen possessions, honor, and popularity, and we won’t let them occupy our minds.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhi vo, bhikkhave, sikkhitabban”ti.</td>
+<td class="eng-col">That’s how you should train.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Lābhasakkārasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on possessions, honor, and popularity are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [17..4.. - SN 17 vagga 4 Catuttha: The Fourth Chapter]
+end of section [17.37 - SN 17.37 Mātu: Mother]"><small><i>end of section [17..4.. - SN 17 vagga 4 Catuttha: The Fourth Chapter]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

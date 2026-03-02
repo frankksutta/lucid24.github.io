@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#19" title="19 - SN 19 Lakkhaṇa Saṃyutta: Connected Discourses with Lakkhaṇa">SN 19 Lakkhaṇa</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#19..1.." title="19..1.. - SN 19 vagga 1 Paṭhama: The First Chapter">v1 Paṭhama</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.1" title="19.1 - SN 19.1 Aṭṭhi: A Skeleton">19.1 Aṭṭhi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.2" title="19.2 - SN 19.2 Pesi: A Piece of Meat">19.2 Pesi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.3" title="19.3 - SN 19.3 Piṇḍa: A Piece of Flesh">19.3 Piṇḍa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.4" title="19.4 - SN 19.4 Nicchavi: A Flayed Man">19.4 Nicchavi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.5" title="19.5 - SN 19.5 Asiloma: Sword Hairs">19.5 Asiloma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6" title="19.6 - SN 19.6 Satti: Spear Hairs">19.6 Satti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.7" title="19.7 - SN 19.7 Usuloma: Arrow Hairs">19.7 Usuloma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.8" title="19.8 - SN 19.8 Sūciloma: Needle Hairs">19.8 Sūciloma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.9" title="19.9 - SN 19.9 Dutiyasūciloma: Needle Hairs (2nd)">19.9 Dutiyasūciloma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.10" title="19.10 - SN 19.10 Kumbhaṇḍa: Pot Balls">19.10 Kumbhaṇḍa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#19..2.." title="19..2.. - SN 19 vagga 2 Dutiya: The Second Chapter">v2 Dutiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.11" title="19.11 - SN 19.11 Sasīsaka: Over His Head">19.11 Sasīsaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.12" title="19.12 - SN 19.12 Gūthakhāda: A Dung Eater">19.12 Gūthakhāda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.13" title="19.13 - SN 19.13 Nicchavitthi: A Flayed Woman">19.13 Nicchavitthi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.14" title="19.14 - SN 19.14 Maṅgulitthi: A Fishwife">19.14 Maṅgulitthi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.15" title="19.15 - SN 19.15 Okilinī: A Sweltering Woman">19.15 Okilinī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.16" title="19.16 - SN 19.16 Asīsaka: A Headless Trunk">19.16 Asīsaka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.17" title="19.17 - SN 19.17 Pāpabhikkhu: A Bad Monk">19.17 Pāpabhikkhu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.18" title="19.18 - SN 19.18 Pāpabhikkhunī: A Bad Nun">19.18 Pāpabhikkhunī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.19" title="19.19 - SN 19.19 Pāpasikkhamāna: A Bad Female Probationer">19.19 Pāpasikkhamāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.20" title="19.20 - SN 19.20 Pāpasāmaṇera: A Bad Male Novice">19.20 Pāpasāmaṇera</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.21" title="19.21 - SN 19.21 Pāpasāmaṇerī: A Bad Female Novice">19.21 Pāpasāmaṇerī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="19" id="19"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 19 Lakkhaṇa Saṃyutta: Connected Discourses with Lakkhaṇa</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1UI84YZGiDssPxTmRVFuLvgTY2f116Llo&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from b.sujato)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 19</td>
+<td class="eng-col">Linked Discourses 19</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="19..1.." id="19..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="19..1.. - SN 19 vagga 1 Paṭhama: The First Chapter">§</abbr> – SN 19 vagga 1 Paṭhama: The First Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-9a40dccd03"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.1">19.1 - SN 19.1 Aṭṭhi: A Skeleton</a></li><li class="l24-toc-li" data-l24-node-id="n-9ef5960a17"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-929056541c">19.2 - SN 19.2 Pesi: A Piece of Meat</a></li><li class="l24-toc-li" data-l24-node-id="n-80134bf979"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.3">19.3 - SN 19.3 Piṇḍa: A Piece of Flesh</a></li><li class="l24-toc-li" data-l24-node-id="n-7e09421add"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.4">19.4 - SN 19.4 Nicchavi: A Flayed Man</a></li><li class="l24-toc-li" data-l24-node-id="n-d17c3ff964"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.5">19.5 - SN 19.5 Asiloma: Sword Hairs</a></li><li class="l24-toc-li" data-l24-node-id="n-92094bd1e6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.6">19.6 - SN 19.6 Satti: Spear Hairs</a></li><li class="l24-toc-li" data-l24-node-id="n-0d80c1d42f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.7">19.7 - SN 19.7 Usuloma: Arrow Hairs</a></li><li class="l24-toc-li" data-l24-node-id="n-5868ff5873"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.8">19.8 - SN 19.8 Sūciloma: Needle Hairs</a></li><li class="l24-toc-li" data-l24-node-id="n-cf8c14abf8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.9">19.9 - SN 19.9 Dutiyasūciloma: Needle Hairs (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-1f02853fd2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.10">19.10 - SN 19.10 Kumbhaṇḍa: Pot Balls</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamavagga</td>
+<td class="eng-col">1. The First Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.1" id="19.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.1 Aṭṭhi: A Skeleton</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Aṭṭhisutta</td>
+<td class="eng-col">1. A Skeleton</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">  So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.</td>
+<td class="eng-col">At one time the Buddha was staying near Rājagaha, in the Bamboo Grove, the squirrels’ feeding ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā ca lakkhaṇo āyasmā ca mahāmoggallāno gijjhakūṭe pabbate viharanti.</td>
+<td class="eng-col">Now at that time Venerable Lakkhaṇa and Venerable Mahāmoggallāna were staying on the Vulture’s Peak Mountain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahāmoggallāno pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya yenāyasmā lakkhaṇo tenupasaṅkami; upasaṅkamitvā āyasmantaṃ lakkhaṇaṃ etadavoca:</td>
+<td class="eng-col">Then Mahāmoggallāna robed up in the morning and, taking his bowl and robe, went to Lakkhaṇa and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“āyāmāvuso lakkhaṇa, rājagahaṃ piṇḍāya pavisissāmā”ti.</td>
+<td class="eng-col">“Come, Reverend Lakkhaṇa, let’s enter Rājagaha for alms.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evamāvuso”ti kho āyasmā lakkhaṇo āyasmato mahāmoggallānassa paccassosi.</td>
+<td class="eng-col">“Yes, reverend,” Lakkhaṇa replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahāmoggallāno gijjhakūṭā pabbatā orohanto aññatarasmiṃ padese sitaṃ pātvākāsi.</td>
+<td class="eng-col">As Mahāmoggallāna was descending from Vulture’s Peak Mountain he smiled at a certain spot.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā lakkhaṇo āyasmantaṃ mahāmoggallānaṃ etadavoca:</td>
+<td class="eng-col">So Lakkhaṇa said to Mahāmoggallāna:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu kho, āvuso moggallāna, hetu ko paccayo sitassa pātukammāyā”ti?</td>
+<td class="eng-col">“What is the cause, Reverend Moggallāna, what is the reason you smiled?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Akālo kho, āvuso lakkhaṇa, etassa pañhassa.</td>
+<td class="eng-col">“Reverend Lakkhaṇa, it’s the wrong time for this question.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavato maṃ santike etaṃ pañhaṃ pucchā”ti.</td>
+<td class="eng-col">Ask me when we’re in the Buddha’s presence.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā ca lakkhaṇo āyasmā ca mahāmoggallāno rājagahe piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinno kho āyasmā lakkhaṇo āyasmantaṃ mahāmoggallānaṃ etadavoca:</td>
+<td class="eng-col">  Then Lakkhaṇa and Mahāmoggallāna wandered for alms in Rājagaha. After the meal, on their return from alms-round, they went to the Buddha, bowed, and sat down to one side. Lakkhaṇa said to Mahāmoggallāna:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāyasmā mahāmoggallāno gijjhakūṭā pabbatā orohanto aññatarasmiṃ padese sitaṃ pātvākāsi.</td>
+<td class="eng-col">“Just now, as Mahāmoggallāna was descending from Vulture’s Peak Mountain he smiled at a certain spot.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, āvuso moggallāna, hetu ko paccayo sitassa pātukammāyā”ti?</td>
+<td class="eng-col">What is the cause, Reverend Moggallāna, what is the reason you smiled?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ aṭṭhikasaṅkhalikaṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a skeleton flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā phāsuḷantarikāhi vitudenti vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing it, pecking and clawing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā sudaṃ aṭṭassaraṃ karoti.</td>
+<td class="eng-col">as it screeched in pain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘acchariyaṃ vata bho, abbhutaṃ vata bho.</td>
+<td class="eng-col">‘It’s incredible, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpopi nāma satto bhavissati.</td>
+<td class="eng-col">That there can be such a sentient being,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpopi nāma yakkho bhavissati.</td>
+<td class="eng-col">such an entity,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpopi nāma attabhāvapaṭilābho bhavissatī’”ti.</td>
+<td class="eng-col">such an incarnation!’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">  Then the Buddha said to the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“cakkhubhūtā vata, bhikkhave, sāvakā viharanti;</td>
+<td class="eng-col">“monks, there are disciples who live full of vision and knowledge,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ñāṇabhūtā vata, bhikkhave, sāvakā viharanti, yatra hi nāma sāvako evarūpaṃ ñassati vā dakkhati vā sakkhiṃ vā karissati.</td>
+<td class="eng-col">since a disciple knows, sees, and witnesses such a thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pubbeva me so, bhikkhave, satto diṭṭho ahosi, api cāhaṃ na byākāsiṃ.</td>
+<td class="eng-col">Formerly, I too saw that being, but I did not speak of it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañcetaṃ byākareyyaṃ, pare ca me na saddaheyyuṃ.</td>
+<td class="eng-col">For if I had spoken of it others would not have believed me,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye me na saddaheyyuṃ, tesaṃ taṃ assa dīgharattaṃ ahitāya dukkhāya.</td>
+<td class="eng-col">which would be for their lasting harm and suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Eso, bhikkhave, satto imasmiṃyeva rājagahe goghātako ahosi.</td>
+<td class="eng-col">That being used to be a cattle butcher right here in Rājagaha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa vipākena bahūni vassāni bahūni vassasatāni bahūni vassasahassāni bahūni vassasatasahassāni niraye paccitvā tasseva kammassa vipākāvasesena evarūpaṃ attabhāvapaṭilābhaṃ paṭisaṃvedayatī”ti.</td>
+<td class="eng-col">As a result of that deed he burned in hell for many years, many hundreds, many thousands, many hundreds of thousands of years. Now he experiences the residual result of that deed in such an incarnation.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Sabbesaṃ suttantānaṃ eseva peyyālo.)</td>
+<td class="eng-col">(All these discourses should be expanded like this.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="19.2"></div> <div class="end-of-section" title="end of section [19.1 - SN 19.1 Aṭṭhi: A Skeleton]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-929056541c" id="l24h-929056541c"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.2 Pesi: A Piece of Meat</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Pesisutta</td>
+<td class="eng-col">2. A Piece of Meat</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ maṃsapesiṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a piece of meat flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing it, pecking and clawing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as it screeched in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe goghātako ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a cattle butcher right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.3" id="19.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.3 Piṇḍa: A Piece of Flesh</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Piṇḍasutta</td>
+<td class="eng-col">3. A Piece of Flesh</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ maṃsapiṇḍaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a piece of flesh flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing it, pecking and clawing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as it screeched in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe sākuṇiko ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a bird hunter right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.4" id="19.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.4 Nicchavi: A Flayed Man</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Nicchavisutta</td>
+<td class="eng-col">4. A Flayed Man</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ nicchaviṃ purisaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a flayed man flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing it, pecking and clawing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe orabbhiko ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a sheep butcher right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.5" id="19.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.5 Asiloma: Sword Hairs</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Asilomasutta</td>
+<td class="eng-col">5. Sword Hairs</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ asilomaṃ purisaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col">  “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were swords flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te asī uppatitvā uppatitvā tasseva kāye nipatanti.</td>
+<td class="eng-col">And those swords kept rising up and falling on his body</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe sūkariko ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a pig butcher right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.6" id="19.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.6 Satti: Spear Hairs</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Sattisutta</td>
+<td class="eng-col">6. Spear Hairs</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ sattilomaṃ purisaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were spears flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa tā sattiyo uppatitvā uppatitvā tasseva kāye nipatanti.</td>
+<td class="eng-col">And those spears kept rising up and falling on his body</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe māgaviko ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a deer hunter right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.7" id="19.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.7 Usuloma: Arrow Hairs</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Usulomasutta</td>
+<td class="eng-col">7. Arrow Hairs</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ usulomaṃ purisaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were arrows flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te usū uppatitvā uppatitvā tasseva kāye nipatanti.</td>
+<td class="eng-col">And those arrows kept rising up and falling on his body</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe kāraṇiko ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a torturer right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.8" id="19.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.8 Sūciloma: Needle Hairs</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Sūcilomasutta</td>
+<td class="eng-col">8. Needle Hairs</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ sūcilomaṃ purisaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were needles flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa tā sūciyo uppatitvā uppatitvā tasseva kāye nipatanti.</td>
+<td class="eng-col">And those needles kept rising up and falling on his body</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe sūto ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a war herald right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.9" id="19.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.9 Dutiyasūciloma: Needle Hairs (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Dutiyasūcilomasutta</td>
+<td class="eng-col">9. Needle Hairs (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ sūcilomaṃ purisaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col">  “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were needles flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa tā sūciyo sīse pavisitvā mukhato nikkhamanti;</td>
+<td class="eng-col">The needles bored into his head and out his mouth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mukhe pavisitvā urato nikkhamanti;</td>
+<td class="eng-col">into his mouth and out his chest,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ure pavisitvā udarato nikkhamanti;</td>
+<td class="eng-col">into his chest and out his belly,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">udare pavisitvā ūrūhi nikkhamanti;</td>
+<td class="eng-col">into his belly and out his thighs,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ūrūsu pavisitvā jaṅghāhi nikkhamanti;</td>
+<td class="eng-col">into his thighs and out his calves,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jaṅghāsu pavisitvā pādehi nikkhamanti;</td>
+<td class="eng-col">and into his calves and out his feet.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">And he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe sūcako ahosi … pe ….</td>
+<td class="eng-col">“That being used to be an informant right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.10" id="19.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.10 Kumbhaṇḍa: Pot Balls</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Kumbhaṇḍasutta</td>
+<td class="eng-col">10. Pot Balls</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ kumbhaṇḍaṃ purisaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man with testicles as big as pots flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So gacchantopi teva aṇḍe khandhe āropetvā gacchati.</td>
+<td class="eng-col">When he was walking he had to lift his testicles on to his shoulder.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nisīdantopi tesveva aṇḍesu nisīdati.</td>
+<td class="eng-col">And when he sat down, he sat right on them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing him, pecking, plucking, and hacking</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe gāmakūṭako ahosi … pe ….</td>
+<td class="eng-col">“That being used to be a corrupt official right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="19..2.."></div> <div class="end-of-section" title="end of section [19..1.. - SN 19 vagga 1 Paṭhama: The First Chapter]"><small><i>end of section [19..1.. - SN 19 vagga 1 Paṭhama: The First Chapter]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-c05eab7fc8" id="l24h-c05eab7fc8"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="19..2.. - SN 19 vagga 2 Dutiya: The Second Chapter">§</abbr> – SN 19 vagga 2 Dutiya: The Second Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-94ce46400a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.11">19.11 - SN 19.11 Sasīsaka: Over His Head</a></li><li class="l24-toc-li" data-l24-node-id="n-30990f62bf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.12">19.12 - SN 19.12 Gūthakhāda: A Dung Eater</a></li><li class="l24-toc-li" data-l24-node-id="n-25a46e6323"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.13">19.13 - SN 19.13 Nicchavitthi: A Flayed Woman</a></li><li class="l24-toc-li" data-l24-node-id="n-eb51bcc89c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.14">19.14 - SN 19.14 Maṅgulitthi: A Fishwife</a></li><li class="l24-toc-li" data-l24-node-id="n-654c927beb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.15">19.15 - SN 19.15 Okilinī: A Sweltering Woman</a></li><li class="l24-toc-li" data-l24-node-id="n-ea15092a12"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.16">19.16 - SN 19.16 Asīsaka: A Headless Trunk</a></li><li class="l24-toc-li" data-l24-node-id="n-fd7b553932"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.17">19.17 - SN 19.17 Pāpabhikkhu: A Bad Monk</a></li><li class="l24-toc-li" data-l24-node-id="n-a1fef0bdd0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.18">19.18 - SN 19.18 Pāpabhikkhunī: A Bad Nun</a></li><li class="l24-toc-li" data-l24-node-id="n-ccd2d72379"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.19">19.19 - SN 19.19 Pāpasikkhamāna: A Bad Female Probationer</a></li><li class="l24-toc-li" data-l24-node-id="n-ac76be5217"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.20">19.20 - SN 19.20 Pāpasāmaṇera: A Bad Male Novice</a></li><li class="l24-toc-li" data-l24-node-id="n-63b4bdd47c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.21">19.21 - SN 19.21 Pāpasāmaṇerī: A Bad Female Novice</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyavagga</td>
+<td class="eng-col">2. The Second Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.11" id="19.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.11 Sasīsaka: Over His Head</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Sasīsakasutta</td>
+<td class="eng-col">11. Over His Head</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">   So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ rājagahe veḷuvane.</td>
+<td class="eng-col">At one time near Rājagaha in the Bamboo Grove ...</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ purisaṃ gūthakūpe sasīsakaṃ nimuggaṃ … pe …</td>
+<td class="eng-col">“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man sunk over his head in a sewer. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe pāradāriko ahosi … pe ….</td>
+<td class="eng-col">“That being used to be an adulterer right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.12" id="19.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.12 Gūthakhāda: A Dung Eater</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Gūthakhādasutta</td>
+<td class="eng-col">12. A Dung Eater</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ purisaṃ gūthakūpe nimuggaṃ ubhohi hatthehi gūthaṃ khādantaṃ … pe …</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man sunk in a sewer, eating dung with both hands. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe duṭṭhabrāhmaṇo ahosi.</td>
+<td class="eng-col">“That being used to be a nasty brahmin right here in Rājagaha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So kassapassa sammāsambuddhassa pāvacane bhikkhusaṃghaṃ bhattena nimantetvā doṇiyo gūthassa pūrāpetvā etadavoca—</td>
+<td class="eng-col">In the time of the Buddha Kassapa’s dispensation he invited the Saṅgha of monks for a meal. He filled a trough with dung and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aho bhonto yāvadatthaṃ bhuñjantu ceva harantu cā’ti … pe ….</td>
+<td class="eng-col">‘My good men, eat as much as you like, and take what’s left.’ …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.13" id="19.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.13 Nicchavitthi: A Flayed Woman</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Nicchavitthisutta</td>
+<td class="eng-col">13. A Flayed Woman</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ nicchaviṃ itthiṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a flayed woman flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing her, pecking, plucking, and hacking</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as she screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">esā, bhikkhave, itthī imasmiṃyeva rājagahe aticārinī ahosi … pe ….</td>
+<td class="eng-col">“That woman used to be an adulteress right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.14" id="19.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.14 Maṅgulitthi: A Fishwife</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Maṅgulitthisutta</td>
+<td class="eng-col">14. A Fishwife</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ itthiṃ duggandhaṃ maṅguliṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col">  “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a stinking fishwife flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing her, pecking, plucking, and hacking</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as she screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">esā, bhikkhave, itthī imasmiṃyeva rājagahe ikkhaṇikā ahosi … pe ….</td>
+<td class="eng-col">“That woman used to be a fortune-teller right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.15" id="19.15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.15 Okilinī: A Sweltering Woman</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Okilinīsutta</td>
+<td class="eng-col">15. A Sweltering Woman</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ itthiṃ uppakkaṃ okiliniṃ okiriniṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a scorched woman, sooty and sweaty, flying through the air,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as she screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">esā, bhikkhave, itthī kaliṅgassa rañño aggamahesī ahosi.</td>
+<td class="eng-col">“That woman used to be the king of Kaliṅga’s chief queen.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā issāpakatā sapattiṃ aṅgārakaṭāhena okiri … pe ….</td>
+<td class="eng-col">She was of jealous nature, and poured a brazier of hot coals over her co-wife. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.16" id="19.16"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.16 Asīsaka: A Headless Trunk</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">16. Asīsakasutta</td>
+<td class="eng-col">16. A Headless Trunk</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ asīsakaṃ kabandhaṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a headless trunk flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa ure akkhīni ceva honti mukhañca.</td>
+<td class="eng-col">Its eyes and mouth were on its chest.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti.</td>
+<td class="eng-col">Vultures, crows, and hawks kept chasing it, pecking and clawing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as it screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, satto imasmiṃyeva rājagahe hāriko nāma coraghātako ahosi … pe ….</td>
+<td class="eng-col">“That being used to be an executioner called Hārika right here in Rājagaha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.17" id="19.17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.17 Pāpabhikkhu: A Bad Monk</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">17. Pāpabhikkhusutta</td>
+<td class="eng-col">17. A Bad Monk</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ bhikkhuṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col">  “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a monk flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa saṅghāṭipi ādittā sampajjalitā sajotibhūtā, pattopi āditto sampajjalito sajotibhūto, kāyabandhanampi ādittaṃ sampajjalitaṃ sajotibhūtaṃ, kāyopi āditto sampajjalito sajotibhūto.</td>
+<td class="eng-col">His outer robe, bowl, belt, and body were burning, blazing, and glowing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sudaṃ aṭṭassaraṃ karoti … pe …</td>
+<td class="eng-col">as he screamed in pain. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eso, bhikkhave, bhikkhu kassapassa sammāsambuddhassa pāvacane pāpabhikkhu ahosi … pe ….</td>
+<td class="eng-col">“That monk used to be a bad monk in the time of Buddha Kassapa’s dispensation. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.18" id="19.18"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.18 Pāpabhikkhunī: A Bad Nun</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">18. Pāpabhikkhunīsutta</td>
+<td class="eng-col">18. A Bad Nun</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addasaṃ bhikkhuniṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col"> “I saw a nun flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassā saṅghāṭipi ādittā … pe …</td>
+<td class="eng-col">Her outer robe was burning …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpabhikkhunī ahosi … pe ….</td>
+<td class="eng-col">“She used to be a bad nun …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.19" id="19.19"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.19 Pāpasikkhamāna: A Bad Female Probationer</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">19. Pāpasikkhamānasutta</td>
+<td class="eng-col">19. A Bad Female Probationer</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addasaṃ sikkhamānaṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col"> “I saw a female probationer flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassā saṅghāṭipi ādittā … pe …</td>
+<td class="eng-col">Her outer robe was burning …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpasikkhamānā ahosi … pe ….</td>
+<td class="eng-col">“She used to be a bad female probationer …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.20" id="19.20"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.20 Pāpasāmaṇera: A Bad Male Novice</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">20. Pāpasāmaṇerasutta</td>
+<td class="eng-col">20. A Bad Male Novice</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addasaṃ sāmaṇeraṃ vehāsaṃ gacchantaṃ.</td>
+<td class="eng-col"> “I saw a male novice flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa saṅghāṭipi ādittā … pe …</td>
+<td class="eng-col">His outer robe was burning …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpasāmaṇero ahosi … pe ….</td>
+<td class="eng-col">“He used to be a bad male novice …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.21" id="19.21"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 19.21 Pāpasāmaṇerī: A Bad Female Novice</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21. Pāpasāmaṇerīsutta</td>
+<td class="eng-col">21. A Bad Female Novice</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, gijjhakūṭā pabbatā orohanto addasaṃ sāmaṇeriṃ vehāsaṃ gacchantiṃ.</td>
+<td class="eng-col"> “Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a female novice flying through the air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassā saṅghāṭipi ādittā sampajjalitā sajotibhūtā, pattopi āditto sampajjalito sajotibhūto, kāyabandhanampi ādittaṃ sampajjalitaṃ sajotibhūtaṃ, kāyopi āditto sampajjalito sajotibhūto.</td>
+<td class="eng-col">Her outer robe, bowl, belt, and body were burning, blazing, and glowing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā sudaṃ aṭṭassaraṃ karoti.</td>
+<td class="eng-col">as she screamed in pain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘acchariyaṃ vata bho, abbhutaṃ vata bho.</td>
+<td class="eng-col">‘It’s incredible, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpopi nāma satto bhavissati.</td>
+<td class="eng-col">That there can be such a sentient being,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpopi nāma yakkho bhavissati.</td>
+<td class="eng-col">such an entity,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpopi nāma attabhāvapaṭilābho bhavissatī’”ti.</td>
+<td class="eng-col">such an incarnation!’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">  Then the Buddha said to the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“cakkhubhūtā vata, bhikkhave, sāvakā viharanti;</td>
+<td class="eng-col">“monks, there are disciples who live full of vision and knowledge,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ñāṇabhūtā vata, bhikkhave, sāvakā viharanti, yatra hi nāma sāvako evarūpaṃ ñassati vā dakkhati vā sakkhiṃ vā karissati.</td>
+<td class="eng-col">since a disciple knows, sees, and witnesses such a thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pubbeva me sā, bhikkhave, sāmaṇerī diṭṭhā ahosi.</td>
+<td class="eng-col">Formerly, I too saw that female novice, but I did not speak of it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Api cāhaṃ na byākāsiṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañcetaṃ byākareyyaṃ, pare ca me na saddaheyyuṃ.</td>
+<td class="eng-col">For if I had spoken of it others would not have believed me,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye me na saddaheyyuṃ, tesaṃ taṃ assa dīgharattaṃ ahitāya dukkhāya.</td>
+<td class="eng-col">which would be for their lasting harm and suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esā, bhikkhave, sāmaṇerī kassapassa sammāsambuddhassa pāvacane pāpasāmaṇerī ahosi.</td>
+<td class="eng-col">That female novice used to be a bad female novice in the time of the Buddha Kassapa’s dispensation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā tassa kammassa vipākena bahūni vassāni bahūni vassasatāni bahūni vassasahassāni bahūni vassasatasahassāni niraye paccitvā tasseva kammassa vipākāvasesena evarūpaṃ attabhāvapaṭilābhaṃ paṭisaṃvedayatī”ti.</td>
+<td class="eng-col">As a result of that deed she burned in hell for many years, many hundreds, many thousands, many hundreds of thousands of years. Now she experiences the residual result of that deed in such an incarnation.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Lakkhaṇasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses with Lakkhaṇa are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [19..2.. - SN 19 vagga 2 Dutiya: The Second Chapter]"><small><i>end of section [19..2.. - SN 19 vagga 2 Dutiya: The Second Chapter]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

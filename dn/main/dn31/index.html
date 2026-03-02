@@ -1,0 +1,2204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#31" title="31 -  DN 31 Siṅgāla: Advice to Sigālaka">31 Siṅgāla</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.1" title="31.1 -  The Six Quarters">31.1 -  The Six Quarters</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.2" title="31.2 -  Four Corrupt Deeds">31.2 -  Four Corrupt Deeds</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.3" title="31.3 -  Four Grounds">31.3 -  Four Grounds</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.4" title="31.4 -  Six Drains on Wealth">31.4 -  Six Drains on Wealth</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.5" title="31.5 -  Six Drawbacks of Drinking">31.5 -  Six Drawbacks of Drinking</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.6" title="31.6 -  Six Drawbacks of Roaming the Streets at Night">31.6 -  Six Drawbacks of Roaming the Streets at Ni…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.7" title="31.7 -  Six Drawbacks of Festivals">31.7 -  Six Drawbacks of Festivals</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.8" title="31.8 -  Six Drawbacks of Gambling">31.8 -  Six Drawbacks of Gambling</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.9" title="31.9 -  Six Drawbacks of Bad Friends">31.9 -  Six Drawbacks of Bad Friends</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.10" title="31.10 -  Six Drawbacks of Laziness">31.10 -  Six Drawbacks of Laziness</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.11" title="31.11 -  Fake Friends">31.11 -  Fake Friends</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.12" title="31.12 -  Good-Hearted Friends">31.12 -  Good-Hearted Friends</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#31.13" title="31.13 -  Covering the Six Quarters">31.13 -  Covering the Six Quarters</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="31" id="31"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 31 Siṅgāla: Advice to Sigālaka</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3b19dd5a4f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.1">31.1 - The Six Quarters</a></li><li class="l24-toc-li" data-l24-node-id="n-7d95a9c4e3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.2">31.2 - Four Corrupt Deeds</a></li><li class="l24-toc-li" data-l24-node-id="n-2084ddd0d7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.3">31.3 - Four Grounds</a></li><li class="l24-toc-li" data-l24-node-id="n-0b360e6df3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.4">31.4 - Six Drains on Wealth</a></li><li class="l24-toc-li" data-l24-node-id="n-afbedf5357"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.5">31.5 - Six Drawbacks of Drinking</a></li><li class="l24-toc-li" data-l24-node-id="n-e284cad740"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.6">31.6 - Six Drawbacks of Roaming the Streets at Night</a></li><li class="l24-toc-li" data-l24-node-id="n-706da46833"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.7">31.7 - Six Drawbacks of Festivals</a></li><li class="l24-toc-li" data-l24-node-id="n-de6e5e2cbb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.8">31.8 - Six Drawbacks of Gambling</a></li><li class="l24-toc-li" data-l24-node-id="n-3839a3ec25"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.9">31.9 - Six Drawbacks of Bad Friends</a></li><li class="l24-toc-li" data-l24-node-id="n-5d39b7f85d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#31.10">31.10 - Six Drawbacks of Laziness</a></li><li class="l24-toc-li" data-l24-node-id="n-3881becf51"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-edd4d85421">31.11 - Fake Friends</a></li><li class="l24-toc-li" data-l24-node-id="n-6018822a02"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-08172bca67">31.12 - Good-Hearted Friends</a></li><li class="l24-toc-li" data-l24-node-id="n-ae5af62cc1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b562b172f3">31.13 - Covering the Six Quarters</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6tKQItXywCgIDqNUGzSEL1X5uAd7Gg1w6GiwSgnUo_NM3tGOSEm-8SRXGQzr0bco5pMNtOQ1dffalKknEo89447-yVsZUaNlQgpiWMoiDmAe8tTSfV9Z8i7MaiDGaihW7bKuyTgVOkAzIe-Ik_fMCKfRPotL-7p6ZAfJNi5gdENu3S5vX6t1lIh9vvNM/s320/m3.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 31</td>
+<td class="eng-col">Long Discourses 31</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Siṅgālasutta</td>
+<td class="eng-col">Advice to Sigālaka</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.</td>
+<td class="eng-col">At one time the Buddha was staying near Rājagaha, in the Bamboo Grove, the squirrels’ feeding ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena siṅgālako gahapatiputto kālasseva uṭṭhāya rājagahā nikkhamitvā allavattho allakeso pañjaliko puthudisā namassati—</td>
+<td class="eng-col">Now at that time the householder’s son Sigālaka rose early and left Rājagaha. With his clothes and hair all wet, he raised his joined palms to revere the quarters—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puratthimaṃ disaṃ dakkhiṇaṃ disaṃ pacchimaṃ disaṃ uttaraṃ disaṃ heṭṭhimaṃ disaṃ uparimaṃ disaṃ.</td>
+<td class="eng-col">east, south, west, north, below, and above.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya rājagahaṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">   Then the Buddha robed up in the morning and, taking his bowl and robe, entered Rājagaha for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho bhagavā siṅgālakaṃ gahapatiputtaṃ kālasseva vuṭṭhāya rājagahā nikkhamitvā allavatthaṃ allakesaṃ pañjalikaṃ puthudisā namassantaṃ—</td>
+<td class="eng-col">He saw Sigālaka revering the quarters</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puratthimaṃ disaṃ dakkhiṇaṃ disaṃ pacchimaṃ disaṃ uttaraṃ disaṃ heṭṭhimaṃ disaṃ uparimaṃ disaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvā siṅgālakaṃ gahapatiputtaṃ etadavoca:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho tvaṃ, gahapatiputta, kālasseva vuṭṭhāya rājagahā nikkhamitvā allavattho allakeso pañjaliko puthudisā namassasi—</td>
+<td class="eng-col">“Householder’s son, why are you revering the quarters in this way?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puratthimaṃ disaṃ dakkhiṇaṃ disaṃ pacchimaṃ disaṃ uttaraṃ disaṃ heṭṭhimaṃ disaṃ uparimaṃ disan”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pitā maṃ, bhante, kālaṃ karonto evaṃ avaca:</td>
+<td class="eng-col">“Sir, on his deathbed my father said to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘disā, tāta, namasseyyāsī’ti.</td>
+<td class="eng-col">‘My dear, please revere the quarters.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So kho ahaṃ, bhante, pituvacanaṃ sakkaronto garuṃ karonto mānento pūjento kālasseva uṭṭhāya rājagahā nikkhamitvā allavattho allakeso pañjaliko puthudisā namassāmi—</td>
+<td class="eng-col">Honoring, respecting, and venerating my father’s words, I rose early and left Rājagaha and, with my clothes and hair all wet, raised my joined palms to revere the quarters—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puratthimaṃ disaṃ dakkhiṇaṃ disaṃ pacchimaṃ disaṃ uttaraṃ disaṃ heṭṭhimaṃ disaṃ uparimaṃ disan”ti.</td>
+<td class="eng-col">east, south, west, north, below, and above.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.1" id="31.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.1 – The Six Quarters</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Cha disā</td>
+<td class="eng-col">1. The Six Quarters</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho, gahapatiputta, ariyassa vinaye evaṃ cha disā namassitabbā”ti.</td>
+<td class="eng-col"> “Householder’s son, that’s not how the six quarters should be revered in the training of the noble one.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yathā kathaṃ pana, bhante, ariyassa vinaye cha disā namassitabbā?</td>
+<td class="eng-col">“But sir, how should the six quarters be revered in the training of the noble one?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu me, bhante, bhagavā tathā dhammaṃ desetu, yathā ariyassa vinaye cha disā namassitabbā”ti.</td>
+<td class="eng-col">Sir, please teach me this.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tena hi, gahapatiputta, suṇohi sādhukaṃ manasikarohi bhāsissāmī”ti.</td>
+<td class="eng-col"> “Well then, householder’s son, listen and pay close attention, I will speak.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”ti kho siṅgālako gahapatiputto bhagavato paccassosi.</td>
+<td class="eng-col">“Yes, sir,” replied Sigālaka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, gahapatiputta, ariyasāvakassa cattāro kammakilesā pahīnā honti, catūhi ca ṭhānehi pāpakammaṃ na karoti, cha ca bhogānaṃ apāyamukhāni na sevati, so evaṃ cuddasa pāpakāpagato chaddisāpaṭicchādī</td>
+<td class="eng-col">  “Householder’s son, a noble disciple gives up four corrupt deeds, doesn’t do bad deeds on four grounds, and avoids six drains on wealth. When they’ve left these fourteen bad things behind they have the six quarters covered.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ubholokavijayāya paṭipanno hoti. Tassa ayañceva loko āraddho hoti paro ca loko.</td>
+<td class="eng-col">They’re practicing to win in both worlds, and they succeed in this world and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col">When their body breaks up, after death, they’re reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.2" id="31.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.2 – Four Corrupt Deeds</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Cattāro kammakilesā</td>
+<td class="eng-col">2. Four Corrupt Deeds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamassa cattāro kammakilesā pahīnā honti?</td>
+<td class="eng-col"> What four corrupt deeds have they given up?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāṇātipāto kho, gahapatiputta, kammakileso, adinnādānaṃ kammakileso, kāmesumicchācāro kammakileso, musāvādo kammakileso.</td>
+<td class="eng-col">Killing living creatures, stealing, sexual misconduct, and lying: these are corrupt deeds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imassa cattāro kammakilesā pahīnā hontī”ti.</td>
+<td class="eng-col">These are the four corrupt deeds they’ve given up.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pāṇātipāto adinnādānaṃ,</td>
+<td class="eng-col">  “Killing, stealing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Musāvādo ca vuccati;</td>
+<td class="eng-col">telling lies,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paradāragamanañceva,</td>
+<td class="eng-col">and committing adultery:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nappasaṃsanti paṇḍitā”ti.</td>
+<td class="eng-col">astute people don’t praise these things.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.3" id="31.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.3 – Four Grounds</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Catuṭhānaṃ</td>
+<td class="eng-col">3. Four Grounds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamehi catūhi ṭhānehi pāpakammaṃ na karoti?</td>
+<td class="eng-col">  “On what four grounds do they not do bad deeds?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Chandāgatiṃ gacchanto pāpakammaṃ karoti, dosāgatiṃ gacchanto pāpakammaṃ karoti, mohāgatiṃ gacchanto pāpakammaṃ karoti, bhayāgatiṃ gacchanto pāpakammaṃ karoti.</td>
+<td class="eng-col">One does bad deeds prejudiced by favoritism, hostility, stupidity, and cowardice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho, gahapatiputta, ariyasāvako neva chandāgatiṃ gacchati, na dosāgatiṃ gacchati, na mohāgatiṃ gacchati, na bhayāgatiṃ gacchati;</td>
+<td class="eng-col">When a noble disciple is not prejudiced by favoritism, hostility, stupidity, and cowardice,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi catūhi ṭhānehi pāpakammaṃ na karotī”ti.</td>
+<td class="eng-col">they don’t do bad deeds on these four grounds.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Chandā dosā bhayā mohā,</td>
+<td class="eng-col"> “If you act against the teaching</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo dhammaṃ ativattati;</td>
+<td class="eng-col">out of favoritism, hostility, cowardice, or stupidity,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nihīyati yaso tassa,</td>
+<td class="eng-col">your fame shrinks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāḷapakkheva candimā.</td>
+<td class="eng-col">like the moon in the dark fortnight.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Chandā dosā bhayā mohā,</td>
+<td class="eng-col"> If you don’t act against the teaching</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo dhammaṃ nātivattati;</td>
+<td class="eng-col">out of favoritism, hostility, cowardice, and stupidity,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āpūrati yaso tassa,</td>
+<td class="eng-col">your fame swells,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukkapakkheva candimā”ti.</td>
+<td class="eng-col">like the moon in the bright fortnight.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.4" id="31.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.4 – Six Drains on Wealth</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Cha apāyamukhāni</td>
+<td class="eng-col">4. Six Drains on Wealth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamāni cha bhogānaṃ apāyamukhāni na sevati?</td>
+<td class="eng-col">  “What six drains on wealth do they avoid?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Surāmerayamajjappamādaṭṭhānānuyogo kho, gahapatiputta, bhogānaṃ apāyamukhaṃ, vikālavisikhācariyānuyogo bhogānaṃ apāyamukhaṃ, samajjābhicaraṇaṃ bhogānaṃ apāyamukhaṃ, jūtappamādaṭṭhānānuyogo bhogānaṃ apāyamukhaṃ, pāpamittānuyogo bhogānaṃ apāyamukhaṃ, ālasyānuyogo bhogānaṃ apāyamukhaṃ.</td>
+<td class="eng-col">Habitually engaging in the following things is a drain on wealth: drinking alcohol; roaming the streets at night; frequenting festivals; gambling; bad friends; laziness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.5" id="31.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.5 – Six Drawbacks of Drinking</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Surāmerayassa cha ādīnavā</td>
+<td class="eng-col">5. Six Drawbacks of Drinking</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha khome, gahapatiputta, ādīnavā surāmerayamajjappamādaṭṭhānānuyoge.</td>
+<td class="eng-col">   There are these six drawbacks of habitually drinking alcohol.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sandiṭṭhikā dhanajāni, kalahappavaḍḍhanī, rogānaṃ āyatanaṃ, akittisañjananī, kopīnanidaṃsanī, paññāya dubbalikaraṇītveva chaṭṭhaṃ padaṃ bhavati.</td>
+<td class="eng-col">Immediate loss of wealth, promotion of quarrels, susceptibility to illness, disrepute, indecent exposure; and weakened wisdom is the sixth thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, gahapatiputta, cha ādīnavā surāmerayamajjappamādaṭṭhānānuyoge.</td>
+<td class="eng-col">These are the six drawbacks of habitually drinking alcohol.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.6" id="31.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.6 – Six Drawbacks of Roaming the Streets at Night</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Vikālacariyāya cha ādīnavā</td>
+<td class="eng-col">6. Six Drawbacks of Roaming the Streets at Night</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha khome, gahapatiputta, ādīnavā vikālavisikhācariyānuyoge.</td>
+<td class="eng-col">  There are these six drawbacks of roaming the streets at night.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Attāpissa agutto arakkhito hoti, puttadāropissa agutto arakkhito hoti, sāpateyyampissa aguttaṃ arakkhitaṃ hoti, saṅkiyo ca hoti pāpakesu ṭhānesu, abhūtavacanañca tasmiṃ rūhati, bahūnañca dukkhadhammānaṃ purakkhato hoti.</td>
+<td class="eng-col">Yourself, your partners and children, and your property are all left unguarded. You’re suspected of bad deeds. Untrue rumors spread about you. You’re at the forefront of many things that entail suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, gahapatiputta, cha ādīnavā vikālavisikhācariyānuyoge.</td>
+<td class="eng-col">These are the six drawbacks of roaming the streets at night.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.7" id="31.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.7 – Six Drawbacks of Festivals</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Samajjābhicaraṇassa cha ādīnavā</td>
+<td class="eng-col">7. Six Drawbacks of Festivals</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha khome, gahapatiputta, ādīnavā samajjābhicaraṇe.</td>
+<td class="eng-col">  There are these six drawbacks of frequenting festivals.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kva naccaṃ, kva gītaṃ, kva vāditaṃ, kva akkhānaṃ, kva pāṇissaraṃ, kva kumbhathunanti.</td>
+<td class="eng-col">You’re always thinking: ‘Where’s the dancing? Where’s the singing? Where’s the music? Where are the stories? Where’s the applause? Where are the kettle-drums?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, gahapatiputta, cha ādīnavā samajjābhicaraṇe.</td>
+<td class="eng-col">These are the six drawbacks of frequenting festivals.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.8" id="31.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.8 – Six Drawbacks of Gambling</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Jūtappamādassa cha ādīnavā</td>
+<td class="eng-col">8. Six Drawbacks of Gambling</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha khome, gahapatiputta, ādīnavā jūtappamādaṭṭhānānuyoge.</td>
+<td class="eng-col">  There are these six drawbacks of habitually gambling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jayaṃ veraṃ pasavati, jino vittamanusocati, sandiṭṭhikā dhanajāni, sabhāgatassa vacanaṃ na rūhati, mittāmaccānaṃ paribhūto hoti, āvāhavivāhakānaṃ apatthito hoti:</td>
+<td class="eng-col">Victory breeds enmity. The loser mourns their money. There is immediate loss of wealth. A gambler’s word carries no weight in public assembly. Friends and colleagues treat them with contempt. And no-one wants to marry a gambler, for they think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘akkhadhutto ayaṃ purisapuggalo nālaṃ dārabharaṇāyā’ti.</td>
+<td class="eng-col">‘This individual is a gambler—they’re not able to support a partner.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, gahapatiputta, cha ādīnavā jūtappamādaṭṭhānānuyoge.</td>
+<td class="eng-col">These are the six drawbacks of habitually gambling.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.9" id="31.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.9 – Six Drawbacks of Bad Friends</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Pāpamittatāya cha ādīnavā</td>
+<td class="eng-col">9. Six Drawbacks of Bad Friends</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha khome, gahapatiputta, ādīnavā pāpamittānuyoge.</td>
+<td class="eng-col">   There are these six drawbacks of bad friends.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye dhuttā, ye soṇḍā, ye pipāsā, ye nekatikā, ye vañcanikā, ye sāhasikā. Tyāssa mittā honti te sahāyā.</td>
+<td class="eng-col">You become friends and companions with those who are scoundrels, drunkards, addicts, frauds, swindlers, and thugs.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, gahapatiputta, cha ādīnavā pāpamittānuyoge.</td>
+<td class="eng-col">These are the six drawbacks of bad friends.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="31.10" id="31.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.10 – Six Drawbacks of Laziness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Ālasyassa cha ādīnavā</td>
+<td class="eng-col">10. Six Drawbacks of Laziness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha khome, gahapatiputta, ādīnavā ālasyānuyoge.</td>
+<td class="eng-col">  There are these six drawbacks of habitual laziness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atisītanti kammaṃ na karoti, atiuṇhanti kammaṃ na karoti, atisāyanti kammaṃ na karoti, atipātoti kammaṃ na karoti, atichātosmīti kammaṃ na karoti, atidhātosmīti kammaṃ na karoti.</td>
+<td class="eng-col">You don’t get your work done because you think: ‘It’s too cold! It’s too hot. It’s too late! It’s too early! I’m too hungry! I’m too full!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa evaṃ kiccāpadesabahulassa viharato anuppannā ceva bhogā nuppajjanti, uppannā ca bhogā parikkhayaṃ gacchanti.</td>
+<td class="eng-col">By dwelling on so many excuses for not working, you don’t make any more money, and the money you already have runs out.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, gahapatiputta, cha ādīnavā ālasyānuyoge”ti.</td>
+<td class="eng-col">These are the six drawbacks of habitual laziness.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Hoti pānasakhā nāma,</td>
+<td class="eng-col"> “Some are just drinking buddies,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti sammiyasammiyo;</td>
+<td class="eng-col">some call you their dear, dear friend,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca atthesu jātesu,</td>
+<td class="eng-col">but a true friend is one</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sahāyo hoti so sakhā.</td>
+<td class="eng-col">who stands by you in need.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ussūraseyyā paradārasevanā,</td>
+<td class="eng-col"> Sleeping late, adultery,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Verappasavo ca anatthatā ca;</td>
+<td class="eng-col">making enemies, harmfulness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāpā ca mittā sukadariyatā ca,</td>
+<td class="eng-col">bad friends, and avarice:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ete cha ṭhānā purisaṃ dhaṃsayanti.</td>
+<td class="eng-col">these six grounds ruin a person.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pāpamitto pāpasakho,</td>
+<td class="eng-col"> With bad friends, bad companions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpaācāragocaro;</td>
+<td class="eng-col">bad conduct, hanging out in bad places,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asmā lokā paramhā ca,</td>
+<td class="eng-col">a man falls to ruin</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ubhayā dhaṃsate naro.</td>
+<td class="eng-col">in both this world and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Akkhitthiyo vāruṇī naccagītaṃ,</td>
+<td class="eng-col"> Dice, women, drink, song and dance;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Divā soppaṃ pāricariyā akāle;</td>
+<td class="eng-col">sleeping by day and roaming at night;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāpā ca mittā sukadariyatā ca,</td>
+<td class="eng-col">bad friends, and avarice:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ete cha ṭhānā purisaṃ dhaṃsayanti.</td>
+<td class="eng-col">these six grounds ruin a person.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Akkhehi dibbanti suraṃ pivanti,</td>
+<td class="eng-col">  They play dice and drink liquor,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yantitthiyo pāṇasamā paresaṃ;</td>
+<td class="eng-col">and consort with women loved by others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nihīnasevī na ca vuddhasevī,</td>
+<td class="eng-col">Associating with the worse, not the better,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nihīyate kāḷapakkheva cando.</td>
+<td class="eng-col">they diminish like the waning moon.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yo vāruṇī addhano akiñcano,</td>
+<td class="eng-col"> A drunkard, broke, and destitute,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pipāso pivaṃ papāgato;</td>
+<td class="eng-col">thirsty, drinking in the bar,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Udakamiva iṇaṃ vigāhati,</td>
+<td class="eng-col">drowning in debt,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akulaṃ kāhiti khippamattano.</td>
+<td class="eng-col">will quickly lose their way.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Na divā soppasīlena,</td>
+<td class="eng-col"> When you’re in the habit of sleeping late,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rattimuṭṭhānadessinā;</td>
+<td class="eng-col">seeing night as time to rise,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Niccaṃ mattena soṇḍena,</td>
+<td class="eng-col">and always getting drunk,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakkā āvasituṃ gharaṃ.</td>
+<td class="eng-col">you can’t keep up the household life.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atisītaṃ atiuṇhaṃ,</td>
+<td class="eng-col"> ‘Too cold, too hot,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atisāyamidaṃ ahu;</td>
+<td class="eng-col">too late,’ they say.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti vissaṭṭhakammante,</td>
+<td class="eng-col">When the young neglect their work like this,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthā accenti māṇave.</td>
+<td class="eng-col">riches pass them by.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yodha sītañca uṇhañca,</td>
+<td class="eng-col"> But one who considers hot and cold</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tiṇā bhiyyo na maññati;</td>
+<td class="eng-col">as nothing more than blades of grass—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karaṃ purisakiccāni,</td>
+<td class="eng-col">he does his manly duty,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so sukhaṃ na vihāyatī”ti.</td>
+<td class="eng-col">and happiness never fails.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="31.11"></div> <div class="end-of-section" title="end of section [31.10 -  Six Drawbacks of Laziness]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-edd4d85421" id="l24h-edd4d85421"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.11 – Fake Friends</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Mittapatirūpaka</td>
+<td class="eng-col">11. Fake Friends</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Cattārome, gahapatiputta, amittā mittapatirūpakā veditabbā.</td>
+<td class="eng-col">  “Householder’s son, you should recognize these four enemies disguised as friends:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññadatthuharo amitto mittapatirūpako veditabbo, vacīparamo amitto mittapatirūpako veditabbo, anuppiyabhāṇī amitto mittapatirūpako veditabbo, apāyasahāyo amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col">the taker, the talker, the flatterer, the spender.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi aññadatthuharo amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col">   You can recognize a fake friend who’s all take on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aññadatthuharo hoti,</td>
+<td class="eng-col"> Your possessions end up theirs.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appena bahumicchati;</td>
+<td class="eng-col">Giving little, they expect a lot.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhayassa kiccaṃ karoti,</td>
+<td class="eng-col">They do their duty out of fear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sevati atthakāraṇā.</td>
+<td class="eng-col">They associate for their own advantage.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi aññadatthuharo amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col"> You can recognize a fake friend who’s all take on these four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi vacīparamo amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col">  You can recognize a fake friend who’s all talk on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atītena paṭisantharati, anāgatena paṭisantharati, niratthakena saṅgaṇhāti, paccuppannesu kiccesu byasanaṃ dasseti.</td>
+<td class="eng-col">They’re hospitable in the past. They’re hospitable in the future. They’re full of meaningless pleasantries. When something needs doing in the present they point to their own misfortune.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi vacīparamo amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col">You can recognize a fake friend who’s all talk on these four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi anuppiyabhāṇī amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col">  You can recognize a fake friend who’s a flatterer on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāpakampissa anujānāti, kalyāṇampissa anujānāti, sammukhāssa vaṇṇaṃ bhāsati, parammukhāssa avaṇṇaṃ bhāsati.</td>
+<td class="eng-col">They support you equally in doing bad and doing good. They praise you to your face, and put you down behind your back.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi anuppiyabhāṇī amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col">You can recognize a fake friend who’s a flatterer on these four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi apāyasahāyo amitto mittapatirūpako veditabbo.</td>
+<td class="eng-col">  You can recognize a fake friend who’s a spender on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Surāmerayamajjappamādaṭṭhānānuyoge sahāyo hoti, vikālavisikhācariyānuyoge sahāyo hoti, samajjābhicaraṇe sahāyo hoti, jūtappamādaṭṭhānānuyoge sahāyo hoti.</td>
+<td class="eng-col">They accompany you when drinking, roaming the streets at night, frequenting festivals, and gambling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi apāyasahāyo amitto mittapatirūpako veditabbo”ti.</td>
+<td class="eng-col">You can recognize a fake friend who’s a spender on these four grounds.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aññadatthuharo mitto,</td>
+<td class="eng-col"> “One friend is all take,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo ca mitto vacīparo;</td>
+<td class="eng-col">another all talk;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anuppiyañca yo āha,</td>
+<td class="eng-col">one’s just a flatterer,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">apāyesu ca yo sakhā.</td>
+<td class="eng-col">and one’s a friend who spends.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ete amitte cattāro,</td>
+<td class="eng-col"> An astute person understands</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iti viññāya paṇḍito;</td>
+<td class="eng-col">these four enemies for what they are</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ārakā parivajjeyya,</td>
+<td class="eng-col">and keeps them at a distance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">maggaṃ paṭibhayaṃ yathā”ti.</td>
+<td class="eng-col">as they’d shun a risky road.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="31.12"></div> <div class="end-of-section" title="end of section [31.11 -  Fake Friends]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-08172bca67" id="l24h-08172bca67"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.12 – Good-Hearted Friends</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Suhadamitta</td>
+<td class="eng-col">12. Good-Hearted Friends</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Cattārome, gahapatiputta, mittā suhadā veditabbā.</td>
+<td class="eng-col">   “Householder’s son, you should recognize these four good-hearted friends:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upakāro mitto suhado veditabbo, samānasukhadukkho mitto suhado veditabbo, atthakkhāyī mitto suhado veditabbo, anukampako mitto suhado veditabbo.</td>
+<td class="eng-col">the helper, the friend in good times and bad, the counselor, and the one who’s compassionate.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi upakāro mitto suhado veditabbo.</td>
+<td class="eng-col">  You can recognize a good-hearted friend who’s a helper on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pamattaṃ rakkhati, pamattassa sāpateyyaṃ rakkhati, bhītassa saraṇaṃ hoti, uppannesu kiccakaraṇīyesu taddiguṇaṃ bhogaṃ anuppadeti.</td>
+<td class="eng-col">They guard you when you’re negligent. They guard your property when you’re negligent. They keep you safe in times of danger. When something needs doing, they supply you with twice the money you need.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi upakāro mitto suhado veditabbo.</td>
+<td class="eng-col">You can recognize a good-hearted friend who’s a helper on these four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi samānasukhadukkho mitto suhado veditabbo.</td>
+<td class="eng-col">  You can recognize a good-hearted friend who’s the same in good times and bad on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Guyhamassa ācikkhati, guyhamassa parigūhati, āpadāsu na vijahati, jīvitaṃpissa atthāya pariccattaṃ hoti.</td>
+<td class="eng-col">They tell you secrets. They keep your secrets. They don’t abandon you in times of trouble. They’d even give their life for you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi samānasukhadukkho mitto suhado veditabbo.</td>
+<td class="eng-col">You can recognize a good-hearted friend who’s the same in good times and bad on these four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi atthakkhāyī mitto suhado veditabbo.</td>
+<td class="eng-col">  You can recognize a good-hearted friend who’s a counselor on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāpā nivāreti, kalyāṇe niveseti, assutaṃ sāveti, saggassa maggaṃ ācikkhati.</td>
+<td class="eng-col">They keep you from doing bad. They support you in doing good. They teach you what you do not know. They explain the path to heaven.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi atthakkhāyī mitto suhado veditabbo.</td>
+<td class="eng-col">You can recognize a good-hearted friend who’s a counselor on these four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catūhi kho, gahapatiputta, ṭhānehi anukampako mitto suhado veditabbo.</td>
+<td class="eng-col">  You can recognize a good-hearted friend who’s compassionate on four grounds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhavenassa na nandati, bhavenassa nandati, avaṇṇaṃ bhaṇamānaṃ nivāreti, vaṇṇaṃ bhaṇamānaṃ pasaṃsati.</td>
+<td class="eng-col">They don’t delight in your misfortune. They delight in your good fortune. They keep others from criticizing you. They encourage praise of you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, catūhi ṭhānehi anukampako mitto suhado veditabbo”ti.</td>
+<td class="eng-col">You can recognize a good-hearted friend who’s compassionate on these four grounds.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Upakāro ca yo mitto,</td>
+<td class="eng-col">  “A friend who’s a helper,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhe dukkhe ca yo sakhā;</td>
+<td class="eng-col">one the same in both pleasure and pain,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthakkhāyī ca yo mitto,</td>
+<td class="eng-col">a friend of good counsel,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo ca mittānukampako.</td>
+<td class="eng-col">and one of compassion;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Etepi mitte cattāro,</td>
+<td class="eng-col"> an astute person understands</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iti viññāya paṇḍito;</td>
+<td class="eng-col">these four friends for what they are</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakkaccaṃ payirupāseyya,</td>
+<td class="eng-col">and carefully looks after them,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mātā puttaṃva orasaṃ;</td>
+<td class="eng-col">like a mother the child at her breast.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṇḍito sīlasampanno,</td>
+<td class="eng-col">The astute and virtuous</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jalaṃ aggīva bhāsati.</td>
+<td class="eng-col">shine like a burning flame.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhoge saṃharamānassa,</td>
+<td class="eng-col"> They pick up riches as bees</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhamarasseva irīyato;</td>
+<td class="eng-col">roaming round pick up pollen.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhogā sannicayaṃ yanti,</td>
+<td class="eng-col">And their riches proceed to grow,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vammikovupacīyati.</td>
+<td class="eng-col">like an ant-hill piling up.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ bhoge samāhatvā,</td>
+<td class="eng-col"> In gathering wealth like this,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">alamatto kule gihī;</td>
+<td class="eng-col">a householder does enough for their family.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Catudhā vibhaje bhoge,</td>
+<td class="eng-col">And they’d hold on to friends</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sa ve mittāni ganthati.</td>
+<td class="eng-col">by dividing their wealth in four.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ekena bhoge bhuñjeyya,</td>
+<td class="eng-col"> One portion is to enjoy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dvīhi kammaṃ payojaye;</td>
+<td class="eng-col">Two parts invest in work.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Catutthañca nidhāpeyya,</td>
+<td class="eng-col">And the fourth should be kept</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āpadāsu bhavissatī”ti.</td>
+<td class="eng-col">for times of trouble.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="31.13"></div> <div class="end-of-section" title="end of section [31.12 -  Good-Hearted Friends]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b562b172f3" id="l24h-b562b172f3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">31.13 – Covering the Six Quarters</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Chaddisāpaṭicchādanakaṇḍa</td>
+<td class="eng-col">13. Covering the Six Quarters</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kathañca, gahapatiputta, ariyasāvako chaddisāpaṭicchādī hoti?</td>
+<td class="eng-col">   “And how, householder’s son, does a noble disciple cover the six quarters?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha imā, gahapatiputta, disā veditabbā.</td>
+<td class="eng-col">These six quarters should be recognized:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puratthimā disā mātāpitaro veditabbā, dakkhiṇā disā ācariyā veditabbā, pacchimā disā puttadārā veditabbā, uttarā disā mittāmaccā veditabbā, heṭṭhimā disā dāsakammakarā veditabbā, uparimā disā samaṇabrāhmaṇā veditabbā.</td>
+<td class="eng-col">parents as the east, teachers as the south, partner and children as the west, friends and colleagues as the north, bondservants and workers as beneath, and ascetics and brahmins as above.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcahi kho, gahapatiputta, ṭhānehi puttena puratthimā disā mātāpitaro paccupaṭṭhātabbā—</td>
+<td class="eng-col">  A child should serve their parents as the eastern quarter in five ways, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhato ne bharissāmi, kiccaṃ nesaṃ karissāmi, kulavaṃsaṃ ṭhapessāmi, dāyajjaṃ paṭipajjāmi, atha vā pana petānaṃ kālaṅkatānaṃ dakkhiṇaṃ anuppadassāmīti.</td>
+<td class="eng-col">‘I will support those who supported me. I’ll do my duty for them. I’ll maintain the family traditions. I’ll take care of the inheritance. When they have passed away, I’ll make an offering on their behalf.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi puttena puratthimā disā mātāpitaro paccupaṭṭhitā pañcahi ṭhānehi puttaṃ anukampanti.</td>
+<td class="eng-col">Parents served by the children in these five ways show compassion to them in five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāpā nivārenti, kalyāṇe nivesenti, sippaṃ sikkhāpenti, patirūpena dārena saṃyojenti, samaye dāyajjaṃ niyyādenti.</td>
+<td class="eng-col">They keep them from doing bad. They support them in doing good. They train them in a profession. They transfer the inheritance in due time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi puttena puratthimā disā mātāpitaro paccupaṭṭhitā imehi pañcahi ṭhānehi puttaṃ anukampanti.</td>
+<td class="eng-col">Parents served by their children in these five ways show compassion to them in these five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evamassa esā puratthimā disā paṭicchannā hoti khemā appaṭibhayā.</td>
+<td class="eng-col">And that’s how the eastern quarter is covered, kept safe and free of peril.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcahi kho, gahapatiputta, ṭhānehi antevāsinā dakkhiṇā disā ācariyā paccupaṭṭhātabbā—</td>
+<td class="eng-col">   A student should serve their teacher as the southern quarter in five ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uṭṭhānena upaṭṭhānena sussusāya pāricariyāya sakkaccaṃ sippapaṭiggahaṇena.</td>
+<td class="eng-col">by rising for them, by serving them, by listening well, by looking after them, and by carefully learning their profession.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi antevāsinā dakkhiṇā disā ācariyā paccupaṭṭhitā pañcahi ṭhānehi antevāsiṃ anukampanti—</td>
+<td class="eng-col">Teachers served by their students in these five ways show compassion to them in five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suvinītaṃ vinenti, suggahitaṃ gāhāpenti, sabbasippassutaṃ samakkhāyino bhavanti, mittāmaccesu paṭiyādenti, disāsu parittāṇaṃ karonti.</td>
+<td class="eng-col">They make sure they’re well trained and well educated. They clearly explain all the knowledge of the profession. They introduce them to their friends and colleagues. They provide protection in every region.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi antevāsinā dakkhiṇā disā ācariyā paccupaṭṭhitā imehi pañcahi ṭhānehi antevāsiṃ anukampanti.</td>
+<td class="eng-col">Teachers served by their students in these five ways show compassion to them in these five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evamassa esā dakkhiṇā disā paṭicchannā hoti khemā appaṭibhayā.</td>
+<td class="eng-col">And that’s how the southern quarter is covered, kept safe and free of peril.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcahi kho, gahapatiputta, ṭhānehi sāmikena pacchimā disā bhariyā paccupaṭṭhātabbā—</td>
+<td class="eng-col">  A husband should serve his wife as the western quarter in five ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammānanāya anavamānanāya anaticariyāya issariyavossaggena alaṅkārānuppadānena.</td>
+<td class="eng-col">by treating her with honor, by not looking down on her, by not being unfaithful, by relinquishing sovereignty to her, and by presenting her with adornments.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi sāmikena pacchimā disā bhariyā paccupaṭṭhitā pañcahi ṭhānehi sāmikaṃ anukampati—</td>
+<td class="eng-col">A wife served by her husband in these five ways shows compassion to him in five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">susaṃvihitakammantā ca hoti, saṅgahitaparijanā ca, anaticārinī ca, sambhatañca anurakkhati, dakkhā ca hoti analasā sabbakiccesu.</td>
+<td class="eng-col">She’s well-organized in her work. She manages the domestic help. She’s not unfaithful. She protects his earnings. She’s expert and tireless in all her duties.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi sāmikena pacchimā disā bhariyā paccupaṭṭhitā imehi pañcahi ṭhānehi sāmikaṃ anukampati.</td>
+<td class="eng-col">A wife served by her husband in these five ways shows compassion to him in these five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evamassa esā pacchimā disā paṭicchannā hoti khemā appaṭibhayā.</td>
+<td class="eng-col">And that’s how the western quarter is covered, kept safe and free of peril.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcahi kho, gahapatiputta, ṭhānehi kulaputtena uttarā disā mittāmaccā paccupaṭṭhātabbā—</td>
+<td class="eng-col">  A respectable person should serve their friends and colleagues as the northern quarter in five ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dānena peyyavajjena atthacariyāya samānattatāya avisaṃvādanatāya.</td>
+<td class="eng-col">giving, kind speech, taking care, equality, and not using tricky words.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi kulaputtena uttarā disā mittāmaccā paccupaṭṭhitā pañcahi ṭhānehi kulaputtaṃ anukampanti—</td>
+<td class="eng-col">Friends and colleagues served by a respectable person in these five ways show compassion to them in five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pamattaṃ rakkhanti, pamattassa sāpateyyaṃ rakkhanti, bhītassa saraṇaṃ honti, āpadāsu na vijahanti, aparapajā cassa paṭipūjenti.</td>
+<td class="eng-col">They guard them when they’re negligent. They guard their property when they’re negligent. They keep them safe in times of danger. They don’t abandon them in times of trouble. They honor their descendants.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi kulaputtena uttarā disā mittāmaccā paccupaṭṭhitā imehi pañcahi ṭhānehi kulaputtaṃ anukampanti.</td>
+<td class="eng-col">Friends and colleagues served by a respectable person in these five ways show compassion to them in these five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evamassa esā uttarā disā paṭicchannā hoti khemā appaṭibhayā.</td>
+<td class="eng-col">And that’s how the northern quarter is covered, kept safe and free of peril.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcahi kho, gahapatiputta, ṭhānehi ayyirakena heṭṭhimā disā dāsakammakarā paccupaṭṭhātabbā—</td>
+<td class="eng-col">   A master should serve their bondservants and workers as the lower quarter in five ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yathābalaṃ kammantasaṃvidhānena bhattavetanānuppadānena gilānupaṭṭhānena acchariyānaṃ rasānaṃ saṃvibhāgena samaye vossaggena.</td>
+<td class="eng-col">by organizing work according to ability, by paying food and wages, by nursing them when sick, by sharing special treats, and by giving time off work.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi ayyirakena heṭṭhimā disā dāsakammakarā paccupaṭṭhitā pañcahi ṭhānehi ayyirakaṃ anukampanti—</td>
+<td class="eng-col">Bondservants and workers served by a master in these five ways show compassion to them in five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pubbuṭṭhāyino ca honti, pacchā nipātino ca, dinnādāyino ca, sukatakammakarā ca, kittivaṇṇaharā ca.</td>
+<td class="eng-col">They get up first, and go to bed last. They don’t steal. They do their work well. And they promote a good reputation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi ayyirakena heṭṭhimā disā dāsakammakarā paccupaṭṭhitā imehi pañcahi ṭhānehi ayyirakaṃ anukampanti.</td>
+<td class="eng-col">Bondservants and workers served by a master in these five ways show compassion to them in these five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evamassa esā heṭṭhimā disā paṭicchannā hoti khemā appaṭibhayā.</td>
+<td class="eng-col">And that’s how the lower quarter is covered, kept safe and free of peril.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcahi kho, gahapatiputta, ṭhānehi kulaputtena uparimā disā samaṇabrāhmaṇā paccupaṭṭhātabbā—</td>
+<td class="eng-col">  A respectable person should serve ascetics and brahmins as the upper quarter in five ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mettena kāyakammena mettena vacīkammena mettena manokammena anāvaṭadvāratāya āmisānuppadānena.</td>
+<td class="eng-col">by loving deeds of body, speech, and mind, by not turning them away at the gate, and by providing them with material needs.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi kulaputtena uparimā disā samaṇabrāhmaṇā paccupaṭṭhitā chahi ṭhānehi kulaputtaṃ anukampanti—</td>
+<td class="eng-col">Ascetics and brahmins served by a respectable person in these five ways show compassion to them in five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpā nivārenti, kalyāṇe nivesenti, kalyāṇena manasā anukampanti, assutaṃ sāventi, sutaṃ pariyodāpenti, saggassa maggaṃ ācikkhanti.</td>
+<td class="eng-col">They keep them from doing bad. They support them in doing good. They think of them with kindly thoughts. They teach them what they do not know. They clarify what they’ve already learned. They explain the path to heaven.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, gahapatiputta, pañcahi ṭhānehi kulaputtena uparimā disā samaṇabrāhmaṇā paccupaṭṭhitā imehi chahi ṭhānehi kulaputtaṃ anukampanti.</td>
+<td class="eng-col">Ascetics and brahmins served by a respectable person in these five ways show compassion to them in these five ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evamassa esā uparimā disā paṭicchannā hoti khemā appaṭibhayā”ti.</td>
+<td class="eng-col">And that’s how the upper quarter is covered, kept safe and free of peril.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Mātāpitā disā pubbā,</td>
+<td class="eng-col">  “Parents are the east,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ācariyā dakkhiṇā disā;</td>
+<td class="eng-col">teachers the south,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puttadārā disā pacchā,</td>
+<td class="eng-col">wives and child the west,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mittāmaccā ca uttarā.</td>
+<td class="eng-col">friends and colleagues the north,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dāsakammakarā heṭṭhā,</td>
+<td class="eng-col"> servants and workers below,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uddhaṃ samaṇabrāhmaṇā;</td>
+<td class="eng-col">and ascetics and brahmins above.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etā disā namasseyya,</td>
+<td class="eng-col">By honoring these quarters</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">alamatto kule gihī.</td>
+<td class="eng-col">a householder does enough for their family.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Paṇḍito sīlasampanno,</td>
+<td class="eng-col"> The astute and the virtuous,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṇho ca paṭibhānavā;</td>
+<td class="eng-col">the gentle and the articulate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nivātavutti atthaddho,</td>
+<td class="eng-col">the humble and the kind:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tādiso labhate yasaṃ.</td>
+<td class="eng-col">they’re who win glory.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Uṭṭhānako analaso,</td>
+<td class="eng-col"> The diligent, not lazy,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āpadāsu na vedhati;</td>
+<td class="eng-col">those not disturbed by troubles,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Acchinnavutti medhāvī,</td>
+<td class="eng-col">those consistent in conduct, the intelligent:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tādiso labhate yasaṃ.</td>
+<td class="eng-col">they’re who win glory.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṅgāhako mittakaro,</td>
+<td class="eng-col"> The inclusive, the makers of friends,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vadaññū vītamaccharo;</td>
+<td class="eng-col">the kind, those rid of stinginess,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Netā vinetā anunetā,</td>
+<td class="eng-col">those who lead, train, and persuade:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tādiso labhate yasaṃ.</td>
+<td class="eng-col">they’re who win glory.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dānañca peyyavajjañca,</td>
+<td class="eng-col"> Giving and kindly words,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthacariyā ca yā idha;</td>
+<td class="eng-col">taking care here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samānattatā ca dhammesu,</td>
+<td class="eng-col">and treating equally in worldly conditions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tattha tattha yathārahaṃ;</td>
+<td class="eng-col">as befits them in each case;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ete kho saṅgahā loke,</td>
+<td class="eng-col">these ways of being inclusive in the world</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rathassāṇīva yāyato.</td>
+<td class="eng-col">are like a moving chariot’s linchpin.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ete ca saṅgahā nāssu,</td>
+<td class="eng-col"> If there were no such ways of being inclusive,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na mātā puttakāraṇā;</td>
+<td class="eng-col">neither mother nor father</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Labhetha mānaṃ pūjaṃ vā,</td>
+<td class="eng-col">would be respected and honored</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pitā vā puttakāraṇā.</td>
+<td class="eng-col">for what they’ve done for their children.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yasmā ca saṅgahā ete,</td>
+<td class="eng-col">  But since these ways of being inclusive do exist,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammapekkhanti paṇḍitā;</td>
+<td class="eng-col">the astute do regard them well,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā mahattaṃ papponti,</td>
+<td class="eng-col">so they achieve greatness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāsaṃsā ca bhavanti te”ti.</td>
+<td class="eng-col">and are praised.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, siṅgālako gahapatiputto bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  When this was said, Sigālaka the householder’s son said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“abhikkantaṃ, bhante, abhikkantaṃ, bhante.</td>
+<td class="eng-col">“Excellent, sir! Excellent!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṃ bhagavatā anekapariyāyena dhammo pakāsito.</td>
+<td class="eng-col">As if he were righting the overturned, or revealing the hidden, or pointing out the path to the lost, or lighting a lamp in the dark so people with good eyes can see what’s there, the Buddha has made the teaching clear in many ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esāhaṃ, bhante, bhagavantaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅghañca.</td>
+<td class="eng-col">I go for refuge to the Buddha, to the teaching, and to the mendicant Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upāsakaṃ maṃ bhagavā dhāretu, ajjatagge pāṇupetaṃ saraṇaṃ gatan”ti.</td>
+<td class="eng-col">From this day forth, may the Buddha remember me as a lay follower who has gone for refuge for life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [31 -  DN 31 Siṅgāla: Advice to Sigālaka]
+end of section [31.13 -  Covering the Six Quarters]"><small><i>end of section [31 -  DN 31 Siṅgāla: Advice to Sigālaka]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

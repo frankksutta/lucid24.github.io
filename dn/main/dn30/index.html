@@ -1,0 +1,4822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#30" title="30 - DN 30 Lakkhaṇa: The Marks [of a Great Man]">30 Lakkhaṇa</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.1" title="30.1 -  Well-Planted Feet">30.1 -  Well-Planted Feet</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.2" title="30.2 -  Wheels on the Feet">30.2 -  Wheels on the Feet</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.3" title="30.3 – ..5  Projecting Heels, Etc.">30.3 – ..5  Projecting Heels, Etc.</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.6" title="30.6 -  Seven Bulges">30.6 -  Seven Bulges</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.7" title="30.7 -  ..8 Tender and Clinging Hands">30.7 -  ..8 Tender and Clinging Hands</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.9" title="30.9 -  ..10. Arched Feet and Upright Hair">30.9 -  ..10. Arched Feet and Upright Hair</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.11" title="30.11 -  Antelope Calves">30.11 -  Antelope Calves</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.12" title="30.12 -  Delicate Skin">30.12 -  Delicate Skin</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.13" title="30.13 -  Golden Skin">30.13 -  Golden Skin</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.14" title="30.14 -  Retracted Privates">30.14 -  Retracted Privates</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.15" title="30.15 –16. Equal Proportions and Touching the Knees">30.15 –16. Equal Proportions and Touching the Knee…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.17" title="30.17 –19. A Lion’s Chest, Etc.">30.17 –19. A Lion’s Chest, Etc.</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.20" title="30.20 -  Excellent Sense of Taste">30.20 -  Excellent Sense of Taste</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.21" title="30.21 –22. Deep Blue Eyes">30.21 –22. Deep Blue Eyes</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.23" title="30.23 -  Head Like a Turban">30.23 -  Head Like a Turban</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.24" title="30.24 –25. One Hair Per Pore, and a Tuft">30.24 –25. One Hair Per Pore, and a Tuft</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.26" title="30.26 –27. Forty Gapless Teeth">30.26 –27. Forty Gapless Teeth</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.28" title="30.28 –29. A Large Tongue and the Voice of Brahmā">30.28 –29. A Large Tongue and the Voice of Brahmā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.30" title="30.30 -  A Lion-Like Jaw">30.30 -  A Lion-Like Jaw</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#30.31" title="30.31 –32. Even and White Teeth">30.31 –32. Even and White Teeth</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="30" id="30"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 30 Lakkhaṇa: The Marks [of a Great Man]</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-b880a919a6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#30.1">30.1 - Well-Planted Feet</a></li><li class="l24-toc-li" data-l24-node-id="n-bca6df1546"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b7b3e96895">30.2 - Wheels on the Feet</a></li><li class="l24-toc-li" data-l24-node-id="n-0526bf8c78"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f9c2c2650f">30.3 – ..5 Projecting Heels, Etc.</a></li><li class="l24-toc-li" data-l24-node-id="n-ccfe3ba336"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-53baf21f6a">30.6 - Seven Bulges</a></li><li class="l24-toc-li" data-l24-node-id="n-569bc6d13b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-fbb77e026f">30.7 - ..8 Tender and Clinging Hands</a></li><li class="l24-toc-li" data-l24-node-id="n-ac6766814e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-cedfd9fedb">30.9 - ..10. Arched Feet and Upright Hair</a></li><li class="l24-toc-li" data-l24-node-id="n-e01a8d5f2f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-65a48a60a1">30.11 - Antelope Calves</a></li><li class="l24-toc-li" data-l24-node-id="n-237d979a9b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f0c3725c6d">30.12 - Delicate Skin</a></li><li class="l24-toc-li" data-l24-node-id="n-0ad6269b86"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-9c9886e249">30.13 - Golden Skin</a></li><li class="l24-toc-li" data-l24-node-id="n-45df70b53a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-614127888b">30.14 - Retracted Privates</a></li><li class="l24-toc-li" data-l24-node-id="n-d800ece4da"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f85be137bc">30.15 –16. Equal Proportions and Touching the Knees</a></li><li class="l24-toc-li" data-l24-node-id="n-07cc6f7aaf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0200930d8b">30.17 –19. A Lion’s Chest, Etc.</a></li><li class="l24-toc-li" data-l24-node-id="n-4bc7eb887f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2b2a53f887">30.20 - Excellent Sense of Taste</a></li><li class="l24-toc-li" data-l24-node-id="n-c09fd3c365"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-e410073814">30.21 –22. Deep Blue Eyes</a></li><li class="l24-toc-li" data-l24-node-id="n-91524e2f73"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f32aeaa5ad">30.23 - Head Like a Turban</a></li><li class="l24-toc-li" data-l24-node-id="n-220013a48c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c23b046167">30.24 –25. One Hair Per Pore, and a Tuft</a></li><li class="l24-toc-li" data-l24-node-id="n-990ec107a5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1f49248103">30.26 –27. Forty Gapless Teeth</a></li><li class="l24-toc-li" data-l24-node-id="n-6b775ce136"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c9d982b57b">30.28 –29. A Large Tongue and the Voice of Brahmā</a></li><li class="l24-toc-li" data-l24-node-id="n-98a607bc38"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-3cbecd4275">30.30 - A Lion-Like Jaw</a></li><li class="l24-toc-li" data-l24-node-id="n-020b9e7621"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-a591ea151d">30.31 –32. Even and White Teeth</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie_KFSn_LC0cG-hKxHWtQgbgcOGGr4amlL7_SQRFf6958W7Oxgm59WeUyTzaL8EDsKNbmb1nMT879JJa94fkfYzbmxFvTt_fI1Y57jcbtyqsEl9FhZUhS2I27cbdypmM6jcdpFM1xuMXBoBL6G4ejvAHPwOTl1_Gv0ppj98cX7wOj4h7ON828pyIqRl6Q/s320/_efb1b212-37d2-4ec9-a2fa-e403633994ea.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 30</td>
+<td class="eng-col">Long Discourses 30</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Lakkhaṇasutta</td>
+<td class="eng-col">The Marks of a Great Man</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the mendicants:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“Mendicants!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhaddante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Dvattiṃsimāni, bhikkhave, mahāpurisassa mahāpurisalakkhaṇāni, yehi samannāgatassa mahāpurisassa dveva gatiyo bhavanti anaññā.</td>
+<td class="eng-col"> “There are thirty-two marks of a great man. A great man who possesses these has only two possible destinies, no other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace agāraṃ ajjhāvasati, rājā hoti cakkavattī dhammiko dhammarājā cāturanto vijitāvī janapadatthāvariyappatto sattaratanasamannāgato.</td>
+<td class="eng-col">If he stays at home he becomes a king, a wheel-turning monarch, a just and principled king. His dominion extends to all four sides, he achieves stability in the country, and he possesses the seven treasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassimāni satta ratanāni bhavanti;</td>
+<td class="eng-col">He has the following seven treasures:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—cakkaratanaṃ hatthiratanaṃ assaratanaṃ maṇiratanaṃ itthiratanaṃ gahapatiratanaṃ pariṇāyakaratanameva sattamaṃ.</td>
+<td class="eng-col">the wheel, the elephant, the horse, the jewel, the woman, the treasurer, and the counselor as the seventh treasure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parosahassaṃ kho panassa puttā bhavanti sūrā vīraṅgarūpā parasenappamaddanā.</td>
+<td class="eng-col">He has over a thousand sons who are valiant and heroic, crushing the armies of his enemies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ pathaviṃ sāgarapariyantaṃ adaṇḍena asatthena dhammena abhivijiya ajjhāvasati.</td>
+<td class="eng-col">After conquering this land girt by sea, he reigns by principle, without rod or sword.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado.</td>
+<td class="eng-col">But if he goes forth from the lay life to homelessness, he becomes a perfected one, a fully awakened Buddha, who draws back the veil from the world.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamāni ca tāni, bhikkhave, dvattiṃsa mahāpurisassa mahāpurisalakkhaṇāni, yehi samannāgatassa mahāpurisassa dveva gatiyo bhavanti anaññā?</td>
+<td class="eng-col">   And what are the thirty-two marks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idha, bhikkhave, mahāpuriso suppatiṭṭhitapādo hoti. Yampi, bhikkhave, mahāpuriso suppatiṭṭhitapādo hoti, idampi, bhikkhave, mahāpurisassa mahāpurisalakkhaṇaṃ bhavati.</td>
+<td class="eng-col"> He has well-planted feet.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, bhikkhave, mahāpurisassa heṭṭhāpādatalesu cakkāni jātāni honti sahassārāni sanemikāni sanābhikāni sabbākāraparipūrāni. Yampi, bhikkhave, mahāpurisassa heṭṭhāpādatalesu cakkāni jātāni honti sahassārāni sanemikāni sanābhikāni sabbākāraparipūrāni, idampi, bhikkhave, mahāpurisassa mahāpurisalakkhaṇaṃ bhavati.</td>
+<td class="eng-col"> On the soles of his feet there are thousand-spoked wheels, with rims and hubs, complete in every detail.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, bhikkhave, mahāpuriso āyatapaṇhi hoti … pe …</td>
+<td class="eng-col">  He has projecting heels.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dīghaṅguli hoti …</td>
+<td class="eng-col">He has long fingers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mudutalunahatthapādo hoti …</td>
+<td class="eng-col">His hands and feet are tender.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jālahatthapādo hoti …</td>
+<td class="eng-col">His hands and feet cling gracefully.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ussaṅkhapādo hoti …</td>
+<td class="eng-col">His feet are arched.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">eṇijaṅgho hoti …</td>
+<td class="eng-col">His calves are like those of an antelope.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ṭhitakova anonamanto ubhohi pāṇitalehi jaṇṇukāni parimasati parimajjati …</td>
+<td class="eng-col">When standing upright and not bending over, the palms of both hands touch the knees.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kosohitavatthaguyho hoti …</td>
+<td class="eng-col">His private parts are retracted.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suvaṇṇavaṇṇo hoti kañcanasannibhattaco …</td>
+<td class="eng-col">He is gold colored; his skin has a golden sheen.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhumacchavi hoti, sukhumattā chaviyā rajojallaṃ kāye na upalimpati …</td>
+<td class="eng-col">He has delicate skin, so delicate that dust and dirt don’t stick to his body.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekekalomo hoti, ekekāni lomāni lomakūpesu jātāni …</td>
+<td class="eng-col">His hairs grow one per pore.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uddhaggalomo hoti, uddhaggāni lomāni jātāni nīlāni añjanavaṇṇāni kuṇḍalāvaṭṭāni dakkhiṇāvaṭṭakajātāni …</td>
+<td class="eng-col">His hairs stand up; they’re blue-black and curl clockwise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmujugatto hoti …</td>
+<td class="eng-col">His body is as straight as Brahmā’s.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sattussado hoti …</td>
+<td class="eng-col">He has bulging muscles in seven places.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sīhapubbaddhakāyo hoti …</td>
+<td class="eng-col">His chest is like that of a lion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citantaraṃso hoti …</td>
+<td class="eng-col">The gap between the shoulder-blades is filled in.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nigrodhaparimaṇḍalo hoti, yāvatakvassa kāyo tāvatakvassa byāmo yāvatakvassa byāmo tāvatakvassa kāyo …</td>
+<td class="eng-col">He has the proportional circumference of a banyan tree: the span of his arms equals the height of his body.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samavaṭṭakkhandho hoti …</td>
+<td class="eng-col">His torso is cylindrical.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasaggasaggī hoti …</td>
+<td class="eng-col">He has an excellent sense of taste.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sīhahanu hoti …</td>
+<td class="eng-col">His jaw is like that of a lion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattālīsadanto hoti …</td>
+<td class="eng-col">He has forty teeth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samadanto hoti …</td>
+<td class="eng-col">His teeth are even.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aviraḷadanto hoti …</td>
+<td class="eng-col">His teeth have no gaps.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">susukkadāṭho hoti …</td>
+<td class="eng-col">His teeth are perfectly white.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pahūtajivho hoti …</td>
+<td class="eng-col">He has a large tongue.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmassaro hoti karavīkabhāṇī …</td>
+<td class="eng-col">He has the voice of Brahmā, like a cuckoo’s call.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">abhinīlanetto hoti …</td>
+<td class="eng-col">His eyes are deep blue.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gopakhumo hoti …</td>
+<td class="eng-col">He has eyelashes like a cow’s.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uṇṇā bhamukantare jātā hoti, odātā mudutūlasannibhā. Yampi, bhikkhave, mahāpurisassa uṇṇā bhamukantare jātā hoti, odātā mudutūlasannibhā, idampi, bhikkhave, mahāpurisassa mahāpurisalakkhaṇaṃ bhavati.</td>
+<td class="eng-col">Between his eyebrows there grows a tuft, soft and white like cotton-wool.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, bhikkhave, mahāpuriso uṇhīsasīso hoti. Yampi, bhikkhave, mahāpuriso uṇhīsasīso hoti, idampi, bhikkhave, mahāpurisassa mahāpurisalakkhaṇaṃ bhavati.</td>
+<td class="eng-col">  His head is shaped like a turban.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imāni kho tāni, bhikkhave, dvattiṃsa mahāpurisassa mahāpurisalakkhaṇāni, yehi samannāgatassa mahāpurisassa dveva gatiyo bhavanti anaññā.</td>
+<td class="eng-col">  These are the thirty-two marks of a great man. A great man who possesses these has only two possible destinies, no other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imāni kho, bhikkhave, dvattiṃsa mahāpurisassa mahāpurisalakkhaṇāni bāhirakāpi isayo dhārenti, no ca kho te jānanti:</td>
+<td class="eng-col"> Seers outside of Buddhism remember these marks, but they do not know</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imassa kammassa kaṭattā idaṃ lakkhaṇaṃ paṭilabhatī’ti.</td>
+<td class="eng-col">the specific deeds performed in the past to obtain each mark.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="30.1" id="30.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.1 – Well-Planted Feet</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Suppatiṭṭhitapādatālakkhaṇaṃ</td>
+<td class="eng-col">1. Well-Planted Feet</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno daḷhasamādāno ahosi kusalesu dhammesu, avatthitasamādāno kāyasucarite vacīsucarite manosucarite dānasaṃvibhāge sīlasamādāne uposathupavāse matteyyatāya petteyyatāya sāmaññatāya brahmaññatāya kule jeṭṭhāpacāyitāya aññataraññataresu ca adhikusalesu dhammesu.</td>
+<td class="eng-col">   In some past lives, past existences, past abodes the Realized One was reborn as a human being. He firmly undertook and persisted in skillful behaviors such as good conduct by way of body, speech, giving and sharing, taking precepts, observing the sabbath, paying due respect to mother and father, ascetics and brahmins, honoring the elders in the family, and various other things pertaining to skillful behaviors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā ussannattā vipulattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col">Due to performing, accumulating, heaping up, and amassing those deeds, when his body broke up, after death, he was reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha aññe deve dasahi ṭhānehi adhiggaṇhāti dibbena āyunā dibbena vaṇṇena dibbena sukhena dibbena yasena dibbena ādhipateyyena dibbehi rūpehi dibbehi saddehi dibbehi gandhehi dibbehi rasehi dibbehi phoṭṭhabbehi.</td>
+<td class="eng-col">There he surpassed the other gods in ten respects: divine life span, beauty, happiness, glory, sovereignty, sights, sounds, smells, tastes, and touches.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati.</td>
+<td class="eng-col">When he passed away from there and came back to this state of existence he obtained this mark of a great man:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suppatiṭṭhitapādo hoti.</td>
+<td class="eng-col">he has well-planted feet.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṃ pādaṃ bhūmiyaṃ nikkhipati, samaṃ uddharati, samaṃ sabbāvantehi pādatalehi bhūmiṃ phusati.</td>
+<td class="eng-col">He places his foot on the ground evenly, raises it evenly, and touches the ground evenly with the whole sole of his foot.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī dhammiko dhammarājā cāturanto vijitāvī janapadatthāvariyappatto sattaratanasamannāgato.</td>
+<td class="eng-col">   Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassimāni satta ratanāni bhavanti;</td>
+<td class="eng-col">He has the following seven treasures:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—cakkaratanaṃ hatthiratanaṃ assaratanaṃ maṇiratanaṃ itthiratanaṃ gahapatiratanaṃ pariṇāyakaratanameva sattamaṃ.</td>
+<td class="eng-col">the wheel, the elephant, the horse, the jewel, the woman, the treasurer, and the counselor as the seventh treasure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parosahassaṃ kho panassa puttā bhavanti sūrā vīraṅgarūpā parasenappamaddanā.</td>
+<td class="eng-col">He has over a thousand sons who are valiant and heroic, crushing the armies of his enemies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ pathaviṃ sāgarapariyantaṃ akhilamanimittamakaṇṭakaṃ iddhaṃ phītaṃ khemaṃ sivaṃ nirabbudaṃ adaṇḍena asatthena dhammena abhivijiya ajjhāvasati.</td>
+<td class="eng-col">After conquering this land girt by sea—free of harassment by bandits, successful and prosperous, safe, blessed, and untroubled—he reigns by principle, without rod or sword.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akkhambhiyo hoti kenaci manussabhūtena paccatthikena paccāmittena.</td>
+<td class="eng-col">He can’t be stopped by any human foe or enemy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati.</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado.</td>
+<td class="eng-col">But if he goes forth from the lay life to homelessness, he becomes a perfected one, a fully awakened Buddha, who draws back the veil from the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akkhambhiyo hoti abbhantarehi vā bāhirehi vā paccatthikehi paccāmittehi rāgena vā dosena vā mohena vā samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmiṃ.</td>
+<td class="eng-col">He can’t be stopped by any foe or enemy whether internal or external; nor by greed, hate, or delusion; nor by any ascetic or brahmin or god or Māra or Brahmā or by anyone in the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sacce ca dhamme ca dame ca saṃyame,</td>
+<td class="eng-col"> “Truth, principle, self-control, and restraint;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Soceyyasīlālayuposathesu ca;</td>
+<td class="eng-col">purity, precepts, and observing the sabbath;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dāne ahiṃsāya asāhase rato,</td>
+<td class="eng-col">giving, harmlessness, delighting in non-violence—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Daḷhaṃ samādāya samattamācari.</td>
+<td class="eng-col">firmly undertaking these things, he lived accordingly.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena kammena divaṃ samakkami,</td>
+<td class="eng-col"> By means of these deeds he went to heaven,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhañca khiḍḍāratiyo ca anvabhi;</td>
+<td class="eng-col">where he enjoyed happiness and merriment.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato cavitvā punarāgato idha,</td>
+<td class="eng-col">After passing away from there to here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samehi pādehi phusī vasundharaṃ.</td>
+<td class="eng-col">he steps evenly on this rich earth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Byākaṃsu veyyañjanikā samāgatā,</td>
+<td class="eng-col"> The gathered soothsayers predicted</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samappatiṭṭhassa na hoti khambhanā;</td>
+<td class="eng-col">that there is no stopping one of such even tread,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gihissa vā pabbajitassa vā puna,</td>
+<td class="eng-col">as householder or renunciate.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ lakkhaṇaṃ bhavati tadatthajotakaṃ.</td>
+<td class="eng-col">That’s the meaning shown by this mark.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Akkhambhiyo hoti agāramāvasaṃ,</td>
+<td class="eng-col"> While living at home he cannot be stopped,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parābhibhū sattubhi nappamaddano;</td>
+<td class="eng-col">he defeats his foes, and cannot be beaten.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Manussabhūtenidha hoti kenaci,</td>
+<td class="eng-col">Due to the fruit of that deed,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akkhambhiyo tassa phalena kammuno.</td>
+<td class="eng-col">he cannot be stopped by any human.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sace ca pabbajjamupeti tādiso,</td>
+<td class="eng-col"> But if he chooses the life gone forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nekkhammachandābhirato vicakkhaṇo;</td>
+<td class="eng-col">seeing clearly, loving renunciation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aggo na so gacchati jātu khambhanaṃ,</td>
+<td class="eng-col">not even the best can hope to stop him;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Naruttamo esa hi tassa dhammatā”ti.</td>
+<td class="eng-col">this is the nature of the supreme person.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.2"></div> <div class="end-of-section" title="end of section [30.1 -  Well-Planted Feet]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b7b3e96895" id="l24h-b7b3e96895"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.2 – Wheels on the Feet</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Pādatalacakkalakkhaṇaṃ</td>
+<td class="eng-col">2. Wheels on the Feet</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahujanassa sukhāvaho ahosi, ubbegauttāsabhayaṃ apanuditā, dhammikañca rakkhāvaraṇaguttiṃ saṃvidhātā, saparivārañca dānaṃ adāsi.</td>
+<td class="eng-col">He brought happiness to many people, dispelling threats, terror, and danger, providing just protection and security, and giving gifts with all the trimmings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā ussannattā vipulattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Heṭṭhāpādatalesu cakkāni jātāni honti sahassārāni sanemikāni sanābhikāni sabbākāraparipūrāni suvibhattantarāni.</td>
+<td class="eng-col">on the soles of his feet there are thousand-spoked wheels, with rims and hubs, complete in every detail and well divided inside.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāparivāro hoti;</td>
+<td class="eng-col">He has a large following</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahāssa honti parivārā brāhmaṇagahapatikā negamajānapadā gaṇakamahāmattā anīkaṭṭhā dovārikā amaccā pārisajjā rājāno bhogiyā kumārā.</td>
+<td class="eng-col">of brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati.</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado.</td>
+<td class="eng-col">But if he goes forth from the lay life to homelessness, he becomes a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāparivāro hoti;</td>
+<td class="eng-col">He has a large following</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahāssa honti parivārā bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā asurā nāgā gandhabbā.</td>
+<td class="eng-col">of monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pure puratthā purimāsu jātisu,</td>
+<td class="eng-col"> “In olden days, in past lives,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Manussabhūto bahunaṃ sukhāvaho;</td>
+<td class="eng-col">he brought happiness to many people,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ubbhegauttāsabhayāpanūdano,</td>
+<td class="eng-col">ridding them of fear, terror, and danger,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Guttīsu rakkhāvaraṇesu ussuko.</td>
+<td class="eng-col">zealously guarding and protecting them.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena kammena divaṃ samakkami,</td>
+<td class="eng-col">  By means of these deeds he went to heaven,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhañca khiḍḍāratiyo ca anvabhi;</td>
+<td class="eng-col">where he enjoyed happiness and merriment.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato cavitvā punarāgato idha,</td>
+<td class="eng-col">After passing away from there to here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cakkāni pādesu duvesu vindati.</td>
+<td class="eng-col">wheels on his two feet are found,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samantanemīni sahassarāni ca,</td>
+<td class="eng-col"> all rimmed around and thousand-spoked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Byākaṃsu veyyañjanikā samāgatā;</td>
+<td class="eng-col">The gathered soothsayers predicted,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvā kumāraṃ satapuññalakkhaṇaṃ,</td>
+<td class="eng-col">seeing the prince with the hundred-fold mark of merits,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parivāravā hessati sattumaddano.</td>
+<td class="eng-col">that he’d have a following, subduing foes,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tathā hi cakkāni samantanemini,</td>
+<td class="eng-col"> which is why he has wheels all rimmed around.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace na pabbajjamupeti tādiso;</td>
+<td class="eng-col">If he doesn’t choose the life gone forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vatteti cakkaṃ pathaviṃ pasāsati,</td>
+<td class="eng-col">he’ll roll the wheel and rule the land.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassānuyantādha bhavanti khattiyā.</td>
+<td class="eng-col">The aristocrats will be his vassals,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mahāyasaṃ samparivārayanti naṃ,</td>
+<td class="eng-col"> flocking to his glory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace ca pabbajjamupeti tādiso;</td>
+<td class="eng-col">But if he chooses the life gone forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nekkhammachandābhirato vicakkhaṇo,</td>
+<td class="eng-col">seeing clearly, loving renunciation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Devā manussāsurasakkarakkhasā.</td>
+<td class="eng-col">the gods, humans, demons, Sakka, and monsters;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gandhabbanāgā vihagā catuppadā,</td>
+<td class="eng-col"> fairies and dragons, birds and beasts,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anuttaraṃ devamanussapūjitaṃ;</td>
+<td class="eng-col">will flock to his glory,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāyasaṃ samparivārayanti nan”ti.</td>
+<td class="eng-col">the supreme, honored by gods and humans.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.3"></div> <div class="end-of-section" title="end of section [30.2 -  Wheels on the Feet]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f9c2c2650f" id="l24h-f9c2c2650f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.3 – ..5  Projecting Heels, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3–5. Āyatapaṇhitāditilakkhaṇaṃ</td>
+<td class="eng-col">3–5. Projecting Heels, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāṇātipātaṃ pahāya pāṇātipātā paṭivirato ahosi nihitadaṇḍo nihitasattho lajjī dayāpanno, sabbapāṇabhūtahitānukampī vihāsi.</td>
+<td class="eng-col">He gave up killing living creatures, renouncing the rod and the sword. He was scrupulous and kind, living full of compassion for all living beings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā ussannattā vipulattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni tīṇi mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these three marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyatapaṇhi ca hoti, dīghaṅguli ca brahmujugatto ca.</td>
+<td class="eng-col">he has projecting heels, long fingers, and his body is as straight as Brahmā’s.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīghāyuko hoti ciraṭṭhitiko, dīghamāyuṃ pāleti, na sakkā hoti antarā jīvitā voropetuṃ kenaci manussabhūtena paccatthikena paccāmittena.</td>
+<td class="eng-col">He’s long lived, preserving his life for a long time. No human foe or enemy is able to take his life before his time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīghāyuko hoti ciraṭṭhitiko, dīghamāyuṃ pāleti, na sakkā hoti antarā jīvitā voropetuṃ paccatthikehi paccāmittehi samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmiṃ.</td>
+<td class="eng-col">He’s long lived, preserving his life for a long time. No foes or enemies—nor any ascetic or brahmin or god or Māra or Brahmā or anyone in the world—is able to take his life before his time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Māraṇavadhabhayattano viditvā,</td>
+<td class="eng-col"> “Realizing for himself the horrors of death,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭivirato paraṃ māraṇāyahosi;</td>
+<td class="eng-col">he refrained from killing other creatures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena sucaritena saggamagamā,</td>
+<td class="eng-col">By that good conduct he went to heaven,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukataphalavipākamanubhosi.</td>
+<td class="eng-col">where he enjoyed the fruit of deeds well done.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Caviya punaridhāgato samāno,</td>
+<td class="eng-col"> Passing away, on his return to here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭilabhati idha tīṇi lakkhaṇāni;</td>
+<td class="eng-col">he obtained these three marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavati vipuladīghapāsaṇhiko,</td>
+<td class="eng-col">his projecting heels are full and long,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brahmāva suju subho sujātagatto.</td>
+<td class="eng-col">and he’s straight, beautiful, and well-formed, like Brahmā.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Subhujo susu susaṇṭhito sujāto,</td>
+<td class="eng-col">  Fair of limb, youthful, of good posture and breeding,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mudutalunaṅguliyassa honti;</td>
+<td class="eng-col">his fingers are soft and tender and long.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīghā tībhi purisavaraggalakkhaṇehi,</td>
+<td class="eng-col">By these three marks of an excellent man,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cirayapanāya kumāramādisanti.</td>
+<td class="eng-col">they indicated that the prince’s life would be long:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavati yadi gihī ciraṃ yapeti,</td>
+<td class="eng-col"> ‘As a householder he will live long;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cirataraṃ pabbajati yadi tato hi;</td>
+<td class="eng-col">longer still if he goes forth, due to</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāpayati ca vasiddhibhāvanāya,</td>
+<td class="eng-col">mastery in the development of psychic power.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti dīghāyukatāya taṃ nimittan”ti.</td>
+<td class="eng-col">Thus this is the sign of long life.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.6"></div> <div class="end-of-section" title="end of section [30.3 – ..5  Projecting Heels, Etc.]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-53baf21f6a" id="l24h-53baf21f6a"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.6 – Seven Bulges</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Sattussadatālakkhaṇaṃ</td>
+<td class="eng-col">6. Seven Bulges</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dātā ahosi paṇītānaṃ rasitānaṃ khādanīyānaṃ bhojanīyānaṃ sāyanīyānaṃ lehanīyānaṃ pānānaṃ.</td>
+<td class="eng-col">He was a donor of fine and tasty foods and drinks of all kinds, delicious and scrumptious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati, sattussado hoti, sattassa ussadā honti;</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark: he has bulging muscles in seven places.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ubhosu hatthesu ussadā honti, ubhosu pādesu ussadā honti, ubhosu aṃsakūṭesu ussadā honti, khandhe ussado hoti.</td>
+<td class="eng-col">He has bulges on both hands, both feet, both shoulders, and his chest.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">   Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhī hoti paṇītānaṃ rasitānaṃ khādanīyānaṃ bhojanīyānaṃ sāyanīyānaṃ lehanīyānaṃ pānānaṃ.</td>
+<td class="eng-col">He gets fine and tasty foods and drinks of all kinds, delicious and scrumptious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhī hoti paṇītānaṃ rasitānaṃ khādanīyānaṃ bhojanīyānaṃ sāyanīyānaṃ lehanīyānaṃ pānānaṃ.</td>
+<td class="eng-col">He gets fine and tasty foods and drinks of all kinds, delicious and scrumptious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Khajjabhojjamatha leyya sāyiyaṃ,</td>
+<td class="eng-col"> “He used to give the very best of flavors—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uttamaggarasadāyako ahu;</td>
+<td class="eng-col">scrumptious foods of every kind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena so sucaritena kammunā,</td>
+<td class="eng-col">Because of that good deed,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nandane ciramabhippamodati.</td>
+<td class="eng-col">he rejoiced long in Nandana heaven.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Satta cussade idhādhigacchati,</td>
+<td class="eng-col"> On returning to here, he got seven bulging muscles</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hatthapādamudutañca vindati;</td>
+<td class="eng-col">and tender hands and feet are found.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āhu byañjananimittakovidā,</td>
+<td class="eng-col">The soothsayers expert in signs declared:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khajjabhojjarasalābhitāya naṃ.</td>
+<td class="eng-col">‘He’ll get tasty foods of all sorts</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yaṃ gihissapi tadatthajotakaṃ,</td>
+<td class="eng-col"> as a householder, that’s what that means.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajjampi ca tadādhigacchati;</td>
+<td class="eng-col">But even if he goes forth he’ll get the same,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khajjabhojjarasalābhiruttamaṃ,</td>
+<td class="eng-col">supreme in gaining tasty foods of all sorts,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āhu sabbagihibandhanacchidan”ti.</td>
+<td class="eng-col">cutting all bonds of the lay life.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.7"></div> <div class="end-of-section" title="end of section [30.6 -  Seven Bulges]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-fbb77e026f" id="l24h-fbb77e026f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.7 – ..8 Tender and Clinging Hands</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7–8. Karacaraṇamudujālatālakkhaṇāni</td>
+<td class="eng-col">7–8. Tender and Clinging Hands</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">catūhi saṅgahavatthūhi janaṃ saṅgāhako ahosi—</td>
+<td class="eng-col">He brought people together using the four ways of being inclusive:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dānena peyyavajjena atthacariyāya samānattatāya.</td>
+<td class="eng-col">giving, kind speech, taking care, and equality.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mudutalunahatthapādo ca hoti jālahatthapādo ca.</td>
+<td class="eng-col">his hands and feet are tender, and they cling gracefully.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Susaṅgahitaparijano hoti, susaṅgahitāssa honti brāhmaṇagahapatikā negamajānapadā gaṇakamahāmattā anīkaṭṭhā dovārikā amaccā pārisajjā rājāno bhogiyā kumārā.</td>
+<td class="eng-col">His retinue is inclusive, cohesive, and well-managed. This includes brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Susaṅgahitaparijano hoti, susaṅgahitāssa honti bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā asurā nāgā gandhabbā.</td>
+<td class="eng-col">His retinue is inclusive, cohesive, and well-managed. This includes monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Dānampi catthacariyatañca,</td>
+<td class="eng-col"> “By giving and helping others,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyavāditañca samānattatañca;</td>
+<td class="eng-col">kindly speech, and equal treatment,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kariyacariyasusaṅgahaṃ bahūnaṃ,</td>
+<td class="eng-col">such action and conduct as brought people together,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anavamatena guṇena yāti saggaṃ.</td>
+<td class="eng-col">he went to heaven due to his esteemed virtue.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Caviya punaridhāgato samāno,</td>
+<td class="eng-col"> Passing away, on his return to here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karacaraṇamudutañca jālino ca;</td>
+<td class="eng-col">the young baby prince obtained</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atirucirasuvaggudassaneyyaṃ,</td>
+<td class="eng-col">hands and feet so tender and clinging,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭilabhati daharo susu kumāro.</td>
+<td class="eng-col">lovely, graceful, and good-looking.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhavati parijanassavo vidheyyo,</td>
+<td class="eng-col">  His retinue is loyal and manageable,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahimaṃ āvasito susaṅgahito;</td>
+<td class="eng-col">staying agreeably all over this broad land.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyavadū hitasukhataṃ jigīsamāno,</td>
+<td class="eng-col">Speaking kindly, desiring happiness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhirucitāni guṇāni ācarati.</td>
+<td class="eng-col">he practices the good qualities he’s adopted.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yadi ca jahati sabbakāmabhogaṃ,</td>
+<td class="eng-col"> But if he gives up all sensual enjoyments,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathayati dhammakathaṃ jino janassa;</td>
+<td class="eng-col">as victor he speaks Dhamma to the people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vacanapaṭikarassābhippasannā,</td>
+<td class="eng-col">Devoted, they respond to his words;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutvāna dhammānudhammamācarantī”ti.</td>
+<td class="eng-col">after listening, they practice in line with the teaching.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.9"></div> <div class="end-of-section" title="end of section [30.7 -  ..8 Tender and Clinging Hands]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-cedfd9fedb" id="l24h-cedfd9fedb"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.9 – ..10. Arched Feet and Upright Hair</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9–10. Ussaṅkhapāda-uddhaggalomatālakkhaṇāni</td>
+<td class="eng-col">9–10. Arched Feet and Upright Hair</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthūpasaṃhitaṃ dhammūpasaṃhitaṃ vācaṃ bhāsitā ahosi, bahujanaṃ nidaṃsesi, pāṇīnaṃ hitasukhāvaho dhammayāgī.</td>
+<td class="eng-col">His speech was meaningful and principled. He educated many people, bringing welfare and happiness, offering the teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ussaṅkhapādo ca hoti, uddhaggalomo ca.</td>
+<td class="eng-col">his feet are arched and his hairs stand up.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato, sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aggo ca hoti seṭṭho ca pāmokkho ca uttamo ca pavaro ca kāmabhogīnaṃ.</td>
+<td class="eng-col">He is the foremost, best, chief, highest, and finest of those who enjoy sensual pleasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aggo ca hoti seṭṭho ca pāmokkho ca uttamo ca pavaro ca sabbasattānaṃ.</td>
+<td class="eng-col">He is the foremost, best, chief, highest, and finest of all sentient beings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Atthadhammasahitaṃ pure giraṃ,</td>
+<td class="eng-col">  “His word was meaningful and principled,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Erayaṃ bahujanaṃ nidaṃsayi;</td>
+<td class="eng-col">moving the people with his explanations.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāṇinaṃ hitasukhāvaho ahu,</td>
+<td class="eng-col">He brought welfare and happiness to creatures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammayāgamayajī amaccharī.</td>
+<td class="eng-col">unstintingly offering up teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena so sucaritena kammunā,</td>
+<td class="eng-col"> Because of that good deed,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suggatiṃ vajati tattha modati;</td>
+<td class="eng-col">he went to heaven, and there rejoiced.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lakkhaṇāni ca duve idhāgato,</td>
+<td class="eng-col">On return to here two marks are found,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uttamappamukhatāya vindati.</td>
+<td class="eng-col">of excellence and supremacy.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ubbhamuppatitalomavā saso,</td>
+<td class="eng-col"> His hairs stand upright,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pādagaṇṭhirahu sādhusaṇṭhitā;</td>
+<td class="eng-col">and his ankles stand out well.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Maṃsalohitācitā tacotthatā,</td>
+<td class="eng-col">Swollen with flesh and blood, and wrapped in skin,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uparicaraṇasobhanā ahu.</td>
+<td class="eng-col">they make it pretty above the feet.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gehamāvasati ce tathāvidho,</td>
+<td class="eng-col"> If such a one lives in the home,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aggataṃ vajati kāmabhoginaṃ;</td>
+<td class="eng-col">he becomes best of those who enjoy sensual pleasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena uttaritaro na vijjati,</td>
+<td class="eng-col">There’ll be none better than him;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jambudīpamabhibhuyya iriyati.</td>
+<td class="eng-col">he’ll live having mastered all India.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pabbajampi ca anomanikkamo,</td>
+<td class="eng-col">  But going forth the peerless renunciate</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aggataṃ vajati sabbapāṇinaṃ;</td>
+<td class="eng-col">becomes best of all creatures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena uttaritaro na vijjati,</td>
+<td class="eng-col">There’ll be none better than him,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbalokamabhibhuyya viharatī”ti.</td>
+<td class="eng-col">he’ll live having mastered the whole world.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.11"></div> <div class="end-of-section" title="end of section [30.9 -  ..10. Arched Feet and Upright Hair]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-65a48a60a1" id="l24h-65a48a60a1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.11 – Antelope Calves</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Eṇijaṅghalakkhaṇaṃ</td>
+<td class="eng-col">11. Antelope Calves</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakkaccaṃ vācetā ahosi sippaṃ vā vijjaṃ vā caraṇaṃ vā kammaṃ vā:</td>
+<td class="eng-col">He was a thorough teacher of a profession, a branch of knowledge, conduct, or action, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kintime khippaṃ vijāneyyuṃ, khippaṃ paṭipajjeyyuṃ, na ciraṃ kilisseyyun’”ti.</td>
+<td class="eng-col">‘How might they quickly learn and practice, without getting exhausted?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Eṇijaṅgho hoti.</td>
+<td class="eng-col">his calves are like those of an antelope.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāni tāni rājārahāni rājaṅgāni rājūpabhogāni rājānucchavikāni tāni khippaṃ paṭilabhati.</td>
+<td class="eng-col">He quickly obtains the things worthy of a king, the factors, supports, and things befitting a king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāni tāni samaṇārahāni samaṇaṅgāni samaṇūpabhogāni samaṇānucchavikāni, tāni khippaṃ paṭilabhati.</td>
+<td class="eng-col">He quickly obtains the things worthy of an ascetic, the factors, supports, and things befitting an ascetic.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sippesu vijjācaraṇesu kammesu,</td>
+<td class="eng-col">  “In professions, knowledge, conduct, and deeds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathaṃ vijāneyyuṃ lahunti icchati;</td>
+<td class="eng-col">he thought of how they might swiftly learn.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadūpaghātāya na hoti kassaci,</td>
+<td class="eng-col">Things that harm no-one at all,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vāceti khippaṃ na ciraṃ kilissati.</td>
+<td class="eng-col">he quickly taught so they would not get tired.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kammaṃ katvā kusalaṃ sukhudrayaṃ,</td>
+<td class="eng-col"> Having done that skillful deed whose outcome is happiness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jaṅghā manuññā labhate susaṇṭhitā;</td>
+<td class="eng-col">he gains prominent and elegant calves.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vaṭṭā sujātā anupubbamuggatā,</td>
+<td class="eng-col">Well-formed in graceful spirals,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uddhaggalomā sukhumattacotthatā.</td>
+<td class="eng-col">he’s covered in fine rising hairs.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Eṇeyyajaṅghoti tamāhu puggalaṃ,</td>
+<td class="eng-col"> They say that person has antelope calves,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sampattiyā khippamidhāhu lakkhaṇaṃ;</td>
+<td class="eng-col">and that this is the mark of swift success.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gehānulomāni yadābhikaṅkhati,</td>
+<td class="eng-col">If he desires the things of the household life,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apabbajaṃ khippamidhādhigacchati.</td>
+<td class="eng-col">not going forth, they’ll quickly be his.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sace ca pabbajjamupeti tādiso,</td>
+<td class="eng-col"> But if he chooses the life gone forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nekkhammachandābhirato vicakkhaṇo;</td>
+<td class="eng-col">seeing clearly, loving renunciation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anucchavikassa yadānulomikaṃ,</td>
+<td class="eng-col">the peerless renunciate will quickly find</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ vindati khippamanomavikkamo”ti.</td>
+<td class="eng-col">what is fitting and suitable.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.12"></div> <div class="end-of-section" title="end of section [30.11 -  Antelope Calves]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f0c3725c6d" id="l24h-f0c3725c6d"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.12 – Delicate Skin</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Sukhumacchavilakkhaṇaṃ</td>
+<td class="eng-col">12. Delicate Skin</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇaṃ vā brāhmaṇaṃ vā upasaṅkamitvā paripucchitā ahosi:</td>
+<td class="eng-col">He approached an ascetic or brahmin and asked:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ, bhante, kusalaṃ, kiṃ akusalaṃ, kiṃ sāvajjaṃ, kiṃ anavajjaṃ, kiṃ sevitabbaṃ, kiṃ na sevitabbaṃ, kiṃ me karīyamānaṃ dīgharattaṃ ahitāya dukkhāya assa, kiṃ vā pana me karīyamānaṃ dīgharattaṃ hitāya sukhāya assā’ti.</td>
+<td class="eng-col">‘Sirs, what is skillful? What is unskillful? What is blameworthy? What is blameless? What should be cultivated? What should not be cultivated? Doing what leads to my lasting harm and suffering? Doing what leads to my lasting welfare and happiness?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhumacchavi hoti, sukhumattā chaviyā rajojallaṃ kāye na upalimpati.</td>
+<td class="eng-col">he has delicate skin, so delicate that dust and dirt don’t stick to his body.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāpañño hoti, nāssa hoti koci paññāya sadiso vā seṭṭho vā kāmabhogīnaṃ.</td>
+<td class="eng-col">He has great wisdom. Of those who enjoy sensual pleasures, none is his equal or better in wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāpañño hoti puthupañño hāsapañño javanapañño tikkhapañño nibbedhikapañño, nāssa hoti koci paññāya sadiso vā seṭṭho vā sabbasattānaṃ.</td>
+<td class="eng-col">He has great wisdom, widespread wisdom, laughing wisdom, swift wisdom, sharp wisdom, and penetrating wisdom. No sentient being is his equal or better in wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pure puratthā purimāsu jātisu,</td>
+<td class="eng-col"> “In olden days, in past lives,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññātukāmo paripucchitā ahu;</td>
+<td class="eng-col">eager to understand, he asked questions.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sussūsitā pabbajitaṃ upāsitā,</td>
+<td class="eng-col">Keen to learn, he waited on renunciates,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthantaro atthakathaṃ nisāmayi.</td>
+<td class="eng-col">heeding their explanation with pure intent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Paññāpaṭilābhagatena kammunā,</td>
+<td class="eng-col"> Due to that deed of acquiring wisdom,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Manussabhūto sukhumacchavī ahu;</td>
+<td class="eng-col">as a human being his skin is delicate.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Byākaṃsu uppādanimittakovidā,</td>
+<td class="eng-col">At his birth the soothsayers expert in signs prophesied:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhumāni atthāni avecca dakkhiti.</td>
+<td class="eng-col">‘He’ll discern delicate matters.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sace na pabbajjamupeti tādiso,</td>
+<td class="eng-col"> If he doesn’t choose the life gone forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vatteti cakkaṃ pathaviṃ pasāsati;</td>
+<td class="eng-col">he’ll roll the wheel and rule the land.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthānusiṭṭhīsu pariggahesu ca,</td>
+<td class="eng-col">Among those with material possessions who have been educated,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na tena seyyo sadiso ca vijjati.</td>
+<td class="eng-col">none equal or better than him is found.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sace ca pabbajjamupeti tādiso,</td>
+<td class="eng-col">  But if he chooses the life gone forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nekkhammachandābhirato vicakkhaṇo;</td>
+<td class="eng-col">seeing clearly, loving renunciation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paññāvisiṭṭhaṃ labhate anuttaraṃ,</td>
+<td class="eng-col">gaining wisdom that’s supreme and eminent,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pappoti bodhiṃ varabhūrimedhaso”ti.</td>
+<td class="eng-col">the one of superb, vast intelligence attains awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.13"></div> <div class="end-of-section" title="end of section [30.12 -  Delicate Skin]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-9c9886e249" id="l24h-9c9886e249"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.13 – Golden Skin</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Suvaṇṇavaṇṇalakkhaṇaṃ</td>
+<td class="eng-col">13. Golden Skin</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">akkodhano ahosi anupāyāsabahulo,</td>
+<td class="eng-col">He wasn’t angry or bad-tempered.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahumpi vutto samāno nābhisajji na kuppi na byāpajji na patitthīyi, na kopañca dosañca appaccayañca pātvākāsi.</td>
+<td class="eng-col">Even when heavily criticized he didn’t lose his temper, become annoyed, hostile, and hard-hearted, or display annoyance, hate, and bitterness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dātā ca ahosi sukhumānaṃ mudukānaṃ attharaṇānaṃ pāvuraṇānaṃ khomasukhumānaṃ kappāsikasukhumānaṃ koseyyasukhumānaṃ kambalasukhumānaṃ.</td>
+<td class="eng-col">He donated soft and fine mats and blankets, and fine cloths of linen, cotton, silk, and wool.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suvaṇṇavaṇṇo hoti kañcanasannibhattaco.</td>
+<td class="eng-col">he is gold colored; his skin has a golden sheen.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhī hoti sukhumānaṃ mudukānaṃ attharaṇānaṃ pāvuraṇānaṃ khomasukhumānaṃ kappāsikasukhumānaṃ koseyyasukhumānaṃ kambalasukhumānaṃ.</td>
+<td class="eng-col">He obtains soft and fine mats and blankets, and fine cloths of linen, cotton, silk, and wool.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhī hoti sukhumānaṃ mudukānaṃ attharaṇānaṃ pāvuraṇānaṃ khomasukhumānaṃ kappāsikasukhumānaṃ koseyyasukhumānaṃ kambalasukhumānaṃ.</td>
+<td class="eng-col">He obtains soft and fine mats and blankets, and fine cloths of linen, cotton, silk, and wool.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Akkodhañca adhiṭṭhahi adāsi,</td>
+<td class="eng-col">  “Committed to good will, he gave gifts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dānañca vatthāni sukhumāni succhavīni;</td>
+<td class="eng-col">In an earlier life he poured forth cloth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Purimatarabhave ṭhito abhivissaji,</td>
+<td class="eng-col">fine and soft to touch,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahimiva suro abhivassaṃ.</td>
+<td class="eng-col">like a god pouring rain on this broad earth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ katvāna ito cuto dibbaṃ,</td>
+<td class="eng-col"> So doing he passed from here to heaven,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upapajji sukataphalavipākamanubhutvā;</td>
+<td class="eng-col">where he enjoyed the fruits of deeds well done.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kanakatanusannibho idhābhibhavati,</td>
+<td class="eng-col">Here he wins a figure of gold,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suravarataroriva indo.</td>
+<td class="eng-col">like Inda, the finest of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gehañcāvasati naro apabbajja,</td>
+<td class="eng-col"> If that man stays in the house, not wishing to go forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Micchaṃ mahatimahiṃ anusāsati;</td>
+<td class="eng-col">he conquers and rules this vast, broad earth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pasayha sahidha sattaratanaṃ,</td>
+<td class="eng-col">He obtains abundant excellent cloth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭilabhati vimalasukhumacchaviṃ suciñca.</td>
+<td class="eng-col">so fine and soft to touch.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Lābhī acchādanavatthamokkhapāvuraṇānaṃ,</td>
+<td class="eng-col"> He receives robes, cloth, and the finest garments</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavati yadi anāgāriyataṃ upeti;</td>
+<td class="eng-col">if he chooses the life gone forth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sahito purimakataphalaṃ anubhavati,</td>
+<td class="eng-col">For he still partakes of past deed’s fruit;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na bhavati katassa panāso”ti.</td>
+<td class="eng-col">what’s been done is never lost.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.14"></div> <div class="end-of-section" title="end of section [30.13 -  Golden Skin]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-614127888b" id="l24h-614127888b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.14 – Retracted Privates</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Kosohitavatthaguyhalakkhaṇaṃ</td>
+<td class="eng-col">14. Retracted Privates</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cirappanaṭṭhe sucirappavāsino ñātimitte suhajje sakhino samānetā ahosi.</td>
+<td class="eng-col">He reunited long-lost and long-separated relatives, friends, loved ones, and companions.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mātarampi puttena samānetā ahosi, puttampi mātarā samānetā ahosi, pitarampi puttena samānetā ahosi, puttampi pitarā samānetā ahosi, bhātarampi bhātarā samānetā ahosi, bhātarampi bhaginiyā samānetā ahosi, bhaginimpi bhātarā samānetā ahosi, bhaginimpi bhaginiyā samānetā ahosi, samaṅgīkatvā ca abbhanumoditā ahosi.</td>
+<td class="eng-col">He reunited mother with child and child with mother; father with child and child with father; brother with brother, brother with sister, sister with brother, and sister with sister, bringing them together with rejoicing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati—</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kosohitavatthaguyho hoti.</td>
+<td class="eng-col">his private parts are retracted.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pahūtaputto hoti, parosahassaṃ kho panassa puttā bhavanti sūrā vīraṅgarūpā parasenappamaddanā.</td>
+<td class="eng-col">He has many sons, over a thousand sons who are valiant and heroic, crushing the armies of his enemies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pahūtaputto hoti, anekasahassaṃ kho panassa puttā bhavanti sūrā vīraṅgarūpā parasenappamaddanā.</td>
+<td class="eng-col">He has many sons, many thousands of sons who are valiant and heroic, crushing the armies of his enemies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pure puratthā purimāsu jātisu,</td>
+<td class="eng-col"> “In olden days, in past lives,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cirappanaṭṭhe sucirappavāsino;</td>
+<td class="eng-col">he reunited long-lost</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ñātī suhajje sakhino samānayi,</td>
+<td class="eng-col">and long-separated friends and family,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṅgikatvā anumoditā ahu.</td>
+<td class="eng-col">bringing them together with joy.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena kammena divaṃ samakkami,</td>
+<td class="eng-col"> By means of these deeds he went to heaven,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhañca khiḍḍāratiyo ca anvabhi;</td>
+<td class="eng-col">where he enjoyed happiness and merriment.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato cavitvā punarāgato idha,</td>
+<td class="eng-col">After passing away from there to here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kosohitaṃ vindati vatthachādiyaṃ.</td>
+<td class="eng-col">his private parts are retracted.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pahūtaputto bhavatī tathāvidho,</td>
+<td class="eng-col">  Such a one has many sons,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parosahassañca bhavanti atrajā;</td>
+<td class="eng-col">over a thousand descendants,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sūrā ca vīrā ca amittatāpanā,</td>
+<td class="eng-col">valiant and heroic, devastating foes,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gihissa pītiṃ jananā piyaṃvadā.</td>
+<td class="eng-col">a layman’s joy, speaking kindly.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bahūtarā pabbajitassa iriyato,</td>
+<td class="eng-col"> But if he lives the renunciate life</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavanti puttā vacanānusārino;</td>
+<td class="eng-col">he has even more sons following his word.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gihissa vā pabbajitassa vā puna,</td>
+<td class="eng-col">As householder or renunciate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ lakkhaṇaṃ jāyati tadatthajotakan”ti.</td>
+<td class="eng-col">that’s the meaning shown by this mark.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Paṭhamabhāṇavāro niṭṭhito.</td>
+<td class="eng-col">The first recitation section is finished.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="30.15"></div> <div class="end-of-section" title="end of section [30.14 -  Retracted Privates]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f85be137bc" id="l24h-f85be137bc"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.15 – 16. Equal Proportions and Touching the Knees</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15–16. Parimaṇḍalaanonamajaṇṇuparimasanalakkhaṇāni</td>
+<td class="eng-col">15–16. Equal Proportions and Touching the Knees</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahājanasaṅgahaṃ samekkhamāno samaṃ jānāti sāmaṃ jānāti, purisaṃ jānāti purisavisesaṃ jānāti:</td>
+<td class="eng-col">He regarded the gathered population equally. He knew what they had in common and what was their own. He knew each person, and he knew the distinctions between people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayamidamarahati ayamidamarahatī’ti tattha tattha purisavisesakaro ahosi.</td>
+<td class="eng-col">In each case, he made appropriate distinctions between people: ‘This one deserves that; that one deserves this.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nigrodhaparimaṇḍalo ca hoti, ṭhitakoyeva ca anonamanto ubhohi pāṇitalehi jaṇṇukāni parimasati parimajjati.</td>
+<td class="eng-col">he has the proportional circumference of a banyan tree; and when standing upright and not bending over, the palms of both hands touch the knees.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">   Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aḍḍho hoti mahaddhano mahābhogo pahūtajātarūparajato pahūtavittūpakaraṇo pahūtadhanadhañño paripuṇṇakosakoṭṭhāgāro.</td>
+<td class="eng-col">He is rich, affluent, and wealthy, with lots of gold and silver, lots of property and assets, lots of money and grain, and a full treasury and storehouses.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aḍḍho hoti mahaddhano mahābhogo.</td>
+<td class="eng-col">He is rich, affluent, and wealthy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassimāni dhanāni honti, seyyathidaṃ—</td>
+<td class="eng-col">He has these kinds of wealth:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddhādhanaṃ sīladhanaṃ hiridhanaṃ ottappadhanaṃ sutadhanaṃ cāgadhanaṃ paññādhanaṃ.</td>
+<td class="eng-col">the wealth of faith, ethical conduct, conscience, prudence, learning, generosity, and wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tuliya paṭivicaya cintayitvā,</td>
+<td class="eng-col"> “Observing the many people in a community,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahājanasaṅgahanaṃ samekkhamāno;</td>
+<td class="eng-col">he weighed, evaluated, and judged each case:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayamidamarahati tattha tattha,</td>
+<td class="eng-col">‘This one deserves that.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Purisavisesakaro pure ahosi.</td>
+<td class="eng-col">That’s how he used to draw distinctions between people.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mahiñca pana ṭhito anonamanto,</td>
+<td class="eng-col"> Now standing without bending</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Phusati karehi ubhohi jaṇṇukāni;</td>
+<td class="eng-col">he can touch his knees with both hands.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahiruhaparimaṇḍalo ahosi,</td>
+<td class="eng-col">With the remaining ripening of the fruit of good deeds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sucaritakammavipākasesakena.</td>
+<td class="eng-col">his circumference was that of a great tree.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bahuvividhanimittalakkhaṇaññū,</td>
+<td class="eng-col"> Learned experts in the many different</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atinipuṇā manujā byākariṃsu;</td>
+<td class="eng-col">signs and marks prophesied:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahuvividhā gihīnaṃ arahāni,</td>
+<td class="eng-col">‘The young prince will obtain</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭilabhati daharo susu kumāro.</td>
+<td class="eng-col">many different things that householders deserve.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idha ca mahīpatissa kāmabhogī,</td>
+<td class="eng-col">  Here there are many suitable pleasures</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gihipatirūpakā bahū bhavanti;</td>
+<td class="eng-col">for the ruler of the land to enjoy as householder.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadi ca jahati sabbakāmabhogaṃ,</td>
+<td class="eng-col">But if he gives up all sensual enjoyments,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Labhati anuttaraṃ uttamadhanaggan”ti.</td>
+<td class="eng-col">he will gain the supreme, highest peak of wealth.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.17"></div> <div class="end-of-section" title="end of section [30.15 –16. Equal Proportions and Touching the Knees]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-0200930d8b" id="l24h-0200930d8b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.17 – 19. A Lion’s Chest, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">17–19. Sīhapubbaddhakāyāditilakkhaṇaṃ</td>
+<td class="eng-col">17–19. A Lion’s Chest, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahujanassa atthakāmo ahosi hitakāmo phāsukāmo yogakkhemakāmo:</td>
+<td class="eng-col">He desired the good, the welfare, the comfort, and sanctuary of the people, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kintime saddhāya vaḍḍheyyuṃ, sīlena vaḍḍheyyuṃ, sutena vaḍḍheyyuṃ, cāgena vaḍḍheyyuṃ, dhammena vaḍḍheyyuṃ, paññāya vaḍḍheyyuṃ, dhanadhaññena vaḍḍheyyuṃ, khettavatthunā vaḍḍheyyuṃ, dvipadacatuppadehi vaḍḍheyyuṃ, puttadārehi vaḍḍheyyuṃ, dāsakammakaraporisehi vaḍḍheyyuṃ, ñātīhi vaḍḍheyyuṃ, mittehi vaḍḍheyyuṃ, bandhavehi vaḍḍheyyun’ti.</td>
+<td class="eng-col">‘How might they flourish in faith, ethics, learning, generosity, teachings, and wisdom; in wealth and grain, fields and land, birds and beasts, children and partners; in bondservants, workers, and staff; in family, friends, and kin?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni tīṇi mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these three marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīhapubbaddhakāyo ca hoti citantaraṃso ca samavaṭṭakkhandho ca.</td>
+<td class="eng-col">his chest is like that of a lion; the gap between the shoulder-blades is filled in; and his torso is cylindrical.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">   Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aparihānadhammo hoti, na parihāyati dhanadhaññena khettavatthunā dvipadacatuppadehi puttadārehi dāsakammakaraporisehi ñātīhi mittehi bandhavehi, na parihāyati sabbasampattiyā.</td>
+<td class="eng-col">He’s not liable to decline. He doesn’t decline in wealth and grain, fields and land, birds and beasts, children and partners; in bondservants, workers, and staff; in family, friends, and kin. He doesn’t decline in any of his accomplishments.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aparihānadhammo hoti, na parihāyati saddhāya sīlena sutena cāgena paññāya, na parihāyati sabbasampattiyā.</td>
+<td class="eng-col">He’s not liable to decline. He doesn’t decline in faith, ethics, learning, generosity, and wisdom. He doesn’t decline in any of his accomplishments.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Saddhāya sīlena sutena buddhiyā,</td>
+<td class="eng-col"> “His wish was this: ‘How may others not decline</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cāgena dhammena bahūhi sādhuhi;</td>
+<td class="eng-col">in faith, ethics, learning, and intelligence,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhanena dhaññena ca khettavatthunā,</td>
+<td class="eng-col">in generosity, teachings, and much good else,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puttehi dārehi catuppadehi ca.</td>
+<td class="eng-col">in coin and corn, fields and lands,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ñātīhi mittehi ca bandhavehi ca,</td>
+<td class="eng-col"> in children, partners, and livestock,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Balena vaṇṇena sukhena cūbhayaṃ;</td>
+<td class="eng-col">in family, friends, and kin,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathaṃ na hāyeyyuṃ pareti icchati,</td>
+<td class="eng-col">in health, and both beauty and happiness?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthassa middhī ca panābhikaṅkhati.</td>
+<td class="eng-col">And so he ever desired their success.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sa sīhapubbaddhasusaṇṭhito ahu,</td>
+<td class="eng-col"> His chest was full like that of a lion,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samavaṭṭakhandho ca citantaraṃso;</td>
+<td class="eng-col">his shoulder-gap filled in, and torso cylindrical.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pubbe suciṇṇena katena kammunā,</td>
+<td class="eng-col">Due to the well-done deeds of the past,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahāniyaṃ pubbanimittamassa taṃ.</td>
+<td class="eng-col">he had that portent of non-decline.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gihīpi dhaññena dhanena vaḍḍhati,</td>
+<td class="eng-col"> Even as layman he grows in corn and coin,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puttehi dārehi catuppadehi ca;</td>
+<td class="eng-col">in wives, children, and livestock.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akiñcano pabbajito anuttaraṃ,</td>
+<td class="eng-col">But once gone forth, owning nothing, he attains</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pappoti bodhiṃ asahānadhammatan”ti.</td>
+<td class="eng-col">the supreme awakening which may never decline.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.20"></div> <div class="end-of-section" title="end of section [30.17 –19. A Lion’s Chest, Etc.]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-2b2a53f887" id="l24h-2b2a53f887"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.20 – Excellent Sense of Taste</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">20. Rasaggasaggitālakkhaṇaṃ</td>
+<td class="eng-col">20. Excellent Sense of Taste</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sattānaṃ aviheṭhakajātiko ahosi pāṇinā vā leḍḍunā vā daṇḍena vā satthena vā.</td>
+<td class="eng-col">He would never hurt any sentient being with fists, stones, rods, or swords.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati, rasaggasaggī hoti, uddhaggāssa rasaharaṇīyo gīvāya jātā honti samābhivāhiniyo.</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark: he has an excellent sense of taste. Taste-buds are produced in the throat for the tongue-tip and dispersed evenly.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appābādho hoti appātaṅko, samavepākiniyā gahaṇiyā samannāgato nātisītāya nāccuṇhāya.</td>
+<td class="eng-col">He is rarely ill or unwell. His stomach digests well, being neither too hot nor too cold.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appābādho hoti appātaṅko samavepākiniyā gahaṇiyā samannāgato nātisītāya nāccuṇhāya majjhimāya padhānakkhamāya.</td>
+<td class="eng-col">He is rarely ill or unwell. His stomach digests well, being neither too hot nor too cold, but just right, and fit for meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na pāṇidaṇḍehi panātha leḍḍunā,</td>
+<td class="eng-col"> “Not with fist or rod or stone,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Satthena vā maraṇavadhena vā pana;</td>
+<td class="eng-col">or sword or beating to death,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ubbādhanāya paritajjanāya vā,</td>
+<td class="eng-col">or by bondage or threats</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na heṭhayī janatamaheṭhako ahu.</td>
+<td class="eng-col">did he ever harm anyone.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Teneva so sugatimupecca modati,</td>
+<td class="eng-col">  For that very reason he rejoiced in heaven after passing away,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhapphalaṃ kariya sukhāni vindati;</td>
+<td class="eng-col">finding happiness as a fruit of happy deeds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samojasā rasaharaṇī susaṇṭhitā,</td>
+<td class="eng-col">With taste-buds well formed and even,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāgato labhati rasaggasaggitaṃ.</td>
+<td class="eng-col">on his return here he has an excellent sense of taste.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tenāhu naṃ atinipuṇā vicakkhaṇā,</td>
+<td class="eng-col"> That’s why the clever visionaries said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ naro sukhabahulo bhavissati;</td>
+<td class="eng-col">‘This man will have much happiness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gihissa vā pabbajitassa vā puna,</td>
+<td class="eng-col">as householder or renunciate.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ lakkhaṇaṃ bhavati tadatthajotakan”ti.</td>
+<td class="eng-col">That’s the meaning shown by this mark.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.21"></div> <div class="end-of-section" title="end of section [30.20 -  Excellent Sense of Taste]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-e410073814" id="l24h-e410073814"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.21 – 22. Deep Blue Eyes</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21–22. Abhinīlanettagopakhumalakkhaṇāni</td>
+<td class="eng-col">21–22. Deep Blue Eyes</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na ca visaṭaṃ, na ca visāci, na ca pana viceyya pekkhitā, ujuṃ tathā pasaṭamujumano, piyacakkhunā bahujanaṃ udikkhitā ahosi.</td>
+<td class="eng-col">When looking at others he didn’t glare, look askance, or avert his eyes. Being straightforward, he reached out to others with straightforward intentions, looking at people with kindly eyes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhinīlanetto ca hoti gopakhumo ca.</td>
+<td class="eng-col">his eyes are deep blue, and he has eyelashes like a cow’s.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato, sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">   Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyadassano hoti bahuno janassa, piyo hoti manāpo brāhmaṇagahapatikānaṃ negamajānapadānaṃ gaṇakamahāmattānaṃ anīkaṭṭhānaṃ dovārikānaṃ amaccānaṃ pārisajjānaṃ rājūnaṃ bhogiyānaṃ kumārānaṃ.</td>
+<td class="eng-col">The people look on him with kindly eyes. He is dear and beloved to the brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyadassano hoti bahuno janassa, piyo hoti manāpo bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikānaṃ devānaṃ manussānaṃ asurānaṃ nāgānaṃ gandhabbānaṃ.</td>
+<td class="eng-col">The people look on him with kindly eyes. He is dear and beloved to the monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na ca visaṭaṃ na ca visāci,</td>
+<td class="eng-col"> “With not a glare or glance askance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca pana viceyyapekkhitā;</td>
+<td class="eng-col">nor averting of the eyes;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ujuṃ tathā pasaṭamujumano,</td>
+<td class="eng-col">straightforward, he reached out straightforwardly,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyacakkhunā bahujanaṃ udikkhitā.</td>
+<td class="eng-col">looking at people with kindly eyes.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sugatīsu so phalavipākaṃ,</td>
+<td class="eng-col"> In good rebirths he enjoyed the fruit</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anubhavati tattha modati;</td>
+<td class="eng-col">and result, rejoicing there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha ca pana bhavati gopakhumo,</td>
+<td class="eng-col">But here he has a cow’s eyelashes,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhinīlanettanayano sudassano.</td>
+<td class="eng-col">and eyes deep blue so fair to see.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abhiyogino ca nipuṇā,</td>
+<td class="eng-col"> Many soothsayers, men clever</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahū pana nimittakovidā;</td>
+<td class="eng-col">and learned in prognostic texts,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhumanayanakusalā manujā,</td>
+<td class="eng-col">expert in cow-like lashes, indicated he’d</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyadassanoti abhiniddisanti naṃ.</td>
+<td class="eng-col">be looked upon with kindly eyes.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Piyadassano gihīpi santo ca,</td>
+<td class="eng-col">  Even as a householder he’d be regarded kindly,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavati bahujanapiyāyito;</td>
+<td class="eng-col">beloved of the people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadi ca na bhavati gihī samaṇo hoti,</td>
+<td class="eng-col">But if he becomes an ascetic, not lay,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyo bahūnaṃ sokanāsano”ti.</td>
+<td class="eng-col">as destroyer of sorrow he’ll be loved by many.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.23"></div> <div class="end-of-section" title="end of section [30.21 –22. Deep Blue Eyes]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f32aeaa5ad" id="l24h-f32aeaa5ad"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.23 – Head Like a Turban</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">23. Uṇhīsasīsalakkhaṇaṃ</td>
+<td class="eng-col">23. Head Like a Turban</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahujanapubbaṅgamo ahosi kusalesu dhammesu bahujanapāmokkho kāyasucarite vacīsucarite manosucarite dānasaṃvibhāge sīlasamādāne uposathupavāse matteyyatāya petteyyatāya sāmaññatāya brahmaññatāya kule jeṭṭhāpacāyitāya aññataraññataresu ca adhikusalesu dhammesu.</td>
+<td class="eng-col">He was the leader and forerunner of people in skillful behaviors such as good conduct by way of body, speech, giving and sharing, taking precepts, observing the sabbath, paying due respect to mother and father, ascetics and brahmins, honoring the elders in the family, and various other things pertaining to skillful behaviors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati—</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uṇhīsasīso hoti.</td>
+<td class="eng-col">his head is shaped like a turban.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāssa jano anvāyiko hoti, brāhmaṇagahapatikā negamajānapadā gaṇakamahāmattā anīkaṭṭhā dovārikā amaccā pārisajjā rājāno bhogiyā kumārā.</td>
+<td class="eng-col">He has a large following of brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāssa jano anvāyiko hoti, bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā asurā nāgā gandhabbā.</td>
+<td class="eng-col">He has a large following of monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pubbaṅgamo sucaritesu ahu,</td>
+<td class="eng-col"> “Among people of good conduct, he was the leader,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammesu dhammacariyābhirato;</td>
+<td class="eng-col">devoted to a life of principle among the principled.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anvāyiko bahujanassa ahu,</td>
+<td class="eng-col">The people followed him,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saggesu vedayittha puññaphalaṃ.</td>
+<td class="eng-col">and he experienced the fruit of good deeds in heaven.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Veditvā so sucaritassa phalaṃ,</td>
+<td class="eng-col">  Having experienced that fruit,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uṇhīsasīsattamidhajjhagamā;</td>
+<td class="eng-col">he acquires a head shaped like a turban.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Byākaṃsu byañjananimittadharā,</td>
+<td class="eng-col">The experts in omens and signs prophesied:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pubbaṅgamo bahujanaṃ hessati.</td>
+<td class="eng-col">‘He will be leader of the people.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Paṭibhogiyā manujesu idha,</td>
+<td class="eng-col"> Among people then, as before,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pubbeva tassa abhiharanti tadā;</td>
+<td class="eng-col">they will bring presents for him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadi khattiyo bhavati bhūmipati,</td>
+<td class="eng-col">If he becomes an aristocrat, ruler of the land,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭihārakaṃ bahujane labhati.</td>
+<td class="eng-col">he’ll gain the service of the people.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha cepi pabbajati so manujo,</td>
+<td class="eng-col"> But if that man goes forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammesu hoti paguṇo visavī;</td>
+<td class="eng-col">he’ll be sophisticated, proficient in the teachings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassānusāsaniguṇābhirato,</td>
+<td class="eng-col">Devoted to the virtues of his instruction,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anvāyiko bahujano bhavatī”ti.</td>
+<td class="eng-col">the people will become his followers.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.24"></div> <div class="end-of-section" title="end of section [30.23 -  Head Like a Turban]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c23b046167" id="l24h-c23b046167"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.24 – 25. One Hair Per Pore, and a Tuft</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">24–25. Ekekalomatāuṇṇālakkhaṇāni</td>
+<td class="eng-col">24–25. One Hair Per Pore, and a Tuft</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">musāvādaṃ pahāya musāvādā paṭivirato ahosi, saccavādī saccasandho theto paccayiko avisaṃvādako lokassa.</td>
+<td class="eng-col">He refrained from lying. He spoke the truth and stuck to the truth. He was honest and trustworthy, and didn’t trick the world with his words.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekekalomo ca hoti, uṇṇā ca bhamukantare jātā hoti odātā mudutūlasannibhā.</td>
+<td class="eng-col">his hairs grow one per pore, and between his eyebrows there grows a tuft, soft and white like cotton-wool.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato, sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">   Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāssa jano upavattati, brāhmaṇagahapatikā negamajānapadā gaṇakamahāmattā anīkaṭṭhā dovārikā amaccā pārisajjā rājāno bhogiyā kumārā.</td>
+<td class="eng-col">He has many close adherents among the brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāssa jano upavattati, bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā asurā nāgā gandhabbā.</td>
+<td class="eng-col">He has many close adherents among the monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Saccappaṭiñño purimāsu jātisu,</td>
+<td class="eng-col"> “In past lives he was true to his promise,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Advejjhavāco alikaṃ vivajjayi;</td>
+<td class="eng-col">with no forked tongue, he shunned lies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na so visaṃvādayitāpi kassaci,</td>
+<td class="eng-col">He never broke his word to anyone,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhūtena tacchena tathena bhāsayi.</td>
+<td class="eng-col">but spoke what was true, real, and factual.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Setā susukkā mudutūlasannibhā,</td>
+<td class="eng-col"> A tuft so very white like cotton-wool</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uṇṇā sujātā bhamukantare ahu;</td>
+<td class="eng-col">grew prettily between his eyebrows.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na lomakūpesu duve ajāyisuṃ,</td>
+<td class="eng-col">And never two, but only one,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekekalomūpacitaṅgavā ahu.</td>
+<td class="eng-col">hair grew in each of his pores.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ lakkhaṇaññū bahavo samāgatā,</td>
+<td class="eng-col"> Many soothsayers learned in marks</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Byākaṃsu uppādanimittakovidā;</td>
+<td class="eng-col">and expert in signs gathered and prophesied:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uṇṇā ca lomā ca yathā susaṇṭhitā,</td>
+<td class="eng-col">‘One like this, with tuft and hair so well-formed,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upavattatī īdisakaṃ bahujjano.</td>
+<td class="eng-col">will have many as his close adherents.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gihimpi santaṃ upavattatī jano,</td>
+<td class="eng-col"> Even as householder many people will follow him,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahu puratthāpakatena kammunā;</td>
+<td class="eng-col">due to the power of deeds in the past.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akiñcanaṃ pabbajitaṃ anuttaraṃ,</td>
+<td class="eng-col">But once gone forth, owning nothing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhampi santaṃ upavattati jano”ti.</td>
+<td class="eng-col">as Buddha the people will follow him.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.26"></div> <div class="end-of-section" title="end of section [30.24 –25. One Hair Per Pore, and a Tuft]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-1f49248103" id="l24h-1f49248103"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.26 – 27. Forty Gapless Teeth</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">26–27. Cattālīsaaviraḷadantalakkhaṇāni</td>
+<td class="eng-col">26–27. Forty Gapless Teeth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pisuṇaṃ vācaṃ pahāya pisuṇāya vācāya paṭivirato ahosi. Ito sutvā na amutra akkhātā imesaṃ bhedāya, amutra vā sutvā na imesaṃ akkhātā amūsaṃ bhedāya, iti bhinnānaṃ vā sandhātā, sahitānaṃ vā anuppadātā, samaggārāmo samaggarato samagganandī samaggakaraṇiṃ vācaṃ bhāsitā ahosi.</td>
+<td class="eng-col">He refrained from divisive speech. He didn’t repeat in one place what he heard in another so as to divide people against each other. Instead, he reconciled those who were divided, supporting unity, delighting in harmony, loving harmony, speaking words that promote harmony.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattālīsadanto ca hoti aviraḷadanto ca.</td>
+<td class="eng-col">he has forty teeth, and his teeth have no gaps.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhejjapariso hoti, abhejjāssa honti parisā, brāhmaṇagahapatikā negamajānapadā gaṇakamahāmattā anīkaṭṭhā dovārikā amaccā pārisajjā rājāno bhogiyā kumārā.</td>
+<td class="eng-col">His retinue cannot be divided. This includes brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhejjapariso hoti, abhejjāssa honti parisā, bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā asurā nāgā gandhabbā.</td>
+<td class="eng-col">His retinue cannot be divided. This includes monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vebhūtiyaṃ sahitabhedakāriṃ,</td>
+<td class="eng-col"> “He spoke no untruth causing friends to split,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhedappavaḍḍhanavivādakāriṃ;</td>
+<td class="eng-col">creating disputes that foster division,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kalahappavaḍḍhanaākiccakāriṃ,</td>
+<td class="eng-col">acting improperly by fostering quarrels,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sahitānaṃ bhedajananiṃ na bhaṇi.</td>
+<td class="eng-col">creating division among friends.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Avivādavaḍḍhanakariṃ sugiraṃ,</td>
+<td class="eng-col">  He spoke kind words to foster harmony,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhinnānusandhijananiṃ abhaṇi;</td>
+<td class="eng-col">uniting those who are divided.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kalahaṃ janassa panudī samaṅgī,</td>
+<td class="eng-col">He eliminated quarrels among the people,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sahitehi nandati pamodati ca.</td>
+<td class="eng-col">rejoicing together with the united.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sugatīsu so phalavipākaṃ,</td>
+<td class="eng-col"> In good rebirths he enjoyed the fruit</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anubhavati tattha modati;</td>
+<td class="eng-col">and result, rejoicing there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dantā idha honti aviraḷā sahitā,</td>
+<td class="eng-col">Here his teeth are gapless, close together,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Caturo dasassa mukhajā susaṇṭhitā.</td>
+<td class="eng-col">forty standing upright in his mouth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yadi khattiyo bhavati bhūmipati,</td>
+<td class="eng-col"> If he becomes an aristocrat, ruler of the land,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Avibhediyāssa parisā bhavati;</td>
+<td class="eng-col">his assembly will be indivisible.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṇo ca hoti virajo vimalo,</td>
+<td class="eng-col">And as an ascetic, spotless and stainless,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parisāssa hoti anugatā acalā”ti.</td>
+<td class="eng-col">his assembly will follow him, unshakable.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.28"></div> <div class="end-of-section" title="end of section [30.26 –27. Forty Gapless Teeth]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c9d982b57b" id="l24h-c9d982b57b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.28 – 29. A Large Tongue and the Voice of Brahmā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">28–29. Pahūtajivhābrahmassaralakkhaṇāni</td>
+<td class="eng-col">28–29. A Large Tongue and the Voice of Brahmā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pharusaṃ vācaṃ pahāya pharusāya vācāya paṭivirato ahosi. Yā sā vācā nelā kaṇṇasukhā pemanīyā hadayaṅgamā porī bahujanakantā bahujanamanāpā, tathārūpiṃ vācaṃ bhāsitā ahosi.</td>
+<td class="eng-col">He refrained from harsh speech. He spoke in a way that’s mellow, pleasing to the ear, lovely, going to the heart, polite, likable and agreeable to the people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pahūtajivho ca hoti brahmassaro ca karavīkabhāṇī.</td>
+<td class="eng-col">he has a large tongue, and the voice of Brahmā, like a cuckoo’s call.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">   Possessing these marks, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ādeyyavāco hoti, ādiyantissa vacanaṃ brāhmaṇagahapatikā negamajānapadā gaṇakamahāmattā anīkaṭṭhā dovārikā amaccā pārisajjā rājāno bhogiyā kumārā.</td>
+<td class="eng-col">He has a persuasive voice. His words are persuasive to brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ādeyyavāco hoti, ādiyantissa vacanaṃ bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā asurā nāgā gandhabbā.</td>
+<td class="eng-col">He has a persuasive voice. His words are persuasive to monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Akkosabhaṇḍanavihesakāriṃ,</td>
+<td class="eng-col"> “He never spoke a loud harsh word,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ubbādhikaṃ bahujanappamaddanaṃ;</td>
+<td class="eng-col">insulting, quarrelsome,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abāḷhaṃ giraṃ so na bhaṇi pharusaṃ,</td>
+<td class="eng-col">causing harm, rude, crushing the people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Madhuraṃ bhaṇi susaṃhitaṃ sakhilaṃ.</td>
+<td class="eng-col">His speech was sweet, helpful, and kind.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Manaso piyā hadayagāminiyo,</td>
+<td class="eng-col"> He uttered words dear to the mind,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vācā so erayati kaṇṇasukhā;</td>
+<td class="eng-col">going to the heart, pleasing to the ear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vācāsuciṇṇaphalamanubhavi,</td>
+<td class="eng-col">He enjoyed the fruit of his good verbal conduct,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saggesu vedayatha puññaphalaṃ.</td>
+<td class="eng-col">experiencing the fruit of good deeds in heaven.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Veditvā so sucaritassa phalaṃ,</td>
+<td class="eng-col"> Having experienced that fruit,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brahmassarattamidhamajjhagamā;</td>
+<td class="eng-col">on his return to here he acquired the voice of Brahmā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jivhāssa hoti vipulā puthulā,</td>
+<td class="eng-col">His tongue was long and wide,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ādeyyavākyavacano bhavati.</td>
+<td class="eng-col">and his speech was persuasive.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gihinopi ijjhati yathā bhaṇato,</td>
+<td class="eng-col">  Even as householder his speech brings prosperity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha ce pabbajati so manujo;</td>
+<td class="eng-col">But if that man goes forth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ādiyantissa vacanaṃ janatā,</td>
+<td class="eng-col">speaking often to the people,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahuno bahuṃ subhaṇitaṃ bhaṇato”ti.</td>
+<td class="eng-col">they’ll be persuaded by his fair words.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.30"></div> <div class="end-of-section" title="end of section [30.28 –29. A Large Tongue and the Voice of Brahmā]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-3cbecd4275" id="l24h-3cbecd4275"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.30 – A Lion-Like Jaw</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">30. Sīhahanulakkhaṇaṃ</td>
+<td class="eng-col">30. A Lion-Like Jaw</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">  “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samphappalāpaṃ pahāya samphappalāpā paṭivirato ahosi kālavādī bhūtavādī atthavādī dhammavādī vinayavādī, nidhānavatiṃ vācaṃ bhāsitā ahosi kālena sāpadesaṃ pariyantavatiṃ atthasaṃhitaṃ.</td>
+<td class="eng-col">He refrained from talking nonsense. His words were timely, true, and meaningful, in line with the teaching and training. He said things at the right time which were valuable, reasonable, succinct, and beneficial.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā … pe …</td>
+<td class="eng-col">Due to performing those deeds he was reborn in a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so tato cuto itthattaṃ āgato samāno imaṃ mahāpurisalakkhaṇaṃ paṭilabhati,</td>
+<td class="eng-col">When he came back to this state of existence he obtained this mark:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sīhahanu hoti.</td>
+<td class="eng-col">his jaw is like that of a lion.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tena lakkhaṇena samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī … pe …</td>
+<td class="eng-col">  Possessing this mark, if he stays at home he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appadhaṃsiyo hoti kenaci manussabhūtena paccatthikena paccāmittena.</td>
+<td class="eng-col">He can’t be destroyed by any human foe or enemy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati … pe …</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appadhaṃsiyo hoti abbhantarehi vā bāhirehi vā paccatthikehi paccāmittehi, rāgena vā dosena vā mohena vā samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmiṃ.</td>
+<td class="eng-col">He can’t be destroyed by any foe or enemy whether internal or external; nor by greed, hate, or delusion; nor by any ascetic or brahmin or god or Māra or Brahmā or by anyone in the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na samphappalāpaṃ na muddhataṃ,</td>
+<td class="eng-col"> “Neither nonsensical nor silly,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Avikiṇṇavacanabyappatho ahosi;</td>
+<td class="eng-col">his way of speaking was never loose.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahitamapi ca apanudi,</td>
+<td class="eng-col">He rejected what was useless,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hitamapi ca bahujanasukhañca abhaṇi.</td>
+<td class="eng-col">and spoke for the welfare and happiness of the people.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ katvā ito cuto divamupapajji,</td>
+<td class="eng-col">  So doing he passed from here to be reborn in heaven,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukataphalavipākamanubhosi;</td>
+<td class="eng-col">where he enjoyed the fruit of deeds well done.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Caviya punaridhāgato samāno,</td>
+<td class="eng-col">Passing away, on his return to here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dvidugamavaratarahanuttamalattha.</td>
+<td class="eng-col">he gained a jaw like the finest of beasts.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rājā hoti suduppadhaṃsiyo,</td>
+<td class="eng-col"> He became a king so very hard to defeat,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Manujindo manujādhipati mahānubhāvo;</td>
+<td class="eng-col">a mighty lord and ruler of men.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tidivapuravarasamo bhavati,</td>
+<td class="eng-col">He was equal to the best in the city of the Thirty-Three,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suravarataroriva indo.</td>
+<td class="eng-col">like Inda, the finest of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gandhabbāsurayakkharakkhasebhi,</td>
+<td class="eng-col"> One such as that is not easily beaten by fairies,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Surehi na hi bhavati suppadhaṃsiyo;</td>
+<td class="eng-col">demons, spirits, monsters, or gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathatto yadi bhavati tathāvidho,</td>
+<td class="eng-col">If he becomes of such a kind,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha disā ca paṭidisā ca vidisā cā”ti.</td>
+<td class="eng-col">he illuminates the quarters and in-between.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="30.31"></div> <div class="end-of-section" title="end of section [30.30 -  A Lion-Like Jaw]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-a591ea151d" id="l24h-a591ea151d"><div class="l24-acc-summary"><h2 class="l24-acc-heading">30.31 – 32. Even and White Teeth</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">31–32. Samadantasusukkadāṭhālakkhaṇāni</td>
+<td class="eng-col">31–32. Even and White Teeth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampi, bhikkhave, tathāgato purimaṃ jātiṃ purimaṃ bhavaṃ purimaṃ niketaṃ pubbe manussabhūto samāno</td>
+<td class="eng-col">   “Mendicants, in some past lives the Realized One was reborn as a human being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">micchājīvaṃ pahāya sammāājīvena jīvikaṃ kappesi, tulākūṭakaṃsakūṭamānakūṭaukkoṭanavañcananikatisāciyogachedanavadhabandhanaviparāmosaālopasahasākārā paṭivirato ahosi.</td>
+<td class="eng-col">He gave up wrong livelihood and earned a living by right livelihood. He refrained from falsifying weights, metals, or measures; bribery, fraud, cheating, and duplicity; mutilation, murder, abduction, banditry, plunder, and violence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tassa kammassa kaṭattā upacitattā ussannattā vipulattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col">Due to performing, accumulating, heaping up, and amassing those deeds, when his body broke up, after death, he was reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha aññe deve dasahi ṭhānehi adhigaṇhāti dibbena āyunā dibbena vaṇṇena dibbena sukhena dibbena yasena dibbena ādhipateyyena dibbehi rūpehi dibbehi saddehi dibbehi gandhehi dibbehi rasehi dibbehi phoṭṭhabbehi.</td>
+<td class="eng-col">There he surpassed the other gods in ten respects: divine life span, beauty, happiness, glory, sovereignty, sights, sounds, smells, tastes, and touches.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tato cuto itthattaṃ āgato samāno imāni dve mahāpurisalakkhaṇāni paṭilabhati, samadanto ca hoti susukkadāṭho ca.</td>
+<td class="eng-col">When he came back to this state of existence he obtained these two marks: his teeth are even and perfectly white.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So tehi lakkhaṇehi samannāgato sace agāraṃ ajjhāvasati, rājā hoti cakkavattī dhammiko dhammarājā cāturanto vijitāvī janapadatthāvariyappatto sattaratanasamannāgato.</td>
+<td class="eng-col">  Possessing these marks, if he stays at home he becomes a king, a wheel-turning monarch, a just and principled king. His dominion extends to all four sides, he achieves stability in the country, and he possesses the seven treasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassimāni satta ratanāni bhavanti, seyyathidaṃ—</td>
+<td class="eng-col">He has the following seven treasures:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkaratanaṃ hatthiratanaṃ assaratanaṃ maṇiratanaṃ itthiratanaṃ gahapatiratanaṃ pariṇāyakaratanameva sattamaṃ.</td>
+<td class="eng-col">the wheel, the elephant, the horse, the jewel, the woman, the treasurer, and the counselor as the seventh treasure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parosahassaṃ kho panassa puttā bhavanti sūrā vīraṅgarūpā parasenappamaddanā.</td>
+<td class="eng-col">He has over a thousand sons who are valiant and heroic, crushing the armies of his enemies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ pathaviṃ sāgarapariyantaṃ akhilamanimittamakaṇṭakaṃ iddhaṃ phītaṃ khemaṃ sivaṃ nirabbudaṃ adaṇḍena asatthena dhammena abhivijiya ajjhāvasati.</td>
+<td class="eng-col">After conquering this land girt by sea—free of harassment by bandits, successful and prosperous, safe, blessed, and untroubled—he reigns by principle, without rod or sword.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suciparivāro hoti sucissa honti parivārā brāhmaṇagahapatikā negamajānapadā gaṇakamahāmattā anīkaṭṭhā dovārikā amaccā pārisajjā rājāno bhogiyā kumārā.</td>
+<td class="eng-col">His retinue is pure. This includes brahmins and householders, people of town and country, treasury officials, military officers, guardsmen, ministers, counselors, rulers, tax beneficiaries, and princes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā samāno idaṃ labhati.</td>
+<td class="eng-col">That’s what he obtains as king.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado.</td>
+<td class="eng-col">  But if he goes forth from the lay life to homelessness, he becomes a perfected one, a fully awakened Buddha, who draws back the veil from the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno kiṃ labhati?</td>
+<td class="eng-col">And what does he obtain as Buddha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suciparivāro hoti, sucissa honti parivārā, bhikkhū bhikkhuniyo upāsakā upāsikāyo devā manussā asurā nāgā gandhabbā.</td>
+<td class="eng-col">His retinue is pure. This includes monks, nuns, laymen, laywomen, gods, humans, demons, dragons, and fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddho samāno idaṃ labhati”.</td>
+<td class="eng-col">That’s what he obtains as Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etamatthaṃ bhagavā avoca.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatthetaṃ vuccati:</td>
+<td class="eng-col">  On this it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Micchājīvañca avassaji samena vuttiṃ,</td>
+<td class="eng-col">  “He abandoned wrong livelihood, and created</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sucinā so janayittha dhammikena;</td>
+<td class="eng-col">a way of life that’s fair, pure, and just.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahitamapi ca apanudi,</td>
+<td class="eng-col">He rejected what was useless,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hitamapi ca bahujanasukhañca acari.</td>
+<td class="eng-col">and lived for the welfare and happiness of the people.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sagge vedayati naro sukhapphalāni,</td>
+<td class="eng-col"> Having done what’s praised by the clever, the wise, and the good,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karitvā nipuṇebhi vidūhi sabbhi;</td>
+<td class="eng-col">that man experienced the fruit in heaven.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vaṇṇitāni tidivapuravarasamo,</td>
+<td class="eng-col">Equal to the best in the heaven of Thirty-Three,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhiramati ratikhiḍḍāsamaṅgī.</td>
+<td class="eng-col">he enjoyed himself with pleasure and play.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Laddhāna mānusakaṃ bhavaṃ tato,</td>
+<td class="eng-col"> From there he passed back to a human life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cavitvāna sukataphalavipākaṃ;</td>
+<td class="eng-col">With the remaining ripening of the fruit of good deeds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sesakena paṭilabhati lapanajaṃ,</td>
+<td class="eng-col">he obtained teeth that are even,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samamapi sucisusukkaṃ.</td>
+<td class="eng-col">gleaming, bright, and white.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ veyyañjanikā samāgatā bahavo,</td>
+<td class="eng-col"> Many soothsayers regarded as wise men</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Byākaṃsu nipuṇasammatā manujā;</td>
+<td class="eng-col">gathered and predicted of him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sucijanaparivāragaṇo bhavati,</td>
+<td class="eng-col">‘With twice-born teeth so even, so white, so clean and bright</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dijasamasukkasucisobhanadanto.</td>
+<td class="eng-col">his retinue will be so pure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rañño hoti bahujano,</td>
+<td class="eng-col">  As king, his people will also be pure,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suciparivāro mahatiṃ mahiṃ anusāsato;</td>
+<td class="eng-col">when he rules having conquered this earth so broad.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pasayha na ca janapadatudanaṃ,</td>
+<td class="eng-col">They won’t harm the country,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hitamapi ca bahujanasukhañca caranti.</td>
+<td class="eng-col">but will live for the welfare and happiness of the people.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha ce pabbajati bhavati vipāpo,</td>
+<td class="eng-col"> But if he goes forth he’ll be an ascetic free of ill,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṇo samitarajo vivaṭṭacchado;</td>
+<td class="eng-col">his passions quelled, the veil drawn back.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vigatadarathakilamatho,</td>
+<td class="eng-col">Rid of stress and weariness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamapi ca paramapi ca passati lokaṃ.</td>
+<td class="eng-col">he sees this world and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tassovādakarā bahugihī ca pabbajitā ca,</td>
+<td class="eng-col"> Those who do his bidding, both lay and renunciate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asuciṃ garahitaṃ dhunanti pāpaṃ;</td>
+<td class="eng-col">shake off wickedness, impure and blameworthy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sa hi sucibhi parivuto bhavati,</td>
+<td class="eng-col">He’s surrounded by pure people, who dispel</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Malakhilakalikilese panudehī”ti.</td>
+<td class="eng-col">stains, callousness, sin, and corruptions.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.</td>
+<td class="eng-col">Satisfied, the mendicants were happy with what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [30 - DN 30 Lakkhaṇa: The Marks [of a Great Man]]
+end of section [30.31 –32. Even and White Teeth]"><small><i>end of section [30 - DN 30 Lakkhaṇa: The Marks [of a Great Man]]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

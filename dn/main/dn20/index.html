@@ -1,0 +1,2491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#20" title="20 - DN 20 Mahā-samaya: The Great Congregation">20 Mahā-samaya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#20.1" title="20.1 - The Gathering of Deities">20.1 - The Gathering of Deities</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="20" id="20"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 20 Mahā-samaya: The Great Congregation</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-fddb9682fa"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#20.1">20.1 - The Gathering of Deities</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrYLfTg9RBDEVyjWWLycUm2EAC3LZshBk8JmOLxUISl6_x6iczdT2AEVn4zHU8EBzUrdgtSwEFeZpfspnikZe0mu5eT61jmRq4_O5fAfMaf42NwQ1YXPpN-tKIy6t-wWJMBsEtGtABBvAMmrgtpnlM7LLSiQ1j4wAsCxNiqDGRu6fY4TMpHZKcQyQOGjE/s320/_1fce79aa-666a-4dd1-a4ea-28685a7425f3.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 20</td>
+<td class="eng-col">Long Discourses 20</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mahāsamayasutta</td>
+<td class="eng-col">The Great Congregation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sakkesu viharati kapilavatthusmiṃ mahāvane mahatā bhikkhusaṃghena saddhiṃ pañcamattehi bhikkhusatehi sabbeheva arahantehi;</td>
+<td class="eng-col">At one time the Buddha was staying in the land of the Sakyans, near Kapilavatthu in the Great Wood, together with a large Saṅgha of around five hundred mendicants, all of whom were perfected ones.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dasahi ca lokadhātūhi devatā yebhuyyena sannipatitā honti bhagavantaṃ dassanāya bhikkhusaṃghañca.</td>
+<td class="eng-col">And most of the deities from ten solar systems had gathered to see the Buddha and the Saṅgha of mendicants.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho catunnaṃ suddhāvāsakāyikānaṃ devatānaṃ etadahosi:</td>
+<td class="eng-col">Then four deities of the Pure Abodes, aware of what was happening, thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ kho bhagavā sakkesu viharati kapilavatthusmiṃ mahāvane mahatā bhikkhusaṃghena saddhiṃ pañcamattehi bhikkhusatehi sabbeheva arahantehi;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dasahi ca lokadhātūhi devatā yebhuyyena sannipatitā honti bhagavantaṃ dassanāya bhikkhusaṃghañca.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayampi yena bhagavā tenupasaṅkameyyāma; upasaṅkamitvā bhagavato santike paccekaṃ gāthaṃ bhāseyyāmā”ti.</td>
+<td class="eng-col">“Why don’t we go to the Buddha and each recite a verse in his presence?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho tā devatā seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya pasāritaṃ vā bāhaṃ samiñjeyya; evameva—suddhāvāsesu devesu antarahitā bhagavato purato pāturahesuṃ.</td>
+<td class="eng-col">   Then, as easily as a strong person would extend or contract their arm, they vanished from the Pure Abodes and reappeared in front of the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho tā devatā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhaṃsu.</td>
+<td class="eng-col">They bowed to the Buddha and stood to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ ṭhitā kho ekā devatā bhagavato santike imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">Standing to one side, one deity recited this verse in the Buddha’s presence:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Mahāsamayo pavanasmiṃ,</td>
+<td class="eng-col"> “There’s a great congregation in the woods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Devakāyā samāgatā;</td>
+<td class="eng-col">a host of gods have assembled.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āgatamha imaṃ dhammasamayaṃ,</td>
+<td class="eng-col">We’ve come to this righteous congregation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dakkhitāye aparājitasaṅghan”ti.</td>
+<td class="eng-col">to see the invincible Saṅgha!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho aparā devatā bhagavato santike imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col"> Then another deity recited this verse in the Buddha’s presence:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tatra bhikkhavo samādahaṃsu,</td>
+<td class="eng-col"> “The mendicants there are undistractify-&amp;-lucidifyd in samādhi,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cittamattano ujukaṃ akaṃsu;</td>
+<td class="eng-col">they’ve straightened out their own minds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sārathīva nettāni gahetvā,</td>
+<td class="eng-col">Like a charioteer who has taken the reins,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Indriyāni rakkhanti paṇḍitā”ti.</td>
+<td class="eng-col">the astute ones protect their senses.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho aparā devatā bhagavato santike imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col"> Then another deity recited this verse in the Buddha’s presence:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Chetvā khīlaṃ chetvā palighaṃ,</td>
+<td class="eng-col"> “Having cut the stake and cut the bar,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Indakhīlaṃ ūhacca manejā;</td>
+<td class="eng-col">they’re unmoved, with boundary post uprooted.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te caranti suddhā vimalā,</td>
+<td class="eng-col">They live pure and stainless,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cakkhumatā sudantā susunāgā”ti.</td>
+<td class="eng-col">the young dragons tamed by the seer.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho aparā devatā bhagavato santike imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">  Then another deity recited this verse in the Buddha’s presence:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ye keci buddhaṃ saraṇaṃ gatāse,</td>
+<td class="eng-col"> “Anyone who has gone to the Buddha for refuge</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na te gamissanti apāyabhūmiṃ;</td>
+<td class="eng-col">won’t go to a plane of loss.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pahāya mānusaṃ dehaṃ,</td>
+<td class="eng-col">After giving up this human body,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Devakāyaṃ paripūressantī”ti.</td>
+<td class="eng-col">they swell the hosts of gods.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="20.1" id="20.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">20.1 – The Gathering of Deities</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Devatāsannipāta</td>
+<td class="eng-col">1. The Gathering of Deities</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">  Then the Buddha said to the mendicants:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yebhuyyena, bhikkhave, dasasu lokadhātūsu devatā sannipatitā honti, tathāgataṃ dassanāya bhikkhusaṃghañca.</td>
+<td class="eng-col">“Mendicants, most of the deities from ten solar systems have gathered to see the Realized One and the mendicant Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yepi te, bhikkhave, ahesuṃ atītamaddhānaṃ arahanto sammāsambuddhā, tesampi bhagavantānaṃ etapparamāyeva devatā sannipatitā ahesuṃ seyyathāpi mayhaṃ etarahi.</td>
+<td class="eng-col">The Buddhas of the past had, and the Buddhas of the future will have, gatherings of deities that are at most like the gathering for me now.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yepi te, bhikkhave, bhavissanti anāgatamaddhānaṃ arahanto sammāsambuddhā, tesampi bhagavantānaṃ etapparamāyeva devatā sannipatitā bhavissanti seyyathāpi mayhaṃ etarahi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ācikkhissāmi, bhikkhave, devakāyānaṃ nāmāni;</td>
+<td class="eng-col">I shall declare the names of the heavenly hosts;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kittayissāmi, bhikkhave, devakāyānaṃ nāmāni;</td>
+<td class="eng-col">I shall extol the names of the heavenly hosts;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">desessāmi, bhikkhave, devakāyānaṃ nāmāni.</td>
+<td class="eng-col">I shall teach the names of the heavenly hosts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha, sādhukaṃ manasikarotha, bhāsissāmī”ti.</td>
+<td class="eng-col">Listen and pay close attention, I will speak.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Yes, sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col"> The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Silokamanukassāmi,</td>
+<td class="eng-col">  “I shall invoke a paean of praise!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yattha bhummā tadassitā;</td>
+<td class="eng-col">Where the earth-gods dwell,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye sitā girigabbharaṃ,</td>
+<td class="eng-col">there, in mountain caves,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pahitattā samāhitā.</td>
+<td class="eng-col">resolute and composed,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puthūsīhāva sallīnā,</td>
+<td class="eng-col"> dwell many like lonely lions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">lomahaṃsābhisambhuno;</td>
+<td class="eng-col">who have mastered their fears.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Odātamanasā suddhā,</td>
+<td class="eng-col">Their minds are bright and pure,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vippasannamanāvilā.</td>
+<td class="eng-col">clear and undisturbed.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhiyyo pañcasate ñatvā,</td>
+<td class="eng-col">  The teacher knew that over five hundred</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vane kāpilavatthave;</td>
+<td class="eng-col">were in the wood at Kapilavatthu.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato āmantayī satthā,</td>
+<td class="eng-col">Therefore he addressed</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvake sāsane rate.</td>
+<td class="eng-col">the disciples who love the teaching:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Devakāyā abhikkantā,</td>
+<td class="eng-col"> “The heavenly hosts have come forth;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te vijānātha bhikkhavo’;</td>
+<td class="eng-col">mendicants, you should be aware of them.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca ātappamakaruṃ,</td>
+<td class="eng-col">Those monks became keen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sutvā buddhassa sāsanaṃ.</td>
+<td class="eng-col">hearing the Buddha’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tesaṃ pāturahu ñāṇaṃ,</td>
+<td class="eng-col">  Knowledge manifested in them,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">amanussānadassanaṃ;</td>
+<td class="eng-col">seeing those non-human beings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appeke satamaddakkhuṃ,</td>
+<td class="eng-col">Some saw a hundred,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sahassaṃ atha sattariṃ.</td>
+<td class="eng-col">a thousand, even seventy thousand,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sataṃ eke sahassānaṃ,</td>
+<td class="eng-col"> while some saw a hundred thousand</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">amanussānamaddasuṃ;</td>
+<td class="eng-col">non-human beings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appekenantamaddakkhuṃ,</td>
+<td class="eng-col">But some saw an endless number</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">disā sabbā phuṭā ahuṃ.</td>
+<td class="eng-col">spread out in every direction.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tañca sabbaṃ abhiññāya,</td>
+<td class="eng-col"> And all that was known</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vavatthitvāna cakkhumā;</td>
+<td class="eng-col">and distinguished by the Seer.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato āmantayī satthā,</td>
+<td class="eng-col">Therefore he addressed</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvake sāsane rate.</td>
+<td class="eng-col">the disciples who love the teaching:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Devakāyā abhikkantā,</td>
+<td class="eng-col"> “The heavenly hosts have come forth;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te vijānātha bhikkhavo;</td>
+<td class="eng-col">mendicants, you should be aware of them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye vohaṃ kittayissāmi,</td>
+<td class="eng-col">I shall extol them for you,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">girāhi anupubbaso’.</td>
+<td class="eng-col">with lyrics in proper order.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sattasahassā te yakkhā,</td>
+<td class="eng-col">  There are seven thousand spirits,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhummā kāpilavatthavā;</td>
+<td class="eng-col">earth-gods of Kapilavatthu.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Chasahassā hemavatā,</td>
+<td class="eng-col"> From the Himalayas there are six thousand</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yakkhā nānattavaṇṇino;</td>
+<td class="eng-col">spirits of different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sātāgirā tisahassā,</td>
+<td class="eng-col"> From Sātāgira there are three thousand</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yakkhā nānattavaṇṇino;</td>
+<td class="eng-col">spirits of different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iccete soḷasasahassā,</td>
+<td class="eng-col"> And thus there are sixteen thousand</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yakkhā nānattavaṇṇino;</td>
+<td class="eng-col">spirits of different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Vessāmittā pañcasatā,</td>
+<td class="eng-col">   From Vessamittā there are five hundred</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yakkhā nānattavaṇṇino;</td>
+<td class="eng-col">spirits of different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kumbhīro rājagahiko,</td>
+<td class="eng-col"> And there’s Kumbhīra of Rājagaha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vepullassa nivesanaṃ;</td>
+<td class="eng-col">whose home is on Mount Vepulla.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhiyyo naṃ satasahassaṃ,</td>
+<td class="eng-col">Attended by more than</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yakkhānaṃ payirupāsati;</td>
+<td class="eng-col">a hundred thousand spirits,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kumbhīro rājagahiko,</td>
+<td class="eng-col">Kumbhīra of Rājagaha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sopāgā samitiṃ vanaṃ.</td>
+<td class="eng-col">also came to the meeting in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Purimañca disaṃ rājā,</td>
+<td class="eng-col">  King Dhataraṭṭha rules</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhataraṭṭho pasāsati;</td>
+<td class="eng-col">the eastern quarter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gandhabbānaṃ adhipati,</td>
+<td class="eng-col">Lord of the fairies,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahārājā yasassiso.</td>
+<td class="eng-col">he’s a great king, glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puttāpi tassa bahavo,</td>
+<td class="eng-col"> And he has many mighty sons</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">indanāmā mahabbalā;</td>
+<td class="eng-col">all of them named Inda.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dakkhiṇañca disaṃ rājā,</td>
+<td class="eng-col"> King Virūḷha rules</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">virūḷho taṃ pasāsati;</td>
+<td class="eng-col">the southern quarter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kumbhaṇḍānaṃ adhipati,</td>
+<td class="eng-col">Lord of the goblins,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahārājā yasassiso.</td>
+<td class="eng-col">he’s a great king, glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puttāpi tassa bahavo,</td>
+<td class="eng-col"> And he has many mighty sons</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">indanāmā mahabbalā;</td>
+<td class="eng-col">all of them named Inda.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pacchimañca disaṃ rājā,</td>
+<td class="eng-col"> King Virūpakkha rules</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">virūpakkho pasāsati;</td>
+<td class="eng-col">the western quarter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nāgānañca adhipati,</td>
+<td class="eng-col">Lord of the dragons,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahārājā yasassiso.</td>
+<td class="eng-col">he’s a great king, glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puttāpi tassa bahavo,</td>
+<td class="eng-col">  And he has many mighty sons</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">indanāmā mahabbalā;</td>
+<td class="eng-col">all of them named Inda.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Uttarañca disaṃ rājā,</td>
+<td class="eng-col"> King Kuvera rules</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kuvero taṃ pasāsati;</td>
+<td class="eng-col">the northern quarter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yakkhānañca adhipati,</td>
+<td class="eng-col">Lord of spirits,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahārājā yasassiso.</td>
+<td class="eng-col">he’s a great king, glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puttāpi tassa bahavo,</td>
+<td class="eng-col"> And he has many mighty sons</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">indanāmā mahabbalā;</td>
+<td class="eng-col">all of them named Inda.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Purimaṃ disaṃ dhataraṭṭho,</td>
+<td class="eng-col"> Dhataraṭṭha in the east,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dakkhiṇena virūḷhako;</td>
+<td class="eng-col">Virūḷhaka to the south,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pacchimena virūpakkho,</td>
+<td class="eng-col">Virūpakkha to the west,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kuvero uttaraṃ disaṃ.</td>
+<td class="eng-col">and Kuvera in the north.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cattāro te mahārājā,</td>
+<td class="eng-col"> These Four Great Kings,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samantā caturo disā;</td>
+<td class="eng-col">all around in the four quarters,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Daddallamānā aṭṭhaṃsu,</td>
+<td class="eng-col">stood there dazzling</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vane kāpilavatthave.</td>
+<td class="eng-col">in the wood at Kapilavatthu.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tesaṃ māyāvino dāsā,</td>
+<td class="eng-col">  Their deceitful bondservants came,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ vañcanikā saṭhā;</td>
+<td class="eng-col">so treacherous and crafty—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Māyā kuṭeṇḍu viṭeṇḍu,</td>
+<td class="eng-col">the deceivers Kuṭeṇḍu, Viṭeṇḍu,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viṭucca viṭuṭo saha.</td>
+<td class="eng-col">with Viṭucca and Viṭuḍa.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Candano kāmaseṭṭho ca,</td>
+<td class="eng-col"> And Candana and Kāmaseṭṭha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kinnighaṇḍu nighaṇḍu ca;</td>
+<td class="eng-col">Kinnughaṇḍu and Nighaṇḍu,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Panādo opamañño ca,</td>
+<td class="eng-col">Panāda and Opamañña,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devasūto ca mātali.</td>
+<td class="eng-col">and Mātali, the god’s charioteer.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cittaseno ca gandhabbo,</td>
+<td class="eng-col"> Cittasena the fairy came too,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">naḷorājā janesabho;</td>
+<td class="eng-col">and the kings Nala and Janesabha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āgā pañcasikho ceva,</td>
+<td class="eng-col">as well as Pañcasikha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">timbarū sūriyavacchasā.</td>
+<td class="eng-col">Timbaru, and Suriyavaccasā.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ete caññe ca rājāno,</td>
+<td class="eng-col"> These and other kings there were,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhabbā saha rājubhi;</td>
+<td class="eng-col">the fairies with their kings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Athāguṃ nāgasā nāgā,</td>
+<td class="eng-col">  Then came dragons from Nābhasa,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vesālā sahatacchakā;</td>
+<td class="eng-col">and Vesālī, with the Tacchakas.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kambalassatarā āguṃ,</td>
+<td class="eng-col">The Kambalas and Assataras came</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāyāgā saha ñātibhi.</td>
+<td class="eng-col">from Pāyāga with their kin.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yāmunā dhataraṭṭhā ca,</td>
+<td class="eng-col"> From Yamunā the Dhataraṭṭha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āgū nāgā yasassino;</td>
+<td class="eng-col">dragons came, so glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Erāvaṇo mahānāgo,</td>
+<td class="eng-col">And Erāvaṇa the great dragon</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sopāgā samitiṃ vanaṃ.</td>
+<td class="eng-col">also came to the meeting in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye nāgarāje sahasā haranti,</td>
+<td class="eng-col">  Those who seize the dragon kings by force—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dibbā dijā pakkhi visuddhacakkhū;</td>
+<td class="eng-col">divine, twice-born birds with piercing vision—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vehāyasā te vanamajjhapattā,</td>
+<td class="eng-col">swoop down to the wood from the sky;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Citrā supaṇṇā iti tesa nāmaṃ.</td>
+<td class="eng-col">their name is ‘Rainbow Phoenix’.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abhayaṃ tadā nāgarājānamāsi,</td>
+<td class="eng-col"> But the dragon kings remained fearless,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Supaṇṇato khemamakāsi buddho;</td>
+<td class="eng-col">for the Buddha kept them safe from the phoenixes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṇhāhi vācāhi upavhayantā,</td>
+<td class="eng-col">Introducing each other with gentle words,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nāgā supaṇṇā saraṇamakaṃsu buddhaṃ.</td>
+<td class="eng-col">the dragons and phoenixes took the Buddha as their refuge.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Jitā vajirahatthena,</td>
+<td class="eng-col">  Defeated by Vajirahattha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samuddaṃ asurāsitā;</td>
+<td class="eng-col">the demons live in the ocean.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhātaro vāsavassete,</td>
+<td class="eng-col">They’re brothers of Vāsava,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iddhimanto yasassino.</td>
+<td class="eng-col">powerful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kālakañcā mahābhismā,</td>
+<td class="eng-col"> There’s the terrifying Kālakañjas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asurā dānaveghasā;</td>
+<td class="eng-col">the Dānaveghasa demons,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vepacitti sucitti ca,</td>
+<td class="eng-col">Vepacitti and Sucitti,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pahārādo namucī saha.</td>
+<td class="eng-col">Pahārāda with Namuci,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Satañca baliputtānaṃ,</td>
+<td class="eng-col"> and a hundred of Bali’s sons,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe verocanāmakā;</td>
+<td class="eng-col">all named after Veroca.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sannayhitvā balisenaṃ,</td>
+<td class="eng-col">Bali’s army armed themselves</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rāhubhaddamupāgamuṃ;</td>
+<td class="eng-col">and went up to the auspicious Rāhu, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Samayo dāni bhaddante,</td>
+<td class="eng-col">‘Now is the time, sir,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ’.</td>
+<td class="eng-col">for the meeting of mendicants in the wood.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Āpo ca devā pathavī,</td>
+<td class="eng-col">  The gods of Water and Earth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tejo vāyo tadāgamuṃ;</td>
+<td class="eng-col">and Fire and Wind came there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Varuṇā vāraṇā devā,</td>
+<td class="eng-col">The Varuṇa and Vāruṇa gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">somo ca yasasā saha.</td>
+<td class="eng-col">and Soma together with Yasa.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mettā karuṇā kāyikā,</td>
+<td class="eng-col"> A host of the gods of Love</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ devā yasassino;</td>
+<td class="eng-col">and Compassion came, so glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasete dasadhā kāyā,</td>
+<td class="eng-col">These ten hosts of gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe nānattavaṇṇino.</td>
+<td class="eng-col">shone in all different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col"> They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Veṇḍudevā sahali ca,</td>
+<td class="eng-col">  The Veṇhu and Sahali gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asamā ca duve yamā;</td>
+<td class="eng-col">and Asama, and the twin Yamas came.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Candassūpanisā devā,</td>
+<td class="eng-col">The gods living on the moon came,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">candamāguṃ purakkhatvā.</td>
+<td class="eng-col">with the Moon before them.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sūriyassūpanisā devā,</td>
+<td class="eng-col"> The gods living on the sun came,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sūriyamāguṃ purakkhatvā;</td>
+<td class="eng-col">with the Sun before them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nakkhattāni purakkhatvā,</td>
+<td class="eng-col">And with the stars before them</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ mandavalāhakā.</td>
+<td class="eng-col">came the silly gods of clouds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Vasūnaṃ vāsavo seṭṭho,</td>
+<td class="eng-col">  And Sakka came, the stronghold-giver,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakkopāgā purindado;</td>
+<td class="eng-col">known as Vāsava, the best of the Vasus.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasete dasadhā kāyā,</td>
+<td class="eng-col">These ten hosts of gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe nānattavaṇṇino.</td>
+<td class="eng-col">shone in all different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col"> They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Athāguṃ sahabhū devā,</td>
+<td class="eng-col">  Then came the Sahabhū gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jalamaggi sikhāriva;</td>
+<td class="eng-col">blazing like a crested flame;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ariṭṭhakā ca rojā ca,</td>
+<td class="eng-col">and the Ariṭṭhakas and Rojas too,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">umāpupphanibhāsino.</td>
+<td class="eng-col">and the gods hued blue as flax.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Varuṇā sahadhammā ca,</td>
+<td class="eng-col"> The Varuṇas and Sahadhammas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">accutā ca anejakā;</td>
+<td class="eng-col">the Accutas and Anejakas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sūleyyarucirā āguṃ,</td>
+<td class="eng-col">the Sūleyyas and Ruciras all came,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ vāsavanesino;</td>
+<td class="eng-col">as did the Vāsavanesi gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasete dasadhā kāyā,</td>
+<td class="eng-col">These ten hosts of gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe nānattavaṇṇino.</td>
+<td class="eng-col">shone in all different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col"> They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Samānā mahāsamanā,</td>
+<td class="eng-col">  The Samānas, Mahāsamānas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mānusā mānusuttamā;</td>
+<td class="eng-col">Mānusas, and Mānusuttamas all came,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khiḍḍāpadosikā āguṃ,</td>
+<td class="eng-col">and the gods depraved by play,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ manopadosikā.</td>
+<td class="eng-col">and those who are malevolent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Athāguṃ harayo devā,</td>
+<td class="eng-col"> Then came the Hari gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye ca lohitavāsino;</td>
+<td class="eng-col">and the Lohitavāsīs.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāragā mahāpāragā,</td>
+<td class="eng-col">The Pāragas and Mahāpāragas came,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ devā yasassino;</td>
+<td class="eng-col">such glorious gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasete dasadhā kāyā,</td>
+<td class="eng-col">These ten hosts of gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe nānattavaṇṇino.</td>
+<td class="eng-col">shone in all different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col"> They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sukkā karambhā aruṇā,</td>
+<td class="eng-col">  The Sukkas, Karumhas, and Aruṇas</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ veghanasā saha;</td>
+<td class="eng-col">came along with the Veghanasas.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Odātagayhā pāmokkhā,</td>
+<td class="eng-col">And the Odātagayhas came as chiefs</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āguṃ devā vicakkhaṇā.</td>
+<td class="eng-col">of the Vicakkhaṇa gods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sadāmattā hāragajā,</td>
+<td class="eng-col"> The Sadāmattas and Hāragajas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">missakā ca yasassino;</td>
+<td class="eng-col">and the glorious Missakas;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Thanayaṃ āga pajjunno,</td>
+<td class="eng-col">Pajjuna came thundering,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo disā abhivassati.</td>
+<td class="eng-col">he who rains on all quarters.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasete dasadhā kāyā,</td>
+<td class="eng-col"> These ten hosts of gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe nānattavaṇṇino;</td>
+<td class="eng-col">shone in all different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Khemiyā tusitā yāmā,</td>
+<td class="eng-col">   The Khemiyas, Tusitas, Yāmas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kaṭṭhakā ca yasassino;</td>
+<td class="eng-col">and the glorious Kaṭṭhakas came;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lambītakā lāmaseṭṭhā,</td>
+<td class="eng-col">The Lambītakas, Lāmaseṭṭhas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jotināmā ca āsavā;</td>
+<td class="eng-col">those called the Jotis and Āsavas.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nimmānaratino āguṃ,</td>
+<td class="eng-col">The Gods Who Love to Create came too,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">athāguṃ paranimmitā.</td>
+<td class="eng-col">and those who delight in the Creations of Others.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasete dasadhā kāyā,</td>
+<td class="eng-col"> These ten hosts of gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe nānattavaṇṇino;</td>
+<td class="eng-col">shone in all different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iddhimanto jutimanto,</td>
+<td class="eng-col">They’re powerful and brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavanto yasassino;</td>
+<td class="eng-col">so beautiful and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modamānā abhikkāmuṃ,</td>
+<td class="eng-col">Rejoicing, they’ve come forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhūnaṃ samitiṃ vanaṃ.</td>
+<td class="eng-col">to the meeting of mendicants in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṭṭhete devanikāyā,</td>
+<td class="eng-col">  These sixty hosts of gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe nānattavaṇṇino;</td>
+<td class="eng-col">shone in all different colors.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nāmanvayena āgacchuṃ,</td>
+<td class="eng-col">They came in order of their names,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye caññe sadisā saha.</td>
+<td class="eng-col">these and others likewise, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Pavuṭṭhajātimakhilaṃ,</td>
+<td class="eng-col"> ‘We shall see those rid of rebirth, kind,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">oghatiṇṇamanāsavaṃ;</td>
+<td class="eng-col">the undefiled ones who have crossed the flood,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dakkhemoghataraṃ nāgaṃ,</td>
+<td class="eng-col">and the dragon who brought them across,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">candaṃva asitātigaṃ’.</td>
+<td class="eng-col">who like the Moon has overcome darkness.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Subrahmā paramatto ca,</td>
+<td class="eng-col">  Subrahmā and Paramatta came,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puttā iddhimato saha;</td>
+<td class="eng-col">with sons of those powerful ones.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sanaṅkumāro tisso ca,</td>
+<td class="eng-col">Sanaṅkumāra and Tissa</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sopāga samitiṃ vanaṃ.</td>
+<td class="eng-col">also came to the meeting in the wood.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sahassaṃ brahmalokānaṃ,</td>
+<td class="eng-col"> Of a thousand Brahmā realms,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahābrahmābhitiṭṭhati;</td>
+<td class="eng-col">the Great Brahmā stands forth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upapanno jutimanto,</td>
+<td class="eng-col">He has arisen, resplendent,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhismākāyo yasassiso.</td>
+<td class="eng-col">his formidable body so glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasettha issarā āguṃ,</td>
+<td class="eng-col"> The ten Issarās came there,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paccekavasavattino;</td>
+<td class="eng-col">each one of them wielding power,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesañca majjhato āga,</td>
+<td class="eng-col">and in the middle of them came</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hārito parivārito.</td>
+<td class="eng-col">Hārita with his escorts.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te ca sabbe abhikkante,</td>
+<td class="eng-col">  When they had all come forth—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sainde deve sabrahmake;</td>
+<td class="eng-col">the gods with their Lord, and the Brahmās—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mārasenā abhikkāmi,</td>
+<td class="eng-col">Māra’s army came forth too:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">passa kaṇhassa mandiyaṃ.</td>
+<td class="eng-col">see the stupidity of the Dark Lord!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Etha gaṇhatha bandhatha,</td>
+<td class="eng-col">  “Come, seize them and bind them,” he said,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rāgena baddhamatthu vo;</td>
+<td class="eng-col">“let them be bound by desire!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samantā parivāretha,</td>
+<td class="eng-col">Surround them on all sides,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mā vo muñcittha koci naṃ’.</td>
+<td class="eng-col">don’t let any escape!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti tattha mahāseno,</td>
+<td class="eng-col"> And so there the great general</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kaṇho senaṃ apesayi;</td>
+<td class="eng-col">sent forth his dark army.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāṇinā talamāhacca,</td>
+<td class="eng-col">He struck the ground with his fist</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saraṃ katvāna bheravaṃ.</td>
+<td class="eng-col">to make a horrifying sound</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yathā pāvussako megho,</td>
+<td class="eng-col"> like a storm cloud shedding rain,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">thanayanto savijjuko;</td>
+<td class="eng-col">thundering and flashing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadā so paccudāvatti,</td>
+<td class="eng-col">But then he retreated,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkuddho asayaṃvase.</td>
+<td class="eng-col">furious, out of control.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tañca sabbaṃ abhiññāya,</td>
+<td class="eng-col">  And all that was known</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vavatthitvāna cakkhumā;</td>
+<td class="eng-col">and distinguished by the Seer.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato āmantayī satthā,</td>
+<td class="eng-col">Therefore he addressed</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvake sāsane rate.</td>
+<td class="eng-col">the disciples who love the teaching:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Mārasenā abhikkantā,</td>
+<td class="eng-col"> “Māra’s army has arrived;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te vijānātha bhikkhavo’;</td>
+<td class="eng-col">mendicants, you should be aware of them.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca ātappamakaruṃ,</td>
+<td class="eng-col">Those monks became keen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sutvā buddhassa sāsanaṃ;</td>
+<td class="eng-col">hearing the Buddha’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vītarāgehi pakkāmuṃ,</td>
+<td class="eng-col">The army fled from those free of passion,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nesaṃ lomāpi iñjayuṃ.</td>
+<td class="eng-col">and not a single hair was stirred!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sabbe vijitasaṅgāmā,</td>
+<td class="eng-col"> “All are triumphant in battle,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhayātītā yasassino;</td>
+<td class="eng-col">so fearless and glorious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Modanti saha bhūtehi,</td>
+<td class="eng-col">They rejoice with all the spirits,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvakā te janesutā’”ti.</td>
+<td class="eng-col">the disciples well-known among men.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(end of sutta⏹️)</small></i><br/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [20 - DN 20 Mahā-samaya: The Great Congregation]
+end of section [20.1 - The Gathering of Deities]"><small><i>end of section [20 - DN 20 Mahā-samaya: The Great Congregation]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

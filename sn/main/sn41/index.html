@@ -1,0 +1,2996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#41" title="41 - SN 41 Citta Saṃyutta: Connected Discourses with Citta">SN 41 Citta</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#41..1.." title="41..1.. - SN 41 vagga 1 Citta: With Citta">v1 Citta</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.1" title="41.1 - SN 41.1 Saṃyojana: The Fetter">41.1 Saṃyojana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.2" title="41.2 - SN 41.2 Paṭhamaisidatta: Isidatta (1st)">41.2 Paṭhamaisidatta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.3" title="41.3 - SN 41.3 Dutiyaisidatta: With Isidatta (2nd)">41.3 Dutiyaisidatta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.4" title="41.4 - SN 41.4 Mahakapāṭihāriya: Mahaka’s Demonstration">41.4 Mahakapāṭihāriya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.5" title="41.5 - SN 41.5 Paṭhamakāmabhū: With Kāmabhū (1st)">41.5 Paṭhamakāmabhū</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.6" title="41.6 - SN 41.6 Dutiyakāmabhū: With Kāmabhū (2nd)">41.6 Dutiyakāmabhū</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.7" title="41.7 - SN 41.7 Godatta: With Godatta">41.7 Godatta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.8" title="41.8 - SN 41.8 Nigaṇṭhanāṭaputta: Nigaṇṭha Nāṭaputta">41.8 Nigaṇṭhanāṭaputta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.9" title="41.9 - SN 41.9 Acelakassapa: With Kassapa, the Naked Ascetic">41.9 Acelakassapa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#41.10" title="41.10 - SN 41.10 Gilānadassana: Seeing the Sick">41.10 Gilānadassana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="41" id="41"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 41 Citta Saṃyutta: Connected Discourses with Citta</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1QZvZeeY1AQtwW03vsJKBOX6RiR84pDF3&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 41</td>
+<td class="eng-col">Linked Discourses 41</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="41..1.." id="41..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="41..1.. - SN 41 vagga 1 Citta: With Citta">§</abbr> – SN 41 vagga 1 Citta: With Citta</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-631e25f350"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#41.1">41.1 - SN 41.1 Saṃyojana: The Fetter</a></li><li class="l24-toc-li" data-l24-node-id="n-52aa880900"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ddfae537de">41.2 - SN 41.2 Paṭhamaisidatta: Isidatta (1st)</a></li><li class="l24-toc-li" data-l24-node-id="n-fa6779d0e2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-53113ba0cf">41.3 - SN 41.3 Dutiyaisidatta: With Isidatta (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-b25ddd9be6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f6bc931be9">41.4 - SN 41.4 Mahakapāṭihāriya: Mahaka’s Demonstration</a></li><li class="l24-toc-li" data-l24-node-id="n-633f6fb258"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ddbd8cde2a">41.5 - SN 41.5 Paṭhamakāmabhū: With Kāmabhū (1st)</a></li><li class="l24-toc-li" data-l24-node-id="n-4988280dd3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-29e78d0803">41.6 - SN 41.6 Dutiyakāmabhū: With Kāmabhū (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-d2f9307c47"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-50bb4665f7">41.7 - SN 41.7 Godatta: With Godatta</a></li><li class="l24-toc-li" data-l24-node-id="n-519e63740a"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#l24h-79104d2641">41.8 - SN 41.8 Nigaṇṭhanāṭaputta: Nigaṇṭha Nāṭaputta</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3788a6e3c0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-8dcca92c7d">(nigantha doesn’t believe noble silence of second jhana is possible)</a></li><li class="l24-toc-li" data-l24-node-id="n-86a7e9085c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-67b0647d36">(citta says he can do all 4 jhanas, by knowledge not faith)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-e3b5aaed07"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-d60edba290">41.9 - SN 41.9 Acelakassapa: With Kassapa, the Naked Ascetic</a></li><li class="l24-toc-li" data-l24-node-id="n-e38d0d31ea"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-60b6be7217">41.10 - SN 41.10 Gilānadassana: Seeing the Sick</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Cittavagga</td>
+<td class="eng-col">1. With Citta</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="41.1" id="41.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.1 Saṃyojana: The Fetter</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Saṃyojanasutta</td>
+<td class="eng-col">1. The Fetter</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ sambahulā therā bhikkhū macchikāsaṇḍe viharanti ambāṭakavane.</td>
+<td class="eng-col"> At one time several senior monks were staying near Macchikāsaṇḍa in the Wild Mango Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena sambahulānaṃ therānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ maṇḍalamāḷe sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi:</td>
+<td class="eng-col">Now at that time, after the meal, on return from alms-round, several senior monks sat together in the pavilion and this discussion came up among them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā nānatthā nānābyañjanā udāhu ekatthā byañjanameva nānan”ti?</td>
+<td class="eng-col">“Reverends, the ‘fetter’ and the ‘things prone to being fettered’: do these things differ in both meaning and phrasing? Or do they mean the same thing, and differ only in the phrasing?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatrekaccehi therehi bhikkhūhi evaṃ byākataṃ hoti:</td>
+<td class="eng-col">Some senior monks answered like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā nānatthā ceva nānābyañjanā cā”ti.</td>
+<td class="eng-col">“Reverends, the ‘fetter’ and the ‘things prone to being fettered’: these things differ in both meaning and phrasing.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaccehi therehi bhikkhūhi evaṃ byākataṃ hoti:</td>
+<td class="eng-col">While some senior monks answered like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā ekatthā byañjanameva nānan”ti.</td>
+<td class="eng-col">“Reverends, the ‘fetter’ and the ‘things prone to being fettered’ mean the same thing; they differ only in the phrasing.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena citto gahapati migapathakaṃ anuppatto hoti kenacideva karaṇīyena.</td>
+<td class="eng-col">  Now at that time the householder Citta had arrived at Migapathaka on some business.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assosi kho citto gahapati sambahulānaṃ kira therānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ maṇḍalamāḷe sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi:</td>
+<td class="eng-col">He heard about what those senior monks were discussing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā nānatthā nānābyañjanā udāhu ekatthā byañjanameva nānan”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatrekaccehi therehi bhikkhūhi evaṃ byākataṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā nānatthā ceva nānābyañjanā cā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaccehi therehi bhikkhūhi evaṃ byākataṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā ekatthā byañjanameva nānan”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yena therā bhikkhū tenupasaṅkami; upasaṅkamitvā there bhikkhū abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati there bhikkhū etadavoca:</td>
+<td class="eng-col"> So he went up to them, bowed, sat down to one side, and said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sutaṃ metaṃ, bhante, sambahulānaṃ kira therānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ maṇḍalamāḷe sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi:</td>
+<td class="eng-col">“Sirs, I heard that you were discussing whether the ‘fetter’ and the ‘things prone to being fettered’ differ in both meaning and phrasing, or whether they mean the same thing, and differ only in the phrasing.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā nānatthā nānābyañjanā udāhu ekatthā byañjanameva nānan”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaccehi therehi bhikkhūhi evaṃ byākataṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā nānatthā ceva nānābyañjanā cā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaccehi therehi bhikkhūhi evaṃ byākataṃ “‘saṃyojanan’ti vā, āvuso, ‘saṃyojaniyā dhammā’ti vā ime dhammā ekatthā byañjanameva nānan”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, gahapatī”ti.</td>
+<td class="eng-col">“That’s right, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Saṃyojanan’ti vā, bhante, ‘saṃyojaniyā dhammā’ti vā ime dhammā nānatthā ceva nānābyañjanā ca.</td>
+<td class="eng-col">  “Sirs, the ‘fetter’ and the ‘things prone to being fettered’: these things differ in both meaning and phrasing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena hi, bhante, upamaṃ vo karissāmi.</td>
+<td class="eng-col">Well then, sirs, I shall give you a simile.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upamāyapidhekacce viññū purisā bhāsitassa atthaṃ ājānanti.</td>
+<td class="eng-col">For by means of a simile some sensible people understand the meaning of what is said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, kāḷo ca balībaddo odāto ca balībaddo ekena dāmena vā yottena vā saṃyuttā assu.</td>
+<td class="eng-col">Suppose there was a black ox and a white ox yoked by a single harness or yoke.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo nu kho evaṃ vadeyya:</td>
+<td class="eng-col">Would it be right to say that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kāḷo balībaddo odātassa balībaddassa saṃyojanaṃ, odāto balībaddo kāḷassa balībaddassa saṃyojanan’ti, sammā nu kho so vadamāno vadeyyā”ti?</td>
+<td class="eng-col">the black ox is the yoke of the white ox, or the white ox is the yoke of the black ox?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, gahapati.</td>
+<td class="eng-col">“No, householder.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho, gahapati, kāḷo balībaddo odātassa balībaddassa saṃyojanaṃ, napi odāto balībaddo kāḷassa balībaddassa saṃyojanaṃ;</td>
+<td class="eng-col">The black ox is not the yoke of the white ox, nor is the white ox the yoke of the black ox.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yena kho te ekena dāmena vā yottena vā saṃyuttā taṃ tattha saṃyojanan”ti.</td>
+<td class="eng-col">The yoke there is the single harness or yoke that they’re yoked by.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evameva kho, bhante, na cakkhu rūpānaṃ saṃyojanaṃ, na rūpā cakkhussa saṃyojanaṃ;</td>
+<td class="eng-col">“In the same way, the eye is not the fetter of sights, nor are sights the fetter of the eye.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yañca tattha tadubhayaṃ paṭicca uppajjati chandarāgo taṃ tattha saṃyojanaṃ.</td>
+<td class="eng-col">The fetter there is the desire and greed that arises from the pair of them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na sotaṃ saddānaṃ …</td>
+<td class="eng-col">The ear … nose … tongue … body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na ghānaṃ gandhānaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na jivhā rasānaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na kāyo phoṭṭhabbānaṃ saṃyojanaṃ, na phoṭṭhabbā kāyassa saṃyojanaṃ;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yañca tattha tadubhayaṃ paṭicca uppajjati chandarāgo taṃ tattha saṃyojanaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na mano dhammānaṃ saṃyojanaṃ, na dhammā manassa saṃyojanaṃ;</td>
+<td class="eng-col">mind is not the fetter of thoughts, nor are thoughts the fetter of the mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yañca tattha tadubhayaṃ paṭicca uppajjati chandarāgo taṃ tattha saṃyojanan”ti.</td>
+<td class="eng-col">The fetter there is the desire and greed that arises from the pair of them.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Lābhā te, gahapati, suladdhaṃ te, gahapati,</td>
+<td class="eng-col">“You’re fortunate, householder, so very fortunate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yassa te gambhīre buddhavacane paññācakkhu kamatī”ti.</td>
+<td class="eng-col">to traverse the Buddha’s deep teachings with the eye of wisdom.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.2"></div> <div class="end-of-section" title="end of section [41.1 - SN 41.1 Saṃyojana: The Fetter]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-ddfae537de" id="l24h-ddfae537de"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.2 Paṭhamaisidatta: Isidatta (1st)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Paṭhamaisidattasutta</td>
+<td class="eng-col">2. Isidatta (1st)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ sambahulā therā bhikkhū macchikāsaṇḍe viharanti ambāṭakavane.</td>
+<td class="eng-col">  At one time several senior monks were staying near Macchikāsaṇḍa in the Wild Mango Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yena therā bhikkhū tenupasaṅkami; upasaṅkamitvā there bhikkhū abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati there bhikkhū etadavoca:</td>
+<td class="eng-col">Then Citta the householder went up to them, bowed, sat down to one side, and said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“adhivāsentu me, bhante, therā svātanāya bhattan”ti.</td>
+<td class="eng-col">“Sirs, may the senior monks please accept my offering of tomorrow’s meal.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhivāsesuṃ kho therā bhikkhū tuṇhībhāvena.</td>
+<td class="eng-col">They consented in silence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati therānaṃ bhikkhūnaṃ adhivāsanaṃ viditvā uṭṭhāyāsanā there bhikkhū abhivādetvā padakkhiṇaṃ katvā pakkāmi.</td>
+<td class="eng-col">Then, knowing that the senior monks had accepted, Citta got up from his seat, bowed, and respectfully circled them, keeping them on his right, before leaving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho therā bhikkhū tassā rattiyā accayena pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya yena cittassa gahapatissa nivesanaṃ tenupasaṅkamiṃsu; upasaṅkamitvā paññatte āsane nisīdiṃsu.</td>
+<td class="eng-col">Then when the night had passed, the senior monks robed up in the morning and, taking their bowls and robes, went to Citta’s home, and sat down on the seats spread out.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yena therā bhikkhū tenupasaṅkami; upasaṅkamitvā there bhikkhū abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col"> Then Citta went up to them, bowed, sat down to one side, and said to the senior venerable:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘dhātunānattaṃ, dhātunānattan’ti, bhante thera, vuccati.</td>
+<td class="eng-col">“Sir, they speak of ‘the diversity of elements’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā nu kho, bhante, dhātunānattaṃ vuttaṃ bhagavatā”ti?</td>
+<td class="eng-col">In what way did the Buddha speak of the diversity of elements?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, āyasmā thero tuṇhī ahosi.</td>
+<td class="eng-col">When he said this, the senior venerable kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho citto gahapati āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">For a second time …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘dhātunānattaṃ, dhātunānattan’ti, bhante thera, vuccati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā nu kho, bhante, dhātunānattaṃ vuttaṃ bhagavatā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho āyasmā thero tuṇhī ahosi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatiyampi kho citto gahapati āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">And for a third time, Citta asked him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘dhātunānattaṃ, dhātunānattan’ti, bhante thera, vuccati.</td>
+<td class="eng-col">“Sir, they speak of ‘the diversity of elements’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā nu kho, bhante, dhātunānattaṃ vuttaṃ bhagavatā”ti?</td>
+<td class="eng-col">In what way did the Buddha speak of the diversity of elements?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatiyampi kho āyasmā thero tuṇhī ahosi.</td>
+<td class="eng-col">And a second time and a third time the senior venerable kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā isidatto tasmiṃ bhikkhusaṅghe sabbanavako hoti.</td>
+<td class="eng-col">  Now at that time Venerable Isidatta was the most junior monk in that Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā isidatto āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Isidatta said to the senior venerable:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“byākaromahaṃ, bhante thera, cittassa gahapatino etaṃ pañhan”ti?</td>
+<td class="eng-col">“Sir, may I answer Citta’s question?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Byākarohi tvaṃ, āvuso isidatta, cittassa gahapatino etaṃ pañhan”ti.</td>
+<td class="eng-col">“Answer it, Reverend Isidatta.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evañhi tvaṃ, gahapati, pucchasi:</td>
+<td class="eng-col">“Householder, is this your question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘dhātunānattaṃ, dhātunānattanti, bhante thera, vuccati.</td>
+<td class="eng-col">‘They speak of “the diversity of elements”.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā nu kho, bhante, dhātunānattaṃ, vuttaṃ bhagavatā’”ti?</td>
+<td class="eng-col">In what way did the Buddha speak of the diversity of elements?’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”.</td>
+<td class="eng-col">“Yes, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idaṃ kho, gahapati, dhātunānattaṃ vuttaṃ bhagavatā—</td>
+<td class="eng-col">“This is the diversity of elements spoken of by the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhudhātu, rūpadhātu, cakkhuviññāṇadhātu … pe …</td>
+<td class="eng-col">The eye element, the sights element, the eye consciousness element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manodhātu, dhammadhātu, manoviññāṇadhātu.</td>
+<td class="eng-col">The mind element, the thought element, the mind consciousness element.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā kho, gahapati, dhātunānattaṃ vuttaṃ bhagavatā”ti.</td>
+<td class="eng-col">This is how the Buddha spoke of the diversity of elements.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati āyasmato isidattassa bhāsitaṃ abhinanditvā anumoditvā there bhikkhū paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi.</td>
+<td class="eng-col"> Then Citta, having approved and agreed with what Isidatta said, served and satisfied the senior monks with his own hands with a variety of delicious foods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho therā bhikkhū bhuttāvino onītapattapāṇino uṭṭhāyāsanā pakkamiṃsu.</td>
+<td class="eng-col">When the senior monks had eaten and washed their hands and bowls, they got up from their seats and left.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā thero āyasmantaṃ isidattaṃ etadavoca:</td>
+<td class="eng-col">Then the senior venerable said to Venerable Isidatta:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu kho taṃ, āvuso isidatta, eso pañho paṭibhāsi, neso pañho maṃ paṭibhāsi.</td>
+<td class="eng-col">“Isidatta, it’s good that you felt inspired to answer that question, because I didn’t.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tenahāvuso isidatta, yadā aññathāpi evarūpo pañho āgaccheyya, taññevettha paṭibhāseyyā”ti.</td>
+<td class="eng-col">So Isidatta, when a similar question comes up, you should also answer it as you feel inspired.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.3"></div> <div class="end-of-section" title="end of section [41.2 - SN 41.2 Paṭhamaisidatta: Isidatta (1st)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-53113ba0cf" id="l24h-53113ba0cf"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.3 Dutiyaisidatta: With Isidatta (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Dutiyaisidattasutta</td>
+<td class="eng-col">3. With Isidatta (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ sambahulā therā bhikkhū macchikāsaṇḍe viharanti ambāṭakavane.</td>
+<td class="eng-col"> At one time several senior monks were staying near Macchikāsaṇḍa in the Wild Mango Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yena therā bhikkhū tenupasaṅkami; upasaṅkamitvā there bhikkhū abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati there bhikkhū etadavoca:</td>
+<td class="eng-col">Then Citta the householder went up to them, bowed, sat down to one side, and said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“adhivāsentu me, bhante therā, svātanāya bhattan”ti.</td>
+<td class="eng-col">“Sirs, may the senior monks please accept my offering of tomorrow’s meal.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhivāsesuṃ kho therā bhikkhū tuṇhībhāvena.</td>
+<td class="eng-col">They consented in silence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati therānaṃ bhikkhūnaṃ adhivāsanaṃ viditvā uṭṭhāyāsanā there bhikkhū abhivādetvā padakkhiṇaṃ katvā pakkāmi.</td>
+<td class="eng-col">Then, knowing that the senior monks had accepted, Citta got up from his seat, bowed, and respectfully circled them, keeping them on his right, before leaving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho therā bhikkhū tassā rattiyā accayena pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya yena cittassa gahapatissa nivesanaṃ tenupasaṅkamiṃsu; upasaṅkamitvā paññatte āsane nisīdiṃsu.</td>
+<td class="eng-col">Then when the night had passed, the senior monks robed up in the morning and, taking their bowls and robes, went to Citta’s home, and sat down on the seats spread out.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yena therā bhikkhū tenupasaṅkami; upasaṅkamitvā there bhikkhū abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">  So he went up to them, bowed, sat down to one side, and said to the senior venerable:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yā imā, bhante thera, anekavihitā diṭṭhiyo loke uppajjanti:</td>
+<td class="eng-col">“Sir, there are many different views that arise in the world. For example:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato lokoti vā, asassato lokoti vā, antavā lokoti vā, anantavā lokoti vā, taṃ jīvaṃ taṃ sarīranti vā, aññaṃ jīvaṃ aññaṃ sarīranti vā, hoti tathāgato paraṃ maraṇāti vā, na hoti tathāgato paraṃ maraṇāti vā, hoti ca na ca hoti tathāgato paraṃ maraṇāti vā, neva hoti na na hoti tathāgato paraṃ maraṇā’ti vā.</td>
+<td class="eng-col">the world is eternal, or not eternal, or finite, or infinite; the soul and the body are the same thing, or they are different things; after death, a Realized One exists, or doesn’t exist, or both exists and doesn’t exist, or neither exists nor doesn’t exist.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāni cimāni dvāsaṭṭhi diṭṭhigatāni brahmajāle bhaṇitāni;</td>
+<td class="eng-col">And also the sixty-two misconceptions spoken of in the Supreme Net Discourse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imā nu kho, bhante, diṭṭhiyo kismiṃ sati honti, kismiṃ asati na hontī”ti?</td>
+<td class="eng-col">When what exists do these views come to be? When what doesn’t exist do these views not come to be?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, āyasmā thero tuṇhī ahosi.</td>
+<td class="eng-col"> When he said this, the senior venerable kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho citto gahapati … pe …</td>
+<td class="eng-col">For a second time …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatiyampi kho citto gahapati āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">And for a third time, Citta asked him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yā imā, bhante thera, anekavihitā diṭṭhiyo loke uppajjanti—</td>
+<td class="eng-col">“Sir, there are many different views that arise in the world. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato lokoti vā, asassato lokoti vā, antavā lokoti vā, anantavā lokoti vā, taṃ jīvaṃ taṃ sarīranti vā, aññaṃ jīvaṃ aññaṃ sarīranti vā, hoti tathāgato paraṃ maraṇāti vā, na hoti tathāgato paraṃ maraṇāti vā, hoti ca na ca hoti tathāgato paraṃ maraṇāti vā, neva hoti na na hoti tathāgato paraṃ maraṇāti vā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāni cimāni dvāsaṭṭhi diṭṭhigatāni brahmajāle bhaṇitāni;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imā nu kho, bhante, diṭṭhiyo kismiṃ sati honti, kismiṃ asati na hontī”ti?</td>
+<td class="eng-col">When what exists do these views come to be? When what doesn’t exist do these views not come to be?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatiyampi kho āyasmā thero tuṇhī ahosi.</td>
+<td class="eng-col">And a second time and a third time the senior venerable kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā isidatto tasmiṃ bhikkhusaṅghe sabbanavako hoti.</td>
+<td class="eng-col">  Now at that time Venerable Isidatta was the most junior monk in that Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā isidatto āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Isidatta said to the senior venerable:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“byākaromahaṃ, bhante thera, cittassa gahapatino etaṃ pañhan”ti?</td>
+<td class="eng-col">“Sir, may I answer Citta’s question?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Byākarohi tvaṃ, āvuso isidatta, cittassa gahapatino etaṃ pañhan”ti.</td>
+<td class="eng-col">“Answer it, Reverend Isidatta.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evañhi tvaṃ, gahapati, pucchasi:</td>
+<td class="eng-col">“Householder, is this your question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yā imā, bhante thera, anekavihitā diṭṭhiyo loke uppajjanti—</td>
+<td class="eng-col">‘There are many different views that arise in the world …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato lokoti vā … pe …;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imā nu kho, bhante, diṭṭhiyo kismiṃ sati honti, kismiṃ asati na hontī’”ti?</td>
+<td class="eng-col">When what exists do these views come to be? When what doesn’t exist do these views not come to be?’’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”.</td>
+<td class="eng-col">“Yes, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yā imā, gahapati, anekavihitā diṭṭhiyo loke uppajjanti:</td>
+<td class="eng-col">“Householder, there are many different views that arise in the world. For example:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato lokoti vā, asassato lokoti vā, antavā lokoti vā anantavā lokoti vā, taṃ jīvaṃ taṃ sarīranti vā, aññaṃ jīvaṃ aññaṃ sarīranti vā, hoti tathāgato paraṃ maraṇāti vā, na hoti tathāgato paraṃ maraṇāti vā, hoti ca na ca hoti tathāgato paraṃ maraṇāti vā, neva hoti na na hoti tathāgato paraṃ maraṇāti vā.</td>
+<td class="eng-col">the world is eternal, or not eternal, or finite, or infinite; the soul and the body are the same thing, or they are different things; after death, a Realized One exists, or doesn’t exist, or both exists and doesn’t exist, or neither exists nor doesn’t exist.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāni cimāni dvāsaṭṭhi diṭṭhigatāni brahmajāle bhaṇitāni;</td>
+<td class="eng-col">And also the sixty-two misconceptions spoken of in the Supreme Net Discourse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imā kho, gahapati, diṭṭhiyo sakkāyadiṭṭhiyā sati honti, sakkāyadiṭṭhiyā asati na hontī’”ti.</td>
+<td class="eng-col">These views come to be when identity view exists. When identity view does not exist they do not come to be.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kathaṃ pana, bhante, sakkāyadiṭṭhi hotī”ti?</td>
+<td class="eng-col"> “But sir, how does identity view come about?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idha, gahapati, assutavā puthujjano ariyānaṃ adassāvī ariyadhammassa akovido ariyadhamme avinīto, sappurisānaṃ adassāvī sappurisadhammassa akovido sappurisadhamme avinīto</td>
+<td class="eng-col">“It’s when an uneducated ordinary person has not seen the noble ones, and is neither skilled nor trained in the teaching of the noble ones. They’ve not seen good persons, and are neither skilled nor trained in the teaching of the good persons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ attato samanupassati, rūpavantaṃ vā attānaṃ, attani vā rūpaṃ, rūpasmiṃ vā attānaṃ;</td>
+<td class="eng-col">They regard form as self, self as having form, form in self, or self in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanaṃ attato samanupassati … pe …</td>
+<td class="eng-col">They regard feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññaṃ …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāre …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ attato samanupassati, viññāṇavantaṃ vā attānaṃ, attani vā viññāṇaṃ, viññāṇasmiṃ vā attānaṃ.</td>
+<td class="eng-col">consciousness as self, self as having consciousness, consciousness in self, or self in consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, gahapati, sakkāyadiṭṭhi hotī”ti.</td>
+<td class="eng-col">That’s how identity view comes about.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kathaṃ pana, bhante, sakkāyadiṭṭhi na hotī”ti?</td>
+<td class="eng-col"> “But sir, how does identity view not come about?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idha, gahapati, sutavā ariyasāvako ariyānaṃ dassāvī ariyadhammassa kovido ariyadhamme suvinīto sappurisānaṃ dassāvī sappurisadhammassa kovido sappurisadhamme suvinīto</td>
+<td class="eng-col">“It’s when an educated noble disciple has seen the noble ones, and is skilled and trained in the teaching of the noble ones. They’ve seen good persons, and are skilled and trained in the teaching of the good persons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na rūpaṃ attato samanupassati, na rūpavantaṃ vā attānaṃ, na attani vā rūpaṃ, na rūpasmiṃ vā attānaṃ;</td>
+<td class="eng-col">They don’t regard form as self, self as having form, form in self, or self in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na vedanaṃ …</td>
+<td class="eng-col">They don’t regard feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na saññaṃ …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na saṅkhāre …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na viññāṇaṃ attato samanupassati, na viññāṇavantaṃ vā attānaṃ, na attani vā viññāṇaṃ, na viññāṇasmiṃ vā attānaṃ.</td>
+<td class="eng-col">consciousness as self, self as having consciousness, consciousness in self, or self in consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, gahapati, sakkāyadiṭṭhi na hotī”ti.</td>
+<td class="eng-col">That’s how identity view does not come about.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kuto, bhante, ayyo isidatto āgacchatī”ti?</td>
+<td class="eng-col">  “Sir, where has Venerable Isidatta come from?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Avantiyā kho, gahapati, āgacchāmī”ti.</td>
+<td class="eng-col">“I come from Avanti, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Atthi, bhante, avantiyā isidatto nāma kulaputto amhākaṃ adiṭṭhasahāyo pabbajito?</td>
+<td class="eng-col">“Sir, there’s a friend of mine called Isidatta who I’ve never met. He’s gone forth from a good family in Avanti.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Diṭṭho so āyasmatā”ti?</td>
+<td class="eng-col">Have you met him?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, gahapatī”ti.</td>
+<td class="eng-col">“Yes, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kahaṃ nu kho so, bhante, āyasmā etarahi viharatī”ti?</td>
+<td class="eng-col">“Sir, where is that venerable now staying?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, āyasmā isidatto tuṇhī ahosi.</td>
+<td class="eng-col">When he said this, Isidatta kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ayyo no, bhante, isidatto”ti?</td>
+<td class="eng-col">“Sir, are you that Isidatta?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, gahapatī”ti.</td>
+<td class="eng-col">“Yes, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abhiramatu, bhante, ayyo isidatto macchikāsaṇḍe.</td>
+<td class="eng-col">“Sir, I hope Venerable Isidatta is happy here in Macchikāsaṇḍa,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ramaṇīyaṃ ambāṭakavanaṃ.</td>
+<td class="eng-col">for the Wild Mango Grove is lovely.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ ayyassa isidattassa ussukkaṃ karissāmi cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānan”ti.</td>
+<td class="eng-col">I’ll make sure that Venerable Isidatta is provided with robes, alms-food, lodgings, and medicines and supplies for the sick.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kalyāṇaṃ vuccati, gahapatī”ti.</td>
+<td class="eng-col">“That’s nice of you to say, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati āyasmato isidattassa bhāsitaṃ abhinanditvā anumoditvā there bhikkhū paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi.</td>
+<td class="eng-col"> Then Citta, having approved and agreed with what Isidatta said, served and satisfied the senior monks with his own hands with a variety of delicious foods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho therā bhikkhū bhuttāvino onītapattapāṇino uṭṭhāyāsanā pakkamiṃsu.</td>
+<td class="eng-col">When the senior monks had eaten and washed their hands and bowls, they got up from their seats and left.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā thero āyasmantaṃ isidattaṃ etadavoca:</td>
+<td class="eng-col">Then the senior venerable said to Venerable Isidatta:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu kho taṃ, āvuso isidatta, eso pañho paṭibhāsi.</td>
+<td class="eng-col">“Isidatta, it’s good that you felt inspired to answer that question, because I didn’t.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neso pañho maṃ paṭibhāsi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tenahāvuso isidatta, yadā aññathāpi evarūpo pañho āgaccheyya, taññevettha paṭibhāseyyā”ti.</td>
+<td class="eng-col">So Isidatta, when a similar question comes up, you should also answer it as you feel inspired.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā isidatto senāsanaṃ saṃsāmetvā pattacīvaramādāya macchikāsaṇḍamhā pakkāmi.</td>
+<td class="eng-col">Then Isidatta set his lodgings in order and, taking his bowl and robe, left Macchikasaṇḍa,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ macchikāsaṇḍamhā pakkāmi, tathā pakkantova ahosi, na puna paccāgacchīti.</td>
+<td class="eng-col">never to return.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.4"></div> <div class="end-of-section" title="end of section [41.3 - SN 41.3 Dutiyaisidatta: With Isidatta (2nd)]"><small><i>end of section [41.3 - SN 41.3 Dutiyaisidatta: With Isidatta (2nd)]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f6bc931be9" id="l24h-f6bc931be9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.4 Mahakapāṭihāriya: Mahaka’s Demonstration</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Mahakapāṭihāriyasutta</td>
+<td class="eng-col">4. Mahaka’s Demonstration</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ sambahulā therā bhikkhū macchikāsaṇḍe viharanti ambāṭakavane.</td>
+<td class="eng-col">  At one time several senior monks were staying near Macchikāsaṇḍa in the Wild Mango Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yena therā bhikkhū tenupasaṅkami; upasaṅkamitvā there bhikkhū abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati there bhikkhū etadavoca:</td>
+<td class="eng-col">Then Citta the householder went up to them, bowed, sat down to one side, and said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“adhivāsentu me, bhante therā, svātanāya gokule bhattan”ti.</td>
+<td class="eng-col">“Sirs, may the senior monks please accept my offering of tomorrow’s meal in my barn.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhivāsesuṃ kho therā bhikkhū tuṇhībhāvena.</td>
+<td class="eng-col">They consented in silence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati therānaṃ bhikkhūnaṃ adhivāsanaṃ viditvā uṭṭhāyāsanā there bhikkhū abhivādetvā padakkhiṇaṃ katvā pakkāmi.</td>
+<td class="eng-col">Then, knowing that the senior monks had accepted, Citta got up from his seat, bowed, and respectfully circled them, keeping them on his right, before leaving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho therā bhikkhū tassā rattiyā accayena pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya yena cittassa gahapatino gokulaṃ tenupasaṅkamiṃsu; upasaṅkamitvā paññatte āsane nisīdiṃsu.</td>
+<td class="eng-col">Then when the night had passed, the senior monks robed up in the morning and, taking their bowls and robes, went to Citta’s barn, and sat down on the seats spread out.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati there bhikkhū paṇītena sappipāyāsena sahatthā santappesi sampavāresi.</td>
+<td class="eng-col"> Then Citta served and satisfied the senior monks with his own hands with delicious milk-rice made with ghee.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho therā bhikkhū bhuttāvino onītapattapāṇino uṭṭhāyāsanā pakkamiṃsu.</td>
+<td class="eng-col">When the senior monks had eaten and washed their hands and bowls, they got up from their seats and left.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cittopi kho gahapati “sesakaṃ vissajjethā”ti vatvā there bhikkhū piṭṭhito piṭṭhito anubandhi.</td>
+<td class="eng-col">Citta instructed that the remainder of the food be distributed, then followed behind the senior monks.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena uṇhaṃ hoti kuthitaṃ;</td>
+<td class="eng-col">Now at that time the heat was sweltering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te ca therā bhikkhū paveliyamānena maññe kāyena gacchanti, yathā taṃ bhojanaṃ bhuttāvino.</td>
+<td class="eng-col">And those senior monks walked along as if their bodies were melting, as happens after a meal.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā mahako tasmiṃ bhikkhusaṃghe sabbanavako hoti.</td>
+<td class="eng-col"> Now at that time Venerable Mahaka was the most junior monk in that Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahako āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Mahaka said to the senior venerable:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu khvassa, bhante thera, sītako ca vāto vāyeyya, abbhasampilāpo ca assa, devo ca ekamekaṃ phusāyeyyā”ti.</td>
+<td class="eng-col">“Wouldn’t it be nice, sir, if a cool wind blew, a cloud canopy formed, and a gentle rain drizzled down?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu khvassa, āvuso mahaka, yaṃ sītako ca vāto vāyeyya, abbhasampilāpo ca assa, devo ca ekamekaṃ phusāyeyyā”ti.</td>
+<td class="eng-col">  “It would indeed be nice, Reverend Mahaka.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahako tathārūpaṃ iddhābhisaṅkhāraṃ abhisaṅkhari yathā sītako ca vāto vāyi, abbhasampilāpo ca assa, devo ca ekamekaṃ phusi.</td>
+<td class="eng-col">Then Mahaka used his psychic power to will that a cool wind would blow, a cloud canopy would form, and a gentle rain would drizzle down.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho cittassa gahapatino etadahosi:</td>
+<td class="eng-col">Then Citta thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yo kho imasmiṃ bhikkhusaṃghe sabbanavako bhikkhu tassāyaṃ evarūpo iddhānubhāvo”ti.</td>
+<td class="eng-col">“The most junior monk in this Saṅgha has such psychic power!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahako ārāmaṃ sampāpuṇitvā āyasmantaṃ theraṃ etadavoca:</td>
+<td class="eng-col">When they reached the monastery, Mahaka said to the senior venerable:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“alamettāvatā, bhante therā”ti?</td>
+<td class="eng-col">“Sir, is that sufficient?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Alamettāvatā, āvuso mahaka.</td>
+<td class="eng-col">“That’s sufficient, Reverend Mahaka,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamettāvatā, āvuso mahaka.</td>
+<td class="eng-col">you’ve done enough</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pūjitamettāvatā, āvuso mahakā”ti.</td>
+<td class="eng-col">and offered enough.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho therā bhikkhū yathāvihāraṃ agamaṃsu.</td>
+<td class="eng-col">Then the senior monks entered their dwellings,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyasmāpi mahako sakaṃ vihāraṃ agamāsi.</td>
+<td class="eng-col">and Mahaka entered his own dwelling.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yenāyasmā mahako tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahakaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati āyasmantaṃ mahakaṃ etadavoca:</td>
+<td class="eng-col"> Then Citta went up to Mahaka, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu me, bhante, ayyo mahako uttari manussadhammaṃ iddhipāṭihāriyaṃ dassetū”ti.</td>
+<td class="eng-col">“Sir, please show me a superhuman demonstration of psychic power.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi tvaṃ, gahapati, ālinde uttarāsaṅgaṃ paññapetvā tiṇakalāpaṃ okāsehī”ti.</td>
+<td class="eng-col">“Well, then, householder, place your upper robe on the porch and spread a handful of grass on it.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”ti kho citto gahapati āyasmato mahakassa paṭissutvā ālinde uttarāsaṅgaṃ paññapetvā tiṇakalāpaṃ okāsesi.</td>
+<td class="eng-col">“Yes, sir,” replied Citta, and did as he was asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahako vihāraṃ pavisitvā sūcighaṭikaṃ datvā tathārūpaṃ iddhābhisaṅkhāraṃ abhisaṅkhari yathā tālacchiggaḷena ca aggaḷantarikāya ca acci nikkhamitvā tiṇāni jhāpesi, uttarāsaṅgaṃ na jhāpesi.</td>
+<td class="eng-col">Mahaka entered his dwelling and latched the door. Then he used his psychic power to will that a flame shoot out through the keyhole and the chink in the door, and it burned up the grass but not the upper robe.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati uttarāsaṅgaṃ papphoṭetvā saṃviggo lomahaṭṭhajāto ekamantaṃ aṭṭhāsi.</td>
+<td class="eng-col">Then Citta shook out his upper robe and stood to one side, shocked and awestruck.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahako vihārā nikkhamitvā cittaṃ gahapatiṃ etadavoca:</td>
+<td class="eng-col">And then Mahaka came out of his dwelling and said to Citta:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“alamettāvatā, gahapatī”ti?</td>
+<td class="eng-col">“Is that sufficient, householder?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Alamettāvatā, bhante mahaka.</td>
+<td class="eng-col">  “That’s sufficient, sir,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamettāvatā, bhante, mahaka.</td>
+<td class="eng-col">you’ve done enough</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pūjitamettāvatā, bhante mahaka.</td>
+<td class="eng-col">and offered enough.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhiramatu, bhante, ayyo mahako macchikāsaṇḍe.</td>
+<td class="eng-col">I hope Venerable Mahaka is happy here in Macchikāsaṇḍa,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ramaṇīyaṃ ambāṭakavanaṃ.</td>
+<td class="eng-col">for the Wild Mango Grove is lovely.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ ayyassa mahakassa ussukkaṃ karissāmi cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānan”ti.</td>
+<td class="eng-col">I’ll make sure that Venerable Mahaka is provided with robes, alms-food, lodgings, and medicines and supplies for the sick.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kalyāṇaṃ vuccati, gahapatī”ti.</td>
+<td class="eng-col">“That’s nice of you to say, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahako senāsanaṃ saṃsāmetvā pattacīvaramādāya macchikāsaṇḍamhā pakkāmi.</td>
+<td class="eng-col">Then Mahaka set his lodgings in order and, taking his bowl and robe, left Macchikasaṇḍa,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ macchikāsaṇḍamhā pakkāmi, tathā pakkantova ahosi;</td>
+<td class="eng-col">never to return.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na puna paccāgacchīti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.5"></div> <div class="end-of-section" title="end of section [41.4 - SN 41.4 Mahakapāṭihāriya: Mahaka’s Demonstration]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-ddbd8cde2a" id="l24h-ddbd8cde2a"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.5 Paṭhamakāmabhū: With Kāmabhū (1st)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Paṭhamakāmabhūsutta</td>
+<td class="eng-col">5. With Kāmabhū (1st)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā kāmabhū macchikāsaṇḍe viharati ambāṭakavane.</td>
+<td class="eng-col"> At one time Venerable Kāmabhū was staying near Macchikāsaṇḍa in the Wild Mango Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yenāyasmā kāmabhū tenupasaṅkami; upasaṅkamitvā āyasmantaṃ kāmabhuṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho cittaṃ gahapatiṃ āyasmā kāmabhū etadavoca:</td>
+<td class="eng-col">Then Citta the householder went up to Venerable Kāmabhū, bowed, and sat down to one side. Kāmabhū said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vuttamidaṃ, gahapati:</td>
+<td class="eng-col"> “Householder, there is this saying:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Nelaṅgo setapacchādo,</td>
+<td class="eng-col"> ‘With flawless wheel and white canopy,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekāro vattatī ratho;</td>
+<td class="eng-col">the one-spoke chariot rolls on.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anīghaṃ passa āyantaṃ,</td>
+<td class="eng-col">See it come, untroubled,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">chinnasotaṃ abandhanan’ti.</td>
+<td class="eng-col">with stream cut, unbound.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imassa nu kho, gahapati, saṅkhittena bhāsitassa kathaṃ vitthārena attho daṭṭhabbo”ti?</td>
+<td class="eng-col"> How should we see the detailed meaning of this brief statement?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho etaṃ, bhante, bhagavatā bhāsitan”ti?</td>
+<td class="eng-col">“Sir, was this spoken by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, gahapatī”ti.</td>
+<td class="eng-col">“Yes, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, bhante, muhuttaṃ āgamehi yāvassa atthaṃ pekkhāmī”ti.</td>
+<td class="eng-col">“Well then, sir, please wait a moment while I consider the meaning of this.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati muhuttaṃ tuṇhī hutvā āyasmantaṃ kāmabhuṃ etadavoca:</td>
+<td class="eng-col">Then after a short silence Citta said to Kāmabhū:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Nelaṅgan’ti kho, bhante, sīlānametaṃ adhivacanaṃ.</td>
+<td class="eng-col">  “Sir, ‘flawless wheel’ is a term for ethics.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Setapacchādo’ti kho, bhante, vimuttiyā etaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘White canopy’ is a term for freedom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Ekāro’ti kho, bhante, satiyā etaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘One spoke’ is a term for rememberfulness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Vattatī’ti kho, bhante, abhikkamapaṭikkamassetaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘Rolls on’ is a term for going forward and coming back.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Ratho’ti kho, bhante, imassetaṃ cātumahābhūtikassa kāyassa adhivacanaṃ mātāpettikasambhavassa odanakummāsūpacayassa aniccucchādanaparimaddanabhedanaviddhaṃsanadhammassa.</td>
+<td class="eng-col">‘Chariot’ is a term for this body made up of the four primary elements, produced by mother and father, built up from rice and porridge, liable to impermanence, to wearing away and erosion, to breaking up and destruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rāgo kho, bhante, nīgho, doso nīgho, moho nīgho.</td>
+<td class="eng-col">Greed, hate, and delusion are troubles.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te khīṇāsavassa bhikkhuno pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">A monk who has ended the defilements has given these up, cut them off at the root, made them like a palm stump, and obliterated them, so they are unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā khīṇāsavo bhikkhu ‘anīgho’ti vuccati.</td>
+<td class="eng-col">That’s why a monk who has ended the defilements is called ‘untroubled’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Āyantan’ti kho, bhante, arahato etaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘The one who comes’ is a term for the perfected one.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Soto’ti kho, bhante, taṇhāyetaṃ adhivacanaṃ.</td>
+<td class="eng-col">‘Stream’ is a term for craving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā khīṇāsavassa bhikkhuno pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">A monk who has ended the defilements has given this up, cut it off at the root, made it like a palm stump, and obliterated it, so it’s unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā khīṇāsavo bhikkhu ‘chinnasoto’ti vuccati.</td>
+<td class="eng-col">That’s why a monk who has ended the defilements is said to have ‘cut the stream’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rāgo kho, bhante, bandhanaṃ, doso bandhanaṃ, moho bandhanaṃ.</td>
+<td class="eng-col">Greed, hate, and delusion are bonds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te khīṇāsavassa bhikkhuno pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">A monk who has ended the defilements has given these up, cut them off at the root, made them like a palm stump, and obliterated them, so they are unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā khīṇāsavo bhikkhu ‘abandhano’ti vuccati.</td>
+<td class="eng-col">That’s why a monk who has ended the defilements is called ‘unbound’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, bhante, yaṃ taṃ bhagavatā vuttaṃ:</td>
+<td class="eng-col">So, sir, that’s how I understand the detailed meaning of what the Buddha said in brief:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Nelaṅgo setapacchādo,</td>
+<td class="eng-col"> ‘With flawless wheel and white canopy,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekāro vattatī ratho;</td>
+<td class="eng-col">the one-spoke chariot rolls on.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anīghaṃ passa āyantaṃ,</td>
+<td class="eng-col">See it come, untroubled,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">chinnasotaṃ abandhanan’ti.</td>
+<td class="eng-col">with stream cut, unbound.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imassa kho, bhante, bhagavatā saṅkhittena bhāsitassa evaṃ vitthārena atthaṃ ājānāmī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Lābhā te, gahapati, suladdhaṃ te, gahapati.</td>
+<td class="eng-col">“You’re fortunate, householder, so very fortunate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa te gambhīre buddhavacane paññācakkhu kamatī”ti.</td>
+<td class="eng-col">to traverse the Buddha’s deep teachings with the eye of wisdom.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.6"></div> <div class="end-of-section" title="end of section [41.5 - SN 41.5 Paṭhamakāmabhū: With Kāmabhū (1st)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-29e78d0803" id="l24h-29e78d0803"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.6 Dutiyakāmabhū: With Kāmabhū (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Dutiyakāmabhūsutta</td>
+<td class="eng-col">6. With Kāmabhū (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā kāmabhū macchikāsaṇḍe viharati ambāṭakavane.</td>
+<td class="eng-col">  At one time Venerable Kāmabhū was staying near Macchikāsaṇḍa in the Wild Mango Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yenāyasmā kāmabhū tenupasaṅkami; upasaṅkamitvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati āyasmantaṃ kāmabhuṃ etadavoca:</td>
+<td class="eng-col">Then Citta the householder went up to Venerable Kāmabhū, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kati nu kho, bhante, saṅkhārā”ti?</td>
+<td class="eng-col">“Sir, how many processes are there?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tayo kho, gahapati, saṅkhārā—</td>
+<td class="eng-col">“Householder, there are three processes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyasaṅkhāro, vacīsaṅkhāro, cittasaṅkhāro”ti.</td>
+<td class="eng-col">Physical, verbal, and mental processes.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sādhu, bhante”ti kho citto gahapati āyasmato kāmabhussa bhāsitaṃ abhinanditvā anumoditvā āyasmantaṃ kāmabhuṃ uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col">Saying “Good, sir,” Citta approved and agreed with what Kāmabhū said. Then he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“katamo pana, bhante, kāyasaṅkhāro, katamo vacīsaṅkhāro, katamo cittasaṅkhāro”ti?</td>
+<td class="eng-col">“But sir, what is the physical process? What’s the verbal process? What’s the mental process?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Assāsapassāsā kho, gahapati, kāyasaṅkhāro, vitakkavicārā vacīsaṅkhāro, saññā ca vedanā ca cittasaṅkhāro”ti.</td>
+<td class="eng-col">“Breathing is a physical process. directing-thought and evaluation are verbal processes. Perception and feeling are mental processes.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu, bhante”ti kho citto gahapati … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col"> Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kasmā pana, bhante, assāsapassāsā kāyasaṅkhāro, kasmā vitakkavicārā vacīsaṅkhāro, kasmā saññā ca vedanā ca cittasaṅkhāro”ti?</td>
+<td class="eng-col">“But sir, why is breathing a physical process? Why are directing-thought and evaluation verbal processes? Why are perception and feeling mental processes?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Assāsapassāsā kho, gahapati, kāyikā. Ete dhammā kāyappaṭibaddhā, tasmā assāsapassāsā kāyasaṅkhāro.</td>
+<td class="eng-col">“Breathing is physical. It’s tied up with the body, that’s why breathing is a physical process.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pubbe kho, gahapati, vitakketvā vicāretvā pacchā vācaṃ bhindati, tasmā vitakkavicārā vacīsaṅkhāro.</td>
+<td class="eng-col">First you think and evaluate [that very same thought], then you break into speech. That’s why directing-thought and evaluation are verbal processes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saññā ca vedanā ca cetasikā. Ete dhammā cittappaṭibaddhā, tasmā saññā ca vedanā ca cittasaṅkhāro”ti.</td>
+<td class="eng-col">Perception and feeling are mental. They’re tied up with the mind, that’s why perception and feeling are mental processes.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col">  Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kathaṃ pana, bhante, saññāvedayitanirodhasamāpatti hotī”ti?</td>
+<td class="eng-col">“But sir, how does someone attain the cessation of perception and feeling?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho, gahapati, saññāvedayitanirodhaṃ samāpajjantassa bhikkhuno evaṃ hoti:</td>
+<td class="eng-col">“A monk who is entering such an attainment does not think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ saññāvedayitanirodhaṃ samāpajjissan’ti vā ‘ahaṃ saññāvedayitanirodhaṃ samāpajjāmī’ti vā ‘ahaṃ saññāvedayitanirodhaṃ samāpanno’ti vā.</td>
+<td class="eng-col">‘I will enter the cessation of perception and feeling’ or ‘I am entering the cessation of perception and feeling’ or ‘I have entered the cessation of perception and feeling.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha khvassa pubbeva tathā cittaṃ bhāvitaṃ hoti yaṃ taṃ tathattāya upanetī”ti.</td>
+<td class="eng-col">Rather, their mind has been previously developed so as to lead to such a state.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col"> Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saññāvedayitanirodhaṃ samāpajjantassa pana, bhante, bhikkhuno katame dhammā paṭhamaṃ nirujjhanti, yadi vā kāyasaṅkhāro, yadi vā vacīsaṅkhāro, yadi vā cittasaṅkhāro”ti?</td>
+<td class="eng-col">“But sir, which cease first for a monk who is entering the cessation of perception and feeling: physical, verbal, or mental processes?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saññāvedayitanirodhaṃ samāpajjantassa kho, gahapati, bhikkhuno vacīsaṅkhāro paṭhamaṃ nirujjhati, tato kāyasaṅkhāro, tato cittasaṅkhāro”ti.</td>
+<td class="eng-col">“Verbal processes cease first, then physical, then mental.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col"> Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yvāyaṃ, bhante, mato kālaṅkato, yo cāyaṃ bhikkhu saññāvedayitanirodhaṃ samāpanno, imesaṃ kiṃ nānākaraṇan”ti?</td>
+<td class="eng-col">“What’s the difference between someone who has passed away and a monk who has attained the cessation of perception and feeling?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yvāyaṃ, gahapati, mato kālaṅkato tassa kāyasaṅkhāro niruddho paṭippassaddho, vacīsaṅkhāro niruddho paṭippassaddho, cittasaṅkhāro niruddho paṭippassaddho, āyu parikkhīṇo, usmā vūpasantā, indriyāni viparibhinnāni.</td>
+<td class="eng-col">“When someone dies, their physical, verbal, and mental processes have ceased and stilled; their vitality is spent; their warmth is dissipated; and their faculties have disintegrated.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca khvāyaṃ, gahapati, bhikkhu saññāvedayitanirodhaṃ samāpanno, tassapi kāyasaṅkhāro niruddho paṭippassaddho, vacīsaṅkhāro niruddho paṭippassaddho, cittasaṅkhāro niruddho paṭippassaddho, āyu aparikkhīṇo, usmā avūpasantā, indriyāni vippasannāni.</td>
+<td class="eng-col">When a monk has attained the cessation of perception and feeling, their physical, verbal, and mental processes have ceased and stilled. But their vitality is not spent; their warmth is not dissipated; and their faculties are very clear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yvāyaṃ, gahapati, mato kālaṅkato, yo cāyaṃ bhikkhu saññāvedayitanirodhaṃ samāpanno, idaṃ nesaṃ nānākaraṇan”ti.</td>
+<td class="eng-col">That’s the difference between someone who has passed away and a monk who has attained the cessation of perception and feeling.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col"> Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kathaṃ pana, bhante, saññāvedayitanirodhasamāpattiyā vuṭṭhānaṃ hotī”ti?</td>
+<td class="eng-col">“But sir, how does someone emerge from the cessation of perception and feeling?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho, gahapati, saññāvedayitanirodhasamāpattiyā vuṭṭhahantassa bhikkhuno evaṃ hoti:</td>
+<td class="eng-col">“A monk who is emerging from such an attainment does not think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ saññāvedayitanirodhasamāpattiyā vuṭṭhahissan’ti vā ‘ahaṃ saññāvedayitanirodhasamāpattiyā vuṭṭhahāmī’ti vā ‘ahaṃ saññāvedayitanirodhasamāpattiyā vuṭṭhito’ti vā.</td>
+<td class="eng-col">‘I will emerge from the cessation of perception and feeling’ or ‘I am emerging from the cessation of perception and feeling’ or ‘I have emerged from the cessation of perception and feeling.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha khvassa pubbeva tathā cittaṃ bhāvitaṃ hoti, yaṃ taṃ tathattāya upanetī”ti.</td>
+<td class="eng-col">Rather, their mind has been previously developed so as to lead to such a state.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu, bhante … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col">  Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saññāvedayitanirodhasamāpattiyā vuṭṭhahantassa pana, bhante, bhikkhuno katame dhammā paṭhamaṃ uppajjanti, yadi vā kāyasaṅkhāro, yadi vā vacīsaṅkhāro, yadi vā cittasaṅkhāro”ti?</td>
+<td class="eng-col">“But sir, which arise first for a monk who is emerging from the cessation of perception and feeling: physical, verbal, or mental processes?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saññāvedayitanirodhasamāpattiyā vuṭṭhahantassa, gahapati, bhikkhuno cittasaṅkhāro paṭhamaṃ uppajjati, tato kāyasaṅkhāro, tato vacīsaṅkhāro”ti.</td>
+<td class="eng-col">“Mental processes arise first, then physical, then verbal.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col"> Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saññāvedayitanirodhasamāpattiyā vuṭṭhitaṃ pana, bhante, bhikkhuṃ kati phassā phusanti”?</td>
+<td class="eng-col">“But sir, when a monk has emerged from the attainment of the cessation of perception and feeling, how many kinds of contact do they experience?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saññāvedayitanirodhasamāpattiyā vuṭṭhitaṃ kho, gahapati, bhikkhuṃ tayo phassā phusanti—</td>
+<td class="eng-col">“They experience three kinds of contact:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suññato phasso, animitto phasso, appaṇihito phasso”ti.</td>
+<td class="eng-col">emptiness, signless, and undirected contacts.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu … pe … uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col"> Saying “Good, sir,” he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saññāvedayitanirodhasamāpattiyā vuṭṭhitassa pana, bhante, bhikkhuno kiṃninnaṃ cittaṃ hoti, kiṃpoṇaṃ, kiṃpabbhāran”ti?</td>
+<td class="eng-col">“But sir, when a monk has emerged from the attainment of the cessation of perception and feeling, what does their mind slant, slope, and incline to?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saññāvedayitanirodhasamāpattiyā vuṭṭhitassa kho, gahapati, bhikkhuno vivekaninnaṃ cittaṃ hoti vivekapoṇaṃ vivekapabbhāran”ti.</td>
+<td class="eng-col">“Their mind slants, slopes, and inclines to seclusion.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu, bhante”ti kho citto gahapati āyasmato kāmabhussa bhāsitaṃ abhinanditvā anumoditvā āyasmantaṃ kāmabhuṃ uttariṃ pañhaṃ apucchi:</td>
+<td class="eng-col"> Saying “Good, sir,” Citta approved and agreed with what Kāmabhū said. Then he asked another question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saññāvedayitanirodhasamāpattiyā pana, bhante, kati dhammā bahūpakārā”ti?</td>
+<td class="eng-col">“But sir, how many things are helpful for attaining the cessation of perception and feeling?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho tvaṃ, gahapati, yaṃ paṭhamaṃ pucchitabbaṃ taṃ pucchasi.</td>
+<td class="eng-col">“Well, householder, you’ve finally asked what you should have asked first!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Api ca tyāhaṃ byākarissāmi.</td>
+<td class="eng-col">Nevertheless, I will answer you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saññāvedayitanirodhasamāpattiyā kho, gahapati, dve dhammā bahūpakārā—</td>
+<td class="eng-col">Two things are helpful for attaining the cessation of perception and feeling:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samatho ca vipassanā cā”ti.</td>
+<td class="eng-col">serenity and discernment.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.7"></div> <div class="end-of-section" title="end of section [41.6 - SN 41.6 Dutiyakāmabhū: With Kāmabhū (2nd)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-50bb4665f7" id="l24h-50bb4665f7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.7 Godatta: With Godatta</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Godattasutta</td>
+<td class="eng-col">7. With Godatta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā godatto macchikāsaṇḍe viharati ambāṭakavane.</td>
+<td class="eng-col">  At one time Venerable Godatta was staying near Macchikāsaṇḍa in the Wild Mango Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yenāyasmā godatto tenupasaṅkami; upasaṅkamitvā āyasmantaṃ godattaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho cittaṃ gahapatiṃ āyasmā godatto etadavoca:</td>
+<td class="eng-col">Then Citta the householder went up to Venerable Godatta, bowed, and sat down to one side. Godatta said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yā cāyaṃ, gahapati, appamāṇā cetovimutti, yā ca ākiñcaññā cetovimutti, yā ca suññatā cetovimutti, yā ca animittā cetovimutti, ime dhammā nānatthā nānābyañjanā udāhu ekatthā byañjanameva nānan”ti?</td>
+<td class="eng-col">“Householder, the limitless heart’s release, and the heart’s release through nothingness, and the heart’s release through emptiness, and the signless heart’s release: do these things differ in both meaning and phrasing? Or do they mean the same thing, and differ only in the phrasing?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Atthi, bhante, pariyāyo yaṃ pariyāyaṃ āgamma ime dhammā nānatthā ceva nānābyañjanā ca.</td>
+<td class="eng-col">“Sir, there is a way in which these things differ in both meaning and phrasing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthi pana, bhante, pariyāyo yaṃ pariyāyaṃ āgamma ime dhammā ekatthā byañjanameva nānan”ti.</td>
+<td class="eng-col">But there’s also a way in which they mean the same thing, and differ only in the phrasing.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Katamo ca, bhante, pariyāyo yaṃ pariyāyaṃ āgamma ime dhammā nānatthā ceva nānābyañjanā ca?</td>
+<td class="eng-col"> And what’s the way in which these things differ in both meaning and phrasing?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhante, bhikkhu mettāsahagatena cetasā ekaṃ disaṃ pharitvā viharati, tathā dutiyaṃ, tathā tatiyaṃ, tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">It’s when a monk meditates spreading a heart full of love to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of love to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karuṇāsahagatena cetasā … pe …</td>
+<td class="eng-col">They meditate spreading a heart full of compassion …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">muditāsahagatena cetasā … pe …</td>
+<td class="eng-col">They meditate spreading a heart full of rejoicing …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsahagatena cetasā ekaṃ disaṃ pharitvā viharati, tathā dutiyaṃ, tathā tatiyaṃ, tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">They meditate spreading a heart full of equanimity to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of equanimity to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhante, appamāṇā cetovimutti.</td>
+<td class="eng-col">This is called the limitless heart’s release.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamā ca, bhante, ākiñcaññā cetovimutti?</td>
+<td class="eng-col"> And what is the heart’s release through nothingness?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhante, bhikkhu sabbaso viññāṇañcāyatanaṃ samatikkamma, ‘natthi kiñcī’ti ākiñcaññāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">It’s when a monk, going totally beyond the dimension of infinite consciousness, aware that ‘there is nothing at all’, enters and remains in the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhante, ākiñcaññā cetovimutti.</td>
+<td class="eng-col">This is called the heart’s release through nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamā ca, bhante, suññatā cetovimutti?</td>
+<td class="eng-col">  And what is the heart’s release through emptiness?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhante, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati:</td>
+<td class="eng-col">It’s when a monk has gone to a wilderness, or to the root of a tree, or to an empty hut, and reflects like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘suññamidaṃ attena vā attaniyena vā’ti.</td>
+<td class="eng-col">‘This is empty of a self or what belongs to a self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhante, suññatā cetovimutti.</td>
+<td class="eng-col">This is called the heart’s release through emptiness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamā ca, bhante, animittā cetovimutti?</td>
+<td class="eng-col"> And what is the signless heart’s release?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhante, bhikkhu sabbanimittānaṃ amanasikārā animittaṃ cetosamādhiṃ upasampajja viharati.</td>
+<td class="eng-col">It’s when a monk, not focusing on any signs, enters and remains in the signless undistractible-lucidity of the heart.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhante, animittā cetovimutti.</td>
+<td class="eng-col">This is called the signless heart’s release.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, bhante, pariyāyo yaṃ pariyāyaṃ āgamma ime dhammā nānatthā ceva nānābyañjanā ca.</td>
+<td class="eng-col">This is the way in which these things differ in both meaning and phrasing.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhante, pariyāyo yaṃ pariyāyaṃ āgamma ime dhammā ekatthā byañjanameva nānaṃ?</td>
+<td class="eng-col"> And what’s the way in which they mean the same thing, and differ only in the phrasing?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rāgo, bhante, pamāṇakaraṇo, doso pamāṇakaraṇo, moho pamāṇakaraṇo.</td>
+<td class="eng-col">Greed, hate, and delusion are makers of limits.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te khīṇāsavassa bhikkhuno pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">A monk who has ended the defilements has given these up, cut them off at the root, made them like a palm stump, and obliterated them, so they are unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvatā kho, bhante, appamāṇā cetovimuttiyo, akuppā tāsaṃ cetovimutti aggamakkhāyati.</td>
+<td class="eng-col">The unshakable heart’s release is said to be the best kind of limitless heart’s release.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā kho pana akuppā cetovimutti suññā rāgena, suññā dosena, suññā mohena.</td>
+<td class="eng-col">That unshakable heart’s release is empty of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rāgo kho, bhante, kiñcanaṃ, doso kiñcanaṃ, moho kiñcanaṃ.</td>
+<td class="eng-col">Greed is something, hate is something, and delusion is something.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te khīṇāsavassa bhikkhuno pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">A monk who has ended the defilements has given these up, cut them off at the root, made them like a palm stump, and obliterated them, so they are unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvatā kho, bhante, ākiñcaññā cetovimuttiyo, akuppā tāsaṃ cetovimutti aggamakkhāyati.</td>
+<td class="eng-col">The unshakable heart’s release is said to be the best kind of heart’s release through nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā kho pana akuppā cetovimutti suññā rāgena, suññā dosena, suññā mohena.</td>
+<td class="eng-col">That unshakable heart’s release is empty of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rāgo kho, bhante, nimittakaraṇo, doso nimittakaraṇo, moho nimittakaraṇo.</td>
+<td class="eng-col">Greed, hate, and delusion are makers of signs.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te khīṇāsavassa bhikkhuno pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">A monk who has ended the defilements has given these up, cut them off at the root, made them like a palm stump, and obliterated them, so they are unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvatā kho, bhante, animittā cetovimuttiyo, akuppā tāsaṃ cetovimutti aggamakkhāyati.</td>
+<td class="eng-col">The unshakable heart’s release is said to be the best kind of signless heart’s release.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā kho pana akuppā cetovimutti suññā rāgena, suññā dosena, suññā mohena.</td>
+<td class="eng-col">That unshakable heart’s release is empty of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, bhante, pariyāyo yaṃ pariyāyaṃ āgamma ime dhammā ekatthā byañjanameva nānan”ti.</td>
+<td class="eng-col">This is the way in which they mean the same thing, and differ only in the phrasing.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Lābhā te, gahapati, suladdhaṃ te, gahapati.</td>
+<td class="eng-col">“You’re fortunate, householder, so very fortunate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa te gambhīre buddhavacane paññācakkhu kamatī”ti.</td>
+<td class="eng-col">to traverse the Buddha’s deep teachings with the eye of wisdom.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.8"></div> <div class="end-of-section" title="end of section [41.7 - SN 41.7 Godatta: With Godatta]"><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h2" data-l24-acc-id="l24h-79104d2641" id="l24h-79104d2641"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 41.8 Nigaṇṭhanāṭaputta: Nigaṇṭha Nāṭaputta</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3a11a0dbf2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-8dcca92c7d">(nigantha doesn’t believe noble silence of second jhana is possible)</a></li><li class="l24-toc-li" data-l24-node-id="n-338dad124e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-67b0647d36">(citta says he can do all 4 jhanas, by knowledge not faith)</a></li></ul></div></details>
+(|| <a href="../../../sa/main/sa574/index.html">SA <sup>574</sup></a>)<br/>
+<table>
+<tr>
+<td class="pali-col">8. Nigaṇṭhanāṭaputtasutta</td>
+<td class="eng-col">8. Nigaṇṭha Nāṭaputta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena nigaṇṭho nāṭaputto macchikāsaṇḍaṃ anuppatto hoti mahatiyā nigaṇṭhaparisāya saddhiṃ.</td>
+<td class="eng-col">  Now at that time Nigaṇṭha Nāṭaputta had arrived at Macchikāsaṇḍa together with a large assembly of Jain ascetics.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assosi kho citto gahapati: “nigaṇṭho kira nāṭaputto macchikāsaṇḍaṃ anuppatto mahatiyā nigaṇṭhaparisāya saddhin”ti.</td>
+<td class="eng-col">Citta the householder heard that they had arrived.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati sambahulehi upāsakehi saddhiṃ yena nigaṇṭho nāṭaputto tenupasaṅkami; upasaṅkamitvā nigaṇṭhena nāṭaputtena saddhiṃ sammodi.</td>
+<td class="eng-col">So, together with several lay followers, he went up to Nigaṇṭha Nātaputta and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho cittaṃ gahapatiṃ nigaṇṭho nāṭaputto etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side. Nigaṇṭha Nātaputta said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-8dcca92c7d" id="l24h-8dcca92c7d"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(nigantha doesn’t believe noble silence of second jhana is possible)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“saddahasi tvaṃ, gahapati, samaṇassa gotamassa—</td>
+<td class="eng-col">“Householder, do you have faith in the ascetic Gotama’s claim that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthi avitakko avicāro samādhi, atthi vitakkavicārānaṃ nirodho”ti?</td>
+<td class="eng-col">there is a state of undistractible-lucidity without directing-thought and evaluation; that there is the cessation of directing-thought and evaluation?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na khvāhaṃ ettha, bhante, bhagavato saddhāya gacchāmi.</td>
+<td class="eng-col"> “Sir, in this case I don’t rely on faith in the Buddha’s claim that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthi avitakko avicāro samādhi, atthi vitakkavicārānaṃ nirodho”ti.</td>
+<td class="eng-col">there is a state of undistractible-lucidity without directing-thought and evaluation; that there is the cessation of directing-thought and evaluation.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, nigaṇṭho nāṭaputto ulloketvā etadavoca:</td>
+<td class="eng-col">When he said this, Nigaṇṭha Nātaputta looked up at his assembly and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idaṃ bhavanto passantu, yāva ujuko cāyaṃ citto gahapati, yāva asaṭho cāyaṃ citto gahapati, yāva amāyāvī cāyaṃ citto gahapati, vātaṃ vā so jālena bādhetabbaṃ maññeyya, yo vitakkavicāre nirodhetabbaṃ maññeyya, sakamuṭṭhinā vā so gaṅgāya sotaṃ āvāretabbaṃ maññeyya, yo vitakkavicāre nirodhetabbaṃ maññeyyā”ti.</td>
+<td class="eng-col">“See, good sirs, how straightforward this householder Citta is! He’s not devious or deceitful at all. To imagine that you can stop directing-thought and evaluation would be like imagining that you can catch the wind in a net, or dam the Ganges river with your own hand.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-67b0647d36" id="l24h-67b0647d36"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(citta says he can do all 4 jhanas, by knowledge not faith)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, bhante,</td>
+<td class="eng-col">  “What do you think, sir?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamaṃ nu kho paṇītataraṃ—ñāṇaṃ vā saddhā vā”ti?</td>
+<td class="eng-col">Which is better—knowledge or faith?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saddhāya kho, gahapati, ñāṇaṃyeva paṇītataran”ti.</td>
+<td class="eng-col">“Knowledge is definitely better than faith, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahaṃ kho, bhante, yāvadeva ākaṅkhāmi, vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">“Well sir, whenever I want, quite secluded from sensual pleasures, secluded from unskillful qualities, I enter and remain in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ kho, bhante, yāvadeva ākaṅkhāmi, vitakkavicārānaṃ vūpasamā … pe … dutiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And whenever I want, as the directed-thought and evaluation are stilled … I enter and remain in the second jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ kho, bhante, yāvadeva ākaṅkhāmi, pītiyā ca virāgā … pe … tatiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And whenever I want, with the fading away of rapture … I enter and remain in the third jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ kho, bhante, yāvadeva ākaṅkhāmi, sukhassa ca pahānā … pe … catutthaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And whenever I want, giving up pleasure and pain … I enter and remain in the fourth jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na so khvāhaṃ, bhante, evaṃ jānanto evaṃ passanto kassa aññassa samaṇassa vā brāhmaṇassa vā saddhāya gamissāmi?</td>
+<td class="eng-col">And so, sir, since I know and see like this, why should I rely on faith in another ascetic or brahmin who claims that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthi avitakko avicāro samādhi, atthi vitakkavicārānaṃ nirodho”ti.</td>
+<td class="eng-col">there is a state of undistractible-lucidity without directing-thought and evaluation; that there is the cessation of directing-thought and evaluation?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, nigaṇṭho nāṭaputto sakaṃ parisaṃ apaloketvā etadavoca:</td>
+<td class="eng-col"> When he said this, Nigaṇṭha Nātaputta looked askance at his own assembly and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idaṃ bhavanto passantu, yāva anujuko cāyaṃ citto gahapati, yāva saṭho cāyaṃ citto gahapati, yāva māyāvī cāyaṃ citto gahapatī”ti.</td>
+<td class="eng-col">“See, good sirs, how crooked this householder Citta is! He’s so devious and deceitful!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idāneva kho te mayaṃ, bhante, bhāsitaṃ:</td>
+<td class="eng-col">  “Sir, just now I understood you to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘evaṃ ājānāma idaṃ bhavanto passantu, yāva ujuko cāyaṃ citto gahapati, yāva asaṭho cāyaṃ citto gahapati, yāva amāyāvī cāyaṃ citto gahapatī’ti.</td>
+<td class="eng-col">‘See, good sirs, how straightforward this householder Citta is! He’s not devious or deceitful at all.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idāneva ca pana mayaṃ, bhante, bhāsitaṃ:</td>
+<td class="eng-col">But then I understood you to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘evaṃ ājānāma idaṃ bhavanto passantu, yāva anujuko cāyaṃ citto gahapati, yāva saṭho cāyaṃ citto gahapati, yāva māyāvī cāyaṃ citto gahapatī’ti.</td>
+<td class="eng-col">‘See, good sirs, how crooked this householder Citta is! He’s so devious and deceitful!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace te, bhante, purimaṃ saccaṃ, pacchimaṃ te micchā.</td>
+<td class="eng-col">If your first statement is true, the second is wrong.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace pana te, bhante, purimaṃ micchā, pacchimaṃ te saccaṃ.</td>
+<td class="eng-col">If your first statement is wrong, the second is true.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho pana, bhante, dasa sahadhammikā pañhā āgacchanti.</td>
+<td class="eng-col">And also, sir, these ten legitimate questions are relevant.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā nesaṃ atthaṃ ājāneyyāsi, atha maṃ paṭihareyyāsi saddhiṃ nigaṇṭhaparisāya.</td>
+<td class="eng-col">When you understand what they mean, then, together with your assembly of Jain ascetics, you can rebut me.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Eko pañho, eko uddeso, ekaṃ veyyākaraṇaṃ.</td>
+<td class="eng-col">‘One thing: question, summary, and answer. Two … three … four … five … six … seven … eight … nine … ten things: question, summary, and answer.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dve pañhā, dve uddesā, dve veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tayo pañhā, tayo uddesā, tīṇi veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāro pañhā, cattāro uddesā, cattāri veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pañca pañhā, pañca uddesā, pañca veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cha pañhā, cha uddesā, cha veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Satta pañhā, satta uddesā, satta veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aṭṭha pañhā, aṭṭha uddesā, aṭṭha veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nava pañhā, nava uddesā, nava veyyākaraṇāni.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasa pañhā, dasa uddesā, dasa veyyākaraṇānī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati nigaṇṭhaṃ nāṭaputtaṃ ime dasa sahadhammike pañhe āpucchitvā uṭṭhāyāsanā pakkāmīti.</td>
+<td class="eng-col">Then Citta got up from his seat and left without asking Nigaṇṭha Nātaputta these ten legitimate questions.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.9"></div> <div class="end-of-section" title="end of section [41.8 - SN 41.8 Nigaṇṭhanāṭaputta: Nigaṇṭha Nāṭaputta]
+end of section [(citta says he can do all 4 jhanas, by knowledge not faith)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-d60edba290" id="l24h-d60edba290"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.9 Acelakassapa: With Kassapa, the Naked Ascetic</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Acelakassapasutta</td>
+<td class="eng-col">9. With Kassapa, the Naked Ascetic</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena acelo kassapo macchikāsaṇḍaṃ anuppatto hoti cittassa gahapatino purāṇagihisahāyo.</td>
+<td class="eng-col">  Now at that time the naked ascetic Kassapa, who in lay life was an old friend of Citta, had arrived at Macchikāsaṇḍa.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assosi kho citto gahapati: “acelo kira kassapo macchikāsaṇḍaṃ anuppatto amhākaṃ purāṇagihisahāyo”ti.</td>
+<td class="eng-col">Citta the householder heard that he had arrived.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati yena acelo kassapo tenupasaṅkami; upasaṅkamitvā acelena kassapena saddhiṃ sammodi.</td>
+<td class="eng-col">So he went up to him, and they exchanged greetings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho citto gahapati acelaṃ kassapaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side and said to the naked ascetic Kassapa:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kīvaciraṃ pabbajitassa, bhante kassapā”ti?</td>
+<td class="eng-col">“Sir, Kassapa, how long has it been since you went forth?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tiṃsamattāni kho me, gahapati, vassāni pabbajitassā”ti.</td>
+<td class="eng-col">“It’s been thirty years, householder.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imehi pana te, bhante, tiṃsamattehi vassehi atthi koci uttari manussadhammā alamariyañāṇadassanaviseso adhigato phāsuvihāro”ti?</td>
+<td class="eng-col">“But sir, in these thirty years have you achieved any superhuman distinction in knowledge and vision worthy of the noble ones, a meditation at ease?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imehi kho me, gahapati, tiṃsamattehi vassehi pabbajitassa natthi koci uttari manussadhammā alamariyañāṇadassanaviseso adhigato phāsuvihāro, aññatra naggeyyā ca muṇḍeyyā ca pāvaḷanipphoṭanāya cā”ti.</td>
+<td class="eng-col">“I have no such achievement, householder, only nakedness, baldness, and pokes in the buttocks.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, citto gahapati acelaṃ kassapaṃ etadavoca:</td>
+<td class="eng-col">Citta said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“acchariyaṃ vata, bho, abbhutaṃ vata, bho.</td>
+<td class="eng-col">“It’s incredible, it’s amazing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammassa svākkhātatā yatra hi nāma tiṃsamattehi vassehi na koci uttari manussadhammā alamariyañāṇadassanaviseso adhigato abhavissa phāsuvihāro, aññatra naggeyyā ca muṇḍeyyā ca pāvaḷanipphoṭanāya cā”ti.</td>
+<td class="eng-col">how well explained the teaching is. For in thirty years you have achieved no superhuman distinction in knowledge and vision worthy of the noble ones, no meditation at ease, only nakedness, baldness, and pokes in the buttocks.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tuyhaṃ pana, gahapati, kīvaciraṃ upāsakattaṃ upagatassā”ti?</td>
+<td class="eng-col">  “But householder, how long have you been a lay follower?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Mayhampi kho pana, bhante, tiṃsamattāni vassāni upāsakattaṃ upagatassā”ti.</td>
+<td class="eng-col">“It’s been thirty years, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imehi pana te, gahapati, tiṃsamattehi vassehi atthi koci uttari manussadhammā alamariyañāṇadassanaviseso adhigato phāsuvihāro”ti?</td>
+<td class="eng-col">“But householder, in these thirty years have you achieved any superhuman distinction in knowledge and vision worthy of the noble ones, a meditation at ease?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Gihinopi siyā, bhante.</td>
+<td class="eng-col">“How, sir, could I not?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañhi, bhante, yāvadeva ākaṅkhāmi, vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">For whenever I want, quite secluded from sensual pleasures, secluded from unskillful qualities, I enter and remain in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañhi, bhante, yāvadeva ākaṅkhāmi, vitakkavicārānaṃ vūpasamā … dutiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And whenever I want, as the directed-thought and evaluation are stilled … I enter and remain in the second jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañhi, bhante, yāvadeva ākaṅkhāmi, pītiyā ca virāgā … pe … tatiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And whenever I want, with the fading away of rapture … I enter and remain in the third jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañhi, bhante, yāvadeva ākaṅkhāmi, sukhassa ca pahānā … pe … catutthaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And whenever I want, giving up pleasure and pain … I enter and remain in the fourth jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho panāhaṃ, bhante, bhagavato paṭhamataraṃ kālaṃ kareyyaṃ, anacchariyaṃ kho panetaṃ yaṃ maṃ bhagavā evaṃ byākareyya:</td>
+<td class="eng-col">If I pass away before the Buddha, it wouldn’t be surprising if the Buddha declares of me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi taṃ saṃyojanaṃ yena saṃyojanena saṃyutto citto gahapati puna imaṃ lokaṃ āgaccheyyā’”ti.</td>
+<td class="eng-col">‘The householder Citta is bound by no fetter that might return him to this world.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, acelo kassapo cittaṃ gahapatiṃ etadavoca:</td>
+<td class="eng-col">When this was said, Kassapa said to Citta:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“acchariyaṃ vata bho, abbhutaṃ vata bho.</td>
+<td class="eng-col">“It’s incredible, it’s amazing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammassa svākkhātatā, yatra hi nāma gihī odātavasano evarūpaṃ uttari manussadhammā alamariyañāṇadassanavisesaṃ adhigamissati phāsuvihāraṃ.</td>
+<td class="eng-col">how well explained the teaching is. For a white-clothed layperson can achieve such a superhuman distinction in knowledge and vision worthy of the noble ones, a meditation at ease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Labheyyāhaṃ, gahapati, imasmiṃ dhammavinaye pabbajjaṃ, labheyyaṃ upasampadan”ti.</td>
+<td class="eng-col">Sir, may I receive the going forth, the ordination in the Buddha’s presence?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho citto gahapati acelaṃ kassapaṃ ādāya yena therā bhikkhū tenupasaṅkami; upasaṅkamitvā there bhikkhū etadavoca:</td>
+<td class="eng-col"> Then Citta the householder took the naked ascetic Kassapa to see the senior monks, and said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ, bhante, acelo kassapo amhākaṃ purāṇagihisahāyo.</td>
+<td class="eng-col">“Sirs, this is the naked ascetic Kassapa, who in lay life was an old friend of mine.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imaṃ therā pabbājentu upasampādentu.</td>
+<td class="eng-col">May the senior monks give him the going forth, the ordination.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahamassa ussukkaṃ karissāmi cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānan”ti.</td>
+<td class="eng-col">I’ll make sure that he’s provided with robes, alms-food, lodgings, and medicines and supplies for the sick.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Alattha kho acelo kassapo imasmiṃ dhammavinaye pabbajjaṃ, alattha upasampadaṃ.</td>
+<td class="eng-col">And the naked ascetic Kassapa received the going forth, the ordination in this teaching and training.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Acirūpasampanno ca panāyasmā kassapo eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto nacirasseva—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti, tadanuttaraṃ—brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja vihāsi.</td>
+<td class="eng-col">Not long after his ordination, Venerable Kassapa, living alone, withdrawn, diligent, keen, and resolute, soon realized the supreme end of the spiritual path in this very life. He lived having achieved with his own insight the goal for which people from good families rightly go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā”ti abbhaññāsi.</td>
+<td class="eng-col">He understood: “Rebirth is ended; the spiritual journey has been completed; what had to be done has been done; there is no return to any state of existence.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññataro ca panāyasmā kassapo arahataṃ ahosīti.</td>
+<td class="eng-col">And Venerable Kassapa became one of the perfected.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="41.10"></div> <div class="end-of-section" title="end of section [41.9 - SN 41.9 Acelakassapa: With Kassapa, the Naked Ascetic]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-60b6be7217" id="l24h-60b6be7217"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 41.10 Gilānadassana: Seeing the Sick</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Gilānadassanasutta</td>
+<td class="eng-col">10. Seeing the Sick</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena citto gahapati ābādhiko hoti dukkhito bāḷhagilāno.</td>
+<td class="eng-col"> Now at that time the householder Citta was sick, suffering, gravely ill.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā ārāmadevatā vanadevatā rukkhadevatā osadhitiṇavanappatīsu adhivatthā devatā saṅgamma samāgamma cittaṃ gahapatiṃ etadavocuṃ:</td>
+<td class="eng-col">Then several deities of the parks, forests, trees, and those who haunt the herbs, grass, and big trees came together and said to Citta:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṇidhehi, gahapati, anāgatamaddhānaṃ rājā assaṃ cakkavattī”ti.</td>
+<td class="eng-col">“Householder, make a wish to become a wheel-turning monarch in the future!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, citto gahapati tā ārāmadevatā vanadevatā rukkhadevatā osadhitiṇavanappatīsu adhivatthā devatā etadavoca:</td>
+<td class="eng-col">  When they said this, Citta said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“tampi aniccaṃ, tampi addhuvaṃ, tampi pahāya gamanīyan”ti.</td>
+<td class="eng-col">“That too is impermanent! That too will pass! That too will be left behind!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, cittassa gahapatino mittāmaccā ñātisālohitā cittaṃ gahapatiṃ etadavocuṃ:</td>
+<td class="eng-col">When he said this, his friends and colleagues, relatives and family members said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“satiṃ, ayyaputta, upaṭṭhapehi, mā vippalapī”ti.</td>
+<td class="eng-col">“Be rememberful, lord! Don’t babble.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ tāhaṃ vadāmi yaṃ maṃ tumhe evaṃ vadetha:</td>
+<td class="eng-col">“What have I said that makes you say that?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘satiṃ, ayyaputta, upaṭṭhapehi, mā vippalapī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ kho tvaṃ, ayyaputta, vadesi:</td>
+<td class="eng-col">“It’s because you said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tampi aniccaṃ, tampi addhuvaṃ, tampi pahāya gamanīyan’”ti.</td>
+<td class="eng-col">‘That too is impermanent! That too will pass! That too will be left behind!’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tathā hi pana maṃ ārāmadevatā vanadevatā rukkhadevatā osadhitiṇavanappatīsu adhivatthā devatā evamāhaṃsu:</td>
+<td class="eng-col">“Oh, well, that’s because the deities of the parks, forests, trees, and those who haunt the herbs, grass, and big trees said to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘paṇidhehi, gahapati, anāgatamaddhānaṃ rājā assaṃ cakkavattī’ti.</td>
+<td class="eng-col">‘Householder, make a wish to become a wheel-turning monarch in the future!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col">So I said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tampi aniccaṃ … pe … tampi pahāya gamanīyan’”ti.</td>
+<td class="eng-col">‘That too is impermanent! That too will pass! That too will be left behind!’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana tā, ayyaputta, ārāmadevatā vanadevatā rukkhadevatā osadhitiṇavanappatīsu adhivatthā devatā atthavasaṃ sampassamānā evamāhaṃsu:</td>
+<td class="eng-col">“But what reason do they see for saying that to you?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘paṇidhehi, gahapati, anāgatamaddhānaṃ rājā assaṃ cakkavattī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tāsaṃ kho ārāmadevatānaṃ vanadevatānaṃ rukkhadevatānaṃ osadhitiṇavanappatīsu adhivatthānaṃ devatānaṃ evaṃ hoti:</td>
+<td class="eng-col">“They think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ kho citto gahapati, sīlavā kalyāṇadhammo.</td>
+<td class="eng-col">‘This householder Citta is ethical, of good character.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace paṇidahissati—</td>
+<td class="eng-col">If he makes a wish to</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anāgatamaddhānaṃ rājā assaṃ cakkavattī’ti, ‘tassa kho ayaṃ ijjhissati, sīlavato cetopaṇidhi visuddhattā dhammiko dhammikaṃ phalaṃ anupassatī’ti.</td>
+<td class="eng-col">become a wheel-turning monarch in the future, his heart’s wish will succeed because of the purity of his ethics. And then as a proper, principled king he will provide proper spirit-offerings.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imaṃ kho tā ārāmadevatā vanadevatā rukkhadevatā osadhitiṇavanappatīsu adhivatthā devatā atthavasaṃ sampassamānā evamāhaṃsu:</td>
+<td class="eng-col">That’s the reason they see for saying to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘paṇidhehi, gahapati, anāgatamaddhānaṃ rājā assaṃ cakkavattī’ti.</td>
+<td class="eng-col">‘Householder, make a wish to become a wheel-turning monarch in the future!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col">So I said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tampi aniccaṃ, tampi addhuvaṃ, tampi pahāya gamanīyan’”ti.</td>
+<td class="eng-col">‘That too is impermanent! That too will pass! That too will be left behind!’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tena hi, ayyaputta, amhepi ovadāhī”ti.</td>
+<td class="eng-col">  “Then, lord, advise us!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmā hi vo evaṃ sikkhitabbaṃ—</td>
+<td class="eng-col">“So you should train like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddhe aveccappasādena samannāgatā bhavissāma:</td>
+<td class="eng-col">We will have experiential confidence in the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti.</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhamme aveccappasādena samannāgatā bhavissāma:</td>
+<td class="eng-col">We will have experiential confidence in the teaching:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhī’ti.</td>
+<td class="eng-col">‘The teaching is well explained by the Buddha—realizable in this very life, immediately effective, inviting inspection, relevant, so that sensible people can know it for themselves.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅghe aveccappasādena samannāgatā bhavissāma:</td>
+<td class="eng-col">We will have experiential confidence in the Saṅgha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘suppaṭipanno bhagavato sāvakasaṅgho, ujuppaṭipanno bhagavato sāvakasaṅgho, ñāyappaṭipanno bhagavato sāvakasaṅgho, sāmīcippaṭipanno bhagavato sāvakasaṅgho, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvakasaṅgho āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassā’ti.</td>
+<td class="eng-col">‘The Saṅgha of the Buddha’s disciples is practicing the way that’s good, straightforward, methodical, and proper. It consists of the four pairs, the eight individuals. This is the Saṅgha of the Buddha’s disciples that is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a teacher’s offering, worthy of greeting with joined palms, and is the supreme field of merit for the world.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana kiñci kule deyyadhammaṃ sabbaṃ taṃ appaṭivibhattaṃ bhavissati sīlavantehi kalyāṇadhammehīti evañhi vo sikkhitabban”ti.</td>
+<td class="eng-col">And we will share without reservation all the gifts available to give in our family with those who are ethical and of good character.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho citto gahapati mittāmacce ñātisālohite buddhe ca dhamme ca saṅghe ca cāge ca samādapetvā kālamakāsīti.</td>
+<td class="eng-col">Then, after Citta had encouraged his friends and colleagues, relatives and family members in the Buddha, the teaching, the Saṅgha, and generosity, he passed away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cittasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on Citta the Householder are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [41..1.. - SN 41 vagga 1 Citta: With Citta]
+end of section [41.10 - SN 41.10 Gilānadassana: Seeing the Sick]"><small><i>end of section [41..1.. - SN 41 vagga 1 Citta: With Citta]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

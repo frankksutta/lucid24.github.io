@@ -1,0 +1,2661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>4nt</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../css/base.css" rel="stylesheet"/>
+<link href="../../css/layout.css" rel="stylesheet"/>
+<link href="../../css/components.css" rel="stylesheet"/>
+<link href="../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../js/utils.js"></script>
+<script defer="" src="../../js/themes.js"></script>
+<script defer="" src="../../js/page-init.js"></script>
+<link href="../../css/base.css" rel="stylesheet"/>
+<link href="../../css/layout.css" rel="stylesheet"/>
+<link href="../../css/components.css" rel="stylesheet"/>
+<link href="../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../js/utils.js"></script>
+<script defer="" src="../../js/sidebar.js"></script>
+<script defer="" src="../../js/toc.js"></script>
+<script defer="" src="../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="☸Lucid 24: There’s only one way, to rock">☸Lucid 24: There’s only one…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="true" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#1" title="1 - ones">1 - ones</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#1.1" title="1.1 – “I teach only one thing…”">1 - "I teach only 1 thing..."</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#1.2" title="1.2 – only one way, but multiple entry points">2 - only 1 way, multiple entries...</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#1.2.64" title="1.2.64 – MN 64 says four jhānas is the path that leads to nirvana!">1.2.64 – MN 64 says four jhānas is the path that l…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#1.3" title="1.3 – upekkha, viveka, TITWOW syndrome">3 - TITWOW syndrome</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-4" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#1.3.7" title="1.3.7 – how can 7 factors lead to awakening if ‘upekkha’ is just  ‘equanimity’?">1.3.7 – how can 7 factors lead to awakening if ‘up…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-4">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="If we use bad one word translations people usually choose for viveka and upekkha">If we use bad one word translations people usually…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#1.4" title="1.4 – DWTD: Don’t wag the Dhamma">4 - Don't Wag The Dhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#1.5" title="1.5 – the oral tradition">5 - oral tradition</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#1.44" title="1.44 – appamāda: assiduity, the Buddha’s last instruction">44 - Assiduity</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-5" aria-expanded="true" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#2" title="2 - twos">2 - twos</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" id="side-toc-children-5">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#2.1" title="2.1 - body and mind dichotomy">2.1 - body and mind dichotomy</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#2.2" title="2.2 - golden and silver rules">2.2 - golden and silver rules</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-6" aria-expanded="true" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#4" title="4 noble truths">4 - noble truths</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" id="side-toc-children-6">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-7" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#4.1" title="4.1 – Dukkha 💩: Pain-(&amp;-Suffering) 苦">1 - Pain &amp; Suffering</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-7">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-8" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="5uk = 💩">5uk = 💩</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-8">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">SN <sup>56.14</sup> first noble truth expressed as 6 internal sense bases"&gt;<a href="../../sn/main/sn56/index.html#56.14">SN <sup>56.14</sup></a> first noble truth expressed as 6 int…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">AN <sup>4.14</sup> six sense bases operating"&gt;<a href="../../an/main/an04/index.html#4.14">AN <sup>4.14</sup></a> six sense bases operating</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="relationship between dukkha and loka (world)">relationship between dukkha and loka (world)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-9" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#4.2" title="4.2 – Dukkha-samudayaṃ 💩🐣: Pain-(&amp; Suffering)'s-origination 集">2 - Origin of Pain</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-9">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.2.1" title="4.2.1 – kāma-taṇhā: craving for sensuality">4.2.1 – kāma-taṇhā: craving for sensuality</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.2.2" title="4.2.2 – bhava-taṇhā: craving for becoming">4.2.2 – bhava-taṇhā: craving for becoming</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.2.3" title="4.2.3 –vi-bhava-tanha: craving for non-becoming">4.2.3 –vi-bhava-tanha: craving for non-becoming</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.2.10" title="4.2.10 – misc. topics on second noble truth">4.2.10 – misc. topics on second noble truth</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-10" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#4.3" title="4.3 - Dukkha- 💩🚫nirodhaṃ 滅: Pain-&amp;-Suffering's-cessation">3 - Cessation of Pain</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-10">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-11" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#4.3.10" title="4.3.10 - misc. Dukkha Nirodha">4.3.10 - misc. Dukkha Nirodha</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-11">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.1" title="4.3.10.1 - self test for arahantship">4.3.10.1 - self test for arahantship</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.2" title="4.3.10.2 - Stream entry">4.3.10.2 - Stream entry</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.2.2" title="4.3.10.2.2 – once returner">4.3.10.2.2 – once returner</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.2.3" title="4.3.10.2.3 – non returner">4.3.10.2.3 – non returner</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.2.4" title="4.3.10.2.4 – arahant">4.3.10.2.4 – arahant</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.3" title="4.3.10.3 - The term 'nibbana' (nirvana)">4.3.10.3 - The term 'nibbana' (nirvana)</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.4" title="4.3.10.4 - difference between ceto and pañña vimutti">4.3.10.4 - difference between ceto and pañña vimut…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.3.10.5" title="4.3.10.5 - What is ubhato-bhāga-vimuttā: liberated both ways?">4.3.10.5 - What is ubhato-bhāga-vimuttā: liberated…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-12" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#4.3.10.50" title="4.3.10.50 - Relevant Suttas on third noble truth and nirvana">4.3.10.50 - Relevant Suttas on third noble truth a…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-12">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Immeasurability and Ineffability">Immeasurability and Ineffability</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="More on the ineffability side but hard to sort exactly:">More on the ineffability side but hard to sort exa…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Cataphatic Descriptions of Nibbana">Cataphatic Descriptions of Nibbana</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Nibbana and Vinnana">Nibbana and Vinnana</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Experience of Nibbāna in present moment (before death of arahant)">Experience of Nibbāna in present moment (before de…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#4.4" title="4.4 – Dukkha-nirodha-gāminī paṭipadā 道: Pain-(&amp;-Suffering)'s-cessation;-way (of) practice">4 - Way to end Pain</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-13" aria-expanded="true" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7" title="7 - awakening factors">7 - awakening factors</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" id="side-toc-children-13">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-14" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.00" title="7.00 - basics">7.00 - basics</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-14">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.00.1" title="7.00.1 - STED formula for 7 awakening factors">7.00.1 - STED formula for 7 awakening factors</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-15" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.00.2" title="7.00.2 - The heart of EBT meditation">7.00.2 - The heart of EBT meditation</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-15">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">SN <sup>46.3</sup> synopsis"&gt;<a href="../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a> synopsis</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="How many factors are in Jhāna?">How many factors are in Jhāna?</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.00.3" title="7.00.3 - nutriments for 5niv hindrances and 7sb awakening factors">7.00.3 - nutriments for 5niv hindrances and 7sb aw…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-16" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.00.4" title="7.00.4 - sutta ref’s for 7 awakening factors">7.00.4 - sutta ref’s for 7 awakening factors</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-16">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="all suttas referencing 7sb causal sequence">all suttas referencing 7sb causal sequence</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 46 bojjhanga prototype (7 hits) matches: kāyopi passambhati">SN 46 bojjhanga prototype (7 hits) matches: kāyopi…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="DN 2 prototype (60 hits) matched for: pītimanassa kāyo passambhati">DN 2 prototype (60 hits) matched for: pītimanassa…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 19 prototype (21 hits) matches: passaddho kāyo asāraddho">MN 19 prototype (21 hits) matches: passaddho kāyo…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="way samādhi prototype like AN 8.63">way samādhi prototype like AN 8.63</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.00.5" title="7.00.5 - misc.">7.00.5 - misc.</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.00.24" title="7.00.24 - unleashing the hidden dragon 🐉">7.00.24 - unleashing the hidden dragon 🐉</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.0" title="7.0 – dhammaṃ sutvā:👂Listen to and memorize Dhamma">0 - listen &amp; memorize Dhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.1" title="7.1 – sati:  remembering [and applying Dharma every moment]">1 - Remembering [Dhamma]</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.2" title="7.2 – Dhamma-vicaya: 7sb2 Investigation of Dharma">2 - Investigate Dhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.3" title="7.3 – vīriya: 7sb3 Vigor">3 - Vigor</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.4" title="7.4 – Pīti: 7sb4 Mental Joy...Rapture">4 - Mental Joy</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.5" title="7.5 – passaddhi: 7sb5 Pacification">5 - Pacification</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-17" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.6" title="7.6 – samādhi: 7sb6 Undistractible-lucidity">6 - Undistractible-Lucidity</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-17">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Same as sammā samādhi of 8aam">Same as sammā samādhi of 8aam</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-18" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7" title="7.7 – upekkha: 7sb7 equanimous-observation">7 - Equanimous-Observation</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-18">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-19" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7.2" title="7.7.2 - 🛆👁 Upekkha in the 🌖🌕Jhānas">7.7.2 - 🛆👁 Upekkha in the 🌖🌕Jhānas</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-19">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 3.102 Nimittasutta">AN 3.102 Nimittasutta</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 5.28 After 4 jhanas+similes, Reviewing-sign">AN 5.28 After 4 jhanas+similes, Reviewing-sign</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 5.26: uses  samadhi nimitta from AN 5.28 to enter jhāna and onwards">AN 5.26: uses  samadhi nimitta from AN 5.28 to ent…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-20" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="(refrain: 7sb → jhāna → arahantship)">(refrain: 7sb → jhāna → arahantship)</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-20">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 7.38 seems to overlap with AN 46.2 dhamma-vicaya-bojjhanga">AN 7.38 seems to overlap with AN 46.2 dhamma-vicay…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 7.39 same as AN 7.38">AN 7.39 same as AN 7.38</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 7.61 Moggallana fighting drowsiness">AN 7.61 Moggallana fighting drowsiness</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-21" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="(2. Recall dhamma using V&amp;V, thinking and evaluation, and upekkha)">(2. Recall dhamma using V&amp;V, thinking and evaluati…</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-21">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 140 upekkha of 4th jhana tightly coupled with luminous mind">MN 140 upekkha of 4th jhana tightly coupled with l…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-22" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7.3" title="7.7.3 - 🛆👁 Upekkha in 7sb☀️">7.7.3 - 🛆👁 Upekkha in 7sb☀️</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-22">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 10.1 – AN 10.5 upekkha =&gt; yathā-bhūta-ñāṇa-dassane">AN 10.1 – AN 10.5 upekkha =&gt; yathā-bhūta-ñāṇa-dass…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">AN <sup>10.1</sup> – <a href="../../an/main/an10/index.html#10.5">AN <sup>10.5</sup></a>"&gt;<a href="../../an/main/an10/index.html#10.1">AN <sup>10.1</sup></a> – <a href="../../an/main/an10/index.html#10.5">AN <sup>10.5</sup></a></span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-23" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7.3.10" title="7.7.3.10 - 🛆👁 Upekkha in 7sb☀ leads to awakening, not passive indifference">7.7.3.10 - 🛆👁 Upekkha in 7sb☀ leads to awakening,…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-23">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.7.3.10.1" title="7.7.3.10.1 - 🛆👁 Upekkha in 7sb☀ with Snp 5">7.7.3.10.1 - 🛆👁 Upekkha in 7sb☀ with Snp 5</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-24" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7.4" title="7.7.4 - 🛆👁 Upekkha as one of the ☮️4bv (brahma vihāra)">7.7.4 - 🛆👁 Upekkha as one of the ☮️4bv (brahma vih…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-24">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 6.13  upekkha is escape from rāga">AN 6.13  upekkha is escape from rāga</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-25" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7.5" title="7.7.5 - 🛆👁 Upekkha indriya, vedana">7.7.5 - 🛆👁 Upekkha indriya, vedana</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-25">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 36.31 nir-āmisa-suttaṃ (SN 36 is focused on vedana)">SN 36.31 nir-āmisa-suttaṃ (SN 36 is focused on ved…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 36.22 five kinds of vedana">SN 36.22 five kinds of vedana</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 48.36 upekkha-indriya covers both bodily and mental">SN 48.36 upekkha-indriya covers both bodily and me…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 48.37 mapping between indriya and vedana">SN 48.37 mapping between indriya and vedana</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-26" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7.6" title="7.7.6 - V&amp;V💭 &amp;U🛆👁">7.7.6 - V&amp;V💭 &amp;U🛆👁</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-26">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="VVU together: anu-vitakka, anu-vicara, anu-upekkha">VVU together: anu-vitakka, anu-vicara, anu-upekkha</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.7.7" title="7.7.7 - Upekkha🛆👁 without V&amp;V💭 : manas-ān-upekkhitā">7.7.7 - Upekkha🛆👁 without V&amp;V💭 : manas-ān-upekkhit…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-27" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="STED â¸Dhamma beautiful in beginning, middle, end">STED â¸Dhamma beautiful in beginning, middle, end</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-27">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="manasānupekkhitā diṭṭhiyā (29 occurrrences)">manasānupekkhitā diṭṭhiyā (29 occurrrences)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 122 slight variation on above pericope">MN 122 slight variation on above pericope</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-28" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#7.7.8" title="7.7.8 – upekkha – Misc.">7.7.8 – upekkha – Misc.</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-28">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="upa-pari-kkha: near synonym for upekkha">upa-pari-kkha: near synonym for upekkha</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-29" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">Iti-vuttaka <sup>94</sup> upaparikkha sutta"&gt;<a href="../../kn/kn-iti/index.html#94">Iti-vuttaka <sup>94</sup></a> upaparikkha sutta</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-29">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="References">References</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-30" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="Assaji cmy">Assaji cmy</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-30">
+<li class="side-toc-item" style="--side-toc-level:6;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Upekkhā purified by sati?">Upekkhā purified by sati?</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.7.8.1" title="7.7.8.1 – upekkha dictionary def.">7.7.8.1 – upekkha dictionary def.</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Critical Pali Dictionary">Critical Pali Dictionary</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="PED">PED</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Margaret Cone's dictionary">Margaret Cone's dictionary</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="ikkhati">ikkhati</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Upekkhati">Upekkhati</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Ajjhupekkhati">Ajjhupekkhati</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#7.7.8.5" title="7.7.8.5 – adhi + upekkha: all search results for ‘ajjhupekkh’">7.7.8.5 – adhi + upekkha: all search results for ‘…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-31" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="peanut butter jelly sandwich. upekkha = equanimous-observation, not equanimity.">peanut butter jelly sandwich. upekkha = equanimous…</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-31">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 3.27 equanimously observe someone who is irritable and angry, don’t associate or attend to them">AN 3.27 equanimously observe someone who is irrita…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-32" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">AN <sup>3.27</sup>"&gt;<a href="../../an/main/an03/index.html#3.27">AN <sup>3.27</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-32">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 3.102 goldsmith equanimously observes">AN 3.102 goldsmith equanimously observes</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-33" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">AN <sup>3.102</sup>"&gt;<a href="../../an/main/an03/index.html#3.102">AN <sup>3.102</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-33">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 5.166 Ananda equanimously observing instead of acting with compassion">AN 5.166 Ananda equanimously observing instead of…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-34" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">AN <sup>5.166</sup>"&gt;<a href="../../an/main/an05/index.html#5.166">AN <sup>5.166</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-34">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 6.85 like AN 3.102 sometimes apply vīriya, sometimes upekkha">AN 6.85 like AN 3.102 sometimes apply vīriya, some…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-35" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">AN <sup>6.85</sup> , <a href="../../an/main/an03/index.html#3.102">AN <sup>3.102</sup></a>"&gt;<a href="../../an/main/an06/index.html#6.85">AN <sup>6.85</sup></a> , <a href="../../an/main/an03/index.html#3.102">AN <sup>3.102</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-35">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 7.47 brahman’s wood fire sometimes fan, sometimes upekkha">AN 7.47 brahman’s wood fire sometimes fan, sometim…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-36" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">AN <sup>7.47</sup>"&gt;<a href="../../an/main/an07/index.html#7.47">AN <sup>7.47</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-36">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="KN 10.394">KN 10.394</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-37" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="--ERROR SUTREF: KN 10.394--">--ERROR SUTREF: KN 10.394--</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-37">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="KN 12.1">KN 12.1</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-38" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="--ERROR SUTREF: KN 12.1--">--ERROR SUTREF: KN 12.1--</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-38">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="KN Pe s607 four brahmavihāras context">KN Pe s607 four brahmavihāras context</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-39" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="Pe s607">Pe s607</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-39">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 25 hunter equanimously observing deer">MN 25 hunter equanimously observing deer</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-40" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">MN <sup>25</sup>"&gt;<a href="../../mn/main/mn025/index.html">MN <sup>25</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-40">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 101 exertion and upekkha leads to virāga">MN 101 exertion and upekkha leads to virāga</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-41" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">MN <sup>101</sup>"&gt;<a href="../../mn/main/mn101/index.html">MN <sup>101</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-41">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 118 fourth satipaṭṭhāna, upekkha observes abandoning hindrances">MN 118 fourth satipaṭṭhāna, upekkha observes aband…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-42" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">MN <sup>118</sup>"&gt;<a href="../../mn/main/mn118/index.html">MN <sup>118</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-42">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 118 upekkha as 7th awakening factor observing mind in samādhi">MN 118 upekkha as 7th awakening factor observing m…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-43" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">MN <sup>118</sup>"&gt;<a href="../../mn/main/mn118/index.html">MN <sup>118</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-43">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 140 goldsmith using upekkha, meditator using upekkha to enter formless attainment">MN 140 goldsmith using upekkha, meditator using up…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-44" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">MN <sup>140</sup>"&gt;<a href="../../mn/main/mn140/index.html">MN <sup>140</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-44">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 46.3 upekkha as 7th awakening factor observing mind in samādhi">SN 46.3 upekkha as 7th awakening factor observing…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-45" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">SN <sup>46.3</sup>"&gt;<a href="../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-45">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 54.10 same as MN 118 fourth satipaṭṭhāna, upekkha observes abandoning hindrances">SN 54.10 same as MN 118 fourth satipaṭṭhāna, upekk…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-46" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">SN <sup>54.10</sup>"&gt;<a href="../../sn/main/sn54/index.html#54.10">SN <sup>54.10</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-46">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 54.13 same as MN 118, 4th satipaṭṭhāna and 7th awakening factor">SN 54.13 same as MN 118, 4th satipaṭṭhāna and 7th…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-47" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">SN <sup>54.13</sup>, <a href="../../mn/main/mn118/index.html">MN <sup>118</sup></a>"&gt;<a href="../../sn/main/sn54/index.html#54.13">SN <sup>54.13</sup></a>, <a href="../../mn/main/mn118/index.html">MN <sup>118</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-47">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 54.16 same as MN 118, 4th satipaṭṭhāna and 7th awakening factor">SN 54.16 same as MN 118, 4th satipaṭṭhāna and 7th…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-48" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span ..="" class="side-toc-link side-toc-text side-toc-container" title="&lt;a href=">SN <sup>54.16</sup>, <a href="../../sn/main/sn54/index.html#54.13">SN <sup>54.13</sup></a>, <a href="../../mn/main/mn118/index.html">MN <sup>118</sup></a>"&gt;<a href="../../sn/main/sn54/index.html#54.16">SN <sup>54.16</sup></a>, <a href="../../sn/main/sn54/index.html#54.13">SN <sup>54.13</sup></a>, <a href="../../mn/main/mn118/index.html">MN <sup>118</sup></a></span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-48">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="SN 56.34 clothes on fire, not paying attention with upekkha">SN 56.34 clothes on fire, not paying attention wit…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">SN <sup>56.34</sup>"&gt;<a href="../../sn/main/sn56/index.html#56.34">SN <sup>56.34</sup></a></span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-49" aria-expanded="true" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8" title="8 - Noble eightfold path">8 - Noble eightfold path</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" id="side-toc-children-49">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.1" title="8.1 - Sammā-diṭṭhi:  8aam1 right view">1 - Right View</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-50" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.2" title="8.2 – Sammā-saṅkappo:  8aam2 right resolve">2 - Right Resolve</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-50">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="sutta passaages clarifying right resolve">sutta passaages clarifying right resolve</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="sutta passaages not specifically about right resolve but relevant">sutta passaages not specifically about right resol…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="misc. Notes">misc. Notes</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.2.1" title="8.2.1 - Renunciation-resolve">8.2.1 - Renunciation-resolve</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-51" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.2.2" title="8.2.2 - Non-ill-will-resolve">8.2.2 - Non-ill-will-resolve</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-51">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.2.2.1" title="8.2.2.1 – metta is a subset of a-byāpāda, not equivalent to it!">8.2.2.1 – metta is a subset of a-byāpāda, not equi…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-52" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.2.3" title="8.2.3 - Non-harmfulness-resolve">8.2.3 - Non-harmfulness-resolve</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-52">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.2.3.1" title="8.2.3.1 – Karuṇā is a subset of A-vihiṃsā, not equivalent to it!">8.2.3.1 – Karuṇā is a subset of A-vihiṃsā, not equ…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-53" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.2.4" title="8.2.4 – Difference between byāpāda (ill will)  and vihiṃsā (harm)">8.2.4 – Difference between byāpāda (ill will)  and…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-53">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="conclusion:">conclusion:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-54" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.2.5" title="8.2.5 – Difference between saṅkappa (resolve/intention)  and vitakka (thought)">8.2.5 – Difference between saṅkappa (resolve/inten…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-54">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="saṅkappa vs. vitakka: sutta ref’s showing diff.">saṅkappa vs. vitakka: sutta ref’s showing diff.</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-55" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="buvb 1.3 third pārājika, for offense of killing, sankappa explicitly glossed as  intention">buvb 1.3 third pārājika, for offense of killing, s…</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-55">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Just this Vianaya passage alone shows saṅkappo is not the same as vitakka">Just this Vianaya passage alone shows saṅkappo is…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">MN <sup>19.2.10</sup> invisible gloss of sankappo using cetana and namati"&gt;<a href="../../mn/main/mn019/index.html#19.2.10">MN <sup>19.2.10</sup></a> invisible gloss of sankappo using…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-56" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.3" title="8.3 - Sammā-vācā:  8aam3 right speech">3 - Right Speech</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-56">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Sutta passages clarifying right speech">Sutta passages clarifying right speech</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-57" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="wrong speech">wrong speech</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-57">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 4.149 su-carita: gives 4 opposites of wrong speech">AN 4.149 su-carita: gives 4 opposites of wrong spe…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 4.221 contains same info as AN 4.149, but also explicitly lists 4 wrong speeches">AN 4.221 contains same info as AN 4.149, but also…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3.1" title="8.3.1 – lying; abstaining (from it)">8.3.1 – lying; abstaining (from it)</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="KN Iti 25 lying is slippery slope that leads to every kind of evil">KN Iti 25 lying is slippery slope that leads to ev…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 61 never lie, even as a joke">MN 61 never lie, even as a joke</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">AN <sup>3.28</sup> in court, knowing truth but lie that ‘I don’t know’"&gt;<a href="../../an/main/an03/index.html#3.28">AN <sup>3.28</sup></a> in court, knowing truth but lie that…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="&lt;a href=">SN <sup>17.11</sup> So brutal are possessions, honor, and popularity, that good monk willing to lie"&gt;<a href="../../sn/main/sn17/index.html#17.11">SN <sup>17.11</sup></a> So brutal are possessions, honor, an…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3.2" title="8.3.2 - Divisive-speech; abstaining (from it)">8.3.2 - Divisive-speech; abstaining (from it)</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-58" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.3.3" title="8.3.3 – Abusive-speech; abstaining (from it)">8.3.3 – Abusive-speech; abstaining (from it)</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-58">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="suttas that use strong speech, but are not ‘abusive’">suttas that use strong speech, but are not ‘abusiv…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3.4" title="8.3.4 – Idle-chatter; abstaining (from it)">8.3.4 – Idle-chatter; abstaining (from it)</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3.10" title="8.3.10 - Sutta passages clarifying right speech">8.3.10 - Sutta passages clarifying right speech</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-59" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="AN">AN</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-59">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 2.62 good people give and receive constructive criticism thankfully">AN 2.62 good people give and receive constructive…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-60" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="AN 4.3  criticizing what deserves criticism, karmic result">AN 4.3  criticizing what deserves criticism, karmi…</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-60">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="also in AN 4.3, four types of wrong criticism have seriously bad karma">also in AN 4.3, four types of wrong criticism have…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 4.100 right speech is not being silent when you witness a crime.">AN 4.100 right speech is not being silent when you…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 4.149 su-carita: gives 4 opposites of wrong speech">AN 4.149 su-carita: gives 4 opposites of wrong spe…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 4.221 contains same info as AN 4.149, but also explicitly lists 4 wrong speeches">AN 4.221 contains same info as AN 4.149, but also…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 5.159 five conditions before one teaching others">AN 5.159 five conditions before one teaching other…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 5.160 once arisen, desire to speak out hard to get rid of">AN 5.160 once arisen, desire to speak out hard to…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 5.198 5 factors of good speech:  timely, true, gentle, beneficial, and friendly">AN 5.198 5 factors of good speech:  timely, true,…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="AN 5.209 not proper to sing Dhamma recitation / chanting">AN 5.209 not proper to sing Dhamma recitation / ch…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-61" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="MN">MN</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-61">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="MN 61: right effort purifies right speech">MN 61: right effort purifies right speech</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-62" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="MN 95 five types of truth preservation">MN 95 five types of truth preservation</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-62">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="preservation of truth">preservation of truth</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-63" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.3.20" title="8.3.20 – Misc.">8.3.20 – Misc.</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-63">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3.20.1" title="8.3.20.1 – Above all, don’t lie to yourself">8.3.20.1 – Above all, don’t lie to yourself</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3.20.2" title="8.3.20.2 - 💎🐷 pearls before swine.">8.3.20.2 - 💎🐷 pearls before swine.</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3.20.3" title="8.3.20.3 – oral tradition">8.3.20.3 – oral tradition</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-64" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.4" title="8.4 – Sammā-kammanto: 8aam4 right action">4 - Right Action</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-64">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-65" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.4.1" title="8.4.1 – (1)  Pāṇā-atipātā: no killing">8.4.1 – (1)  Pāṇā-atipātā: no killing</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-65">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.4.1.6" title="8.4.1.6 – Killing in a just war? - Thanissaro essay 2022">8.4.1.6 – Killing in a just war? - Thanissaro essa…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.4.2" title="8.4.2 – (2) Adinnā-dānā: no stealing">8.4.2 – (2) Adinnā-dānā: no stealing</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-66" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.4.3" title="8.4.3 – (3)  A-brahmacariya: celibacy">8.4.3 – (3)  A-brahmacariya: celibacy</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-66">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="For lay people, instead of A-brahmacariya, Kāmesu-micchā-cāraṃ pahāya">For lay people, instead of A-brahmacariya, Kāmesu-…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-67" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.4.3.100.1" title="8.4.3.100.1 – what does brahmacariya (celibacy) look like?">8.4.3.100.1 – what does brahmacariya (celibacy) lo…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-67">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* use the 3rd iddhi pāda, citta samādhi padhāna sankhāra samannagatam:">* use the 3rd iddhi pāda, citta samādhi padhāna sa…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* building on above idea:">* building on above idea:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* living in a supportive community of other celibates is very helpful.">* living in a supportive community of other celiba…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* fully understand sukha indriya, the physical pleasure faculty, the biological imperative fib.">* fully understand sukha indriya, the physical ple…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* a very helpful thought experiment:">* a very helpful thought experiment:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* having hobbies that are enjoyable:">* having hobbies that are enjoyable:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* Understand the heavy cost of indulging in sex and sensual pleasures, but especially sexual activities.">* Understand the heavy cost of indulging in sex an…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* understanding insatiability of desire, sensual desire, sexual desire.">* understanding insatiability of desire, sensual d…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* cutting out the middle man:">* cutting out the middle man:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* You need to truly understand the subha nimitta (sign of beauty/attractiveness):">* You need to truly understand the subha nimitta (…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="* another kind of asubha-nimitta:">* another kind of asubha-nimitta:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-68" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.4.4" title="8.4.4 – Karma and Rebirth">8.4.4 – Karma and Rebirth</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-68">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Fortune favors the virtuous">Fortune favors the virtuous</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.4.5" title="8.4.5 – misc.">8.4.5 – misc.</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-69" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.5" title="8.5 – sammā-ājīvo: 8aam5 right livelihood">5 - Right Livelihood</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-69">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.5.1" title="8.5.1 – micchā-ājīvo: what constitutes wrong livelihood">8.5.1 – micchā-ājīvo: what constitutes wrong livel…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-70" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.5.2" title="8.5.2 – sammā-ājīvo: what constitutes right livelihood">8.5.2 – sammā-ājīvo: what constitutes right liveli…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-70">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="misc. Right livelihood">misc. Right livelihood</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.6" title="8.6 - Sammā Vāyāmo: 8aam6 right effort">6 - Right Effort</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-71" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.7" title="8.7 – Sammā-Sati: 8aam7 right remembering [and applying Dharma]">7 - Right Remembering</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-71">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-72" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.7.1" title="8.7.1 – 4sp1">8.7.1 – 4sp1</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-72">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="what that means:">what that means:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="satipaṭṭhāna sutta is overrated">satipaṭṭhāna sutta is overrated</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-73" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#31" title="31 body parts is preeminent">31 body parts is preeminent</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-73">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="abvb 7.1.1 Abhidhamma Vibhanga preserves an earlier version of satipaṭṭhāna sutta that only had 31 body parts as the exercises in kāyaanupassana.">abvb 7.1.1 Abhidhamma Vibhanga preserves an earlie…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="kāyagata is synonym for kāya-anu-passana">kāyagata is synonym for kāya-anu-passana</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-74" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.7.2" title="8.7.2 – 4sp2">8.7.2 – 4sp2</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-74">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="what that means:">what that means:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-75" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.7.3" title="8.7.3 – 4sp3">8.7.3 – 4sp3</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-75">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="what that means:">what that means:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-76" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.7.4" title="8.7.4 – 4sp4">8.7.4 – 4sp4</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-76">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="what that means:">what that means:</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-77" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.7.10" title="8.7.10 – primer on ‘sati’">8.7.10 – primer on ‘sati’</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-77">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.7.10.1" title='8.7.10.1 – Two ways in which sati ("mindfulness") is R.A.D.'>8.7.10.1 – Two ways in which sati ("mindfulness")…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-78" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.7.20" title="8.7.20 – sati is ON 24/7: from the Dharma you depart, break the Buddha's heart">8.7.20 – sati is ON 24/7: from the Dharma you depa…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-78">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="step on a crack break your momma's back">step on a crack break your momma's back</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="What is the origin of the superstition stepping on cracks?">What is the origin of the superstition stepping on…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="what is: from the Dharma you depart, break the Buddha's heart">what is: from the Dharma you depart, break the Bud…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="”Sati” should be “always on”, no off switch position">”Sati” should be “always on”, no off switch positi…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="from the Dharma you depart, long term cases">from the Dharma you depart, long term cases</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.7.25" title="8.7.25 – Buddha arranges marriage for his daughter sati">8.7.25 – Buddha arranges marriage for his daughter…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-79" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8.8" title="8.8 – Sammā Samādhi: 8aam8 right undistractible-lucidity">8 - Right Undistractible-Lucidity</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-79">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.8.1" title="8.8.1 -  j1🌘 First Jhāna">8.8.1 -  j1🌘 First Jhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.8.2" title="8.8.2 -  j2🌗 Second Jhāna">8.8.2 -  j2🌗 Second Jhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.8.3" title="8.8.3 -  j3🌖 Third Jhāna">8.8.3 -  j3🌖 Third Jhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.8.4" title="8.8.4 -  j4🌕 Fourth Jhāna">8.8.4 -  j4🌕 Fourth Jhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-80" aria-expanded="true" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24" title="24 -">24 -</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" id="side-toc-children-80">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-81" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24.99" title="24.99 – lucid24.org user manual">24.99 – lucid24.org user manual</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-81">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-82" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="quick link (from lucid24.org home page)">quick link (from lucid24.org home page)</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-82">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="examples">examples</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Lost in the matrix, no more!">Lost in the matrix, no more!</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-83" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24.100" title="24.100 – Epilogue: There’s only one way, to rock">24.100 – Epilogue: There’s only one w…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-83">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-84" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<span class="side-toc-link side-toc-text side-toc-container" title="Lucid24.org mantra">Lucid24.org mantra</span>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-84">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Rock (noun, place)">Rock (noun, place)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Rock (colloquial verb, adjective, adverb)">Rock (colloquial verb, adjective, adverb)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-85" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#100" title="100 – commentary">100 – commentary</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-85">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="Acknowledgments">Acknowledgments</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="0" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt;  <b> <abbr noble="" title="4" truths=""> <span id="sutta-nav-hijack-target">4nt</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"><div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1YEKOWNOFB_GezIhSfpohL2Y1kGO5qkIt&amp;sz=w500" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<details class="l24-acc l24-h2" data-l24-acc-id="l24h-ba02141d9b" id="l24h-ba02141d9b"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">4 – Noble Truths</h2><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-ef1cac1476"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-29bc55699f">Cattāri Ariya-sacca</a></li><li class="l24-toc-li" data-l24-node-id="n-1bf5efdc7a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2e4c39bfe9">short summary</a></li></ul></div></details>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-29bc55699f" id="l24h-29bc55699f"><div class="l24-acc-summary"><h4 class="l24-acc-heading">Cattāri Ariya-sacca</h4></div></div>
+<p></p>
+</div>
+</div>
+<a href="https://notesonthedhamma.blogspot.com/2024/10/collection-of-notes-on-4-noble-truths.html"><abbr title="External off site collection of notes">🔗📝</abbr></a><br/>
+<br/>
+﻿
+
+<div class="link-item">
+<div class="thumb-wrapper">
+<a href="../../sted/4nt/4nt1/index.html">
+<img alt="EBpedia" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrXw9f3ig_x1Oo8MjjOchAixuwSJfKZttXgpNiwg_VUv2J6rICebBgEXakzmAZuWUXCaWkrsatxs_cFHea0Dhm8ONcR2GAx0wPC9uIbUhW7SsAyEopQnJhlQybWO58aVXZPwg4aW_G2WfTTIqbjYfz8Xbf6CQPLreJR_ycnVJFV5briSIg_BkxoDPwb_0/w640-h640/_ee2e7630-aa8f-4881-ae10-b221ba520d1e.jpg" style="width: 160px;
+height: 160px"/>
+</a>
+</div>
+<div class="link-content">
+<div class="code-label">
+		👑4.1
+    </div>
+<div class="link-title">
+	  There is pain and suffering.
+    </div>
+<div class="link-desc">
+      Dukkha
+    </div>
+</div>
+</div>
+<div class="link-item">
+<div class="thumb-wrapper">
+<a href="../../sted/4nt/4nt2/index.html">
+<img alt="EBpedia" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQLfhUlYdKoGBUek9RRIq_oLGIvCZrynPQcNzaAzR9wj4pnX7dLDv7BJzHtiUUVwPRKpIWdPANJXtU4SjqGY9dlumMp9hY_EAvD8OD_raV_PLEL3V2mfhJqCiODhgPXNhwLWuqUvquzLrauvLEfNq5fVcKVMg26QNeFC-FwR4H9jj6TMa5Lh7D_qaqGuQ/w400-h400/_24960207-4cba-4a9b-b2b2-15f1146ec036.jpg" style="width: 160px;
+height: 160px"/>
+</a>
+</div>
+<div class="link-content">
+<div class="code-label">
+		👑4.2
+    </div>
+<div class="link-title">
+      The origin of pain and suffering
+    </div>
+<div class="link-desc">
+		Dukkha-samudaya 
+    </div>
+</div>
+</div>
+<div class="link-item">
+<div class="thumb-wrapper">
+<a href="../../sted/4nt/4nt3/index.html">
+<img alt="EBpedia" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcxs9YLCbL3X4qeZlHnAs4urQhvla1We3f3AodT-9MwQ-XigmXlLacXVKK5se_Lz7MuoDF3fuaX9uZaKwx_8hlhqxQhnLiGK0m-nh4-_Uy6EGuwpDsyvvnbqtS9ZTx39mBMiT-Bt9cn1wuBc9AEfZWqey2ouJIECpGIGhy7WpW2vdXlAzO95AO4E9Lj3c/w640-h640/_b7cd0bde-dc68-47d4-bb7f-bd5d65bfa2ae.jpg" style="width: 160px;
+height: 160px"/>
+</a>
+</div>
+<div class="link-content">
+<div class="code-label">
+		👑4.3
+    </div>
+<div class="link-title">
+		The cessation of pain and suffering
+    </div>
+<div class="link-desc">
+		Dukkha-nirodha
+    </div>
+</div>
+</div>
+<div class="link-item">
+<div class="thumb-wrapper">
+<a href="../../sted/4nt/4nt4/index.html">
+<img alt="EBpedia" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKocRVWmP3SQscj3_G_sIiEm5beI9fIBKDQve0nPvLgyYYC74hgVybrozo_VhRbbORMD-48a_6Ohml2lac-EWtAW0Cxz_SB8fwqsKGozDB7adbcoMEBBng6aNb1omDrZ9V1gvBIQG3aRlGPZ8xrIK5ZRGYhxd6DbI_aqa-wJCQ6fcBMmgAnwM0oRYXEkM/s320/_6cb5021f-f0c6-4b6b-96d5-ba748f83adbd.jpg" style="width: 160px;
+height: 160px"/>
+</a>
+</div>
+<div class="link-content">
+<div class="code-label">
+		👑4.4
+    </div>
+<div class="link-title">
+		The way to end pain and suffering
+    </div>
+<div class="link-desc">
+		Dukkha-nirodha-gāminī paṭipadā
+    </div>
+</div>
+</div><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2e4c39bfe9" id="l24h-2e4c39bfe9"><div class="l24-acc-summary"><h4 class="l24-acc-heading">short summary</h4></div></div>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">The Four Noble Truths are the foundation of Buddhism:</td>
+<td class="chinese-col">四圣谛是佛教的基础。</td>
+</tr>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">1. **Dukkha (Suffering)** — Life inherently involves suffering, dissatisfaction, and impermanence.</td>
+<td class="chinese-col">一、苦谛：人生中充满苦难和不满足。</td>
+</tr>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">2. **Samudaya (Origin)** — Suffering arises from craving, attachment, and ignorance.</td>
+<td class="chinese-col">二、集谛：苦难源于执念、贪婪和无知。</td>
+</tr>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">3. **Nirodha (Cessation)** — Suffering can be ended by letting go of craving and uprooting ignorance.</td>
+<td class="chinese-col">三、灭谛：通过放弃执念和贪婪，可以消除苦难。</td>
+</tr>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">4. **Magga (Path)** — The Eightfold Path (right view, resolve, speech, action, livelihood, effort, remembering + applying Dhamma, and undistractible-lucidity) is the way to end suffering and realize nirvana.</td>
+<td class="chinese-col">四、道谛：八正道是消除苦难、证得解脱的道路。</td>
+</tr>
+</table>
+<script defer="" src="../../js/utils.js"></script>
+<script defer="" src="../../js/themes.js"></script>
+<script defer="" src="../../js/page-init.js"></script>
+</div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../js/autotoc-thumbs.js"></script></body></html>

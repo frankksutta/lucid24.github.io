@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#52" title="52 - SN 52 Anuruddha Saṃyutta: Connected Discourses with Anuruddha">SN 52 Anuruddha</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#52..1.." title="52..1.. - SN 52 vagga 1 Rahogata: In Private">v1 Rahogata</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.1" title="52.1 - SN 52.1 Paṭhamarahogata: In Private (1st)">52.1 Paṭhamarahogata</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.2" title="52.2 - SN 52.2 Dutiyarahogata: In Private (2nd)">52.2 Dutiyarahogata</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.3" title="52.3 - SN 52.3 Sutanu: On the Bank of the Sutanu">52.3 Sutanu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.4" title="52.4 - SN 52.4 Paṭhamakaṇḍakī: At Thorny Wood (1st)">52.4 Paṭhamakaṇḍakī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.5" title="52.5 - SN 52.5 Dutiyakaṇḍakī: At Thorny Wood (2nd)">52.5 Dutiyakaṇḍakī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.6" title="52.6 - SN 52.6 Tatiyakaṇḍakī: At Thorny Wood (3rd)">52.6 Tatiyakaṇḍakī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.7" title="52.7 - SN 52.7 Taṇhākkhaya: The Ending of Craving">52.7 Taṇhākkhaya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.8" title="52.8 - SN 52.8 Salaḷāgāra: The Frankincense-Tree Hut">52.8 Salaḷāgāra</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.9" title="52.9 - SN 52.9 Ambapālivana: In Ambapālī’s Wood">52.9 Ambapālivana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.10" title="52.10 - SN 52.10 Bāḷhagilāna: Gravely Ill">52.10 Bāḷhagilāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#52..2.." title="52..2.. - SN 52 vagga 2 Dutiya: A Thousand">v2 Dutiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.11" title="52.11 - SN 52.11 Kappasahassa: A Thousand Aeons">52.11 Kappasahassa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.12" title="52.12 - SN 52.12 Iddhividha: Psychic Powers">52.12 Iddhividha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.13" title="52.13 - SN 52.13 Dibbasota: Clairaudience">52.13 Dibbasota</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.14" title="52.14 - SN 52.14 Cetopariya: Comprehending the Mind">52.14 Cetopariya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.15" title="52.15 - SN 52.15 Ṭhāna: Possible">52.15 Ṭhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.16" title="52.16 - SN 52.16 Kammasamādāna: The Results of Deeds Undertaken">52.16 Kammasamādāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.17" title="52.17 - SN 52.17 Sabbatthagāmini: Where All Paths of Practice Lead">52.17 Sabbatthagāmini</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.18" title="52.18 - SN 52.18 Nānādhātu: Diverse Elements">52.18 Nānādhātu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.19" title="52.19 - SN 52.19 Nānādhimutti: Diverse Beliefs">52.19 Nānādhimutti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.20" title="52.20 - SN 52.20 Indriyaparopariyatta: Comprehending the Faculties of Others">52.20 Indriyaparopariyatta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.21" title="52.21 - SN 52.21 Jhānādi: jhānas, Etc.">52.21 Jhānādi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.22" title="52.22 - SN 52.22 Pubbenivāsa: Past Lives">52.22 Pubbenivāsa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.23" title="52.23 - SN 52.23 Dibbacakkhu: Clairvoyance">52.23 Dibbacakkhu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52.24" title="52.24 - SN 52.24 Āsavakkhaya: The Ending of Defilements">52.24 Āsavakkhaya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="52" id="52"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 52 Anuruddha Saṃyutta: Connected Discourses with Anuruddha</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1LgrsPIReACgFxniYcSPPh1nU2UZoBj2j&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 52</td>
+<td class="eng-col">Linked Discourses 52</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h1" data-l24-acc-id="52..1.." id="52..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="52..1.. - SN 52 vagga 1 Rahogata: In Private">§</abbr> – SN 52 vagga 1 Rahogata: In Private</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-1bd5a7971e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.1">52.1 - SN 52.1 Paṭhamarahogata: In Private (1st)</a></li><li class="l24-toc-li" data-l24-node-id="n-3cbd16799c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-5cd793c1d0">52.2 - SN 52.2 Dutiyarahogata: In Private (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-6bdcd3cd29"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.3">52.3 - SN 52.3 Sutanu: On the Bank of the Sutanu</a></li><li class="l24-toc-li" data-l24-node-id="n-58ed13bc03"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.4">52.4 - SN 52.4 Paṭhamakaṇḍakī: At Thorny Wood (1st)</a></li><li class="l24-toc-li" data-l24-node-id="n-fe4267a3a5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.5">52.5 - SN 52.5 Dutiyakaṇḍakī: At Thorny Wood (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-90ddbb2a36"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.6">52.6 - SN 52.6 Tatiyakaṇḍakī: At Thorny Wood (3rd)</a></li><li class="l24-toc-li" data-l24-node-id="n-7457504178"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.7">52.7 - SN 52.7 Taṇhākkhaya: The Ending of Craving</a></li><li class="l24-toc-li" data-l24-node-id="n-be8b23d685"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.8">52.8 - SN 52.8 Salaḷāgāra: The Frankincense-Tree Hut</a></li><li class="l24-toc-li" data-l24-node-id="n-df05930da1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-bdbcbe3594">52.9 - SN 52.9 Ambapālivana: In Ambapālī’s Wood</a></li><li class="l24-toc-li" data-l24-node-id="n-47c2126456"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.10">52.10 - SN 52.10 Bāḷhagilāna: Gravely Ill</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Rahogatavagga</td>
+<td class="eng-col">1. In Private</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.1" id="52.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.1 Paṭhamarahogata: In Private (1st)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamarahogatasutta</td>
+<td class="eng-col">1. In Private (1st)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">   So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ āyasmā anuruddho sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time Venerable Sāriputta was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato anuruddhassa rahogatassa paṭisallīnassa evaṃ cetaso parivitakko udapādi:</td>
+<td class="eng-col">Then as Anuruddha was in private retreat this thought came to his mind:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yesaṃ kesañci cattāro satipaṭṭhānā viraddhā, viraddho tesaṃ ariyo maggo sammā dukkhakkhayagāmī.</td>
+<td class="eng-col">“Whoever has missed out on these four kinds of rememberfulness meditation has missed out on the noble path to the complete ending of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yesaṃ kesañci cattāro satipaṭṭhānā āraddhā, āraddho tesaṃ ariyo maggo sammā dukkhakkhayagāmī”ti.</td>
+<td class="eng-col">Whoever has undertaken these four kinds of rememberfulness meditation has undertaken the noble path to the complete ending of suffering.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahāmoggallāno āyasmato anuruddhassa cetasā cetoparivitakkamaññāya—seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ samiñjeyya; evameva—āyasmato anuruddhassa sammukhe pāturahosi.</td>
+<td class="eng-col"> Then Venerable Mahāmoggallāna knew what Venerable Anuruddha was thinking. As easily as a strong person would extend or contract their arm, he reappeared in front of Anuruddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahāmoggallāno āyasmantaṃ anuruddhaṃ etadavoca:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kittāvatā nu kho, āvuso anuruddha, bhikkhuno cattāro satipaṭṭhānā āraddhā hontī”ti?</td>
+<td class="eng-col">“Reverend Anuruddha, how do you define the undertaking of the four kinds of rememberfulness meditation by a monk?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idhāvuso, bhikkhu ajjhattaṃ kāye samudayadhammānupassī viharati, ajjhattaṃ kāye vayadhammānupassī viharati, ajjhattaṃ kāye samudayavayadhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">  “Reverend, it’s when a monk meditates observing the body internally as liable to originate, as liable to vanish, and as liable to originate and vanish—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahiddhā kāye samudayadhammānupassī viharati, bahiddhā kāye vayadhammānupassī viharati, bahiddhā kāye samudayavayadhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">They meditate observing the body externally as liable to originate, as liable to vanish, and as liable to originate and vanish—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattabahiddhā kāye samudayadhammānupassī viharati, ajjhattabahiddhā kāye vayadhammānupassī viharati, ajjhattabahiddhā kāye samudayavayadhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">They meditate observing the body internally and externally as liable to originate, as liable to vanish, and as liable to originate and vanish—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So sace ākaṅkhati: ‘appaṭikūle paṭikūlasaññī vihareyyan’ti, paṭikūlasaññī tattha viharati;</td>
+<td class="eng-col"> If they wish: ‘May I meditate perceiving the repulsive in the unrepulsive,’ that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sace ākaṅkhati: ‘paṭikūle appaṭikūlasaññī vihareyyan’ti, appaṭikūlasaññī tattha viharati;</td>
+<td class="eng-col">If they wish: ‘May I meditate perceiving the unrepulsive in the repulsive,’ that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sace ākaṅkhati: ‘appaṭikūle ca paṭikūle ca paṭikūlasaññī vihareyyan’ti, paṭikūlasaññī tattha viharati;</td>
+<td class="eng-col">If they wish: ‘May I meditate perceiving the repulsive in the unrepulsive and the repulsive,’ that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sace ākaṅkhati: ‘paṭikūle ca appaṭikūle ca appaṭikūlasaññī vihareyyan’ti, appaṭikūlasaññī tattha viharati;</td>
+<td class="eng-col">If they wish: ‘May I meditate perceiving the unrepulsive in the repulsive and the unrepulsive,’ that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sace ākaṅkhati: ‘appaṭikūlañca paṭikūlañca tadubhayaṃ abhinivajjetvā upekkhako vihareyyaṃ sato sampajāno’ti, upekkhako tattha viharati sato sampajāno.</td>
+<td class="eng-col">If they wish: ‘May I meditate staying equanimous, rememberful and aware, rejecting both the repulsive and the unrepulsive,’ that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ajjhattaṃ vedanāsu samudayadhammānupassī viharati, ajjhattaṃ vedanāsu vayadhammānupassī viharati, ajjhattaṃ vedanāsu samudayavayadhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">  They meditate observing feelings internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahiddhā vedanāsu samudayadhammānupassī viharati, bahiddhā vedanāsu vayadhammānupassī viharati, bahiddhā vedanāsu samudayavayadhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">externally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattabahiddhā vedanāsu samudayadhammānupassī viharati, ajjhattabahiddhā vedanāsu vayadhammānupassī viharati, ajjhattabahiddhā vedanāsu samudayavayadhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">internally and externally as liable to originate, as liable to vanish, and as liable to originate and vanish …</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ajjhattaṃ citte … pe …</td>
+<td class="eng-col"> They meditate observing the mind internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahiddhā citte … pe …</td>
+<td class="eng-col">externally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhattabahiddhā citte samudayadhammānupassī viharati … ajjhattabahiddhā citte vayadhammānupassī viharati … ajjhattabahiddhā citte samudayavayadhammānupassī viharati ātāpī … pe … abhijjhādomanassaṃ.</td>
+<td class="eng-col">internally and externally as liable to originate, as liable to vanish, and as liable to originate and vanish …</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ajjhattaṃ dhammesu … pe …</td>
+<td class="eng-col"> They meditate observing principles internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahiddhā dhammesu … pe …</td>
+<td class="eng-col">externally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhattabahiddhā dhammesu samudayadhammānupassī viharati … ajjhattabahiddhā dhammesu vayadhammānupassī viharati … ajjhattabahiddhā dhammesu samudayavayadhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">internally and externally as liable to originate, as liable to vanish, and as liable to originate and vanish …</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So sace ākaṅkhati: ‘appaṭikūle paṭikūlasaññī vihareyyan’ti, paṭikūlasaññī tattha viharati … pe …</td>
+<td class="eng-col"> If they wish: ‘May I meditate perceiving the repulsive in the unrepulsive,’ that’s what they do. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhako tattha viharati sato sampajāno.</td>
+<td class="eng-col">If they wish: ‘May I meditate staying equanimous, rememberful and aware, ignoring both the repulsive and the unrepulsive,’ that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā kho, āvuso, bhikkhuno cattāro satipaṭṭhānā āraddhā hontī”ti.</td>
+<td class="eng-col">That’s how to define the undertaking of the four kinds of rememberfulness meditation by a monk.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div id="52.2"></div> <div class="end-of-section" title="end of section [52.1 - SN 52.1 Paṭhamarahogata: In Private (1st)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-5cd793c1d0" id="l24h-5cd793c1d0"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.2 Dutiyarahogata: In Private (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyarahogatasutta</td>
+<td class="eng-col">2. In Private (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato anuruddhassa rahogatassa paṭisallīnassa evaṃ cetaso parivitakko udapādi:</td>
+<td class="eng-col">Then as Anuruddha was in private retreat this thought came to his mind:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yesaṃ kesañci cattāro satipaṭṭhānā viraddhā, viraddho tesaṃ ariyo maggo sammā dukkhakkhayagāmī;</td>
+<td class="eng-col">“Whoever has missed out on these four kinds of rememberfulness meditation has missed out on the noble path to the complete ending of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yesaṃ kesañci cattāro satipaṭṭhānā āraddhā, āraddho tesaṃ ariyo maggo sammā dukkhakkhayagāmī”ti.</td>
+<td class="eng-col">Whoever has undertaken these four kinds of rememberfulness meditation has undertaken the noble path to the complete ending of suffering.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahāmoggallāno āyasmato anuruddhassa cetasā cetoparivitakkamaññāya—seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ samiñjeyya; evameva—āyasmato anuruddhassa sammukhe pāturahosi. Atha kho āyasmā mahāmoggallāno āyasmantaṃ anuruddhaṃ etadavoca:</td>
+<td class="eng-col">   Then Venerable Mahāmoggallāna knew what Venerable Anuruddha was thinking. As easily as a strong person would extend or contract their arm, he reappeared in front of Anuruddha and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kittāvatā nu kho, āvuso anuruddha, bhikkhuno cattāro satipaṭṭhānā āraddhā hontī”ti?</td>
+<td class="eng-col">“Reverend Anuruddha, how do you define the undertaking of the four kinds of rememberfulness meditation by a monk?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idhāvuso, bhikkhu ajjhattaṃ kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col"> “Reverend, it’s when a monk meditates by observing an aspect of the body internally—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahiddhā kāye kāyānupassī viharati … pe …</td>
+<td class="eng-col">They meditate observing an aspect of the body externally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhattabahiddhā kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">internally and externally—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ajjhattaṃ vedanāsu vedanānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col"> They meditate observing an aspect of feelings internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahiddhā vedanāsu vedanānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">externally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattabahiddhā vedanāsu vedanānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">internally and externally …</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ajjhattaṃ citte … pe …</td>
+<td class="eng-col"> They meditate observing an aspect of the mind internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahiddhā citte … pe …</td>
+<td class="eng-col">externally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhattabahiddhā citte cittānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">internally and externally …</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ajjhattaṃ dhammesu … pe …</td>
+<td class="eng-col"> They meditate observing an aspect of principles internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahiddhā dhammesu … pe …</td>
+<td class="eng-col">externally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhattabahiddhā dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">internally and externally—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā kho, āvuso, bhikkhuno cattāro satipaṭṭhānā āraddhā hontī”ti.</td>
+<td class="eng-col">That’s how to define the undertaking of the four kinds of rememberfulness meditation by a monk.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.3" id="52.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.3 Sutanu: On the Bank of the Sutanu</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Sutanusutta</td>
+<td class="eng-col">3. On the Bank of the Sutanu</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā anuruddho sāvatthiyaṃ viharati sutanutīre.</td>
+<td class="eng-col">  At one time Venerable Anuruddha was staying near Sāvatthī on the bank of the Sutanu.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā bhikkhū yenāyasmā anuruddho tenupasaṅkamiṃsu; upasaṅkamitvā āyasmatā anuruddhena saddhiṃ sammodiṃsu.</td>
+<td class="eng-col">Then several monks went up to Venerable Anuruddha, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū āyasmantaṃ anuruddhaṃ etadavocuṃ:</td>
+<td class="eng-col">When the greetings and polite conversation were over, they sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“katamesaṃ āyasmā anuruddho dhammānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto”ti?</td>
+<td class="eng-col">“What things has Venerable Anuruddha developed and cultivated to attain great direct knowledge?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Catunnaṃ khvāhaṃ, āvuso, satipaṭṭhānānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto.</td>
+<td class="eng-col"> “Reverends, I attained great direct knowledge by developing and cultivating the four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamesaṃ catunnaṃ?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, āvuso, kāye kāyānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ;</td>
+<td class="eng-col">I meditate observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">I meditate observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imesaṃ khvāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto.</td>
+<td class="eng-col">I attained great direct knowledge by developing and cultivating these four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā hīnaṃ dhammaṃ hīnato abbhaññāsiṃ, majjhimaṃ dhammaṃ majjhimato abbhaññāsiṃ, paṇītaṃ dhammaṃ paṇītato abbhaññāsin”ti.</td>
+<td class="eng-col">And it was by developing and cultivating these four kinds of rememberfulness meditation that I directly knew the lower realm as lower, the middle realm as middle, and the higher realm as higher.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.4" id="52.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.4 Paṭhamakaṇḍakī: At Thorny Wood (1st)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Paṭhamakaṇḍakīsutta</td>
+<td class="eng-col">4. At Thorny Wood (1st)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā ca anuruddho āyasmā ca sāriputto āyasmā ca mahāmoggallāno sākete viharanti kaṇḍakīvane.</td>
+<td class="eng-col"> At one time the venerables Anuruddha, Sāriputta, and Mahāmoggallāna were staying near Sāketa, in the Thorny Wood.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā ca sāriputto āyasmā ca mahāmoggallāno sāyanhasamayaṃ paṭisallānā vuṭṭhitā yenāyasmā anuruddho tenupasaṅkamiṃsu; upasaṅkamitvā āyasmatā anuruddhena saddhiṃ sammodiṃsu.</td>
+<td class="eng-col">Then in the late afternoon, Sāriputta and Mahāmoggallāna came out of retreat, went to Anuruddha, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinno kho āyasmā sāriputto āyasmantaṃ anuruddhaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, they sat down to one side. Sāriputta said to Anuruddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sekhenāvuso anuruddha, bhikkhunā katame dhammā upasampajja vihātabbā”ti?</td>
+<td class="eng-col">“Reverend Anuruddha, what things should a trainee monk enter and remain in?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sekhenāvuso sāriputta, bhikkhunā cattāro satipaṭṭhānā upasampajja vihātabbā.</td>
+<td class="eng-col">  “Reverend Sāriputta, a trainee monk should enter and remain in the four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāvuso, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ;</td>
+<td class="eng-col">It’s when a monk meditates by observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">They meditate observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sekhenāvuso sāriputta, bhikkhunā ime cattāro satipaṭṭhānā upasampajja vihātabbā”ti.</td>
+<td class="eng-col">A trainee monk should enter and remain in these four kinds of rememberfulness meditation.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.5" id="52.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.5 Dutiyakaṇḍakī: At Thorny Wood (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Dutiyakaṇḍakīsutta</td>
+<td class="eng-col">5. At Thorny Wood (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāketanidānaṃ.</td>
+<td class="eng-col"> At Sāketa.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā sāriputto āyasmantaṃ anuruddhaṃ etadavoca:</td>
+<td class="eng-col">Sāriputta said to Anuruddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asekhenāvuso anuruddha, bhikkhunā katame dhammā upasampajja vihātabbā”ti?</td>
+<td class="eng-col">“Reverend Anuruddha, what things should a monk who is an adept enter and remain in?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Asekhenāvuso sāriputta, bhikkhunā cattāro satipaṭṭhānā upasampajja vihātabbā.</td>
+<td class="eng-col">“Reverend Sāriputta, a monk who is an adept should enter and remain in the four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāvuso, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ;</td>
+<td class="eng-col">It’s when a monk meditates by observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">They meditate observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asekhenāvuso sāriputta, bhikkhunā ime cattāro satipaṭṭhānā upasampajja vihātabbā”ti.</td>
+<td class="eng-col">A monk who is an adept should enter and remain in these four kinds of rememberfulness meditation.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.6" id="52.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.6 Tatiyakaṇḍakī: At Thorny Wood (3rd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Tatiyakaṇḍakīsutta</td>
+<td class="eng-col">6. At Thorny Wood (3rd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāketanidānaṃ.</td>
+<td class="eng-col"> At Sāketa.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā sāriputto āyasmantaṃ anuruddhaṃ etadavoca:</td>
+<td class="eng-col">Sāriputta said to Anuruddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“katamesaṃ āyasmā anuruddho dhammānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto”ti?</td>
+<td class="eng-col">“What things has Venerable Anuruddha developed and cultivated to attain great direct knowledge?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Catunnaṃ khvāhaṃ, āvuso, satipaṭṭhānānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto.</td>
+<td class="eng-col">“Reverend, I attained great direct knowledge by developing and cultivating the four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamesaṃ catunnaṃ?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, āvuso, kāye kāyānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ;</td>
+<td class="eng-col">I meditate observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">I meditate observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imesaṃ khvāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto.</td>
+<td class="eng-col">I attained great direct knowledge by developing and cultivating these four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā sahassaṃ lokaṃ abhijānāmī”ti.</td>
+<td class="eng-col">And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I directly know the entire galaxy.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.7" id="52.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.7 Taṇhākkhaya: The Ending of Craving</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Taṇhākkhayasutta</td>
+<td class="eng-col">7. The Ending of Craving</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho āyasmā anuruddho bhikkhū āmantesi:</td>
+<td class="eng-col">There Venerable Anuruddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“āvuso bhikkhavo”ti.</td>
+<td class="eng-col">“Reverends, monks!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Āvuso”ti kho te bhikkhū āyasmato anuruddhassa paccassosuṃ.</td>
+<td class="eng-col">“Reverend,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyasmā anuruddho etadavoca:</td>
+<td class="eng-col">Anuruddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Cattārome, āvuso, satipaṭṭhānā bhāvitā bahulīkatā taṇhākkhayāya saṃvattanti.</td>
+<td class="eng-col"> “Reverends, when these four kinds of rememberfulness meditation are developed and cultivated they lead to the ending of craving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāvuso, bhikkhu kāye kāyānupassī viharati … pe …</td>
+<td class="eng-col">It’s when a monk meditates by observing an aspect of the body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ime kho, āvuso, cattāro satipaṭṭhānā bhāvitā bahulīkatā taṇhākkhayāya saṃvattantī”ti.</td>
+<td class="eng-col">When these four kinds of rememberfulness meditation are developed and cultivated they lead to the ending of craving.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.8" id="52.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.8 Salaḷāgāra: The Frankincense-Tree Hut</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Salaḷāgārasutta</td>
+<td class="eng-col">8. The Frankincense-Tree Hut</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā anuruddho sāvatthiyaṃ viharati salaḷāgāre.</td>
+<td class="eng-col"> At one time Venerable Anuruddha was staying near Sāvatthī in the frankincense-tree hut.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho āyasmā anuruddho bhikkhū āmantesi … pe … etadavoca:</td>
+<td class="eng-col">There Venerable Anuruddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“seyyathāpi, āvuso, gaṅgā nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā.</td>
+<td class="eng-col">“Reverends, suppose that, although the Ganges river slants, slopes, and inclines to the east,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha mahājanakāyo āgaccheyya kudālapiṭakaṃ ādāya:</td>
+<td class="eng-col">a large crowd were to come along with a spade and basket, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mayaṃ imaṃ gaṅgānadiṃ pacchāninnaṃ karissāma pacchāpoṇaṃ pacchāpabbhāran’ti.</td>
+<td class="eng-col">‘We’ll make this Ganges river slant, slope, and incline to the west!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññathāvuso, api nu so mahājanakāyo gaṅgānadiṃ pacchāninnaṃ kareyya pacchāpoṇaṃ pacchāpabbhāran”ti?</td>
+<td class="eng-col">What do you think, reverends? Would they succeed?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, āvuso”.</td>
+<td class="eng-col">“No, reverend.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kissa hetu”?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Gaṅgā, āvuso, nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā.</td>
+<td class="eng-col">The Ganges river slants, slopes, and inclines to the east.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā na sukarā pacchāninnaṃ kātuṃ pacchāpoṇaṃ pacchāpabbhāraṃ.</td>
+<td class="eng-col">It’s not easy to make it slant, slope, and incline to the west.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvadeva ca pana so mahājanakāyo kilamathassa vighātassa bhāgī assā”ti.</td>
+<td class="eng-col">That large crowd will eventually get weary and frustrated.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evameva kho, āvuso, bhikkhuṃ cattāro satipaṭṭhāne bhāventaṃ cattāro satipaṭṭhāne bahulīkarontaṃ rājāno vā rājamahāmattā vā mittā vā amaccā vā ñātī vā sālohitā vā bhogehi abhihaṭṭhuṃ pavāreyyuṃ:</td>
+<td class="eng-col">  “In the same way, while a monk develops and cultivates the four kinds of rememberfulness meditation, if rulers or their ministers, friends or colleagues, relatives or family should invite them to accept wealth, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehambho purisa, kiṃ te ime kāsāvā anudahanti?</td>
+<td class="eng-col">‘Please, mister, why let these ocher robes torment you?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiṃ muṇḍo kapālamanusañcarasi?</td>
+<td class="eng-col">Why follow the practice of shaving your head and carrying an alms bowl?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ehi hīnāyāvattitvā bhoge ca bhuñjassu puññāni ca karohī’ti.</td>
+<td class="eng-col">Come, return to a lesser life, enjoy wealth, and make merit!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So vata, āvuso, bhikkhu cattāro satipaṭṭhāne bhāvento cattāro satipaṭṭhāne bahulīkaronto sikkhaṃ paccakkhāya hīnāyāvattissatīti—netaṃ ṭhānaṃ vijjati.</td>
+<td class="eng-col"> It’s simply impossible for a monk who is developing and cultivating the four kinds of rememberfulness meditation to reject the training and return to a lesser life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, cittaṃ dīgharattaṃ vivekaninnaṃ vivekapoṇaṃ vivekapabbhāraṃ taṃ vata hīnāyāvattissatīti—netaṃ ṭhānaṃ vijjati.</td>
+<td class="eng-col">Because for a long time that monk’s mind has slanted, sloped, and inclined to seclusion. So it’s impossible for them to return to a lesser life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathañcāvuso, bhikkhu cattāro satipaṭṭhāne bhāveti, cattāro satipaṭṭhāne bahulīkarotīti?</td>
+<td class="eng-col">And how does a monk develop the four kinds of rememberfulness meditation?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāvuso, bhikkhu kāye kāyānupassī viharati … pe …</td>
+<td class="eng-col">It’s when a monk meditates by observing an aspect of the body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, āvuso, bhikkhu cattāro satipaṭṭhāne bhāveti, cattāro satipaṭṭhāne bahulīkarotī”ti.</td>
+<td class="eng-col">That’s how a monk develops and cultivates the four kinds of rememberfulness meditation.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div id="52.9"></div> <div class="end-of-section" title="end of section [52.8 - SN 52.8 Salaḷāgāra: The Frankincense-Tree Hut]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-bdbcbe3594" id="l24h-bdbcbe3594"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.9 Ambapālivana: In Ambapālī’s Wood</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Ambapālivanasutta</td>
+<td class="eng-col">9. In Ambapālī’s Wood</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā ca anuruddho āyasmā ca sāriputto vesāliyaṃ viharanti ambapālivane.</td>
+<td class="eng-col"> At one time the venerables Anuruddha and Sāriputta were staying near Vesālī, in Ambapālī’s Wood.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto sāyanhasamayaṃ paṭisallānā vuṭṭhito … pe … ekamantaṃ nisinno kho āyasmā sāriputto āyasmantaṃ anuruddhaṃ etadavoca:</td>
+<td class="eng-col">Then in the late afternoon, Sāriputta came out of retreat, went to Anuruddha, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vippasannāni kho te, āvuso anuruddha, indriyāni, parisuddho mukhavaṇṇo pariyodāto.</td>
+<td class="eng-col">  “Reverend Anuruddha, your faculties are so very clear, and your complexion is pure and bright.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamenāyasmā anuruddho vihārena etarahi bahulaṃ viharatī”ti?</td>
+<td class="eng-col">What kind of meditation are you usually practicing these days?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Catūsu khvāhaṃ, āvuso, satipaṭṭhānesu suppatiṭṭhitacitto etarahi bahulaṃ viharāmi.</td>
+<td class="eng-col">“These days, reverend, I usually meditate with my mind firmly established in the four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamesu catūsu?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, āvuso, kāye kāyānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ;</td>
+<td class="eng-col">I meditate observing an aspect of the body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imesu khvāhaṃ, āvuso, catūsu satipaṭṭhānesu suppatiṭṭhitacitto etarahi bahulaṃ viharāmi.</td>
+<td class="eng-col">These days I usually meditate with my mind firmly established in these four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo so, āvuso, bhikkhu arahaṃ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṃyojano sammadaññāvimutto, so imesu catūsu satipaṭṭhānesu suppatiṭṭhitacitto bahulaṃ viharatī”ti.</td>
+<td class="eng-col">A monk who is perfected—with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their own true goal, utterly ended the fetters of rebirth, and is rightly freed through enlightenment—usually meditates with their mind firmly established in these four kinds of rememberfulness meditation.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Lābhā vata no, āvuso, suladdhaṃ vata no, āvuso.</td>
+<td class="eng-col"> “We’re so fortunate, reverend, so very fortunate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye mayaṃ āyasmato anuruddhassa sammukhāva assumha āsabhiṃ vācaṃ bhāsamānassā”ti.</td>
+<td class="eng-col">to have heard such a dramatic statement in the presence of Venerable Anuruddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.10" id="52.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.10 Bāḷhagilāna: Gravely Ill</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Bāḷhagilānasutta</td>
+<td class="eng-col">10. Gravely Ill</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā anuruddho sāvatthiyaṃ viharati andhavanasmiṃ ābādhiko dukkhito bāḷhagilāno.</td>
+<td class="eng-col"> At one time Venerable Anuruddha was staying near Sāvatthī in the Dark Forest. And he was sick, suffering, gravely ill.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā bhikkhū yenāyasmā anuruddho tenupasaṅkamiṃsu; upasaṅkamitvā āyasmantaṃ anuruddhaṃ etadavocuṃ:</td>
+<td class="eng-col">Then several monks went up to Venerable Anuruddha, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Katamenāyasmato anuruddhassa vihārena viharato uppannā sārīrikā dukkhā vedanā cittaṃ na pariyādāya tiṭṭhantī”ti?</td>
+<td class="eng-col"> “What meditation does Venerable Anuruddha practice so that physical pain doesn’t occupy his mind?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Catūsu kho me, āvuso, satipaṭṭhānesu suppatiṭṭhitacittassa viharato uppannā sārīrikā dukkhā vedanā cittaṃ na pariyādāya tiṭṭhanti.</td>
+<td class="eng-col">“Reverends, I meditate with my mind firmly established in the four kinds of rememberfulness meditation so that physical pain doesn’t occupy my mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamesu catūsu?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, āvuso, kāye kāyānupassī viharāmi … pe …</td>
+<td class="eng-col">I meditate observing an aspect of the body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imesu kho me, āvuso, catūsu satipaṭṭhānesu suppatiṭṭhitacittassa viharato uppannā sārīrikā dukkhā vedanā cittaṃ na pariyādāya tiṭṭhantī”ti.</td>
+<td class="eng-col">I meditate with my mind firmly established in these four kinds of rememberfulness meditation so that physical pain doesn’t occupy my mind.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="52..2.."></div> <div class="end-of-section" title="end of section [52..1.. - SN 52 vagga 1 Rahogata: In Private]"><small><i>end of section [52..1.. - SN 52 vagga 1 Rahogata: In Private]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-af11337793" id="l24h-af11337793"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="52..2.. - SN 52 vagga 2 Dutiya: A Thousand">§</abbr> – SN 52 vagga 2 Dutiya: A Thousand</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-9e76d7babc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.11">52.11 - SN 52.11 Kappasahassa: A Thousand Aeons</a></li><li class="l24-toc-li" data-l24-node-id="n-8ab669c643"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.12">52.12 - SN 52.12 Iddhividha: Psychic Powers</a></li><li class="l24-toc-li" data-l24-node-id="n-8f30df7965"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.13">52.13 - SN 52.13 Dibbasota: Clairaudience</a></li><li class="l24-toc-li" data-l24-node-id="n-62c0d3b530"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.14">52.14 - SN 52.14 Cetopariya: Comprehending the Mind</a></li><li class="l24-toc-li" data-l24-node-id="n-c63f70d2bb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.15">52.15 - SN 52.15 Ṭhāna: Possible</a></li><li class="l24-toc-li" data-l24-node-id="n-1f088f0df0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.16">52.16 - SN 52.16 Kammasamādāna: The Results of Deeds Undertaken</a></li><li class="l24-toc-li" data-l24-node-id="n-7842eec726"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.17">52.17 - SN 52.17 Sabbatthagāmini: Where All Paths of Practice Lead</a></li><li class="l24-toc-li" data-l24-node-id="n-e88755be8e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.18">52.18 - SN 52.18 Nānādhātu: Diverse Elements</a></li><li class="l24-toc-li" data-l24-node-id="n-a9d82e75c2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.19">52.19 - SN 52.19 Nānādhimutti: Diverse Beliefs</a></li><li class="l24-toc-li" data-l24-node-id="n-a8eca16943"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.20">52.20 - SN 52.20 Indriyaparopariyatta: Comprehending the Faculties of Others</a></li><li class="l24-toc-li" data-l24-node-id="n-ca8d2a3f91"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.21">52.21 - SN 52.21 Jhānādi: jhānas, Etc.</a></li><li class="l24-toc-li" data-l24-node-id="n-bc4345232f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.22">52.22 - SN 52.22 Pubbenivāsa: Past Lives</a></li><li class="l24-toc-li" data-l24-node-id="n-a935fa6c23"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.23">52.23 - SN 52.23 Dibbacakkhu: Clairvoyance</a></li><li class="l24-toc-li" data-l24-node-id="n-bbd51d8e99"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.24">52.24 - SN 52.24 Āsavakkhaya: The Ending of Defilements</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyavagga</td>
+<td class="eng-col">2. A Thousand</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.11" id="52.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.11 Kappasahassa: A Thousand Aeons</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Kappasahassasutta</td>
+<td class="eng-col">11. A Thousand Aeons</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā anuruddho sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col"> At one time Venerable Anuruddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā bhikkhū yenāyasmā anuruddho tenupasaṅkamiṃsu; upasaṅkamitvā āyasmatā anuruddhena saddhiṃ … pe … ekamantaṃ nisinnā kho te bhikkhū āyasmantaṃ anuruddhaṃ etadavocuṃ:</td>
+<td class="eng-col">Then several monks went up to Venerable Anuruddha, exchanged greetings with him … and said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Katamesaṃ āyasmā anuruddho dhammānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto”ti?</td>
+<td class="eng-col"> “What things has Venerable Anuruddha developed and cultivated to attain great direct knowledge?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Catunnaṃ khvāhaṃ, āvuso, satipaṭṭhānānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto.</td>
+<td class="eng-col">“Reverends, I attained great direct knowledge by developing and cultivating the four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamesaṃ catunnaṃ?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, āvuso, kāye kāyānupassī viharāmi … pe …</td>
+<td class="eng-col">I meditate observing an aspect of the body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāsu … pe …</td>
+<td class="eng-col">feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ—</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imesaṃ khvāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā mahābhiññataṃ patto.</td>
+<td class="eng-col">I attained great direct knowledge by developing and cultivating these four kinds of rememberfulness meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">And it’s because of developing and cultivating these four kinds of mindfulness meditation that I recollect a thousand aeons.”</td>
+<td class="eng-col">And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I recollect a thousand aeons.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā kappasahassaṃ anussarāmī”ti.</td>
+<td class="eng-col">Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā kappasahassaṃ anussarāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.12" id="52.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.12 Iddhividha: Psychic Powers</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Iddhividhasutta</td>
+<td class="eng-col">12. Psychic Powers</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I wield the many kinds of psychic power: multiplying myself and becoming one again … controlling the body as far as the Brahmā realm.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I wield the many kinds of psychic power: multiplying myself and becoming one again … controlling the body as far as the Brahmā realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā anekavihitaṃ iddhividhaṃ paccanubhomi—ekopi hutvā bahudhā homi … pe … yāva brahmalokāpi kāyena vasaṃ vattemī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā anekavihitaṃ iddhividhaṃ paccanubhomi—ekopi hutvā bahudhā homi … pe … yāva brahmalokāpi kāyena vasaṃ vattemī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.13" id="52.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.13 Dibbasota: Clairaudience</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Dibbasotasutta</td>
+<td class="eng-col">13. Clairaudience</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">  “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that, with clairaudience that is purified and superhuman, I hear both kinds of sounds, human and divine, whether near or far.”</td>
+<td class="eng-col">  “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that, with clairaudience that is purified and superhuman, I hear both kinds of sounds, human and divine, whether near or far.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā dibbāya sotadhātuyā visuddhāya atikkantamānusikāya ubho sadde suṇāmi dibbe ca mānuse ca ye dūre santike cā”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā dibbāya sotadhātuyā visuddhāya atikkantamānusikāya ubho sadde suṇāmi dibbe ca mānuse ca ye dūre santike cā”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.14" id="52.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.14 Cetopariya: Comprehending the Mind</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Cetopariyasutta</td>
+<td class="eng-col">14. Comprehending the Mind</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I understand the minds of other beings and individuals, having comprehended them with my mind. I understand mind with greed as ‘mind with greed’ … I understand unfreed mind as ‘unfreed mind’.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I understand the minds of other beings and individuals, having comprehended them with my mind. I understand mind with greed as ‘mind with greed’ … I understand unfreed mind as ‘unfreed mind’.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā parasattānaṃ parapuggalānaṃ cetasā ceto paricca pajānāmi—sarāgaṃ vā cittaṃ ‘sarāgaṃ cittan’ti pajānāmi … pe … avimuttaṃ vā cittaṃ ‘avimuttaṃ cittan’ti pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā parasattānaṃ parapuggalānaṃ cetasā ceto paricca pajānāmi—sarāgaṃ vā cittaṃ ‘sarāgaṃ cittan’ti pajānāmi … pe … avimuttaṃ vā cittaṃ ‘avimuttaṃ cittan’ti pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.15" id="52.15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.15 Ṭhāna: Possible</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Ṭhānasutta</td>
+<td class="eng-col">15. Possible</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand the possible as possible and the impossible as impossible.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I truly understand the possible as possible and the impossible as impossible.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato yathābhūtaṃ pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato yathābhūtaṃ pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.16" id="52.16"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.16 Kammasamādāna: The Results of Deeds Undertaken</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">16. Kammasamādānasutta</td>
+<td class="eng-col">16. The Results of Deeds Undertaken</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand the result of deeds undertaken in the past, future, and present in terms of causes and reasons.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I truly understand the result of deeds undertaken in the past, future, and present in terms of causes and reasons.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā atītānāgatapaccuppannānaṃ kammasamādānānaṃ ṭhānaso hetuso vipākaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā atītānāgatapaccuppannānaṃ kammasamādānānaṃ ṭhānaso hetuso vipākaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.17" id="52.17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.17 Sabbatthagāmini: Where All Paths of Practice Lead</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">17. Sabbatthagāminisutta</td>
+<td class="eng-col">17. Where All Paths of Practice Lead</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand where all paths of practice lead.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I truly understand where all paths of practice lead.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā sabbatthagāminippaṭipadaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā sabbatthagāminippaṭipadaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.18" id="52.18"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.18 Nānādhātu: Diverse Elements</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">18. Nānādhātusutta</td>
+<td class="eng-col">18. Diverse Elements</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand the world with its many and diverse elements.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I truly understand the world with its many and diverse elements.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā anekadhātunānādhātulokaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā anekadhātunānādhātulokaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.19" id="52.19"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.19 Nānādhimutti: Diverse Beliefs</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">19. Nānādhimuttisutta</td>
+<td class="eng-col">19. Diverse Beliefs</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">  “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand the diverse beliefs of sentient beings.”</td>
+<td class="eng-col">  “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I truly understand the diverse beliefs of sentient beings.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā sattānaṃ nānādhimuttikataṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā sattānaṃ nānādhimuttikataṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.20" id="52.20"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.20 Indriyaparopariyatta: Comprehending the Faculties of Others</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">20. Indriyaparopariyattasutta</td>
+<td class="eng-col">20. Comprehending the Faculties of Others</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand the faculties of other sentient beings and other individuals after comprehending them with my mind.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I truly understand the faculties of other sentient beings and other individuals after comprehending them with my mind.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā parasattānaṃ parapuggalānaṃ indriyaparopariyattaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā parasattānaṃ parapuggalānaṃ indriyaparopariyattaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.21" id="52.21"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.21 Jhānādi: jhānas, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21. Jhānādisutta</td>
+<td class="eng-col">21. jhānas, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand corruption, cleansing, and emergence regarding the absorptions, liberations, immersions, and attainments.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I truly understand corruption, cleansing, and emergence regarding the jhānas, liberations, undistractible-luciditys, and attainments.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā jhānavimokkhasamādhisamāpattīnaṃ saṃkilesaṃ vodānaṃ vuṭṭhānaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā jhānavimokkhasamādhisamāpattīnaṃ saṃkilesaṃ vodānaṃ vuṭṭhānaṃ yathābhūtaṃ pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.22" id="52.22"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.22 Pubbenivāsa: Past Lives</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">22. Pubbenivāsasutta</td>
+<td class="eng-col">22. Past Lives</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I recollect my many kinds of past lives, with features and details.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I recollect my many kinds of past lives, with features and details.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā anekavihitaṃ pubbenivāsaṃ anussarāmi, seyyathidaṃ—ekampi jātiṃ dvepi jātiyo … pe … iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā anekavihitaṃ pubbenivāsaṃ anussarāmi, seyyathidaṃ—ekampi jātiṃ dvepi jātiyo … pe … iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.23" id="52.23"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.23 Dibbacakkhu: Clairvoyance</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">23. Dibbacakkhusutta</td>
+<td class="eng-col">23. Clairvoyance</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that, with clairvoyance that is purified and superhuman, I understand how sentient beings are reborn according to their deeds.”</td>
+<td class="eng-col"> “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that, with clairvoyance that is purified and superhuman, I understand how sentient beings are reborn according to their deeds.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā dibbena cakkhunā visuddhena atikkantamānusakena satte passāmi cavamāne upapajjamāne … pe … iti dibbena cakkhunā visuddhena atikkantamānusakena yathākammūpage satte pajānāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā dibbena cakkhunā visuddhena atikkantamānusakena satte passāmi cavamāne upapajjamāne … pe … iti dibbena cakkhunā visuddhena atikkantamānusakena yathākammūpage satte pajānāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.24" id="52.24"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 52.24 Āsavakkhaya: The Ending of Defilements</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">24. Āsavakkhayasutta</td>
+<td class="eng-col">24. The Ending of Defilements</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">  “… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I realized the undefiled freedom of heart and freedom by wisdom in this very life. And I live having realized it with my own insight due to the ending of defilements.”</td>
+<td class="eng-col">  “… And it’s because of developing and cultivating these four kinds of rememberfulness meditation that I realized the undefiled freedom of heart and freedom by wisdom in this very life. And I live having realized it with my own insight due to the ending of defilements.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharāmī”ti.</td>
+<td class="eng-col">“Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharāmī”ti.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">The Linked Discourses with Anuruddha are the eighth section. Anuruddhasaṃyuttaṃ aṭṭhamaṃ.</td>
+<td class="eng-col">The Linked Discourses with Anuruddha are the eighth section. Anuruddhasaṃyuttaṃ aṭṭhamaṃ.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [52..2.. - SN 52 vagga 2 Dutiya: A Thousand]"><small><i>end of section [52..2.. - SN 52 vagga 2 Dutiya: A Thousand]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

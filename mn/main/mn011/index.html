@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>MN-q: Majjhima Nikāya</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#11" title="11 - Cūḷasīhanāda-sutta: The Shorter Discourse on the Lion’s Roar">11 - Cūḷasīhanāda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr edition="" nik="" power="" title="Majjhima" user=""> <span id="sutta-nav-hijack-target">MN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="11" id="11"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">MN 11 Cūḷa-sīhanāda: Shorter Discourse on the Lion’s Roar</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-71a599bdef"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.3">11.3 - (‘There are four things explained by the Blessed One, who knows and sees)</a></li><li class="l24-toc-li" data-l24-node-id="n-a679687ece"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.4">11.4 - (other religions also have confidence in the Teacher, their Dharma, precepts…)</a></li><li class="l24-toc-li" data-l24-node-id="n-4f82a99345"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1ca3420f9f">11.5 - (monks, there are these two views:)</a></li><li class="l24-toc-li" data-l24-node-id="n-44e40e1692"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#11.6">11.6 - (There are these four kinds of grasping.)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-fbc061b796"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.1">11.6.1 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-6885b9a36f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.2">11.6.2 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-57ca729c97"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.3">11.6.3 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-e972060d27"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.4">11.6.4 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-6351f67106"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.5">11.6.5 - (Buddha has complete understanding of all kinds of grasping)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-bf1c1e7361"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7d4d4836e1">11.7 - (What is source, origin,...of four kinds of grasping?)</a></li><li class="l24-toc-li" data-l24-node-id="n-8702236558"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.8">11.8 - (conclusion: giving up ignorance leads to arahantship)</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY1ZdeD2jJ0HRI7RAgSU6GLQoMWOLB0bU5a5KP0C-nWPnidYXDmArv7PtOdaSRQoZVBNjfrQ_diuhVjywwP_XZ-_7InIUy4D5QPlNc0jnT3ISf4OCpETbHbldQSvLb397DHBE4o5gc63ta2m8fSnkLMMRqhcKkMxaf-M9PeFmOINsDGULdPVpb3D-MDqc/s320/g1.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/> <div> <p></p> </div> </div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col">（源自 B. Sujato 2018/12）</td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">   So I have heard.</td>
+<td class="chinese-col">我曾聽說。</td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col">一時，佛陀住在舍衛城附近的祇樹林，阿那邠坻迦的寺院裡。</td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col">在那裡，佛陀對比丘們說：</td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col">“比丘們！”</td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col">“世尊，”他們答道。</td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col">佛陀這樣說：</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idheva, bhikkhave, samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo;</td>
+<td class="eng-col">   “‘Only here is there a true ascetic, here a second ascetic, here a third ascetic, and here a fourth ascetic.</td>
+<td class="chinese-col">“唯有此處有真沙門，此處有第二沙門，此處有第三沙門，此處有第四沙門。</td>
+</tr>
+<tr>
+<td class="pali-col">suññā parappavādā samaṇebhi aññehīti.</td>
+<td class="eng-col">Other sects are empty of ascetics.’</td>
+<td class="chinese-col">其他宗派沒有沙門。”</td>
+</tr>
+<tr>
+<td class="pali-col">Evametaṃ, bhikkhave, sammā sīhanādaṃ nadatha.</td>
+<td class="eng-col">This, monks, is how you should rightly roar your lion’s roar.</td>
+<td class="chinese-col">比丘們，你們應當這樣正確地吼出獅子吼。</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, bhikkhave, vijjati yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col">追隨其他道路的遊方者可能會說：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ko panāyasmantānaṃ assāso, kiṃ balaṃ, yena tumhe āyasmanto evaṃ vadetha—</td>
+<td class="eng-col">‘But what is the source of the venerables’ self-confidence and forcefulness that they say this?’</td>
+<td class="chinese-col">“但是，諸位尊者說此話的自信和力量來源何在？”</td>
+</tr>
+<tr>
+<td class="pali-col">idheva samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suññā parappavādā samaṇebhi aññehī’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.3" id="11.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">11.3 – (‘There are four things explained by the Blessed One, who knows and sees)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṃvādino, bhikkhave, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col">你們應當對他們說：</td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi kho no, āvuso, tena bhagavatā jānatā passatā arahatā sammāsambuddhena cattāro dhammā akkhātā ye mayaṃ attani sampassamānā evaṃ vadema—</td>
+<td class="eng-col">‘There are four things explained by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha. Seeing these things in ourselves we say that:</td>
+<td class="chinese-col">“知者、見者、圓滿者、正等正覺者世尊解釋了四件事。看到這些事情在我們自己身上，我們才說：</td>
+</tr>
+<tr>
+<td class="pali-col">idheva samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo;</td>
+<td class="eng-col">“Only here is there a true ascetic, here a second ascetic, here a third ascetic, and here a fourth ascetic.</td>
+<td class="chinese-col">‘唯有此處有真沙門，此處有第二沙門，此處有第三沙門，此處有第四沙門。</td>
+</tr>
+<tr>
+<td class="pali-col">suññā parappavādā samaṇebhi aññehīti.</td>
+<td class="eng-col">Other sects are empty of ascetics.”</td>
+<td class="chinese-col">其他宗派沒有沙門。’</td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col">哪四種？</td>
+</tr>
+<tr>
+<td class="pali-col">Atthi kho no, āvuso, satthari pasādo, atthi dhamme pasādo, atthi sīlesu paripūrakāritā;</td>
+<td class="eng-col">We have confidence in the Teacher, we have confidence in The Dharma, and we have fulfilled the precepts.</td>
+<td class="chinese-col">我們對老師有信心，我們對佛法有信心，我們已持守戒律。</td>
+</tr>
+<tr>
+<td class="pali-col">sahadhammikā kho pana piyā manāpā—</td>
+<td class="eng-col">And we have love and affection for those who share our path,</td>
+<td class="chinese-col">而且我們對那些與我們同行的人有愛心和感情，</td>
+</tr>
+<tr>
+<td class="pali-col">gahaṭṭhā ceva pabbajitā ca.</td>
+<td class="eng-col">both laypeople and renunciates.</td>
+<td class="chinese-col">無論是居士還是出家眾。</td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho no, āvuso, tena bhagavatā jānatā passatā arahatā sammāsambuddhena cattāro dhammā akkhātā ye mayaṃ attani sampassamānā evaṃ vadema—</td>
+<td class="eng-col">These are the four things.’</td>
+<td class="chinese-col">這就是那四件事。”</td>
+</tr>
+<tr>
+<td class="pali-col">idheva samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suññā parappavādā samaṇebhi aññehī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.4" id="11.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">11.4 – (other religions also have confidence in the Teacher, their Dharma, precepts…)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, bhikkhave, vijjati yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col">追隨其他道路的遊方者可能會說：</td>
+</tr>
+<tr>
+<td class="pali-col">‘amhākampi kho, āvuso, atthi satthari pasādo yo amhākaṃ satthā, amhākampi atthi dhamme pasādo yo amhākaṃ dhammo, mayampi sīlesu paripūrakārino yāni amhākaṃ sīlāni,</td>
+<td class="eng-col">‘We too have confidence in the Teacher—our Teacher; we have confidence in The Dharma—our teaching; and we have fulfilled the precepts—our precepts.</td>
+<td class="chinese-col">“我們也對老師有信心——我們的老師；我們對佛法有信心——我們的教法；我們也持守了戒律——我們的戒律。</td>
+</tr>
+<tr>
+<td class="pali-col">amhākampi sahadhammikā piyā manāpā—</td>
+<td class="eng-col">And we have love and affection for those who share our path,</td>
+<td class="chinese-col">而且我們對那些與我們同行的人有愛心和感情，</td>
+</tr>
+<tr>
+<td class="pali-col">gahaṭṭhā ceva pabbajitā ca.</td>
+<td class="eng-col">both laypeople and renunciates.</td>
+<td class="chinese-col">無論是居士還是出家眾。</td>
+</tr>
+<tr>
+<td class="pali-col">Idha no, āvuso, ko viseso ko adhippayāso kiṃ nānākaraṇaṃ yadidaṃ tumhākañceva amhākañcā’ti?</td>
+<td class="eng-col">What, then, is the difference between you and us?’</td>
+<td class="chinese-col">那麼，你們和我們之間有什麼不同呢？”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃvādino, bhikkhave, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">  You should say to them:</td>
+<td class="chinese-col">你們應當對他們說：</td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāvuso, ekā niṭṭhā, udāhu puthu niṭṭhā’ti?</td>
+<td class="eng-col">‘Well, reverends, is the goal one or many?’</td>
+<td class="chinese-col">“那麼，尊者們，目標是一還是多？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col">Answering rightly, the wanderers would say:</td>
+<td class="chinese-col">正確回答時，遊方者會說：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ekāvuso, niṭṭhā, na puthu niṭṭhā’ti.</td>
+<td class="eng-col">‘The goal is one, reverends, not many.’</td>
+<td class="chinese-col">“目標是一個，尊者們，不是多個。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā sarāgassa udāhu vītarāgassā’ti?</td>
+<td class="eng-col"> ‘But is that goal for the greedy or for those free of greed?’</td>
+<td class="chinese-col">“但那個目標是為貪婪者還是無貪者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col">Answering rightly, the wanderers would say:</td>
+<td class="chinese-col">正確回答時，遊方者會說：</td>
+</tr>
+<tr>
+<td class="pali-col">‘vītarāgassāvuso, sā niṭṭhā, na sā niṭṭhā sarāgassā’ti.</td>
+<td class="eng-col">‘That goal is for those free of greed, not for the greedy.’</td>
+<td class="chinese-col">“那個目標是為無貪者，不是為貪婪者。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā sadosassa udāhu vītadosassā’ti?</td>
+<td class="eng-col"> ‘Is it for the hateful or those free of hate?’</td>
+<td class="chinese-col">“是為瞋恨者還是無瞋者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘vītadosassāvuso, sā niṭṭhā, na sā niṭṭhā sadosassā’ti.</td>
+<td class="eng-col">‘It’s for those free of hate.’</td>
+<td class="chinese-col">“是為無瞋者。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā samohassa udāhu vītamohassā’ti?</td>
+<td class="eng-col"> ‘Is it for the delusional or those free of delusion?’</td>
+<td class="chinese-col">“是為愚癡者還是無癡者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘vītamohassāvuso, sā niṭṭhā, na sā niṭṭhā samohassā’ti.</td>
+<td class="eng-col">‘It’s for those free of delusion.’</td>
+<td class="chinese-col">“是為無癡者。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā sataṇhassa udāhu vītataṇhassā’ti?</td>
+<td class="eng-col">  ‘Is it for those who crave or those rid of craving?’</td>
+<td class="chinese-col">“是為渴愛者還是離愛者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘vītataṇhassāvuso, sā niṭṭhā, na sā niṭṭhā sataṇhassā’ti.</td>
+<td class="eng-col">‘It’s for those rid of craving.’</td>
+<td class="chinese-col">“是為離愛者。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā saupādānassa udāhu anupādānassā’ti?</td>
+<td class="eng-col"> ‘Is it for those who grasp or those who don’t grasp?’</td>
+<td class="chinese-col">“是為執取者還是不執取者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘anupādānassāvuso, sā niṭṭhā, na sā niṭṭhā saupādānassā’ti.</td>
+<td class="eng-col">‘It’s for those who don’t grasp.’</td>
+<td class="chinese-col">“是為不執取者。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā viddasuno udāhu aviddasuno’ti?</td>
+<td class="eng-col"> ‘Is it for the knowledgeable or the ignorant?’</td>
+<td class="chinese-col">“是為有知者還是無知者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘viddasuno, āvuso, sā niṭṭhā, na sā niṭṭhā aviddasuno’ti.</td>
+<td class="eng-col">‘It’s for the knowledgeable.’</td>
+<td class="chinese-col">“是為有知者。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā anuruddhappaṭiviruddhassa udāhu ananuruddhaappaṭiviruddhassā’ti?</td>
+<td class="eng-col"> ‘Is it for those who favor and oppose or for those who don’t favor and oppose?’</td>
+<td class="chinese-col">“是為偏好和反對者還是不偏好和反對者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ananuruddhaappaṭiviruddhassāvuso, sā niṭṭhā, na sā niṭṭhā anuruddhappaṭiviruddhassā’ti.</td>
+<td class="eng-col">‘It’s for those who don’t favor and oppose.’</td>
+<td class="chinese-col">“是為不偏好和反對者。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sā panāvuso, niṭṭhā papañcārāmassa papañcaratino udāhu nippapañcārāmassa nippapañcaratino’ti?</td>
+<td class="eng-col"> ‘But is that goal for those who enjoy proliferation or for those who enjoy non-proliferation?’</td>
+<td class="chinese-col">“但那個目標是為享受增長者還是享受不增長者？”</td>
+</tr>
+<tr>
+<td class="pali-col">Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṃ byākareyyuṃ:</td>
+<td class="eng-col">Answering rightly, the wanderers would say:</td>
+<td class="chinese-col">正確回答時，遊方者會說：</td>
+</tr>
+<tr>
+<td class="pali-col">‘nippapañcārāmassāvuso, sā niṭṭhā nippapañcaratino, na sā niṭṭhā papañcārāmassa papañcaratino’ti.</td>
+<td class="eng-col">‘It’s for those who enjoy non-proliferation, not for those who enjoy proliferation.’</td>
+<td class="chinese-col">“是為享受不增長者，不是為享受增長者。”</td>
+</tr>
+</table>
+<div id="11.5"></div> <div class="end-of-section" title="end of section [11.4 - (other religions also have confidence in the Teacher, their Dharma, precepts…)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-1ca3420f9f" id="l24h-1ca3420f9f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">11.5 – (monks, there are these two views:)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Dvemā, bhikkhave, diṭṭhiyo—</td>
+<td class="eng-col">  monks, there are these two views:</td>
+<td class="chinese-col">比丘們，有這兩種觀點：</td>
+</tr>
+<tr>
+<td class="pali-col">bhavadiṭṭhi ca vibhavadiṭṭhi ca.</td>
+<td class="eng-col">views favoring continued existence and views favoring ending existence.</td>
+<td class="chinese-col">支持持續存在的觀點和支持結束存在的觀點。</td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā bhavadiṭṭhiṃ allīnā bhavadiṭṭhiṃ upagatā bhavadiṭṭhiṃ ajjhositā, vibhavadiṭṭhiyā te paṭiviruddhā.</td>
+<td class="eng-col">Any ascetics or brahmins who cling, hold, and attach to a view favoring continued existence will oppose a view favoring ending existence.</td>
+<td class="chinese-col">任何執著、堅守並依附於支持持續存在的觀點的沙門或婆羅門，將會反對支持結束存在的觀點。</td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā vibhavadiṭṭhiṃ allīnā vibhavadiṭṭhiṃ upagatā vibhavadiṭṭhiṃ ajjhositā, bhavadiṭṭhiyā te paṭiviruddhā.</td>
+<td class="eng-col">Any ascetics or brahmins who cling, hold, and attach to a view favoring ending existence will oppose a view favoring continued existence.</td>
+<td class="chinese-col">任何執著、堅守並依附於支持結束存在的觀點的沙門或婆羅門，將會反對支持持續存在的觀點。</td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṃ dvinnaṃ diṭṭhīnaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ nappajānanti, ‘te sarāgā te sadosā te samohā te sataṇhā te saupādānā te aviddasuno te anuruddhappaṭiviruddhā te papañcārāmā papañcaratino;</td>
+<td class="eng-col">There are some ascetics and brahmins who don’t truly understand these two views’ origin, ending, gratification, drawback, and escape. They’re greedy, hateful, delusional, craving, grasping, and ignorant. They favor and oppose, and they enjoy proliferation.</td>
+<td class="chinese-col">有些沙門和婆羅門沒有真正理解這兩種觀點的起源、結束、滿足、過患和出離。他們貪婪、瞋恨、愚癡、渴愛、執取和無明。他們偏好和反對，而且他們享受增長。</td>
+</tr>
+<tr>
+<td class="pali-col">te na parimuccanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi;</td>
+<td class="eng-col">They’re not freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress.</td>
+<td class="chinese-col">他們沒有從再生、老、死、憂、悲、苦、惱、絕望中解脫。</td>
+</tr>
+<tr>
+<td class="pali-col">na parimuccanti dukkhasmā’ti vadāmi.</td>
+<td class="eng-col">They’re not freed from suffering, I say.</td>
+<td class="chinese-col">我說，他們沒有從苦中解脫。</td>
+</tr>
+<tr>
+<td class="pali-col">Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṃ dvinnaṃ diṭṭhīnaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ pajānanti, ‘te vītarāgā te vītadosā te vītamohā te vītataṇhā te anupādānā te viddasuno te ananuruddhaappaṭiviruddhā te nippapañcārāmā nippapañcaratino;</td>
+<td class="eng-col">There are some ascetics and brahmins who do truly understand these two views’ origin, ending, gratification, drawback, and escape. They’re rid of greed, hate, delusion, craving, grasping, and ignorance. They don’t favor and oppose, and they enjoy non-proliferation.</td>
+<td class="chinese-col">有些沙門和婆羅門真正理解這兩種觀點的起源、結束、滿足、過患和出離。他們擺脫了貪婪、瞋恨、愚癡、渴愛、執取和無明。他們不偏好和反對，而且他們享受不增長。</td>
+</tr>
+<tr>
+<td class="pali-col">te parimuccanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi;</td>
+<td class="eng-col">They’re freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress.</td>
+<td class="chinese-col">他們從再生、老、死、憂、悲、苦、惱、絕望中解脫。</td>
+</tr>
+<tr>
+<td class="pali-col">parimuccanti dukkhasmā’ti vadāmi.</td>
+<td class="eng-col">They’re freed from suffering, I say.</td>
+<td class="chinese-col">我說，他們從苦中解脫。</td>
+</tr>
+</table>
+<details class="l24-acc l24-h2" data-l24-acc-id="11.6" id="11.6"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">11.6 – (There are these four kinds of grasping.)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-2c167315d2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.1">11.6.1 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-222aaf4a91"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.2">11.6.2 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-de69ff28e8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.3">11.6.3 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-8d0904f5d6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.4">11.6.4 - (other religions only partially understand some graspings)</a></li><li class="l24-toc-li" data-l24-node-id="n-f1bdea3c9a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#11.6.5">11.6.5 - (Buddha has complete understanding of all kinds of grasping)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Cattārimāni, bhikkhave, upādānāni.</td>
+<td class="eng-col">   There are these four kinds of grasping.</td>
+<td class="chinese-col">有這四種執取。</td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni cattāri?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col">哪四種？</td>
+</tr>
+<tr>
+<td class="pali-col">Kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādānaṃ.</td>
+<td class="eng-col">Grasping at sensual pleasures, views, precepts and observances, and theories of a self.</td>
+<td class="chinese-col">執取感官享樂、觀點、戒律和儀式，以及自我理論。</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="11.6.1" id="11.6.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="11.6.1">§6.1</abbr> – (other religions only partially understand some graspings)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Santi, bhikkhave, eke samaṇabrāhmaṇā sabbupādānapariññāvādā paṭijānamānā.</td>
+<td class="eng-col">There are some ascetics and brahmins who claim to propound the complete understanding of all kinds of grasping.</td>
+<td class="chinese-col">有些沙門和婆羅門聲稱要闡明對所有執取的完全理解。</td>
+</tr>
+<tr>
+<td class="pali-col">Te na sammā sabbupādānapariññaṃ paññapenti—</td>
+<td class="eng-col">But they don’t correctly describe the complete understanding of all kinds of grasping.</td>
+<td class="chinese-col">但他們沒有正確描述對所有執取的完全理解。</td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānassa pariññaṃ paññapenti, na diṭṭhupādānassa pariññaṃ paññapenti, na sīlabbatupādānassa pariññaṃ paññapenti, na attavādupādānassa pariññaṃ paññapenti.</td>
+<td class="eng-col">They describe the complete understanding of grasping at sensual pleasures, but not views, precepts and observances, and theories of a self.</td>
+<td class="chinese-col">他們描述了對感官享樂的執取的完全理解，但沒有描述觀點、戒律和儀式，以及自我理論。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col">這是為什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Imāni hi te bhonto samaṇabrāhmaṇā tīṇi ṭhānāni yathābhūtaṃ nappajānanti.</td>
+<td class="eng-col">Because those gentlemen don’t truly understand these three things.</td>
+<td class="chinese-col">因為那些先生們沒有真正理解這三件事。</td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā te bhonto samaṇabrāhmaṇā sabbupādānapariññāvādā paṭijānamānā;</td>
+<td class="eng-col">That’s why they claim to propound the complete understanding of all kinds of grasping,</td>
+<td class="chinese-col">這就是為什麼他們聲稱要闡明對所有執取的完全理解，</td>
+</tr>
+<tr>
+<td class="pali-col">te na sammā sabbupādānapariññaṃ paññapenti—</td>
+<td class="eng-col">but they don’t really.</td>
+<td class="chinese-col">但他們沒有真正做到。</td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānassa pariññaṃ paññapenti, na diṭṭhupādānassa pariññaṃ paññapenti, na sīlabbatupādānassa pariññaṃ paññapenti, na attavādupādānassa pariññaṃ paññapenti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="11.6.2" id="11.6.2"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="11.6.2">§6.2</abbr> – (other religions only partially understand some graspings)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Santi, bhikkhave, eke samaṇabrāhmaṇā sabbupādānapariññāvādā paṭijānamānā.</td>
+<td class="eng-col">  There are some other ascetics and brahmins who claim to propound the complete understanding of all kinds of grasping,</td>
+<td class="chinese-col">還有一些其他的沙門和婆羅門聲稱要闡明對所有執取的完全理解，</td>
+</tr>
+<tr>
+<td class="pali-col">Te na sammā sabbupādānapariññaṃ paññapenti—</td>
+<td class="eng-col">but they don’t really.</td>
+<td class="chinese-col">但他們並沒有真正做到。</td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānassa pariññaṃ paññapenti, diṭṭhupādānassa pariññaṃ paññapenti, na sīlabbatupādānassa pariññaṃ paññapenti, na attavādupādānassa pariññaṃ paññapenti.</td>
+<td class="eng-col">They describe the complete understanding of grasping at sensual pleasures and views, but not precepts and observances, and theories of a self.</td>
+<td class="chinese-col">他們描述了對感官享樂和觀點的執取的完全理解，但沒有描述戒律和儀式，以及自我理論。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col">這是為什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Imāni hi te bhonto samaṇabrāhmaṇā dve ṭhānāni yathābhūtaṃ nappajānanti.</td>
+<td class="eng-col">Because those gentlemen don’t truly understand these two things.</td>
+<td class="chinese-col">因為那些先生們沒有真正理解這兩件事。</td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā te bhonto samaṇabrāhmaṇā sabbupādānapariññāvādā paṭijānamānā;</td>
+<td class="eng-col">That’s why they claim to propound the complete understanding of all kinds of grasping,</td>
+<td class="chinese-col">這就是為什麼他們聲稱要闡明對所有執取的完全理解，</td>
+</tr>
+<tr>
+<td class="pali-col">te na sammā sabbupādānapariññaṃ paññapenti—</td>
+<td class="eng-col">but they don’t really.</td>
+<td class="chinese-col">但他們並沒有真正做到。</td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānassa pariññaṃ paññapenti, diṭṭhupādānassa pariññaṃ paññapenti, na sīlabbatupādānassa pariññaṃ paññapenti, na attavādupādānassa pariññaṃ paññapenti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="11.6.3" id="11.6.3"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="11.6.3">§6.3</abbr> – (other religions only partially understand some graspings)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Santi, bhikkhave, eke samaṇabrāhmaṇā sabbupādānapariññāvādā paṭijānamānā.</td>
+<td class="eng-col">  There are some other ascetics and brahmins who claim to propound the complete understanding of all kinds of grasping,</td>
+<td class="chinese-col">還有一些其他的沙門和婆羅門聲稱要闡明對所有執取的完全理解，</td>
+</tr>
+<tr>
+<td class="pali-col">Te na sammā sabbupādānapariññaṃ paññapenti—</td>
+<td class="eng-col">but they don’t really.</td>
+<td class="chinese-col">但他們並沒有真正做到。</td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānassa pariññaṃ paññapenti, diṭṭhupādānassa pariññaṃ paññapenti, sīlabbatupādānassa pariññaṃ paññapenti, na attavādupādānassa pariññaṃ paññapenti.</td>
+<td class="eng-col">They describe the complete understanding of grasping at sensual pleasures, views, and precepts and observances, but not theories of a self.</td>
+<td class="chinese-col">他們描述了對感官享樂、觀點和戒律與儀式的執取的完全理解，但沒有描述自我理論。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col">這是為什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Imañhi te bhonto samaṇabrāhmaṇā ekaṃ ṭhānaṃ yathābhūtaṃ nappajānanti.</td>
+<td class="eng-col">Because those gentlemen don’t truly understand this one thing.</td>
+<td class="chinese-col">因為那些先生們沒有真正理解這件事。</td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā te bhonto samaṇabrāhmaṇā sabbupādānapariññāvādā paṭijānamānā;</td>
+<td class="eng-col">That’s why they claim to propound the complete understanding of all kinds of grasping,</td>
+<td class="chinese-col">這就是為什麼他們聲稱要闡明對所有執取的完全理解，</td>
+</tr>
+<tr>
+<td class="pali-col">te na sammā sabbupādānapariññaṃ paññapenti—</td>
+<td class="eng-col">but they don’t really.</td>
+<td class="chinese-col">但他們並沒有真正做到。</td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānassa pariññaṃ paññapenti, diṭṭhupādānassa pariññaṃ paññapenti, sīlabbatupādānassa pariññaṃ paññapenti, na attavādupādānassa pariññaṃ paññapenti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="11.6.4" id="11.6.4"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="11.6.4">§6.4</abbr> – (other religions only partially understand some graspings)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Evarūpe kho, bhikkhave, dhammavinaye yo satthari pasādo so na sammaggato akkhāyati;</td>
+<td class="eng-col">   In such a Dharma and Training, confidence in the Teacher is said to be far from ideal.</td>
+<td class="chinese-col">在這樣的佛法和訓練中，對老師的信心被認為遠非理想。</td>
+</tr>
+<tr>
+<td class="pali-col">yo dhamme pasādo so na sammaggato akkhāyati;</td>
+<td class="eng-col">Likewise, confidence in The Dharma,</td>
+<td class="chinese-col">同樣地，對佛法的信心，</td>
+</tr>
+<tr>
+<td class="pali-col">yā sīlesu paripūrakāritā sā na sammaggatā akkhāyati;</td>
+<td class="eng-col">fulfillment of the precepts,</td>
+<td class="chinese-col">戒律的圓滿，</td>
+</tr>
+<tr>
+<td class="pali-col">yā sahadhammikesu piyamanāpatā sā na sammaggatā akkhāyati.</td>
+<td class="eng-col">and love and affection for those sharing the same path are said to be far from ideal.</td>
+<td class="chinese-col">以及對同行者的愛和感情，都被認為遠非理想。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col">這是為什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Evañhetaṃ, bhikkhave, hoti yathā taṃ durakkhāte dhammavinaye duppavedite aniyyānike anupasamasaṃvattanike asammāsambuddhappavedite.</td>
+<td class="eng-col">It’s because that Dharma and training is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col">因為那樣的佛法和訓練被解釋得不好，宣說得不好，不能解脫，不能導向和平，是由一個沒有完全覺悟的佛陀所宣說的。</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="11.6.5" id="11.6.5"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="11.6.5">§6.5</abbr> – (Buddha has complete understanding of all kinds of grasping)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Tathāgato ca kho, bhikkhave, arahaṃ sammāsambuddho sabbupādānapariññāvādo paṭijānamāno sammā sabbupādānapariññaṃ paññapeti—</td>
+<td class="eng-col">  The Realized One, the perfected one, the fully awakened Buddha claims to propound the complete understanding of all kinds of grasping.</td>
+<td class="chinese-col">如來、應供、正等正覺者聲稱要闡明對所有執取的完全理解。</td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānassa pariññaṃ paññapeti, diṭṭhupādānassa pariññaṃ paññapeti, sīlabbatupādānassa pariññaṃ paññapeti, attavādupādānassa pariññaṃ paññapeti.</td>
+<td class="eng-col">He describes the complete understanding of grasping at sensual pleasures, views, precepts and observances, and theories of a self.</td>
+<td class="chinese-col">他描述了對感官享樂、觀點、戒律和儀式，以及自我理論的執取的完全理解。</td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpe kho, bhikkhave, dhammavinaye yo satthari pasādo so sammaggato akkhāyati;</td>
+<td class="eng-col">In such a Dharma and Training, confidence in the Teacher is said to be ideal.</td>
+<td class="chinese-col">在這樣的佛法和訓練中，對老師的信心被認為是理想的。</td>
+</tr>
+<tr>
+<td class="pali-col">yo dhamme pasādo so sammaggato akkhāyati;</td>
+<td class="eng-col">Likewise, confidence in The Dharma,</td>
+<td class="chinese-col">同樣地，對佛法的信心，</td>
+</tr>
+<tr>
+<td class="pali-col">yā sīlesu paripūrakāritā sā sammaggatā akkhāyati;</td>
+<td class="eng-col">fulfillment of the precepts,</td>
+<td class="chinese-col">戒律的圓滿，</td>
+</tr>
+<tr>
+<td class="pali-col">yā sahadhammikesu piyamanāpatā sā sammaggatā akkhāyati.</td>
+<td class="eng-col">and love and affection for those sharing the same path are said to be ideal.</td>
+<td class="chinese-col">以及對同行者的愛和感情，都被認為是理想的。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col">這是為什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Evañhetaṃ, bhikkhave, hoti yathā taṃ svākkhāte dhammavinaye suppavedite niyyānike upasamasaṃvattanike sammāsambuddhappavedite.</td>
+<td class="eng-col">It’s because that Dharma and training is well explained and well propounded, emancipating, leading to peace, proclaimed by a fully awakened Buddha.</td>
+<td class="chinese-col">因為那樣的佛法和訓練被解釋得很好，宣說得很好，能夠解脫，能夠導向和平，是由一位完全覺悟的佛陀所宣說的。</td>
+</tr>
+</table>
+<div id="11.7"></div> <div class="end-of-section" title="end of section [11.6 - (There are these four kinds of grasping.)]"><small><i>end of section [11.6 - (There are these four kinds of grasping.)]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-7d4d4836e1" id="l24h-7d4d4836e1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">11.7 – (What is source, origin,...of  four kinds of grasping?)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Ime ca, bhikkhave, cattāro upādānā. Kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?</td>
+<td class="eng-col">  What is the source, origin, birthplace, and root of these four kinds of grasping?</td>
+<td class="chinese-col">這四種執取的來源、起源、出生地和根源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Ime cattāro upādānā taṇhānidānā taṇhāsamudayā taṇhājātikā taṇhāpabhavā.</td>
+<td class="eng-col">Craving.</td>
+<td class="chinese-col">渴愛。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhā cāyaṃ, bhikkhave, kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?</td>
+<td class="eng-col">And what is the source, origin, birthplace, and root of craving?</td>
+<td class="chinese-col">渴愛的來源、起源、出生地和根源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhā vedanānidānā vedanāsamudayā vedanājātikā vedanāpabhavā.</td>
+<td class="eng-col">Feeling.</td>
+<td class="chinese-col">感受。</td>
+</tr>
+<tr>
+<td class="pali-col">Vedanā cāyaṃ, bhikkhave, kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?</td>
+<td class="eng-col">And what is the source of feeling?</td>
+<td class="chinese-col">感受的來源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Vedanā phassanidānā phassasamudayā phassajātikā phassapabhavā.</td>
+<td class="eng-col">Contact.</td>
+<td class="chinese-col">觸。</td>
+</tr>
+<tr>
+<td class="pali-col">Phasso cāyaṃ, bhikkhave, kiṃnidāno kiṃsamudayo kiṃjātiko kiṃpabhavo?</td>
+<td class="eng-col">And what is the source of contact?</td>
+<td class="chinese-col">觸的來源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Phasso saḷāyatananidāno saḷāyatanasamudayo saḷāyatanajātiko saḷāyatanapabhavo.</td>
+<td class="eng-col">The six sense fields.</td>
+<td class="chinese-col">六處。</td>
+</tr>
+<tr>
+<td class="pali-col">Saḷāyatanañcidaṃ, bhikkhave, kiṃnidānaṃ kiṃsamudayaṃ kiṃjātikaṃ kiṃpabhavaṃ?</td>
+<td class="eng-col">And what is the source of the six sense fields?</td>
+<td class="chinese-col">六處的來源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Saḷāyatanaṃ nāmarūpanidānaṃ nāmarūpasamudayaṃ nāmarūpajātikaṃ nāmarūpapabhavaṃ.</td>
+<td class="eng-col">Name and form.</td>
+<td class="chinese-col">名色。</td>
+</tr>
+<tr>
+<td class="pali-col">Nāmarūpañcidaṃ, bhikkhave, kiṃnidānaṃ kiṃsamudayaṃ kiṃjātikaṃ kiṃpabhavaṃ?</td>
+<td class="eng-col">And what is the source of name and form?</td>
+<td class="chinese-col">名色的來源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Nāmarūpaṃ viññāṇanidānaṃ viññāṇasamudayaṃ viññāṇajātikaṃ viññāṇapabhavaṃ.</td>
+<td class="eng-col">Consciousness.</td>
+<td class="chinese-col">識。</td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇañcidaṃ, bhikkhave, kiṃnidānaṃ kiṃsamudayaṃ kiṃjātikaṃ kiṃpabhavaṃ?</td>
+<td class="eng-col">And what is the source of consciousness?</td>
+<td class="chinese-col">識的來源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇaṃ saṅkhāranidānaṃ saṅkhārasamudayaṃ saṅkhārajātikaṃ saṅkhārapabhavaṃ.</td>
+<td class="eng-col">co-activities.</td>
+<td class="chinese-col">行。</td>
+</tr>
+<tr>
+<td class="pali-col">Saṅkhārā cime, bhikkhave, kiṃnidānā kiṃsamudayā kiṃjātikā kiṃpabhavā?</td>
+<td class="eng-col">And what is the source of co-activities?</td>
+<td class="chinese-col">行的來源是什麼？</td>
+</tr>
+<tr>
+<td class="pali-col">Saṅkhārā avijjānidānā avijjāsamudayā avijjājātikā avijjāpabhavā.</td>
+<td class="eng-col">Ignorance.</td>
+<td class="chinese-col">無明。</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="11.8" id="11.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">11.8 – (conclusion: giving up ignorance leads to arahantship)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Yato ca kho, bhikkhave, bhikkhuno avijjā pahīnā hoti vijjā uppannā, so avijjāvirāgā vijjuppādā neva kāmupādānaṃ upādiyati, na diṭṭhupādānaṃ upādiyati, na sīlabbatupādānaṃ upādiyati, na attavādupādānaṃ upādiyati.</td>
+<td class="eng-col">  When that monk has given up ignorance and given rise to knowledge, they don’t grasp at sensual pleasures, views, precepts and observances, or theories of a self.</td>
+<td class="chinese-col">當那位比丘捨棄無明並生起智慧時，他們不執取感官享樂、觀點、戒律和儀式，或自我理論。</td>
+</tr>
+<tr>
+<td class="pali-col">Anupādiyaṃ na paritassati, aparitassaṃ paccattaññeva parinibbāyati.</td>
+<td class="eng-col">Not grasping, they’re not anxious. Not being anxious, they personally become nirvana'd.</td>
+<td class="chinese-col">不執取，他們就不焦慮。不焦慮，他們就親自證得涅槃。</td>
+</tr>
+<tr>
+<td class="pali-col">‘Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’”</td>
+<td class="chinese-col">他們明白：「再生已盡，梵行已立，所作已辦，不復受後有。」</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col">  That is what the Buddha said.</td>
+<td class="chinese-col">那就是佛陀所說的。</td>
+</tr>
+<tr>
+<td class="pali-col">Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.</td>
+<td class="eng-col">Satisfied, the monks were happy with what the Buddha said.</td>
+<td class="chinese-col">滿足的那些比丘對佛陀所說的感到高興。</td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [11 – MN 11 Cūḷa-sīhanāda: Shorter Discourse on the Lion’s Roar]"><small><i>end of section [11 – MN 11 Cūḷa-sīhanāda: Shorter Discourse on the Lion’s Roar]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

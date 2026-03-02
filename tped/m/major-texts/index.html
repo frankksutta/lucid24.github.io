@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Major Texts</title>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- CSS and theme system will be automatically added by Python script -->
+   
+   <!-- Shared CSS (suttas/css) -->
+   <link rel="stylesheet" href="../../../css/base.css">
+   <link rel="stylesheet" href="../../../css/layout.css">
+   <link rel="stylesheet" href="../../../css/components.css">
+   <link rel="stylesheet" href="../../../css/theme-overrides.css">
+
+   <!-- Shared JS (suttas/js) -->
+   <script src="../../../js/utils.js" defer></script>
+   <script src="../../../js/themes.js" defer></script>
+   <script src="../../../js/page-init.js" defer></script>
+
+<link rel="stylesheet" href="../../../css/base.css">
+<link rel="stylesheet" href="../../../css/layout.css">
+<link rel="stylesheet" href="../../../css/components.css">
+<link rel="stylesheet" href="../../../css/theme-overrides.css">
+
+<script src="../../../js/utils.js" defer></script>
+<script src="../../../js/sidebar.js" defer></script>
+<script src="../../../js/toc.js" defer></script>
+<script src="../../../js/page-init.js" defer></script>
+
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+</head>
+<body>
+
+
+<div id="mySidebar" class="sidebar side-toc-sidebar">
+
+  <div class="sidebar-nav side-toc-nav">
+
+    <button class="sidebar-nav-btn toc-icon-btn toc-expand-all" type="button" onclick="sideTocExpandAll()" title="Expand all" aria-label="Expand all"></button>
+
+    <button class="sidebar-nav-btn toc-icon-btn toc-collapse-all" type="button" onclick="sideTocCollapseAll()" title="Collapse all" aria-label="Collapse all"></button>
+
+    <button class="sidebar-nav-btn toc-icon-btn toc-close" type="button" onclick="closeNav()" title="Close sidebar" aria-label="Close sidebar"></button>
+
+  </div>
+
+  <nav class="side-toc" aria-label="Sidebar table of contents">
+
+    <ul class="side-toc-list">
+
+      <li class="side-toc-item" style="--side-toc-level:1;">
+
+        <div class="side-toc-row">
+
+          <button class="side-toc-toggle" type="button" aria-expanded="true" aria-controls="side-toc-children-1" aria-label="Toggle section"></button>
+
+          <a class="side-toc-link side-toc-text" href="#1" title="1 – Thera-vāda: sayings of the elders">1 – Thera-vāda</a>
+
+          <button class="side-toc-toggle-spacer" type="button" aria-hidden="true" tabindex="-1"></button>
+
+        </div>
+
+        <ul id="side-toc-children-1" class="side-toc-list side-toc-children">
+
+      <li class="side-toc-item" style="--side-toc-level:2;">
+
+        <div class="side-toc-row">
+
+          <span class="side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+          <a class="side-toc-link side-toc-text side-toc-leaf" href="#1.1" title="1.1 - EBT Thera-vāda: early buddhist teachings period">1.1 - EBT</a>
+
+          <span class="side-toc-toggle-spacer side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+        </div>
+
+      </li>
+
+      <li class="side-toc-item" style="--side-toc-level:2;">
+
+        <div class="side-toc-row">
+
+          <span class="side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+          <a class="side-toc-link side-toc-text side-toc-leaf" href="#1.2" title="1.2 - LBT Thera-vāda with very useful EBT">1.2 - LBT but EBT in spirit</a>
+
+          <span class="side-toc-toggle-spacer side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+        </div>
+
+      </li>
+
+      <li class="side-toc-item" style="--side-toc-level:2;">
+
+        <div class="side-toc-row">
+
+          <span class="side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+          <a class="side-toc-link side-toc-text side-toc-leaf" href="#1.3" title="1.3 - LBT Thera-vāda with serious issues, incompatible with core EBT">1.3 - LBT contradicting EBT</a>
+
+          <span class="side-toc-toggle-spacer side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+        </div>
+
+      </li>
+
+        </ul>
+
+      </li>
+
+      <li class="side-toc-item" style="--side-toc-level:1;">
+
+        <div class="side-toc-row">
+
+          <span class="side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+          <a class="side-toc-link side-toc-text side-toc-leaf" href="#2" title="2 – Chinese Āgamas">2 – Chinese Āgamas</a>
+
+          <span class="side-toc-toggle-spacer side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+        </div>
+
+      </li>
+
+      <li class="side-toc-item" style="--side-toc-level:1;">
+
+        <div class="side-toc-row">
+
+          <span class="side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+          <a class="side-toc-link side-toc-text side-toc-leaf" href="#11" title="11 – Lucid24.org EBT guides">11 – Lucid24.org EBT guides</a>
+
+          <span class="side-toc-toggle-spacer side-toc-toggle-placeholder" aria-hidden="true"></span>
+
+        </div>
+
+      </li>
+
+    </ul>
+
+  </nav>
+
+</div>
+
+<div class="sticky">
+        <button id="tocHamburger" class="openbtn" data-toc-use="__TOC_USE__" onclick="toggleNav()" title="toggle toc on/off">☰</button>&emsp; 
+<span class="monochrome-emoji">
+   <a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> >  <b> <abbr title=Focused on EBT mostly, nikāyas, āgamas> <span id="sutta-nav-hijack-target">🏛️ MAJOR-TEXTS</span>  </abbr>  </b> 
+
+&emsp;&emsp; 
+        <form  style="display: inline;" onsubmit="load_sutta(document.getElementById('fname').value); return false;">
+            <label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+            <input type="text" id="fname" value="1" style="max-width:50px;">
+        </form>
+        <div class="menu-container">
+            <a href="#top" class="menu-button top-btn" title="Jump to top of page, table of contents" aria-label="Jump to top">🔝</a>
+        </div>
+</span> 
+        <div class="menu-container">
+            <button onclick="toggleLangMenu()" class="menu-button" title="Toggle languages">🌐</button>
+            <div id="langMenu" class="menu-content">
+                <a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+                <a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+                <a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+                <a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+                <div class="menu-divider"></div>
+                <a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+                <a href="#" onclick="showEnglish(); return false;">English only</a>
+                <a href="#" onclick="showChinese(); return false;">Chinese only</a>
+            </div>
+        </div>
+
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+     <button onclick="toggleSettingsMenu()" class="settings-btn" title="Settings">⚙️</button>
+     <div id="settingsMenu" class="menu-content">
+        <a href="#" id="themes-menu-link">🎨 Themes</a>
+        <a href="#" id="font-size-menu-link">📝 Font Size</a>
+        <a href="#" id="font-family-menu-link">🔤 Font Families</a>
+        <a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+        <a href="#" id="margins-menu-link">📏 Margins</a>
+        <div class="menu-divider"></div>
+        <a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+     </div>
+
+<div id="themesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div class="menu-section-header">Light Themes</div>
+        <div class="theme-item" data-theme="sepia">📜 Sepia</div>
+        <div class="theme-item" data-theme="light">☀️ Light</div>
+        <div class="theme-item" data-theme="cream">🥛 Cream</div>
+        
+        <div class="menu-section-header">Dark Themes</div>
+        <div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+        <div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+        <div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+        <div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+        <div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+     </div>
+     
+     <!-- Font Size Submenu -->
+
+<div id="fontSizeSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+            <button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+            <span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+            <button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+            <button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+        </div>
+     </div>
+
+     <!-- Font Family Submenu -->
+
+<div id="fontFamilySubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+        <div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+        
+        <!-- Pali Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+            <select id="pali-font-select" onchange="updatePaliFont(this.value)" 
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default">Default (System)</option>
+                <option value="times">Times New Roman</option>
+                <option value="georgia">Georgia (Serif)</option>
+                <option value="garamond">Garamond</option>
+                <option value="palatino">Palatino</option>
+                <option value="bookantiqua">Book Antiqua</option>
+                <option value="liberation">Liberation Serif</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+            </div>
+        </div>
+        
+        <!-- English Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+            <select id="english-font-select" onchange="updateEnglishFont(this.value)"
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default">Default (System)</option>
+                <option value="arial">Arial</option>
+                <option value="helvetica">Helvetica</option>
+                <option value="verdana">Verdana</option>
+                <option value="tahoma">Tahoma</option>
+                <option value="trebuchet">Trebuchet MS</option>
+                <option value="opensans">Open Sans</option>
+                <option value="lato">Lato</option>
+                <option value="roboto">Roboto</option>
+                <option value="times">Times New Roman</option>
+                <option value="georgia">Georgia</option>
+                <option value="cambria">Cambria</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+            </div>
+        </div>
+        
+        <!-- Chinese Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+            
+            <!-- Chinese Script Type -->
+            <div style="margin-bottom: 6px;">
+                <label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+                <div style="margin-top: 2px;">
+                    <label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+                        <input type="radio" name="chinese-script" value="traditional" checked onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+                        繁體 Traditional
+                    </label>
+                    <label style="display: inline-block; font-size: 10px; cursor: pointer;">
+                        <input type="radio" name="chinese-script" value="simplified" onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+                        简体 Simplified  
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Font Family Selection -->
+            <select id="chinese-font-select" onchange="updateChineseFont(this.value)"
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default-traditional">Default Traditional</option>
+                <option value="default-simplified">Default Simplified</option>
+                <option value="mingti">明體 Ming Ti (Traditional)</option>
+                <option value="kaiti">楷體 Kai Ti (Traditional)</option>
+                <option value="yahei">微軟雅黑 Microsoft YaHei</option>
+                <option value="simhei">SimHei 黑體</option>
+                <option value="simsun">SimSun 宋體</option>
+                <option value="pingfang">蘋方 PingFang</option>
+                <option value="noto">Noto CJK</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+            </div>
+        </div>
+        
+        <!-- Reset and Close -->
+        <div style="padding: 8px 16px; text-align: center;">
+            <button onclick="resetAllFontFamilies()" 
+                    style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+            <button onclick="hideAllSubmenus()" 
+                    style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+        </div>
+    </div>
+     
+     <!-- Line Spacing Submenu -->
+
+<div id="lineSpacingSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+            <button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+            <span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+            <button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+            <button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+        </div>
+     </div>
+     
+     <!-- Margins Submenu -->
+
+<div id="marginsSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+            <button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+            <span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+            <button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+            <button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+        </div>
+     </div>
+
+     <!-- Reset Preferences Submenu -->
+
+<div id="resetPreferencesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 280px;">
+        <div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+        
+        <div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+            <button onclick="resetAllPreferences()" 
+                    style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+            <div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+        </div>
+        
+        <div style="padding: 8px 16px;">
+            <div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetThemeOnly()" 
+                        style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetFontFamiliesOnly()" 
+                        style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetFontOnly()" 
+                        style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetSpacingOnly()" 
+                        style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetMarginsOnly()" 
+                        style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+            </div>
+        </div>
+        
+        <div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+            
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+                <input type="radio" name="prefScope" value="page" checked style="margin-right: 4px;">
+                📄 This page only
+            </label>
+            
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+                <input type="radio" name="prefScope" value="global" style="margin-right: 4px;">
+                🌐 All Lucid24 pages
+            </label>
+            
+            <div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+        </div>
+        
+        <div style="text-align: center; padding: 8px;">
+            <button onclick="hideAllSubmenus()" 
+                    style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+        </div>
+     </div>
+</div>
+
+<!-- end of menu container -->
+
+</div>
+
+</div>
+
+
+
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+
+
+
+
+<div id="main"><div style="display: flex; gap: 20px; align-items: start;">
+    <img class="img1" alt="pic for POJ" 
+      src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_BKYJXQLyzRzEgvWxEGxPPV86bXK170wQeD8sewZ7qde0vJdUlBFsZWlqKRM5dOxE2bi8AVH0y7-N_nwwsPg9F-L4YXxnuCxsgu-2dg_zYMSOF_HkxUS_bYOeVTLl8Jxk5JflzU999xQF8t4mUlggCoG4P0_MnwuMQuBXJhigoW4yQZNTlctxKWH2C7s/s1024/_17d0946e-bb85-4cfe-8079-8f1c352ad8ea.jpg" 
+       style="width: 320px; height: 320px; flex-shrink: 0;" />
+  <div>
+    <h2>Major Texts</h2>
+    <h4>relevant to <a href="../../../sted/ebt/index.html">EBT</a></h4>
+    <p>5 Nikāyas, Āgamas, etc.</p>
+  </div>
+
+</div><br>
+<br>
+<div id="1"></div> <h1>1 – Thera-vāda: sayings of the elders</h1>
+<div class="arrow-card-grid">
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Aṅguttara Nikāya — Numbered collection">AN</h3>
+    <a href="../../../an/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="AN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwQ4dlc0uAIZuHPuspmRG5dLCutDZxLxt2a7Qvo0KoqrsWIUarMpPh_5eE7uxY00bEtfsKGtBTu7SH2vYWwHEc5BRW98V_lYxwUeARgAUte6eHEnlyx3mfHGfeEe3Gh1Q7-RbOSx3bZ41VZw7dpqiCq8Cu3-Yz6P8lspZFtkBThUNgEGP-ilfux7VswTs/s320/m1.jpg">
+      </div>
+    </a>
+  </div>
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Dīgha Nikāya — Long collection">DN</h3>
+    <a href="../../../dn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="DN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmOP6dSe0r2CjF_AVfsVEARnOSyr-PGEp-UtM7ycThv2R3EVx5jiLkbSKvB_Eq9lRPEDpDTlIbunFkIMoCoeAe_86m3NM47ze5o9xjRM4VhtjgnBaPEYdYWbSzzV5OYT72z7gVWWVJ4fmDxcYMZ_ZT2wvzi8aXLa0mAPgTkU7ptrBqau2B8kOLGJDmdEk/s320/dn.jpg">
+      </div>
+    </a>
+  </div>
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Khuddaka Nikāya — Small collection">KN</h3>
+    <a href="../../../kn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="KN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg90UWO5kteFKrZbUNK3VqXUNEZDZIPrORl64fPI5BtTdqY8OIirDfTJjKyRJhIo8ilGgj9eATiudV6moT38VfCGIgRtPyhvboaKZ07jwJmTzUyBxqqpN6ovZrCj7Xv8SALyWUQj_PXmhjqK_U_SRrZVM5SnQkrKxkdP4Ffumd6AKpoDyKdO3TA_u3t060/w400-h400/m1.jpg">
+      </div>
+    </a>
+  </div>
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Majjhima Nikāya — Middle (length) collection">MN</h3>
+    <a href="../../../mn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="MN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOiRE67Ixok6sd5jYg7e2H1N8_oRZvIpX9UvcCIdnqwJyIpdC-bIfMp9TBhyacNsbpudkLz5NoB1wu4nNt4duO1SOoMysZRNotuL203KVHhxg-C-DzzIv6HcSOFu12NDVIY7_a2Fa-Ci0R0ahU_z1NjJ2O1jate7OaFlIi93FXn7fw4mb0CC8dqIBdyWs/s320/mn1.jpg">
+      </div>
+    </a>
+  </div>
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Saṃyutta Nikāya — Connected collection">SN</h3>
+    <a href="../../../sn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="SN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaIBR3rWyaIndOaIO9aYGNsuQSsVgiDORF5pWmGRkXBBowpDod_E-L5zkp0ljE963yb-VMdMiRjgvHijVUX5H6RA0BNtDA_kOpmfWb1D0qznp0QOSdUJjtwbTZc91wr3JdeygOL9MAWgeOxa0mIr0-iU103xA1yYVCSFC9mYqlELG1gYO0gdDsOakukcM/s320/m2.jpg">
+      </div>
+    </a>
+  </div>
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Vinaya — Monastic code of discipline">Vin</h3>
+    <a href="../../../vin/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="Vin" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3httqvYOeZsVPhGxpUtShGs9OgCNHhSI1a5w49FpQ_HqJamTHWWDztn6yyHdcXk7FdnZ3U7zC8wY7wTaEvTaNJ1taHHmO5txbCwa9FxGwGpj9fjBaZrOYw9np6j318oVTkPIOjkQsLYtIOR76PLPtnV1lw6fZXTqQIZJpPKPM59HzaSb0nnEQhWWYXbk/w400-h400/_ac95d766-330b-4476-94b2-c9abc46c93ac.jpg">
+      </div>
+    </a>
+  </div>
+
+</div><br>
+<br>
+<div id="1.1"></div> <h2>1.1 - <a href="../../../sted/ebt/index.html">EBT</a> Thera-vāda: early buddhist teachings period</h2>
+<div class="link-item" >
+  <div class="thumb-wrapper" >
+    <a href="../../../an/index.html">
+      <img alt="AN"  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwQ4dlc0uAIZuHPuspmRG5dLCutDZxLxt2a7Qvo0KoqrsWIUarMpPh_5eE7uxY00bEtfsKGtBTu7SH2vYWwHEc5BRW98V_lYxwUeARgAUte6eHEnlyx3mfHGfeEe3Gh1Q7-RbOSx3bZ41VZw7dpqiCq8Cu3-Yz6P8lspZFtkBThUNgEGP-ilfux7VswTs/s320/m1.jpg"/>
+	  
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">AN</div>
+    <div class="link-title"> <a href="../../../an/index.html">Aṅguttara Nikāya</a></div>
+    <div class="link-desc">Numbered collection</div>
+  </div>
+</div>
+
+
+<div class="link-item" >
+  <div class="thumb-wrapper" >
+    <a href="../../../dn/index.html">
+      <img alt="DN"  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmOP6dSe0r2CjF_AVfsVEARnOSyr-PGEp-UtM7ycThv2R3EVx5jiLkbSKvB_Eq9lRPEDpDTlIbunFkIMoCoeAe_86m3NM47ze5o9xjRM4VhtjgnBaPEYdYWbSzzV5OYT72z7gVWWVJ4fmDxcYMZ_ZT2wvzi8aXLa0mAPgTkU7ptrBqau2B8kOLGJDmdEk/s320/dn.jpg"/>
+	  
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">DN</div>
+    <div class="link-title"> <a href="../../../dn/index.html"> Dīgha Nikāya</a></div>
+    <div class="link-desc">Long collection</div>
+  </div>
+</div>
+
+
+
+<div class="link-item" >
+  <div class="thumb-wrapper" >
+    <a href="../../../kn/index.html">
+      <img alt="KN"  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg90UWO5kteFKrZbUNK3VqXUNEZDZIPrORl64fPI5BtTdqY8OIirDfTJjKyRJhIo8ilGgj9eATiudV6moT38VfCGIgRtPyhvboaKZ07jwJmTzUyBxqqpN6ovZrCj7Xv8SALyWUQj_PXmhjqK_U_SRrZVM5SnQkrKxkdP4Ffumd6AKpoDyKdO3TA_u3t060/w400-h400/m1.jpg"/>
+	  
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">KN</div>
+    <div class="link-title"> <a href="../../../kn/index.html"> Khuddaka Nikāya</a></div>
+    <div class="link-desc">Small collection</div>
+  </div>
+</div>
+
+
+
+<div class="link-item" >
+  <div class="thumb-wrapper" >
+    <a href="../../../mn/index.html">
+      <img alt="MN"  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOiRE67Ixok6sd5jYg7e2H1N8_oRZvIpX9UvcCIdnqwJyIpdC-bIfMp9TBhyacNsbpudkLz5NoB1wu4nNt4duO1SOoMysZRNotuL203KVHhxg-C-DzzIv6HcSOFu12NDVIY7_a2Fa-Ci0R0ahU_z1NjJ2O1jate7OaFlIi93FXn7fw4mb0CC8dqIBdyWs/s320/mn1.jpg"/>
+	  
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">MN</div>
+    <div class="link-title"> <a href="../../../mn/index.html"> Majjhima Nikāya</a></div>
+    <div class="link-desc">Middle (length) collection</div>
+  </div>
+</div>
+
+
+
+<div class="link-item" >
+  <div class="thumb-wrapper" >
+    <a href="../../../sn/index.html">
+      <img alt="SN"  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaIBR3rWyaIndOaIO9aYGNsuQSsVgiDORF5pWmGRkXBBowpDod_E-L5zkp0ljE963yb-VMdMiRjgvHijVUX5H6RA0BNtDA_kOpmfWb1D0qznp0QOSdUJjtwbTZc91wr3JdeygOL9MAWgeOxa0mIr0-iU103xA1yYVCSFC9mYqlELG1gYO0gdDsOakukcM/s320/m2.jpg"/>
+	  
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">SN</div>
+    <div class="link-title"> <a href="../../../sn/index.html"> Saṃyutta Nikāya</a></div>
+    <div class="link-desc">Connected collection</div>
+  </div>
+</div>
+
+
+
+
+<div class="link-item" >
+  <div class="thumb-wrapper" >
+    <a href="../../../vin/index.html">
+      <img alt="Vin"  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3httqvYOeZsVPhGxpUtShGs9OgCNHhSI1a5w49FpQ_HqJamTHWWDztn6yyHdcXk7FdnZ3U7zC8wY7wTaEvTaNJ1taHHmO5txbCwa9FxGwGpj9fjBaZrOYw9np6j318oVTkPIOjkQsLYtIOR76PLPtnV1lw6fZXTqQIZJpPKPM59HzaSb0nnEQhWWYXbk/w400-h400/_ac95d766-330b-4476-94b2-c9abc46c93ac.jpg"/>
+	  
+    </a>
+  </div>
+  <div class="link-content">
+    <div class="code-label">Vin</div>
+    <div class="link-title"> <a href="../../../vin/index.html"> Vinaya</a></div>
+    <div class="link-desc">Monastic code of discipline</div>
+  </div>
+</div><br>
+<br>
+<h3>Frank’s single file power user edition</h3>
+<div class="arrow-card-grid">
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Aṅguttara Nikāya — Numbered collection">AN</h3>
+    <a href="../../../an/esq/frn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="AN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwQ4dlc0uAIZuHPuspmRG5dLCutDZxLxt2a7Qvo0KoqrsWIUarMpPh_5eE7uxY00bEtfsKGtBTu7SH2vYWwHEc5BRW98V_lYxwUeARgAUte6eHEnlyx3mfHGfeEe3Gh1Q7-RbOSx3bZ41VZw7dpqiCq8Cu3-Yz6P8lspZFtkBThUNgEGP-ilfux7VswTs/s320/m1.jpg">
+      </div>
+    </a>
+  </div>
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Dīgha Nikāya — Long collection">DN</h3>
+    <a href="../../../dn/esq/frn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="DN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmOP6dSe0r2CjF_AVfsVEARnOSyr-PGEp-UtM7ycThv2R3EVx5jiLkbSKvB_Eq9lRPEDpDTlIbunFkIMoCoeAe_86m3NM47ze5o9xjRM4VhtjgnBaPEYdYWbSzzV5OYT72z7gVWWVJ4fmDxcYMZ_ZT2wvzi8aXLa0mAPgTkU7ptrBqau2B8kOLGJDmdEk/s320/dn.jpg">
+      </div>
+    </a>
+  </div>
+
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Majjhima Nikāya — Middle (length) collection">MN</h3>
+    <a href="../../../mn/esq/frn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="MN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOiRE67Ixok6sd5jYg7e2H1N8_oRZvIpX9UvcCIdnqwJyIpdC-bIfMp9TBhyacNsbpudkLz5NoB1wu4nNt4duO1SOoMysZRNotuL203KVHhxg-C-DzzIv6HcSOFu12NDVIY7_a2Fa-Ci0R0ahU_z1NjJ2O1jate7OaFlIi93FXn7fw4mb0CC8dqIBdyWs/s320/mn1.jpg">
+      </div>
+    </a>
+  </div>
+
+  <div class="arrow-card" style="width: 64px;">
+    <h3 title="Saṃyutta Nikāya — Connected collection">SN</h3>
+    <a href="../../../sn/esq/frn/index.html">
+      <div class="arrow-image-wrapper">
+        <img alt="SN" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaIBR3rWyaIndOaIO9aYGNsuQSsVgiDORF5pWmGRkXBBowpDod_E-L5zkp0ljE963yb-VMdMiRjgvHijVUX5H6RA0BNtDA_kOpmfWb1D0qznp0QOSdUJjtwbTZc91wr3JdeygOL9MAWgeOxa0mIr0-iU103xA1yYVCSFC9mYqlELG1gYO0gdDsOakukcM/s320/m2.jpg">
+      </div>
+    </a>
+  </div>
+
+
+
+</div><br>
+<br>
+<h3><a href="../../../tped/b/bodhi-esque/index.html">Bhikkhu Bodhi‍-esque</a> collection</h3>
+﻿<a href="../../../an/esq/bodhi/index.html"><abbr title="Aṅguttara Nikāya: numbered (discourses) collection">AN‍-qb</abbr></a> &emsp; <a href="../../../dn/esq/bodhi/index.html"><abbr title="Dīgha Nikāya: long (discourses) collection">DN‍-qb</abbr></a> &emsp; <a href="../../../mn/esq/bodhi/index.html"><abbr title="Majjhima Nikāya: middle (length discourses) collection">MN‍-qb</abbr></a> &emsp; <a href="../../../sn/esq/bodhi/index.html"><abbr title="Saṃyutta Nikāya: connected (discourses) collection">SN‍-qb</abbr></a> &emsp; <br>
+<b>KN:</b>  &emsp; <a href="../../../kn/esq/bodhi/dhp/index.html"><abbr title="Bodhi-esque Dhp">Dhp-qb</abbr></a> &emsp; <a href="../../../kn/esq/bodhi/iti/index.html"><abbr title="KN Iti-vuttaka: thus (it was) said">Iti-qb</abbr></a> &emsp; <a href="../../../kn/esq/bodhi/snp/index.html"><abbr title="KN Sutta Nipāta">Snp-qb</abbr></a> &emsp;  <a href="../../../kn/esq/bodhi/thag/index.html"><abbr title="Thera-gāthā: Verses of the Senior Monks">Thag‍-qb</abbr></a> &emsp;  <a href="../../../kn/esq/bodhi/thig/index.html"><abbr title="Therī-gāthā: Verses of the Senior Nuns">Thig‍-qb</abbr></a> &emsp;<a href="../../../kn/esq/bodhi/ud/index.html"><abbr title="KN Udāna: [inspired] Utterances">Ud-qb</abbr></a> &emsp;<br>
+<br>
+<span class="tooltip"><br>
+<a href="../../../sted/ebt/ptslookup/index.html">pts page links to modern pali suttas</a><br>
+<span class="tooltiptext tooltip-right">PTS page, agama, sutta title  lookup tool</span></span> &nbsp;<br>
+<br>
+<div id="1.2"></div> <h2>1.2 - <a href="../../../sted/ebt/index.html#lbt">LBT</a> Thera-vāda with very useful EBT</h2>
+<div class="link-item"> <div class="thumb-wrapper"> <a href="../../../misc/text-index/ab-vb/index.html"> <img alt="ABVB" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHu7zdM37gqoWR0eOVLJs4mKkLvlDHUYTmLE07lh6NUbw5brbIkgNzLfTiltUJDtLY33s3HhJeMbJA9pGPsBkm7hWEY7DwUZLmGnvRlELjP39A3E22wUJL-IZhyphenhyphend0O7Izvu1EHqy3R2DY6clLdkMcSyxap0cm6LyTZY4nEGGhINM3g8-aMJQWogFltlJE/s320/abvb%20trex.jpg" /> </a> </div> <div class="link-content"> <div class="code-label">ABVB</div> <div class="link-title">Theravāda Abhidhamma Vibhaṅga</div> <div class="link-desc">AI translated version with better pāḷi line by line breakdown: <a href="../../../tped/a/abhidhamma/tv/vb/index.html">Vb-q</a></div> </div> </div><br>
+
+<div class="link-item"> <div class="thumb-wrapper"> <a href="../../../agama/vimta/index.html"> <img alt="Vimt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjU5rw_Kp3yGikw6dPFejZXStgsRc4nqrb-qils5r9MVPdZ2FD8LUli8ne4iYIpzhcVR_1yO0jRU9bhiXBEeOajIXTpfBMcnL-CmbJKoj9gbBxZBc-ULIFVlrCMCkHSLkX6me2Rtxsopo03t1wS8XoG12N15V-oaNRwnhE-2-Bh30wVOPVGTXt-JepfdJA/s320/anakin.jpg" /> </a> </div> <div class="link-content"> <div class="code-label">VIM</div> <div class="link-title">Vimuttimagga</div> <div class="link-desc">Ñānatusita translation (<a href="../../../tped/v/vimtn/index.html"><abbr title="Vimutti-magga: path of liberation (Nyanatusita  trans.)">Vimt-N</abbr></a>). Deprecated partial: <a href="../../../sted/ebt/not/vimt/index.html">Vimt.</a></div> </div> </div><br>
+<br>
+<div id="1.3"></div> <h2>1.3 - <a href="../../../sted/ebt/index.html#lbt">LBT</a> Thera-vāda with serious issues, incompatible with core EBT</h2>
+<div class="link-item"> <div class="thumb-wrapper"> <a href="../../../sted/ebt/not/vism/single/index.html"> <img alt="Vism" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuwfFsFqRWX37BvgQhDWCFNW9FYE0NbOw-N0edlPCRrhFAY6PyKNSMPuzH_3CGAfN3greqk8n2pqUF2-FJ5l_nGMpK_EiQgo3-BK8Rzvqv2uWWFIIzBLqPxG2K8S6-fNTtrZrXs9pU6Q40zlMuFcO863SrH0Ko3gw0ivo_WMpd2uRGxfFXswsZghXPKo4/s320/darth.jpg" /> </a> </div> <div class="link-content"> <div class="code-label">Vism</div> <div class="link-title">Visuddhimagga</div> <div class="link-desc">Classical commentary with doctrinal conflicts vs EBT</div> </div> </div><br>
+<br>
+Tv commentary for 4 main nikāyas: <a href="../../../an/atthakatha/index.html">AN‍-a</a> &emsp; <a href="../../../dn/atthakatha/index.html">DN‍-a</a> &emsp;  <a href="../../../mn/atthakatha/index.html">MN‍-a</a> &emsp; <a href="../../../sn/atthakatha/index.html">SN‍-a</a> &emsp;<br>
+<br>
+<div id="2"></div> <h1>2 – Chinese Āgamas</h1>
+<a href="../../../agama/da-all/index.html">DA‍</a>: Dīrgh'-āgama: Long discourses<br>
+<a href="../../../agama/ea-all/index.html">EA‍</a>: Ekottarik'-Āgama. deprecated: <a href="../../../agama/ea/index.html">EA‍</a><br>
+<a href="../../../agama/ma/index.html">MA</a>: Madhyama Āgama: middle length discourses. single file: <a href="../../../agama/ma-all/index.html">MA</a><br>
+<a href="../../../agama/sa/index.html">SA‍</a>: Saṃ-yukt'-āgama: connected discourses. single file: <a href="../../../agama/sa-all/index.html">SA</a><br>
+<a href="../../../agama/sa-2/index.html">SA-2</a>: all 364 sutras<br>
+<br>
+<a href="../../../agama/ab-sarv-dk/index.html"><abbr title="Sarvāstivāda School: Abhidharma-dharma-skandha-pāda-śāstra 阿毘達磨法薀足論">Sarv Ab Dk</abbr></a>: Sarvāstivāda School: Abhidharma-dharma-skandha-pāda-śāstra 阿毘達磨法薀足論)<br>
+<a href="../../../agama/ab-sariputta/index.html"><abbr title="Dharmaguptaka school: Śāripūtr'ābhi-dharma">Dg Ab S</abbr></a>: Dharmaguptaka school Abhidhamma → Śāriputr-ābhidharma-śāstra<br>
+<a href="../../../agama/yogacarabhumi/index.html"><abbr title="瑜伽師地論 Yogācāra-bhūmi-śāstra">YogāCBS</abbr></a>: 瑜伽師地論 Yogācāra-bhūmi-śāstra<br>
+<br>
+<a href="../../../agama/misc/dhyana-samadhi/index.html">DSS</a>: Dhyāna Samādhi Sutra<br>
+<a href="../../../tped/s/samadhi/method-of-dhyana/index.html">Method of Dhyāna</a>: Kumārajīva “The Essential Explanation of The Method of Dhyāna” 禪法要解<br>
+<a href="../../../tped/a/arv/index.html">Arv</a>:  Artha-Viniścaya-Sūtram: Discourse giving the Analysis of the Topics<br>
+<br>
+<div id="11"></div> <h1>11 – Lucid24.org <a href="../../../sted/ebt/index.html">EBT</a> guides</h1>
+<div class="link-item">
+   <div class="thumb-wrapper">
+      <a href="../../../tped/k/kama2/index.html">
+         <img alt="KAMA" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhW98w-tkLoF0Vuh-ocnCmz917GYnBrTFnobaB0AF7Tz337XBazmCTlgD96FjUcLHZjpnbvUt-ijuiorW5ApTVVtFvmd8sfQwJWcOXZQ7t4_HHpISRUctEPXQWbyigKx4XGvpTTtIJeYKDNZ-TFqUR4sahRCXCV3z0kNwzX5hwHFTZgYCeUPhKudjfKx38/w400-h400/_84c91adf-4e3c-4a8d-8949-f7f0a14aa5f7.jpg"/>
+      </a>
+   </div>
+   <div class="link-content">
+      <div class="code-label">
+         OHMI
+      </div>
+      <div class="link-title">
+         It's only as hard as you make it
+      </div>
+      <div class="link-desc">
+         Toolkit for destroying lust and sensual passion
+      </div>
+   </div>
+</div>
+
+
+<div class="link-item">
+   <div class="thumb-wrapper">
+      <a href="../../../misc/raft/index.html">
+         <img alt="RAFT" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgM3TKmr-Cd0GAe1-lCnUIXrv4d8HReJ5W4tlbLjgRAL0dphyYXZPsR0tiBnwdD5gh9C-8LDpW9dzRge9HRLTgzkQflXXoAK_oLxCWzwHCrai5jxd9SgIFoRh9q7KVAuminsz30WIsAz78mtDlWiXKxt-OKCuvaUa8U0GccfJkLeVluhp_t27yxRiNXO0U/w640-h640/g1.jpg"/>
+      </a>
+   </div>
+   <div class="link-content">
+      <div class="code-label">
+         RAFT
+      </div>
+      <div class="link-title">
+         The Raft
+      </div>
+      <div class="link-desc">
+         Daily memorization &amp; recitation passages
+      </div>
+   </div>
+</div>
+<div class="link-item">
+   <div class="thumb-wrapper">
+      <a href="../../../tped/l/lll/index.html">
+         <img alt="LLL" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwL_T_IZwBbc3EUujl4wIOZxkUfSOAjZJOiSvxGdbhtCPo0vYi7vefjgzNX0Gypswp7pdKRKLGyQOcqdcCJqPiiWdQ6y1qroBmxufZyeRGUL66gclsYNIKKSX_zIaKb4lHgO4hfeaoqYh8cYzqQIxdhyYX8xX__gWMZ7ZCZVptuP9yBwOEOR7i1Yoe8/w640-h640/g7.jpg"/>
+      </a>
+   </div>
+   <div class="link-content">
+      <div class="code-label">
+         ONLY 1 WAY
+      </div>
+      <div class="link-title">
+         There’s only one way, to Rock 
+      </div>
+      <div class="link-desc">
+         4NT, N8FP, 7 awakening factors
+      </div>
+   </div>
+</div>
+<div class="link-item">
+   <div class="thumb-wrapper">
+      <a href="../../../tped/g/goldcraft/index.html">
+         <img alt="GGG" src="https://blogger.googleusercontent.com/img/a/AVvXsEjLusBzlIVsOYoGiVeVu1j7S9Uaxat94aZBOY_zaPd5HtF306VyqST6wgaxsKbnzB7ojDdNmPJW51Zz9uAursRpVzmWBgoRuHdYEMqiG_Y53jViarzsAF5PLH3aV6bNwrCa6sZzxKPOkDQGVf5hHv3_DXpBeJ6VWuTVXEpzP2RaCsw4uX5uao5I6QqzU3o=w400-h400"/>
+      </a>
+   </div>
+   <div class="link-content">
+      <div class="code-label">
+         Goldcraft
+      </div>
+      <div class="link-title">
+         The Perfection of Samādhi
+      </div>
+      <div class="link-desc">
+         Meditation on ~20 <a href="../../../sted/ebt/index.html"><abbr title="Early Buddhist Texts/Teachings">EBT</abbr></a> subjects
+      </div>
+   </div>
+</div>
+<div class="link-item">
+   <div class="thumb-wrapper">
+      <a href="../../../tped/g/goldcraft2/index.html">
+         <img alt="GC2" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55z9WxNowlyEpfdC9eybxKeWlkWaAE1MlTg9OWBYb1j13MsfZyq_doA662M-7j4r-lGZqwK9_xRy3eOF9qD8WblCQ1KFq_R3JbyHt-_c5Vv0N6-U_AnvPfoRvlNyPe7T9gEhvpKW6UP6Bci5MVq_nb0J8gYYq_wZSr2f0GDdWCei9ZVP6pUbLhwxPvQ8/w400-h400/counterfeit%20gold.webp"/>
+      </a>
+   </div>
+   <div class="link-content">
+      <div class="code-label">
+         Goldcraft Vol.2
+      </div>
+      <div class="link-title">
+         Counterfeit Gold
+      </div>
+      <div class="link-desc">
+         How <a href="../../../sted/ebt/index.html#lbt"><abbr title="Late Buddhist Texts/Teachings">LBT</abbr></a> deviates from <a href="../../../sted/ebt/index.html"><abbr title="Early Buddhist Texts/Teachings">EBT</abbr></a>
+      </div>
+   </div>
+</div>
+
+
+
+
+<!-- Misc -->
+<h2>
+   Misc.
+</h2>
+<div class="link-item">
+   <div class="thumb-wrapper">
+      <a href="../../../misc/fnod/index.html">
+         <img alt="FNOD" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXcDeez3d6tmjud_AlgtKxHMj5k9LB53CKC6G8TATLoEp79FRXTQJAFgXfJIehSsWbi6tXvXiJVshjlDOuPYxDvJtv9arhwX5NZxvgSlg9BQ2f0pfJeJ_8hxkbxm9y5umRrFx8X2DOvuX46TTrgyXLAGtrAsadzc-LAWsFKimJOUXp9CeCKL64_XTK6fQ/w640-h640/hima1.jpg"/>
+      </a>
+   </div>
+   <div class="link-content">
+      <div class="code-label">
+         FNOD
+      </div>
+      <div class="link-title">
+         Frank’s notes on discourses
+      </div>
+      <div class="link-desc">
+         Selected sutta commentary
+      </div>
+   </div>
+</div>
+<div class="link-item">
+   <div class="thumb-wrapper">
+      <a href="../../../tped/p/poj/index.html">
+         <img alt="POJ" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpQ32eNTRvWMlZ_EKTqMsZkdd96JRAEFYm-xtBMs0oMwBryCrN172e732YBfyB_a2-hyv32fW_IwTzb5fC8MQTZnBZyafQzQt4UE8tpio1oy8opOf-IEbOvacwyTMDcSOF2jhOXloDNX0j5oFlvjJ1R_Qlxynez8zd39-39VIhXA1qIc6VdWeglJel6ck/w640-h640/cover1.jpg"/>
+      </a>
+   </div>
+   <div class="link-content">
+      <div class="code-label">
+         POJ
+      </div>
+      <div class="link-title">
+         The Physics of Jhāna
+      </div>
+      <div class="link-desc">
+         Jhāna mechanics &amp; phenomenology
+      </div>
+   </div>
+</div><br>
+<br>
+<!--********************************************************************--><br>
+<div class="mybggry2" align="center"> <h2>Misc.</h2>   </div><br>
+<!--********************************************************************--><br>
+<br>
+<a href="../../../misc/text-index/lib/index.html"><abbr title="library of books, EBT and otherwise">📚lib</abbr></a>: Recommended LBT texts that are EBT compliant<br>
+<br>
+FLIPT anthology: <a href="../../../flipt/an/index.html">AN-f</a> |  <a href="../../../flipt/sn/index.html">SN-f</a><br>
+<br>
+<a href="../../../tped/m/major-texts/slib"><abbr title="sl">sl</abbr></a><br>
+
+<script src="../../../js/utils.js" defer></script>
+<script src="../../../js/themes.js" defer></script>
+<script src="../../../js/page-init.js" defer></script>
+
+</div>

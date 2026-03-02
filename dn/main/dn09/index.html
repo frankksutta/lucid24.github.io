@@ -1,0 +1,3010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#9" title="9 – DN 9 Poṭṭhapāda: with Poṭṭhapāda">9 Poṭṭhapāda</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#9.1" title="9.1 - On the Wanderer Poṭṭhapāda">9.1 - On the Wanderer Poṭṭhapāda</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.1.1" title="9.1.1 - On the Cessation of Perception">9.1.1 - On the Cessation of Perception</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.1.2" title="9.1.2 - Perception Arises With a Cause">9.1.2 - Perception Arises With a Cause</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.1.3" title="9.1.3 - Perception and the Self">9.1.3 - Perception and the Self</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#9.2" title="9.2 - On Citta Hatthisāriputta">9.2 - On Citta Hatthisāriputta</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.2.1" title="9.2.1 - Things That Are Definitive">9.2.1 - Things That Are Definitive</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.2.2" title="9.2.2 - Three Kinds of Reincarnation">9.2.2 - Three Kinds of Reincarnation</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.2.3" title="9.2.3 - The Ordination of Citta Hatthisāriputta">9.2.3 - The Ordination of Citta Hatthisāriputta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="9" id="9"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 9 Poṭṭhapāda: with Poṭṭhapāda</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-bdca47b615"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#9.1">9.1 - On the Wanderer Poṭṭhapāda</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-a7710d5ff9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.1.1">9.1.1 - On the Cessation of Perception</a></li><li class="l24-toc-li" data-l24-node-id="n-7d2712cbeb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-30b8dbef7a">9.1.2 - Perception Arises With a Cause</a></li><li class="l24-toc-li" data-l24-node-id="n-fb136b3073"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7256fe5099">9.1.3 - Perception and the Self</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-381499eac9"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#l24h-07e9ef4959">9.2 - On Citta Hatthisāriputta</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-e4c8204d9b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.2.1">9.2.1 - Things That Are Definitive</a></li><li class="l24-toc-li" data-l24-node-id="n-6940677ab5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-48359f900d">9.2.2 - Three Kinds of Reincarnation</a></li><li class="l24-toc-li" data-l24-node-id="n-df40aeb1ac"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-61f0788ac3">9.2.3 - The Ordination of Citta Hatthisāriputta</a></li></ul></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_cQBbe93cZQXeTe-KGHJvy8PPDcZLN2OnXC3Z3IcYAsACYJDYADjSrMuoELQZwjS-at5llh6K-TUsjOBAUpi7v-LJcAI5ly3TxHHjggc32Vx9b6_1JAfxdsvLTigP-HH03pCyG-ZzCYL4Je2YmgmvdbatOqmI5mU1q4st2XJUe2qZVlWanj4dksJq3Hs/s320/_1bf76a28-9901-437e-adc0-d23a444e1435.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 9</td>
+<td class="eng-col">Long Discourses 9</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="9.1" id="9.1"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">9.1 – On the Wanderer Poṭṭhapāda</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-562f3e7bdc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.1.1">9.1.1 - On the Cessation of Perception</a></li><li class="l24-toc-li" data-l24-node-id="n-81c3f927f2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-30b8dbef7a">9.1.2 - Perception Arises With a Cause</a></li><li class="l24-toc-li" data-l24-node-id="n-61e0df2523"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7256fe5099">9.1.3 - Perception and the Self</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Poṭṭhapādasutta</td>
+<td class="eng-col">With Poṭṭhapāda</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">1. Poṭṭhapādaparibbājakavatthu</td>
+<td class="eng-col">1. On the Wanderer Poṭṭhapāda</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena poṭṭhapādo paribbājako samayappavādake tindukācīre ekasālake mallikāya ārāme paṭivasati mahatiyā paribbājakaparisāya saddhiṃ tiṃsamattehi paribbājakasatehi.</td>
+<td class="eng-col">Now at that time the wanderer Poṭṭhapāda was residing together with three hundred wanderers in Mallikā’s single-halled monastery for group debates, set among the flaking pale-moon ebony trees.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">Then the Buddha robed up in the morning and, taking his bowl and robe, entered Sāvatthī for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavato etadahosi:</td>
+<td class="eng-col">  Then it occurred to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“atippago kho tāva sāvatthiyaṃ piṇḍāya carituṃ.</td>
+<td class="eng-col">“It’s too early to wander for alms in Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ yena samayappavādako tindukācīro ekasālako mallikāya ārāmo, yena poṭṭhapādo paribbājako tenupasaṅkameyyan”ti.</td>
+<td class="eng-col">Why don’t I go to Mallikā’s monastery to visit the wanderer Poṭṭhapāda?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā yena samayappavādako tindukācīro ekasālako mallikāya ārāmo tenupasaṅkami.</td>
+<td class="eng-col">So that’s what he did.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena poṭṭhapādo paribbājako mahatiyā paribbājakaparisāya saddhiṃ nisinno hoti unnādiniyā uccāsaddamahāsaddāya anekavihitaṃ tiracchānakathaṃ kathentiyā.</td>
+<td class="eng-col">   Now at that time, Poṭṭhapāda was sitting together with a large assembly of wanderers making an uproar, a dreadful racket. They engaged in all kinds of unworthy talk, such as</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—rājakathaṃ corakathaṃ mahāmattakathaṃ senākathaṃ bhayakathaṃ yuddhakathaṃ annakathaṃ pānakathaṃ vatthakathaṃ sayanakathaṃ mālākathaṃ gandhakathaṃ ñātikathaṃ yānakathaṃ gāmakathaṃ nigamakathaṃ nagarakathaṃ janapadakathaṃ itthikathaṃ sūrakathaṃ visikhākathaṃ kumbhaṭṭhānakathaṃ pubbapetakathaṃ nānattakathaṃ lokakkhāyikaṃ samuddakkhāyikaṃ itibhavābhavakathaṃ iti vā.</td>
+<td class="eng-col">talk about kings, bandits, and ministers; talk about armies, threats, and wars; talk about food, drink, clothes, and beds; talk about garlands and fragrances; talk about family, vehicles, villages, towns, cities, and countries; talk about women and heroes; street talk and well talk; talk about the departed; motley talk; tales of land and sea; and talk about being reborn in this or that state of existence.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Addasā kho poṭṭhapādo paribbājako bhagavantaṃ dūratova āgacchantaṃ;</td>
+<td class="eng-col">  Poṭṭhapāda saw the Buddha coming off in the distance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">disvāna sakaṃ parisaṃ saṇṭhapesi:</td>
+<td class="eng-col">and hushed his own assembly:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“appasaddā bhonto hontu, mā bhonto saddamakattha.</td>
+<td class="eng-col">“Be quiet, good sirs, don’t make a sound.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ samaṇo gotamo āgacchati.</td>
+<td class="eng-col">Here comes the ascetic Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appasaddakāmo kho so āyasmā appasaddassa vaṇṇavādī.</td>
+<td class="eng-col">The venerable likes quiet and praises quiet.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appeva nāma appasaddaṃ parisaṃ viditvā upasaṅkamitabbaṃ maññeyyā”ti.</td>
+<td class="eng-col">Hopefully if he sees that our assembly is quiet he’ll see fit to approach.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, te paribbājakā tuṇhī ahesuṃ.</td>
+<td class="eng-col">Then those wanderers fell silent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā yena poṭṭhapādo paribbājako tenupasaṅkami.</td>
+<td class="eng-col">  Then the Buddha approached Poṭṭhapāda,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho poṭṭhapādo paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">who said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“etu kho, bhante, bhagavā.</td>
+<td class="eng-col">“Come, Blessed One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Svāgataṃ, bhante, bhagavato.</td>
+<td class="eng-col">Welcome, Blessed One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cirassaṃ kho, bhante, bhagavā imaṃ pariyāyamakāsi, yadidaṃ idhāgamanāya.</td>
+<td class="eng-col">It’s been a long time since you took the opportunity to come here.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nisīdatu, bhante, bhagavā, idaṃ āsanaṃ paññattan”ti.</td>
+<td class="eng-col">Please, sir, sit down, this seat is ready.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nisīdi bhagavā paññatte āsane.</td>
+<td class="eng-col"> The Buddha sat on the seat spread out,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Poṭṭhapādopi kho paribbājako aññataraṃ nīcaṃ āsanaṃ gahetvā ekamantaṃ nisīdi.</td>
+<td class="eng-col">while Poṭṭhapāda took a low seat and sat to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho poṭṭhapādaṃ paribbājakaṃ bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kāya nuttha, poṭṭhapāda, etarahi kathāya sannisinnā, kā ca pana vo antarākathā vippakatā”ti?</td>
+<td class="eng-col">“Poṭṭhapāda, what were you sitting talking about just now? What conversation was unfinished?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="9.1.1" id="9.1.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="9.1.1">§1.1</abbr> – On the Cessation of Perception</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">1.1. Abhisaññānirodhakathā</td>
+<td class="eng-col">1.1. On the Cessation of Perception</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, poṭṭhapādo paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">   When he said this, the wanderer Poṭṭhapāda said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“tiṭṭhatesā, bhante, kathā, yāya mayaṃ etarahi kathāya sannisinnā.</td>
+<td class="eng-col">“Sir, leave aside what we were sitting talking about just now.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nesā, bhante, kathā bhagavato dullabhā bhavissati pacchāpi savanāya.</td>
+<td class="eng-col">It won’t be hard for you to hear about that later.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Purimāni, bhante, divasāni purimatarāni, nānātitthiyānaṃ samaṇabrāhmaṇānaṃ kotūhalasālāya sannisinnānaṃ sannipatitānaṃ abhisaññānirodhe kathā udapādi:</td>
+<td class="eng-col">Sir, a few days ago several ascetics and brahmins who follow various other paths were sitting together at the debating hall, and this discussion came up among them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kathaṃ nu kho, bho, abhisaññānirodho hotī’ti?</td>
+<td class="eng-col">‘How does the cessation of perception happen?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatrekacce evamāhaṃsu:</td>
+<td class="eng-col">Some of them said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahetū appaccayā purisassa saññā uppajjantipi nirujjhantipi.</td>
+<td class="eng-col">‘A person’s perceptions arise and cease without cause or reason.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye uppajjanti, saññī tasmiṃ samaye hoti.</td>
+<td class="eng-col">When they arise, you become percipient.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye nirujjhanti, asaññī tasmiṃ samaye hotī’ti.</td>
+<td class="eng-col">When they cease, you become non-percipient.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ittheke abhisaññānirodhaṃ paññapenti. (1)</td>
+<td class="eng-col">That’s how some describe the cessation of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tamañño evamāha:</td>
+<td class="eng-col"> But someone else says:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho pana metaṃ, bho, evaṃ bhavissati.</td>
+<td class="eng-col">‘That’s not how it is, gentlemen!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saññā hi, bho, purisassa attā.</td>
+<td class="eng-col">Perception is a person’s self,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā ca kho upetipi apetipi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye upeti, saññī tasmiṃ samaye hoti.</td>
+<td class="eng-col">When it enters, you become percipient.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye apeti, asaññī tasmiṃ samaye hotī’ti.</td>
+<td class="eng-col">When it departs, you become non-percipient.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ittheke abhisaññānirodhaṃ paññapenti. (2)</td>
+<td class="eng-col">That’s how some describe the cessation of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tamañño evamāha:</td>
+<td class="eng-col"> But someone else says:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho pana metaṃ, bho, evaṃ bhavissati.</td>
+<td class="eng-col">‘That’s not how it is, gentlemen!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi hi, bho, samaṇabrāhmaṇā mahiddhikā mahānubhāvā.</td>
+<td class="eng-col">There are ascetics and brahmins of great power and might.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te imassa purisassa saññaṃ upakaḍḍhantipi apakaḍḍhantipi.</td>
+<td class="eng-col">They insert and extract a person’s perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye upakaḍḍhanti, saññī tasmiṃ samaye hoti.</td>
+<td class="eng-col">When they insert it, you become percipient.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye apakaḍḍhanti, asaññī tasmiṃ samaye hotī’ti.</td>
+<td class="eng-col">When they extract it, you become non-percipient.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ittheke abhisaññānirodhaṃ paññapenti. (3)</td>
+<td class="eng-col">That’s how some describe the cessation of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tamañño evamāha:</td>
+<td class="eng-col"> But someone else says:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho pana metaṃ, bho, evaṃ bhavissati.</td>
+<td class="eng-col">‘That’s not how it is, gentlemen!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi hi, bho, devatā mahiddhikā mahānubhāvā.</td>
+<td class="eng-col">There are deities of great power and might.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tā imassa purisassa saññaṃ upakaḍḍhantipi apakaḍḍhantipi.</td>
+<td class="eng-col">They insert and extract a person’s perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye upakaḍḍhanti, saññī tasmiṃ samaye hoti.</td>
+<td class="eng-col">When they insert it, you become percipient.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye apakaḍḍhanti, asaññī tasmiṃ samaye hotī’ti.</td>
+<td class="eng-col">When they extract it, you become non-percipient.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ittheke abhisaññānirodhaṃ paññapenti. (4)</td>
+<td class="eng-col">That’s how some describe the cessation of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, bhante, bhagavantaṃyeva ārabbha sati udapādi:</td>
+<td class="eng-col"> That reminded me of the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aho nūna bhagavā, aho nūna sugato, yo imesaṃ dhammānaṃ sukusalo’ti.</td>
+<td class="eng-col">‘Surely it must be the Blessed One, the Holy One who is so skilled in such matters.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā, bhante, kusalo, bhagavā pakataññū abhisaññānirodhassa.</td>
+<td class="eng-col">The Buddha is skilled and well-versed in the cessation of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathaṃ nu kho, bhante, abhisaññānirodho hotī”ti?</td>
+<td class="eng-col">How does the cessation of perception happen?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="9.1.2"></div> <div class="end-of-section" title="end of section [9.1.1 - On the Cessation of Perception]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-30b8dbef7a" id="l24h-30b8dbef7a"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="9.1.2">§1.2</abbr> – Perception Arises With a Cause</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">1.2. Sahetukasaññuppādanirodhakathā</td>
+<td class="eng-col">1.2. Perception Arises With a Cause</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tatra, poṭṭhapāda, ye te samaṇabrāhmaṇā evamāhaṃsu:</td>
+<td class="eng-col">   “Regarding this, Poṭṭhapāda, those ascetics and brahmins who say that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahetū appaccayā purisassa saññā uppajjantipi nirujjhantipī’ti, āditova tesaṃ aparaddhaṃ.</td>
+<td class="eng-col">a person’s perceptions arise and cease without cause or reason are wrong from the start.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sahetū hi, poṭṭhapāda, sappaccayā purisassa saññā uppajjantipi nirujjhantipi.</td>
+<td class="eng-col">Because a person’s perceptions arise and cease with cause and reason.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">With training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kā ca sikkhā”ti? Bhagavā avoca.</td>
+<td class="eng-col">  And what is that training?” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idha, poṭṭhapāda, tathāgato loke uppajjati arahaṃ, sammāsambuddho … pe …</td>
+<td class="eng-col">“It’s when a Realized One arises in the world, perfected, a fully awakened Buddha …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, poṭṭhapāda, bhikkhu sīlasampanno hoti … pe …</td>
+<td class="eng-col">That’s how a monk is accomplished in ethics. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassime pañcanīvaraṇe pahīne attani samanupassato pāmojjaṃ jāyati, pamuditassa pīti jāyati, pītimanassa kāyo passambhati, passaddhakāyo sukhaṃ vedeti, sukhino cittaṃ samādhiyati.</td>
+<td class="eng-col">Seeing that the hindrances have been given up in them, joy springs up. Being joyful, rapture springs up. When the mind is full of rapture, the body becomes pacified. When the body is pacified, they feel pleasure. And when pleasureful, the mind becomes undistractify-&amp;-lucidifyd.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So vivicceva kāmehi, vivicca akusalehi dhammehi, savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">Quite secluded from sensual pleasures, secluded from unskillful qualities, they enter and remain in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa yā purimā kāmasaññā, sā nirujjhati.</td>
+<td class="eng-col">The sensual perception that they had previously ceases.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vivekajapītisukhasukhumasaccasaññā tasmiṃ samaye hoti, vivekajapītisukhasukhumasaccasaññīyeva tasmiṃ samaye hoti.</td>
+<td class="eng-col">At that time they have a subtle and true perception of the rapture and pleasure born of seclusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">That’s how, with training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ sikkhā”ti bhagavā avoca.</td>
+<td class="eng-col">And this is that training,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Puna caparaṃ, poṭṭhapāda, bhikkhu vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">   “Furthermore, as the directed-thought and evaluation are stilled, a monk enters and remains in the second jhāna, which has the rapture and pleasure born of undistractible-lucidity, with internal clarity and confidence, and unified mind, without directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa yā purimā vivekajapītisukhasukhumasaccasaññā, sā nirujjhati.</td>
+<td class="eng-col">The subtle and true perception of the rapture and pleasure born of seclusion that they had previously ceases.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samādhijapītisukhasukhumasaccasaññā tasmiṃ samaye hoti, samādhijapītisukhasukhumasaccasaññīyeva tasmiṃ samaye hoti.</td>
+<td class="eng-col">At that time they have a subtle and true perception of the rapture and pleasure born of undistractible-lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">That’s how, with training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi sikkhā”ti bhagavā avoca.</td>
+<td class="eng-col">And this is that training,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Puna caparaṃ, poṭṭhapāda, bhikkhu pītiyā ca virāgā upekkhako ca viharati sato ca sampajāno, sukhañca kāyena paṭisaṃvedeti, yaṃ taṃ ariyā ācikkhanti: ‘upekkhako satimā sukhavihārī’ti, tatiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  “Furthermore, with the fading away of rapture, a monk enters and remains in the third jhāna, where they meditate with equanimity, rememberful and aware, personally experiencing pleasure with the flesh and blood physical body of which the noble ones declare, ‘Equanimous and rememberful, one meditates in pleasure.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa yā purimā samādhijapītisukhasukhumasaccasaññā, sā nirujjhati.</td>
+<td class="eng-col">The subtle and true perception of the rapture and pleasure born of undistractible-lucidity that they had previously ceases.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upekkhāsukhasukhumasaccasaññā tasmiṃ samaye hoti, upekkhāsukhasukhumasaccasaññīyeva tasmiṃ samaye hoti.</td>
+<td class="eng-col">At that time they have a subtle and true perception of equanimous pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">That’s how, with training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi sikkhā”ti bhagavā avoca.</td>
+<td class="eng-col">And this is that training,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Puna caparaṃ, poṭṭhapāda, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  “Furthermore, giving up pleasure and pain, and ending former happiness and sadness, a monk enters and remains in the fourth jhāna, without pleasure or pain, with pure equanimity and rememberfulness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa yā purimā upekkhāsukhasukhumasaccasaññā, sā nirujjhati.</td>
+<td class="eng-col">The subtle and true perception of equanimous pleasure that they had previously ceases.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adukkhamasukhasukhumasaccasaññā tasmiṃ samaye hoti, adukkhamasukhasukhumasaccasaññīyeva tasmiṃ samaye hoti.</td>
+<td class="eng-col">At that time they have a subtle and true perception of neutral feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">That’s how, with training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi sikkhā”ti bhagavā avoca.</td>
+<td class="eng-col">And this is that training,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Puna caparaṃ, poṭṭhapāda, bhikkhu sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ‘ananto ākāso’ti ākāsānañcāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">  “Furthermore, a monk, going totally beyond perceptions of form, with the ending of perceptions of impingement, not focusing on perceptions of diversity, aware that ‘space is infinite’, enters and remains in the dimension of infinite space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa yā purimā rūpa-saññā, sā nirujjhati.</td>
+<td class="eng-col">The perception of [physical] form that they had previously ceases.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ākāsānañcāyatanasukhumasaccasaññā tasmiṃ samaye hoti, ākāsānañcāyatanasukhumasaccasaññīyeva tasmiṃ samaye hoti.</td>
+<td class="eng-col">At that time they have a subtle and true perception of the dimension of infinite space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">That’s how, with training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi sikkhā”ti bhagavā avoca.</td>
+<td class="eng-col">And this is that training,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Puna caparaṃ, poṭṭhapāda, bhikkhu sabbaso ākāsānañcāyatanaṃ samatikkamma ‘anantaṃ viññāṇan’ti viññāṇañcāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">   “Furthermore, a monk, going totally beyond the dimension of infinite space, aware that ‘consciousness is infinite’, enters and remains in the dimension of infinite consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa yā purimā ākāsānañcāyatanasukhumasaccasaññā, sā nirujjhati.</td>
+<td class="eng-col">The subtle and true perception of the dimension of infinite space that they had previously ceases.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇañcāyatanasukhumasaccasaññā tasmiṃ samaye hoti, viññāṇañcāyatanasukhumasaccasaññīyeva tasmiṃ samaye hoti.</td>
+<td class="eng-col">At that time they have a subtle and true perception of the dimension of infinite consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">That’s how, with training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi sikkhā”ti bhagavā avoca.</td>
+<td class="eng-col">And this is that training,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Puna caparaṃ, poṭṭhapāda, bhikkhu sabbaso viññāṇañcāyatanaṃ samatikkamma ‘natthi kiñcī’ti ākiñcaññāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">  “Furthermore, a monk, going totally beyond the dimension of infinite consciousness, aware that ‘there is nothing at all’, enters and remains in the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa yā purimā viññāṇañcāyatanasukhumasaccasaññā, sā nirujjhati.</td>
+<td class="eng-col">The subtle and true perception of the dimension of infinite consciousness that they had previously ceases.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ākiñcaññāyatanasukhumasaccasaññā tasmiṃ samaye hoti, ākiñcaññāyatanasukhumasaccasaññīyeva tasmiṃ samaye hoti.</td>
+<td class="eng-col">At that time they have a subtle and true perception of the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi sikkhā ekā saññā uppajjati, sikkhā ekā saññā nirujjhati.</td>
+<td class="eng-col">That’s how, with training, certain perceptions arise and certain perceptions cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi sikkhā”ti bhagavā avoca.</td>
+<td class="eng-col">And this is that training,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, poṭṭhapāda, bhikkhu idha sakasaññī hoti, so tato amutra tato amutra anupubbena saññaggaṃ phusati.</td>
+<td class="eng-col">  “Poṭṭhapāda, from the time a monk here takes responsibility for their own perception, they proceed from one stage to the next, gradually reaching the peak of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa saññagge ṭhitassa evaṃ hoti:</td>
+<td class="eng-col">Standing on the peak of perception they think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘cetayamānassa me pāpiyo, acetayamānassa me seyyo.</td>
+<td class="eng-col">‘Intentionality is bad for me, it’s better to be free of it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana ceteyyaṃ, abhisaṅkhareyyaṃ, imā ca me saññā nirujjheyyuṃ, aññā ca oḷārikā saññā uppajjeyyuṃ;</td>
+<td class="eng-col">For if I were to intend and choose, these perceptions would cease in me, and other coarser perceptions would arise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yannūnāhaṃ na ceva ceteyyaṃ na ca abhisaṅkhareyyan’ti.</td>
+<td class="eng-col">Why don’t I neither make a choice nor form an intention?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So na ceva ceteti, na ca abhisaṅkharoti.</td>
+<td class="eng-col">They neither make a choice nor form an intention.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa acetayato anabhisaṅkharoto tā ceva saññā nirujjhanti, aññā ca oḷārikā saññā na uppajjanti.</td>
+<td class="eng-col">Those perceptions cease in them, and other coarser perceptions don’t arise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So nirodhaṃ phusati.</td>
+<td class="eng-col">They touch cessation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, poṭṭhapāda, anupubbābhisaññānirodhasampajānasamāpatti hoti.</td>
+<td class="eng-col">And that, Poṭṭhapāda, is how the gradual cessation of perception is attained with awareness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda,</td>
+<td class="eng-col"> Bhagavā avoca   What do you think, Poṭṭhapāda?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu te ito pubbe evarūpā anupubbābhisaññānirodhasampajānasamāpatti sutapubbā”ti?</td>
+<td class="eng-col">Have you ever heard of this before?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante.</td>
+<td class="eng-col">“No, sir.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho ahaṃ, bhante, bhagavato bhāsitaṃ ājānāmi:</td>
+<td class="eng-col">This is how I understand what the Buddha said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yato kho, poṭṭhapāda, bhikkhu idha sakasaññī hoti, so tato amutra tato amutra anupubbena saññaggaṃ phusati,</td>
+<td class="eng-col">‘From the time a monk here takes responsibility for their own perception, they proceed from one stage to the next, gradually reaching the peak of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassa saññagge ṭhitassa evaṃ hoti:</td>
+<td class="eng-col">Standing on the peak of perception they think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“cetayamānassa me pāpiyo, acetayamānassa me seyyo.</td>
+<td class="eng-col">“Intentionality is bad for me, it’s better to be free of it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañceva kho pana ceteyyaṃ abhisaṅkhareyyaṃ, imā ca me saññā nirujjheyyuṃ, aññā ca oḷārikā saññā uppajjeyyuṃ;</td>
+<td class="eng-col">For if I were to intend and choose, these perceptions would cease in me, and other coarser perceptions would arise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yannūnāhaṃ na ceva ceteyyaṃ, na ca abhisaṅkhareyyan”ti.</td>
+<td class="eng-col">Why don’t I neither make a choice nor form an intention?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So na ceva ceteti, na cābhisaṅkharoti, tassa acetayato anabhisaṅkharoto tā ceva saññā nirujjhanti, aññā ca oḷārikā saññā na uppajjanti.</td>
+<td class="eng-col">Those perceptions cease in them, and other coarser perceptions don’t arise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So nirodhaṃ phusati.</td>
+<td class="eng-col">They touch cessation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, poṭṭhapāda, anupubbābhisaññānirodhasampajānasamāpatti hotī’”ti.</td>
+<td class="eng-col">And that is how the gradual cessation of perception is attained with awareness.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, poṭṭhapādā”ti.</td>
+<td class="eng-col">“That’s right, Poṭṭhapāda.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ekaññeva nu kho, bhante, bhagavā saññaggaṃ paññapeti, udāhu puthūpi saññagge paññapetī”ti?</td>
+<td class="eng-col">  “Does the Buddha describe just one peak of perception, or many?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ekampi kho ahaṃ, poṭṭhapāda, saññaggaṃ paññapemi, puthūpi saññagge paññapemī”ti.</td>
+<td class="eng-col">“I describe the peak of perception as both one and many.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yathā kathaṃ pana, bhante, bhagavā ekampi saññaggaṃ paññapeti, puthūpi saññagge paññapetī”ti?</td>
+<td class="eng-col">“But sir, how do you describe it as one peak and as many?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yathā yathā kho, poṭṭhapāda, nirodhaṃ phusati tathā tathāhaṃ saññaggaṃ paññapemi.</td>
+<td class="eng-col">“I describe the peak of perception according to the specific manner in which one reaches cessation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho ahaṃ, poṭṭhapāda, ekampi saññaggaṃ paññapemi, puthūpi saññagge paññapemī”ti.</td>
+<td class="eng-col">That’s how I describe the peak of perception as both one and many.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Saññā nu kho, bhante, paṭhamaṃ uppajjati, pacchā ñāṇaṃ, udāhu ñāṇaṃ paṭhamaṃ uppajjati, pacchā saññā, udāhu saññā ca ñāṇañca apubbaṃ acarimaṃ uppajjantī”ti?</td>
+<td class="eng-col">  “But sir, does perception arise first and knowledge afterwards? Or does knowledge arise first and perception afterwards? Or do they both arise at the same time?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saññā kho, poṭṭhapāda, paṭhamaṃ uppajjati, pacchā ñāṇaṃ, saññuppādā ca pana ñāṇuppādo hoti.</td>
+<td class="eng-col">“Perception arises first and knowledge afterwards. The arising of perception leads to the arising of knowledge.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evaṃ pajānāti:</td>
+<td class="eng-col">They understand:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idappaccayā kira me ñāṇaṃ udapādī’ti.</td>
+<td class="eng-col">‘My knowledge arose from a specific condition.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iminā kho etaṃ, poṭṭhapāda, pariyāyena veditabbaṃ—</td>
+<td class="eng-col">That is a way to understand how</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yathā saññā paṭhamaṃ uppajjati, pacchā ñāṇaṃ, saññuppādā ca pana ñāṇuppādo hotī”ti.</td>
+<td class="eng-col">perception arises first and knowledge afterwards; that the arising of perception leads to the arising of knowledge.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="9.1.3"></div> <div class="end-of-section" title="end of section [9.1.2 - Perception Arises With a Cause]"><small><i>end of section [9.1.2 - Perception Arises With a Cause]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-7256fe5099" id="l24h-7256fe5099"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="9.1.3">§1.3</abbr> – Perception and the Self</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">1.3. Saññāattakathā</td>
+<td class="eng-col">1.3. Perception and the Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saññā nu kho, bhante, purisassa attā, udāhu aññā saññā añño attā”ti?</td>
+<td class="eng-col">   “Sir, is perception a person’s self, or are perception and self different things?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kaṃ pana tvaṃ, poṭṭhapāda, attānaṃ paccesī”ti?</td>
+<td class="eng-col">“But Poṭṭhapāda, do you believe in a self?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Oḷārikaṃ kho ahaṃ, bhante, attānaṃ paccemi rūpiṃ cātumahābhūtikaṃ kabaḷīkārāhārabhakkhan”ti.</td>
+<td class="eng-col">“I believe in a substantial self, sir, which is physical, made up of the four primary elements, and consumes solid food.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Oḷāriko ca hi te, poṭṭhapāda, attā abhavissa rūpī cātumahābhūtiko kabaḷīkārāhārabhakkho. Evaṃ santaṃ kho te, poṭṭhapāda, aññāva saññā bhavissati añño attā.</td>
+<td class="eng-col">“Suppose there were such a substantial self, Poṭṭhapāda. In that case, perception would be one thing, the self another.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadamināpetaṃ, poṭṭhapāda, pariyāyena veditabbaṃ yathā aññāva saññā bhavissati añño attā.</td>
+<td class="eng-col">Here is another way to understand how perception and self are different things.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tiṭṭhateva sāyaṃ, poṭṭhapāda, oḷāriko attā rūpī cātumahābhūtiko kabaḷīkārāhārabhakkho, atha imassa purisassa aññā ca saññā uppajjanti, aññā ca saññā nirujjhanti.</td>
+<td class="eng-col">So long as that substantial self remains, still some perceptions arise in a person and others cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iminā kho etaṃ, poṭṭhapāda, pariyāyena veditabbaṃ yathā aññāva saññā bhavissati añño attā”ti.</td>
+<td class="eng-col">That is a way to understand how perception and self are different things.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Manomayaṃ kho ahaṃ, bhante, attānaṃ paccemi sabbaṅgapaccaṅgiṃ ahīnindriyan”ti.</td>
+<td class="eng-col">  “Sir, I believe in a mind-made self which is complete in all its various parts, not deficient in any faculty.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Manomayo ca hi te, poṭṭhapāda, attā abhavissa sabbaṅgapaccaṅgī ahīnindriyo, evaṃ santampi kho te, poṭṭhapāda, aññāva saññā bhavissati añño attā.</td>
+<td class="eng-col">“Suppose there were such a mind-made self, Poṭṭhapāda. In that case, perception would be one thing, the self another.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadamināpetaṃ, poṭṭhapāda, pariyāyena veditabbaṃ yathā aññāva saññā bhavissati añño attā.</td>
+<td class="eng-col">Here is another way to understand how perception and self are different things.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tiṭṭhateva sāyaṃ, poṭṭhapāda, manomayo attā sabbaṅgapaccaṅgī ahīnindriyo, atha imassa purisassa aññā ca saññā uppajjanti, aññā ca saññā nirujjhanti.</td>
+<td class="eng-col">So long as that mind-made self remains, still some perceptions arise in a person and others cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imināpi kho etaṃ, poṭṭhapāda, pariyāyena veditabbaṃ yathā aññāva saññā bhavissati añño attā”ti.</td>
+<td class="eng-col">That too is a way to understand how perception and self are different things.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Arūpiṃ kho ahaṃ, bhante, attānaṃ paccemi saññāmayan”ti.</td>
+<td class="eng-col">   “Sir, I believe in a non-physical self which is made of perception.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Arūpī ca hi te, poṭṭhapāda, attā abhavissa saññāmayo, evaṃ santampi kho te, poṭṭhapāda, aññāva saññā bhavissati añño attā.</td>
+<td class="eng-col">“Suppose there were such a non-physical self, Poṭṭhapāda. In that case, perception would be one thing, the self another.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadamināpetaṃ, poṭṭhapāda, pariyāyena veditabbaṃ yathā aññāva saññā bhavissati añño attā.</td>
+<td class="eng-col">Here is another way to understand how perception and self are different things.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tiṭṭhateva sāyaṃ, poṭṭhapāda, arūpī attā saññāmayo, atha imassa purisassa aññā ca saññā uppajjanti, aññā ca saññā nirujjhanti.</td>
+<td class="eng-col">So long as that non-physical self remains, still some perceptions arise in a person and others cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imināpi kho etaṃ, poṭṭhapāda, pariyāyena veditabbaṃ yathā aññāva saññā bhavissati añño attā”ti.</td>
+<td class="eng-col">That too is a way to understand how perception and self are different things.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sakkā panetaṃ, bhante, mayā ñātuṃ:</td>
+<td class="eng-col">  “But, sir, am I able to know whether</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saññā purisassa attā’ti vā ‘aññāva saññā añño attā’ti vā”ti?</td>
+<td class="eng-col">perception is a person’s self, or whether perception and self are different things?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dujjānaṃ kho etaṃ, poṭṭhapāda, tayā aññadiṭṭhikena aññakhantikena aññarucikena aññatrāyogena aññatrācariyakena:</td>
+<td class="eng-col">“It’s hard for you to understand this, since you have a different view, creed, belief, practice, and tradition.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saññā purisassa attā’ti vā, ‘aññāva saññā añño attāti’ vā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sacetaṃ, bhante, mayā dujjānaṃ aññadiṭṭhikena aññakhantikena aññarucikena aññatrāyogena aññatrācariyakena:</td>
+<td class="eng-col">  “Well, if that’s the case, sir,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saññā purisassa attā’ti vā, ‘aññāva saññā añño attā’ti vā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kiṃ pana, bhante, ‘sassato loko, idameva saccaṃ moghamaññan’”ti?</td>
+<td class="eng-col">then is this right: ‘The cosmos is eternal. This is the only truth, anything else is wrong’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, poṭṭhapāda, mayā:</td>
+<td class="eng-col">“This has not been declared by me, Poṭṭhapāda.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko, idameva saccaṃ moghamaññan’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ pana, bhante, ‘asassato loko, idameva saccaṃ moghamaññan’”ti?</td>
+<td class="eng-col">  “Then is this right: ‘The cosmos is not eternal. This is the only truth, anything else is wrong’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, poṭṭhapāda, mayā abyākataṃ:</td>
+<td class="eng-col">“This too has not been declared by me.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato loko, idameva saccaṃ moghamaññan’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ pana, bhante, ‘antavā loko … pe …</td>
+<td class="eng-col">   “Then is this right: ‘The cosmos is finite …’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘anantavā loko …</td>
+<td class="eng-col">‘The cosmos is infinite …’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘taṃ jīvaṃ taṃ sarīraṃ …</td>
+<td class="eng-col">‘The soul and the body are the same thing …’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aññaṃ jīvaṃ aññaṃ sarīraṃ …</td>
+<td class="eng-col">‘The soul and the body are different things …’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā …</td>
+<td class="eng-col">‘A Realized One exists after death …’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā …</td>
+<td class="eng-col">‘A Realized One doesn’t exist after death …’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā …</td>
+<td class="eng-col">‘A Realized One both exists and doesn’t exist after death …’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan’”ti?</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death. This is the only truth, anything else is wrong’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, poṭṭhapāda, mayā abyākataṃ:</td>
+<td class="eng-col">“This too has not been declared by me.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kasmā panetaṃ, bhante, bhagavatā abyākatan”ti?</td>
+<td class="eng-col">   “Why haven’t these things been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na hetaṃ, poṭṭhapāda, atthasaṃhitaṃ na dhammasaṃhitaṃ nādibrahmacariyakaṃ, na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattati,</td>
+<td class="eng-col">“Because they’re not beneficial or relevant to the fundamentals of the spiritual life. They don’t lead to disenchantment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tasmā etaṃ mayā abyākatan”ti.</td>
+<td class="eng-col">That’s why I haven’t declared them.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ pana, bhante, bhagavatā byākatan”ti?</td>
+<td class="eng-col">  “Then what has been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idaṃ dukkhanti kho, poṭṭhapāda, mayā byākataṃ. Ayaṃ dukkhasamudayoti kho, poṭṭhapāda, mayā byākataṃ. Ayaṃ dukkhanirodhoti kho, poṭṭhapāda, mayā byākataṃ. Ayaṃ dukkhanirodhagāminī paṭipadāti kho, poṭṭhapāda, mayā byākatan”ti.</td>
+<td class="eng-col">“I have declared this: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kasmā panetaṃ, bhante, bhagavatā byākatan”ti?</td>
+<td class="eng-col">  “Why have these things been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etañhi, poṭṭhapāda, atthasaṃhitaṃ, etaṃ dhammasaṃhitaṃ, etaṃ ādibrahmacariyakaṃ, etaṃ nibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati;</td>
+<td class="eng-col">“Because they are beneficial and relevant to the fundamentals of the spiritual life. They lead to disenchantment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tasmā etaṃ mayā byākatan”ti.</td>
+<td class="eng-col">That’s why I have declared them.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evametaṃ, bhagavā, evametaṃ, sugata.</td>
+<td class="eng-col">“That’s so true, Blessed One! That’s so true, Holy One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassadāni, bhante, bhagavā kālaṃ maññatī”ti.</td>
+<td class="eng-col">Please, sir, go at your convenience.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā uṭṭhāyāsanā pakkāmi.</td>
+<td class="eng-col">Then the Buddha got up from his seat and left.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho te paribbājakā acirapakkantassa bhagavato poṭṭhapādaṃ paribbājakaṃ samantato vācā sannitodakena sañjhabbharimakaṃsu:</td>
+<td class="eng-col">   Soon after the Buddha left, those wanderers gave Poṭṭhapāda a comprehensive tongue-lashing:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evameva panāyaṃ bhavaṃ poṭṭhapādo yaññadeva samaṇo gotamo bhāsati, taṃ tadevassa abbhanumodati:</td>
+<td class="eng-col">“No matter what the ascetic Gotama says, Poṭṭhapāda agrees with him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘evametaṃ, bhagavā, evametaṃ, sugatā’ti.</td>
+<td class="eng-col">‘That’s so true, Blessed One! That’s so true, Holy One!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho pana mayaṃ kiñci samaṇassa gotamassa ekaṃsikaṃ dhammaṃ desitaṃ ājānāma:</td>
+<td class="eng-col">We understand that the ascetic Gotama didn’t make any definitive statement at all regarding whether the cosmos is eternal and so on.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’ti vā, ‘asassato loko’ti vā, ‘antavā loko’ti vā, ‘anantavā loko’ti vā, ‘taṃ jīvaṃ taṃ sarīran’ti vā, ‘aññaṃ jīvaṃ aññaṃ sarīran’ti vā, ‘hoti tathāgato paraṃ maraṇā’ti vā, ‘na hoti tathāgato paraṃ maraṇā’ti vā, ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’ti vā, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti vā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, poṭṭhapādo paribbājako te paribbājake etadavoca:</td>
+<td class="eng-col"> When they said this, Poṭṭhapāda said to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ahampi kho, bho, na kiñci samaṇassa gotamassa ekaṃsikaṃ dhammaṃ desitaṃ ājānāmi:</td>
+<td class="eng-col">“I too understand that the ascetic Gotama didn’t make any definitive statement at all regarding whether the cosmos is eternal and so on.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’ti vā, ‘asassato loko’ti vā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti vā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api ca samaṇo gotamo bhūtaṃ tacchaṃ tathaṃ paṭipadaṃ paññapeti dhammaṭṭhitataṃ dhammaniyāmataṃ.</td>
+<td class="eng-col">Nevertheless, the practice that he describes is true, real, and accurate. It is the regularity of natural principles, the invariance of natural principles.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhūtaṃ kho pana tacchaṃ tathaṃ paṭipadaṃ paññapentassa dhammaṭṭhitataṃ dhammaniyāmataṃ, kathañhi nāma mādiso viññū samaṇassa gotamassa subhāsitaṃ subhāsitato nābbhanumodeyyā”ti?</td>
+<td class="eng-col">So how could a sensible person such as I not agree that what was well spoken by the ascetic Gotama was in fact well spoken?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="9.2"></div> <div class="end-of-section" title="end of section [9.1 - On the Wanderer Poṭṭhapāda]
+end of section [9.1.3 - Perception and the Self]"><small><i>end of section [9.1 - On the Wanderer Poṭṭhapāda]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h2" data-l24-acc-id="l24h-07e9ef4959" id="l24h-07e9ef4959"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">9.2 – On Citta Hatthisāriputta</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-0ff00e5df8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.2.1">9.2.1 - Things That Are Definitive</a></li><li class="l24-toc-li" data-l24-node-id="n-b36399b5c6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-48359f900d">9.2.2 - Three Kinds of Reincarnation</a></li><li class="l24-toc-li" data-l24-node-id="n-770af46d73"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-61f0788ac3">9.2.3 - The Ordination of Citta Hatthisāriputta</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Cittahatthisāriputtapoṭṭhapādavatthu</td>
+<td class="eng-col">2. On Citta Hatthisāriputta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho dvīhatīhassa accayena citto ca hatthisāriputto poṭṭhapādo ca paribbājako yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā citto hatthisāriputto bhagavantaṃ abhivādetvā ekamantaṃ nisīdi.</td>
+<td class="eng-col">   Then after two or three days had passed, Citta Hatthisāriputta and Poṭṭhapāda went to see the Buddha. Citta Hatthisāriputta bowed and sat down to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Poṭṭhapādo pana paribbājako bhagavatā saddhiṃ sammodi. Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi.</td>
+<td class="eng-col">But the wanderer Poṭṭhapāda exchanged greetings with the Buddha, and when the greetings and polite conversation were over, he sat down to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho poṭṭhapādo paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Poṭṭhapāda told the Buddha what had happened after he left. The Buddha said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“tadā maṃ, bhante, te paribbājakā acirapakkantassa bhagavato samantato vācāsannitodakena sañjhabbharimakaṃsu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘evameva panāyaṃ bhavaṃ poṭṭhapādo yaññadeva samaṇo gotamo bhāsati, taṃ tadevassa abbhanumodati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evametaṃ, bhagavā, evametaṃ, sugatā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho pana mayaṃ kiñci samaṇassa gotamassa ekaṃsikaṃ dhammaṃ desitaṃ ājānāma:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sassato loko”ti vā, “asassato loko”ti vā, “antavā loko”ti vā, “anantavā loko”ti vā, “taṃ jīvaṃ taṃ sarīran”ti vā, “aññaṃ jīvaṃ aññaṃ sarīran”ti vā, “hoti tathāgato paraṃ maraṇā”ti vā, “na hoti tathāgato paraṃ maraṇā”ti vā, “hoti ca na ca hoti tathāgato paraṃ maraṇā”ti vā, “neva hoti na na hoti tathāgato paraṃ maraṇā”ti vā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vuttāhaṃ, bhante, te paribbājake etadavocaṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahampi kho, bho, na kiñci samaṇassa gotamassa ekaṃsikaṃ dhammaṃ desitaṃ ājānāmi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sassato loko”ti vā, “asassato loko”ti vā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“neva hoti na na hoti tathāgato paraṃ maraṇā”ti vā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api ca samaṇo gotamo bhūtaṃ tacchaṃ tathaṃ paṭipadaṃ paññapeti dhammaṭṭhitataṃ dhammaniyāmataṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhūtaṃ kho pana tacchaṃ tathaṃ paṭipadaṃ paññapentassa dhammaṭṭhitataṃ dhammaniyāmataṃ, kathañhi nāma mādiso viññū samaṇassa gotamassa subhāsitaṃ subhāsitato nābbhanumodeyyā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sabbeva kho ete, poṭṭhapāda, paribbājakā andhā acakkhukā;</td>
+<td class="eng-col">  “All those wanderers, Poṭṭhapāda, are blind and sightless.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tvaṃyeva nesaṃ eko cakkhumā.</td>
+<td class="eng-col">You are the only one who sees.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃsikāpi hi kho, poṭṭhapāda, mayā dhammā desitā paññattā;</td>
+<td class="eng-col">For I have taught and pointed out both things that are definitive</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anekaṃsikāpi hi kho, poṭṭhapāda, mayā dhammā desitā paññattā.</td>
+<td class="eng-col">and things that are not definitive.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katame ca te, poṭṭhapāda, mayā anekaṃsikā dhammā desitā paññattā?</td>
+<td class="eng-col"> And what things have I taught and pointed out that are not definitive?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Sassato loko’ti kho, poṭṭhapāda, mayā anekaṃsiko dhammo desito paññatto;</td>
+<td class="eng-col">‘The cosmos is eternal’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato loko’ti kho, poṭṭhapāda, mayā anekaṃsiko dhammo desito paññatto;</td>
+<td class="eng-col">‘The cosmos is not eternal’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘antavā loko’ti kho, poṭṭhapāda … pe …</td>
+<td class="eng-col">‘The cosmos is finite’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘anantavā loko’ti kho, poṭṭhapāda …</td>
+<td class="eng-col">‘The cosmos is infinite’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘taṃ jīvaṃ taṃ sarīran’ti kho, poṭṭhapāda …</td>
+<td class="eng-col">‘The soul is the same thing as the body’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aññaṃ jīvaṃ aññaṃ sarīran’ti kho, poṭṭhapāda …</td>
+<td class="eng-col">‘The soul and the body are different things’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’ti kho, poṭṭhapāda …</td>
+<td class="eng-col">‘A Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na hoti tathāgato paraṃ maraṇā’ti kho, poṭṭhapāda …</td>
+<td class="eng-col">‘A Realized One doesn’t exist after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’ti kho, poṭṭhapāda …</td>
+<td class="eng-col">‘A Realized One both exists and doesn’t exist after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti kho, poṭṭhapāda, mayā anekaṃsiko dhammo desito paññatto.</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kasmā ca te, poṭṭhapāda, mayā anekaṃsikā dhammā desitā paññattā?</td>
+<td class="eng-col"> And why haven’t I taught and pointed out such things that are not definitive?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na hete, poṭṭhapāda, atthasaṃhitā na dhammasaṃhitā na ādibrahmacariyakā na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattanti.</td>
+<td class="eng-col">Because those things aren’t beneficial or relevant to the fundamentals of the spiritual life. They don’t lead to disenchantment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā te mayā anekaṃsikā dhammā desitā paññattā.</td>
+<td class="eng-col">That’s why I haven’t taught and pointed them out.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="9.2.1" id="9.2.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="9.2.1">§2.1</abbr> – Things That Are Definitive</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">2.1. Ekaṃsikadhammā</td>
+<td class="eng-col">2.1. Things That Are Definitive</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame ca te, poṭṭhapāda, mayā ekaṃsikā dhammā desitā paññattā?</td>
+<td class="eng-col">  And what things have I taught and pointed out that are definitive?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ dukkhanti kho, poṭṭhapāda, mayā ekaṃsiko dhammo desito paññatto.</td>
+<td class="eng-col">‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ dukkhasamudayoti kho, poṭṭhapāda, mayā ekaṃsiko dhammo desito paññatto.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ dukkhanirodhoti kho, poṭṭhapāda, mayā ekaṃsiko dhammo desito paññatto.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ dukkhanirodhagāminī paṭipadāti kho, poṭṭhapāda, mayā ekaṃsiko dhammo desito paññatto.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kasmā ca te, poṭṭhapāda, mayā ekaṃsikā dhammā desitā paññattā?</td>
+<td class="eng-col"> And why have I taught and pointed out such things that are definitive?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ete hi, poṭṭhapāda, atthasaṃhitā, ete dhammasaṃhitā, ete ādibrahmacariyakā ete nibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattanti.</td>
+<td class="eng-col">Because they are beneficial and relevant to the fundamentals of the spiritual life. They lead to disenchantment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā te mayā ekaṃsikā dhammā desitā paññattā.</td>
+<td class="eng-col">That’s why I have taught and pointed them out.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Santi, poṭṭhapāda, eke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">  There are some ascetics and brahmins who have this doctrine and view:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ekantasukhī attā hoti arogo paraṃ maraṇā’ti.</td>
+<td class="eng-col">‘The self is exclusively happy and is sound after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ upasaṅkamitvā evaṃ vadāmi:</td>
+<td class="eng-col">I go up to them and say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saccaṃ kira tumhe āyasmanto evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">‘Is it really true that this is the venerables’ view?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ekantasukhī attā hoti arogo paraṃ maraṇā”’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ce me evaṃ puṭṭhā ‘āmā’ti paṭijānanti.</td>
+<td class="eng-col">And they answer, ‘Yes’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col">I say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘api pana tumhe āyasmanto ekantasukhaṃ lokaṃ jānaṃ passaṃ viharathā’ti?</td>
+<td class="eng-col">‘But do you meditate knowing and seeing an exclusively happy world?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭhā ‘no’ti vadanti.</td>
+<td class="eng-col">Asked this, they say, ‘No.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tyāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col"> I say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘api pana tumhe āyasmanto ekaṃ vā rattiṃ ekaṃ vā divasaṃ upaḍḍhaṃ vā rattiṃ upaḍḍhaṃ vā divasaṃ ekantasukhiṃ attānaṃ sañjānāthā’ti?</td>
+<td class="eng-col">‘But have you perceived an exclusively happy self for a single day or night, or even half a day or night?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭhā ‘no’ti vadanti.</td>
+<td class="eng-col">Asked this, they say, ‘No.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tyāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col"> I say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘api pana tumhe āyasmanto jānātha:</td>
+<td class="eng-col">‘But do you know</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ maggo ayaṃ paṭipadā ekantasukhassa lokassa sacchikiriyāyā”’ti?</td>
+<td class="eng-col">a path and a practice to realize an exclusively happy world?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭhā ‘no’ti vadanti.</td>
+<td class="eng-col">Asked this, they say, ‘No.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tyāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col">  I say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘api pana tumhe āyasmanto yā tā devatā ekantasukhaṃ lokaṃ upapannā, tāsaṃ bhāsamānānaṃ saddaṃ suṇātha:</td>
+<td class="eng-col">‘But have you ever heard the voice of the deities reborn in an exclusively happy world saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“suppaṭipannāttha, mārisā, ujuppaṭipannāttha, mārisā, ekantasukhassa lokassa sacchikiriyāya;</td>
+<td class="eng-col">“Practice well, dear sirs, practice directly so as to realize an exclusively happy world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mayampi hi, mārisā, evaṃpaṭipannā ekantasukhaṃ lokaṃ upapannā”’ti?</td>
+<td class="eng-col">For this is how we practiced, and we were reborn in an exclusively happy world”?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭhā ‘no’ti vadanti.</td>
+<td class="eng-col">Asked this, they say, ‘No.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda,</td>
+<td class="eng-col"> What do you think, Poṭṭhapāda?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nanu evaṃ sante tesaṃ samaṇabrāhmaṇānaṃ appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti?</td>
+<td class="eng-col">This being so, doesn’t what they say turn out to have no demonstrable basis?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tesaṃ samaṇabrāhmaṇānaṃ appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti.</td>
+<td class="eng-col">“Clearly that’s the case, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Seyyathāpi, poṭṭhapāda, puriso evaṃ vadeyya:</td>
+<td class="eng-col">  “Suppose, Poṭṭhapāda, a man were to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ yā imasmiṃ janapade janapadakalyāṇī, taṃ icchāmi taṃ kāmemī’ti.</td>
+<td class="eng-col">‘Whoever the finest lady in the land is, it is her that I want, her that I desire!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ evaṃ vadeyyuṃ:</td>
+<td class="eng-col">They’d say to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho purisa, yaṃ tvaṃ janapadakalyāṇiṃ icchasi kāmesi, jānāsi taṃ janapadakalyāṇiṃ khattiyī vā brāhmaṇī vā vessī vā suddī vā’ti?</td>
+<td class="eng-col">‘Mister, that finest lady in the land who you desire—do you know whether she’s an aristocrat, a brahmin, a merchant, or a worker?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭho ‘no’ti vadeyya.</td>
+<td class="eng-col">Asked this, he’d say, ‘No.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ evaṃ vadeyyuṃ:</td>
+<td class="eng-col">They’d say to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho purisa, yaṃ tvaṃ janapadakalyāṇiṃ icchasi kāmesi, jānāsi taṃ janapadakalyāṇiṃ evaṃnāmā evaṅgottāti vā, dīghā vā rassā vā majjhimā vā kāḷī vā sāmā vā maṅguracchavī vāti, amukasmiṃ gāme vā nigame vā nagare vā’ti?</td>
+<td class="eng-col">‘Mister, that finest lady in the land who you desire—do you know her name or clan? Whether she’s tall or short or medium? Whether her skin is black, brown, or tawny? What village, town, or city she comes from?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭho ‘no’ti vadeyya.</td>
+<td class="eng-col">Asked this, he’d say, ‘No.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ evaṃ vadeyyuṃ:</td>
+<td class="eng-col">They’d say to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho purisa, yaṃ tvaṃ na jānāsi na passasi, taṃ tvaṃ icchasi kāmesī’ti?</td>
+<td class="eng-col">‘Mister, do you desire someone who you’ve never even known or seen?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭho ‘āmā’ti vadeyya.</td>
+<td class="eng-col">Asked this, he’d say, ‘Yes.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda,</td>
+<td class="eng-col"> What do you think, Poṭṭhapāda?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nanu evaṃ sante tassa purisassa appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti?</td>
+<td class="eng-col">This being so, doesn’t that man’s statement turn out to have no demonstrable basis?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tassa purisassa appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti.</td>
+<td class="eng-col">“Clearly that’s the case, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evameva kho, poṭṭhapāda, ye te samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">   “In the same way, the ascetics and brahmins who have those various doctrines and views …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ekantasukhī attā hoti arogo paraṃ maraṇā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ upasaṅkamitvā evaṃ vadāmi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saccaṃ kira tumhe āyasmanto evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ekantasukhī attā hoti arogo paraṃ maraṇā”’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ce me evaṃ puṭṭhā ‘āmā’ti paṭijānanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘api pana tumhe āyasmanto ekantasukhaṃ lokaṃ jānaṃ passaṃ viharathā’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭhā ‘no’ti vadanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda, nanu evaṃ sante tesaṃ samaṇabrāhmaṇānaṃ appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti?</td>
+<td class="eng-col"> Doesn’t what they say turn out to have no demonstrable basis?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tesaṃ samaṇabrāhmaṇānaṃ appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti.</td>
+<td class="eng-col">“Clearly that’s the case, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Seyyathāpi, poṭṭhapāda, puriso cātumahāpathe nisseṇiṃ kareyya pāsādassa ārohaṇāya.</td>
+<td class="eng-col">  “Suppose a man was to build a ladder at the crossroads for climbing up to a stilt longhouse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ evaṃ vadeyyuṃ:</td>
+<td class="eng-col">They’d say to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho purisa, yassa tvaṃ pāsādassa ārohaṇāya nisseṇiṃ karosi, jānāsi taṃ pāsādaṃ puratthimāya vā disāya dakkhiṇāya vā disāya pacchimāya vā disāya uttarāya vā disāya ucco vā nīco vā majjhimo vā’ti?</td>
+<td class="eng-col">‘Mister, that stilt longhouse that you’re building a ladder for—do you know whether it’s to the north, south, east, or west? Or whether it’s tall or short or medium?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭho ‘no’ti vadeyya.</td>
+<td class="eng-col">Asked this, he’d say, ‘No.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ evaṃ vadeyyuṃ:</td>
+<td class="eng-col">They’d say to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho purisa, yaṃ tvaṃ na jānāsi na passasi, tassa tvaṃ pāsādassa ārohaṇāya nisseṇiṃ karosī’ti?</td>
+<td class="eng-col">‘Mister, are you building a ladder for a longhouse that you’ve never even known or seen?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭho ‘āmā’ti vadeyya.</td>
+<td class="eng-col">Asked this, he’d say, ‘Yes.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda,</td>
+<td class="eng-col"> What do you think, Poṭṭhapāda?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nanu evaṃ sante tassa purisassa appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti?</td>
+<td class="eng-col">This being so, doesn’t that man’s statement turn out to have no demonstrable basis?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tassa purisassa appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti.</td>
+<td class="eng-col">“Clearly that’s the case, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evameva kho, poṭṭhapāda, ye te samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">   “In the same way, the ascetics and brahmins who have those various doctrines and views …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ekantasukhī attā hoti arogo paraṃ maraṇā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ upasaṅkamitvā evaṃ vadāmi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saccaṃ kira tumhe āyasmanto evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ekantasukhī attā hoti arogo paraṃ maraṇā”’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ce me evaṃ puṭṭhā ‘āmā’ti paṭijānanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ evaṃ vadāmi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘api pana tumhe āyasmanto ekantasukhaṃ lokaṃ jānaṃ passaṃ viharathā’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti puṭṭhā ‘no’ti vadanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda, nanu evaṃ sante tesaṃ samaṇabrāhmaṇānaṃ appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti?</td>
+<td class="eng-col"> Doesn’t what they say turn out to have no demonstrable basis?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tesaṃ samaṇabrāhmaṇānaṃ appāṭihīrakataṃ bhāsitaṃ sampajjatī”ti.</td>
+<td class="eng-col">“Clearly that’s the case, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="9.2.2"></div> <div class="end-of-section" title="end of section [9.2.1 - Things That Are Definitive]"><small><i>end of section [9.2.1 - Things That Are Definitive]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-48359f900d" id="l24h-48359f900d"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="9.2.2">§2.2</abbr> – Three Kinds of Reincarnation</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">2.2. Tayoattapaṭilābha</td>
+<td class="eng-col">2.2. Three Kinds of Reincarnation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tayo kho me, poṭṭhapāda, attapaṭilābhā—</td>
+<td class="eng-col">  “Poṭṭhapāda, there are these three kinds of reincarnation:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">oḷāriko attapaṭilābho, manomayo attapaṭilābho, arūpo attapaṭilābho.</td>
+<td class="eng-col">a substantial reincarnation, a mind-made reincarnation, and a non-physical reincarnation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, poṭṭhapāda, oḷāriko attapaṭilābho?</td>
+<td class="eng-col">And what is a substantial reincarnation?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpī cātumahābhūtiko kabaḷīkārāhārabhakkho, ayaṃ oḷāriko attapaṭilābho.</td>
+<td class="eng-col">It is physical, made up of the four primary elements, and consumes solid food.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo manomayo attapaṭilābho?</td>
+<td class="eng-col">What is a mind-made reincarnation?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpī manomayo sabbaṅgapaccaṅgī ahīnindriyo, ayaṃ manomayo attapaṭilābho.</td>
+<td class="eng-col">It is physical, mind-made, complete in all its various parts, not deficient in any faculty.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo arūpo attapaṭilābho?</td>
+<td class="eng-col">What is a non-physical reincarnation?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Arūpī saññāmayo, ayaṃ arūpo attapaṭilābho.</td>
+<td class="eng-col">It is non-physical, made of perception.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Oḷārikassapi kho ahaṃ, poṭṭhapāda, attapaṭilābhassa pahānāya dhammaṃ desemi:</td>
+<td class="eng-col">   I teach the Dhamma for the giving up of these three kinds of reincarnation:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yathāpaṭipannānaṃ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā’ti.</td>
+<td class="eng-col">‘When you practice accordingly, corrupting qualities will be given up in you and cleansing qualities will grow. You’ll enter and remain in the fullness and abundance of wisdom, having realized it with your own insight in this very life.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Siyā kho pana te, poṭṭhapāda, evamassa:</td>
+<td class="eng-col">Poṭṭhapāda, you might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissati, dukkho ca kho vihāro’ti.</td>
+<td class="eng-col">‘Corrupting qualities will be given up and cleansing qualities will grow. One will enter and remain in the fullness and abundance of wisdom, having realized it with one’s own insight in this very life. But such a life is suffering.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panetaṃ, poṭṭhapāda, evaṃ daṭṭhabbaṃ.</td>
+<td class="eng-col">But you should not see it like this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅkilesikā ceva dhammā pahīyissanti, vodāniyā ca dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissati, pāmujjañceva bhavissati pīti ca passaddhi ca sati ca sampajaññañca sukho ca vihāro.</td>
+<td class="eng-col">Corrupting qualities will be given up and cleansing qualities will grow. One will enter and remain in the fullness and abundance of wisdom, having realized it with one’s own insight in this very life. And there will be only joy and happiness, pacification, rememberfulness and awareness. Such a life is pleasureful.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pare ce, poṭṭhapāda, amhe evaṃ puccheyyuṃ:</td>
+<td class="eng-col">  If others should ask us:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘katamo pana so, āvuso, oḷāriko attapaṭilābho, yassa tumhe pahānāya dhammaṃ desetha, yathāpaṭipannānaṃ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā’ti, tesaṃ mayaṃ evaṃ puṭṭhā evaṃ byākareyyāma:</td>
+<td class="eng-col">‘But reverends, what is that substantial reincarnation?’ We’d answer like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ vā so, āvuso, oḷāriko attapaṭilābho, yassa mayaṃ pahānāya dhammaṃ desema, yathāpaṭipannānaṃ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā’ti.</td>
+<td class="eng-col">‘This is that substantial reincarnation.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pare ce, poṭṭhapāda, amhe evaṃ puccheyyuṃ:</td>
+<td class="eng-col">   If others should ask us:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘katamo pana so, āvuso, manomayo attapaṭilābho, yassa tumhe pahānāya dhammaṃ desetha, yathāpaṭipannānaṃ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā’ti?</td>
+<td class="eng-col">‘But reverends, what is that mind-made reincarnation?’ We’d answer like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ mayaṃ evaṃ puṭṭhā evaṃ byākareyyāma:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ vā so, āvuso, manomayo attapaṭilābho yassa mayaṃ pahānāya dhammaṃ desema, yathāpaṭipannānaṃ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā’ti.</td>
+<td class="eng-col">‘This is that mind-made reincarnation.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pare ce, poṭṭhapāda, amhe evaṃ puccheyyuṃ:</td>
+<td class="eng-col">  If others should ask us:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘katamo pana so, āvuso, arūpo attapaṭilābho, yassa tumhe pahānāya dhammaṃ desetha, yathāpaṭipannānaṃ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā’ti?</td>
+<td class="eng-col">‘But reverends, what is that non-physical reincarnation?’ We’d answer like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ mayaṃ evaṃ puṭṭhā evaṃ byākareyyāma:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ vā so, āvuso, arūpo attapaṭilābho yassa mayaṃ pahānāya dhammaṃ desema, yathāpaṭipannānaṃ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā’ti.</td>
+<td class="eng-col">‘This is that non-physical reincarnation.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda,</td>
+<td class="eng-col"> What do you think, Poṭṭhapāda?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nanu evaṃ sante sappāṭihīrakataṃ bhāsitaṃ sampajjatī”ti?</td>
+<td class="eng-col">This being so, doesn’t that statement turn out to have a demonstrable basis?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante sappāṭihīrakataṃ bhāsitaṃ sampajjatī”ti.</td>
+<td class="eng-col">“Clearly that’s the case, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Seyyathāpi, poṭṭhapāda, puriso nisseṇiṃ kareyya pāsādassa ārohaṇāya tasseva pāsādassa heṭṭhā.</td>
+<td class="eng-col">  “Suppose a man were to build a ladder for climbing up to a stilt longhouse right underneath that longhouse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ evaṃ vadeyyuṃ:</td>
+<td class="eng-col">They’d say to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho purisa, yassa tvaṃ pāsādassa ārohaṇāya nisseṇiṃ karosi, jānāsi taṃ pāsādaṃ, puratthimāya vā disāya dakkhiṇāya vā disāya pacchimāya vā disāya uttarāya vā disāya ucco vā nīco vā majjhimo vā’ti?</td>
+<td class="eng-col">‘Mister, that stilt longhouse that you’re building a ladder for—do you know whether it’s to the north, south, east, or west? Or whether it’s tall or short or medium?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evaṃ vadeyya:</td>
+<td class="eng-col">He’d say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ vā so, āvuso, pāsādo, yassāhaṃ ārohaṇāya nisseṇiṃ karomi, tasseva pāsādassa heṭṭhā’ti.</td>
+<td class="eng-col">‘This is that stilt longhouse for which I’m building a ladder, right underneath it.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, poṭṭhapāda,</td>
+<td class="eng-col"> What do you think, Poṭṭhapāda?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nanu evaṃ sante tassa purisassa sappāṭihīrakataṃ bhāsitaṃ sampajjatī”ti?</td>
+<td class="eng-col">This being so, doesn’t that man’s statement turn out to have a demonstrable basis?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tassa purisassa sappāṭihīrakataṃ bhāsitaṃ sampajjatī”ti.</td>
+<td class="eng-col">“Clearly that’s the case, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, citto hatthisāriputto bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  When the Buddha had spoken, Citta Hatthisāriputta said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yasmiṃ, bhante, samaye oḷāriko attapaṭilābho hoti, moghassa tasmiṃ samaye manomayo attapaṭilābho hoti, mogho arūpo attapaṭilābho hoti;</td>
+<td class="eng-col">“Sir, while in a substantial reincarnation, are the mind-made and non-physical reincarnations fictitious,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">oḷāriko vāssa attapaṭilābho tasmiṃ samaye sacco hoti.</td>
+<td class="eng-col">and only the substantial reincarnation real?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, bhante, samaye manomayo attapaṭilābho hoti, moghassa tasmiṃ samaye oḷāriko attapaṭilābho hoti, mogho arūpo attapaṭilābho hoti;</td>
+<td class="eng-col">While in a mind-made reincarnation, are the substantial and non-physical reincarnations fictitious,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manomayo vāssa attapaṭilābho tasmiṃ samaye sacco hoti.</td>
+<td class="eng-col">and only the mind-made reincarnation real?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, bhante, samaye arūpo attapaṭilābho hoti, moghassa tasmiṃ samaye oḷāriko attapaṭilābho hoti, mogho manomayo attapaṭilābho hoti;</td>
+<td class="eng-col">While in a non-physical reincarnation, are the substantial and mind-made reincarnations fictitious,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">arūpo vāssa attapaṭilābho tasmiṃ samaye sacco hotī”ti.</td>
+<td class="eng-col">and only the non-physical reincarnation real?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yasmiṃ, citta, samaye oḷāriko attapaṭilābho hoti, neva tasmiṃ samaye manomayo attapaṭilābhoti saṅkhaṃ gacchati, na arūpo attapaṭilābhoti saṅkhaṃ gacchati;</td>
+<td class="eng-col">   “While in a substantial reincarnation, it’s not referred to as a mind-made or non-physical reincarnation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">oḷāriko attapaṭilābhotveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col">only as a substantial reincarnation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, citta, samaye manomayo attapaṭilābho hoti, neva tasmiṃ samaye oḷāriko attapaṭilābhoti saṅkhaṃ gacchati, na arūpo attapaṭilābhoti saṅkhaṃ gacchati;</td>
+<td class="eng-col">While in a mind-made reincarnation, it’s not referred to as a substantial or non-physical reincarnation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manomayo attapaṭilābhotveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col">only as a mind-made reincarnation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, citta, samaye arūpo attapaṭilābho hoti, neva tasmiṃ samaye oḷāriko attapaṭilābhoti saṅkhaṃ gacchati, na manomayo attapaṭilābhoti saṅkhaṃ gacchati;</td>
+<td class="eng-col">While in a non-physical reincarnation, it’s not referred to as a substantial or mind-made reincarnation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">arūpo attapaṭilābhotveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col">only as a non-physical reincarnation.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sace taṃ, citta, evaṃ puccheyyuṃ:</td>
+<td class="eng-col"> Citta, suppose they were to ask you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahosi tvaṃ atītamaddhānaṃ, na tvaṃ nāhosi;</td>
+<td class="eng-col">‘Did you exist in the past?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhavissasi tvaṃ anāgatamaddhānaṃ, na tvaṃ na bhavissasi;</td>
+<td class="eng-col">Will you exist in the future?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthi tvaṃ etarahi, na tvaṃ natthī’ti.</td>
+<td class="eng-col">Do you exist now?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ puṭṭho tvaṃ, citta, kinti byākareyyāsī”ti?</td>
+<td class="eng-col">How would you answer?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sace maṃ, bhante, evaṃ puccheyyuṃ:</td>
+<td class="eng-col"> “Sir, if they were to ask me this,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahosi tvaṃ atītamaddhānaṃ, na tvaṃ na ahosi;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhavissasi tvaṃ anāgatamaddhānaṃ, na tvaṃ na bhavissasi;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthi tvaṃ etarahi, na tvaṃ natthī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ puṭṭho ahaṃ, bhante, evaṃ byākareyyaṃ:</td>
+<td class="eng-col">I’d answer like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahosāhaṃ atītamaddhānaṃ, nāhaṃ na ahosiṃ;</td>
+<td class="eng-col">‘I existed in the past.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhavissāmahaṃ anāgatamaddhānaṃ, nāhaṃ na bhavissāmi;</td>
+<td class="eng-col">I will exist in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthāhaṃ etarahi, nāhaṃ natthī’ti.</td>
+<td class="eng-col">I exist now.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ puṭṭho ahaṃ, bhante, evaṃ byākareyyan”ti.</td>
+<td class="eng-col">That’s how I’d answer.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sace pana taṃ, citta, evaṃ puccheyyuṃ:</td>
+<td class="eng-col">  “But Citta, suppose they were to ask you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo te ahosi atīto attapaṭilābho, sova te attapaṭilābho sacco, mogho anāgato, mogho paccuppanno?</td>
+<td class="eng-col">‘Is the reincarnation you had in the past your only real one, and those of the future and present fictitious?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo te bhavissati anāgato attapaṭilābho, sova te attapaṭilābho sacco, mogho atīto, mogho paccuppanno?</td>
+<td class="eng-col">Is the reincarnation you will have in the future your only real one, and those of the past and present fictitious?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo te etarahi paccuppanno attapaṭilābho, sova te attapaṭilābho sacco, mogho atīto, mogho anāgato’ti.</td>
+<td class="eng-col">Is the reincarnation you have now your only real one, and those of the past and future fictitious?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ puṭṭho tvaṃ, citta, kinti byākareyyāsī”ti?</td>
+<td class="eng-col">How would you answer?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sace pana maṃ, bhante, evaṃ puccheyyuṃ:</td>
+<td class="eng-col">  “Sir, if they were to ask me this,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo te ahosi atīto attapaṭilābho, sova te attapaṭilābho sacco, mogho anāgato, mogho paccuppanno.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo te bhavissati anāgato attapaṭilābho, sova te attapaṭilābho sacco, mogho atīto, mogho paccuppanno.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo te etarahi paccuppanno attapaṭilābho, sova te attapaṭilābho sacco, mogho atīto, mogho anāgato’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ puṭṭho ahaṃ, bhante, evaṃ byākareyyaṃ:</td>
+<td class="eng-col">I’d answer like this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo me ahosi atīto attapaṭilābho, sova me attapaṭilābho tasmiṃ samaye sacco ahosi, mogho anāgato, mogho paccuppanno.</td>
+<td class="eng-col">‘The reincarnation I had in the past was real at that time, and those of the future and present fictitious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo me bhavissati anāgato attapaṭilābho, sova me attapaṭilābho tasmiṃ samaye sacco bhavissati, mogho atīto, mogho paccuppanno.</td>
+<td class="eng-col">The reincarnation I will have in the future will be real at the time, and those of the past and present fictitious.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo me etarahi paccuppanno attapaṭilābho, sova me attapaṭilābho sacco, mogho atīto, mogho anāgato’ti.</td>
+<td class="eng-col">The reincarnation I have now is real at this time, and those of the past and future fictitious.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ puṭṭho ahaṃ, bhante, evaṃ byākareyyan”ti.</td>
+<td class="eng-col">That’s how I’d answer.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evameva kho, citta, yasmiṃ samaye oḷāriko attapaṭilābho hoti, neva tasmiṃ samaye manomayo attapaṭilābhoti saṅkhaṃ gacchati, na arūpo attapaṭilābhoti saṅkhaṃ gacchati.</td>
+<td class="eng-col">  “In the same way, while in any one of the three reincarnations, it’s not referred to as the other two, only under its own name.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Oḷāriko attapaṭilābhotveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, citta, samaye manomayo attapaṭilābho hoti … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yasmiṃ, citta, samaye arūpo attapaṭilābho hoti, neva tasmiṃ samaye oḷāriko attapaṭilābhoti saṅkhaṃ gacchati, na manomayo attapaṭilābhoti saṅkhaṃ gacchati;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">arūpo attapaṭilābhotveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, citta, gavā khīraṃ, khīramhā dadhi, dadhimhā navanītaṃ, navanītamhā sappi, sappimhā sappimaṇḍo.</td>
+<td class="eng-col">   From a cow comes milk, from milk comes curds, from curds come butter, from butter comes ghee, and from ghee comes cream of ghee. And the cream of ghee is said to be the best of these.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye khīraṃ hoti, neva tasmiṃ samaye dadhīti saṅkhaṃ gacchati, na navanītanti saṅkhaṃ gacchati, na sappīti saṅkhaṃ gacchati, na sappimaṇḍoti saṅkhaṃ gacchati;</td>
+<td class="eng-col">While it’s milk, it’s not referred to as curds, butter, ghee, or cream of ghee.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khīrantveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col">It’s only referred to as milk.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ samaye dadhi hoti … pe …</td>
+<td class="eng-col">While it’s curd</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">navanītaṃ hoti …</td>
+<td class="eng-col">or butter</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sappi hoti …</td>
+<td class="eng-col">or ghee</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sappimaṇḍo hoti, neva tasmiṃ samaye khīranti saṅkhaṃ gacchati, na dadhīti saṅkhaṃ gacchati, na navanītanti saṅkhaṃ gacchati, na sappīti saṅkhaṃ gacchati;</td>
+<td class="eng-col">or cream of ghee, it’s not referred to as anything else,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sappimaṇḍotveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col">only under its own name.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, citta, yasmiṃ samaye oḷāriko attapaṭilābho hoti … pe …</td>
+<td class="eng-col">In the same way, while in any one of the three reincarnations, it’s not referred to as the other two, only under its own name.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yasmiṃ, citta, samaye manomayo attapaṭilābho hoti … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yasmiṃ, citta, samaye arūpo attapaṭilābho hoti, neva tasmiṃ samaye oḷāriko attapaṭilābhoti saṅkhaṃ gacchati, na manomayo attapaṭilābhoti saṅkhaṃ gacchati;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">arūpo attapaṭilābhotveva tasmiṃ samaye saṅkhaṃ gacchati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imā kho, citta, lokasamaññā lokaniruttiyo lokavohārā lokapaññattiyo, yāhi tathāgato voharati aparāmasan”ti.</td>
+<td class="eng-col">These are the world’s usages, terms, expressions, and descriptions, which the Realized One uses without misapprehending them.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, poṭṭhapādo paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  When he had spoken, the wanderer Poṭṭhapāda said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“abhikkantaṃ, bhante, abhikkantaṃ, bhante.</td>
+<td class="eng-col">“Excellent, sir! Excellent!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya: ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṃ bhagavatā anekapariyāyena dhammo pakāsito.</td>
+<td class="eng-col">As if he were righting the overturned, or revealing the hidden, or pointing out the path to the lost, or lighting a lamp in the dark so people with good eyes can see what’s there, so too the Buddha has made the teaching clear in many ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esāhaṃ, bhante, bhagavantaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅghañca.</td>
+<td class="eng-col">I go for refuge to the Buddha, to the teaching, and to the monk Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upāsakaṃ maṃ bhagavā dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatan”ti.</td>
+<td class="eng-col">From this day forth, may the Buddha remember me as a lay follower who has gone for refuge for life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="9.2.3"></div> <div class="end-of-section" title="end of section [9.2.2 - Three Kinds of Reincarnation]"><small><i>end of section [9.2.2 - Three Kinds of Reincarnation]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-61f0788ac3" id="l24h-61f0788ac3"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="9.2.3">§2.3</abbr> – The Ordination of Citta Hatthisāriputta</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">2.3. Cittahatthisāriputtaupasampadā</td>
+<td class="eng-col">2.3. The Ordination of Citta Hatthisāriputta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Citto pana hatthisāriputto bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  But Citta Hatthisāriputta said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“abhikkantaṃ, bhante, abhikkantaṃ, bhante.</td>
+<td class="eng-col">“Excellent, sir! Excellent!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya: ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṃ bhagavatā anekapariyāyena dhammo pakāsito.</td>
+<td class="eng-col">As if he were righting the overturned, or revealing the hidden, or pointing out the path to the lost, or lighting a lamp in the dark so people with good eyes can see what’s there, so too the Buddha has made the teaching clear in many ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esāhaṃ, bhante, bhagavantaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅghañca.</td>
+<td class="eng-col">I go for refuge to the Buddha, to the teaching, and to the monk Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Labheyyāhaṃ, bhante, bhagavato santike pabbajjaṃ, labheyyaṃ upasampadan”ti.</td>
+<td class="eng-col">Sir, may I receive the going forth, the ordination in the Buddha’s presence?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Alattha kho citto hatthisāriputto bhagavato santike pabbajjaṃ, alattha upasampadaṃ.</td>
+<td class="eng-col">   And Citta Hatthisāriputta received the going forth, the ordination in the Buddha’s presence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Acirūpasampanno kho panāyasmā citto hatthisāriputto eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto na cirasseva—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti, tadanuttaraṃ—brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja vihāsi.</td>
+<td class="eng-col">Not long after his ordination, Venerable Citta Hatthisāriputta, living alone, withdrawn, diligent, keen, and resolute, soon realized the supreme end of the spiritual path in this very life. He lived having achieved with his own insight the goal for which people from good families rightly go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthAttāyā”ti abbhaññāsi.</td>
+<td class="eng-col">He understood: “Rebirth is ended; the spiritual journey has been completed; what had to be done has been done; there is no return to any state of existence.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññataro kho panāyasmā citto hatthisāriputto arahataṃ ahosīti.</td>
+<td class="eng-col">And Venerable Citta Hatthisāriputta became one of the perfected.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [9 – DN 9 Poṭṭhapāda: with Poṭṭhapāda]
+end of section [9.2 - On Citta Hatthisāriputta]"><small><i>end of section [9 – DN 9 Poṭṭhapāda: with Poṭṭhapāda]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

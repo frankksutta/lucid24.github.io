@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>MN-q: Majjhima Nikāya</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#108" title="108 - Gopakamoggallāna-sutta: With Gopaka Moggallāna">108 - Gopakamoggallāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr edition="" nik="" power="" title="Majjhima" user=""> <span id="sutta-nav-hijack-target">MN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="108" id="108"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">MN 108 Gopaka-moggallāna</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-4a17935ba6"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#l24h-e024c9e06d">With Moggallāna the Guardian</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-7057ce7bd7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c2b3840732">( types of jhāna that are not praised: 5niv )</a></li><li class="l24-toc-li" data-l24-node-id="n-f872a65dc8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-e72f684e22">( types of jhāna that are praised: 4j )</a></li></ul></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqMIv5qxFOcxWG4szxp2J7Rtevb1SPf6JXrDDDTIG3Rg6GRgf-N2jUcrBpvgwuXKrs-741A2_b-XsKmOByXaDvGo-f0kK_Cr1UkT8lfLd6jftTRDWud-9SAOgjW672UcCq1owxd11cfh9Yw901nLtpFocm9gad-2ke4c8EPNfeRWaO7SBmR8M4dcoB2eI/s320/m1.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/> <div> <p></p> </div> </div><br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="l24h-e024c9e06d" id="l24h-e024c9e06d"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">With Moggallāna the Guardian</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-f8cade9831"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c2b3840732">( types of jhāna that are not praised: 5niv )</a></li><li class="l24-toc-li" data-l24-node-id="n-4c8acd4174"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-e72f684e22">( types of jhāna that are praised: 4j )</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col">(源自B. Sujato 2018/12)</td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">   So I have heard.</td>
+<td class="chinese-col">我曾这样听说：</td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ āyasmā ānando rājagahe viharati veḷuvane kalandakanivāpe aciraparinibbute bhagavati.</td>
+<td class="eng-col">At one time Venerable Ānanda was staying near Rājagaha, in the Bamboo Grove, the squirrels’ feeding ground. It was not long after the Buddha had become fully nirvana'd.</td>
+<td class="chinese-col">那时，阿难尊者住在王舍城附近的竹林精舍，那是松鼠的饲养地。那时佛陀涅槃不久。</td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena rājā māgadho ajātasattu vedehiputto rājagahaṃ paṭisaṅkhārāpeti rañño pajjotassa āsaṅkamāno.</td>
+<td class="eng-col">Now at that time King Ajātasattu Vedehiputta of Magadha, being suspicious of King Pajjota, was having Rājagaha fortified.</td>
+<td class="chinese-col">当时，摩揭陀国韦提希之子阿阇世王，因怀疑波阇陀王，正在加固王舍城的防御。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā ānando pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya rājagahaṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">Then Venerable Ānanda robed up in the morning and, taking his bowl and robe, entered Rājagaha for alms.</td>
+<td class="chinese-col">于是，阿难尊者早晨披衣，持钵持衣，进入王舍城乞食。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato ānandassa etadahosi:</td>
+<td class="eng-col">Then Venerable Ānanda thought:</td>
+<td class="chinese-col">然后阿难尊者想：</td>
+</tr>
+<tr>
+<td class="pali-col">“atippago kho tāva rājagahe piṇḍāya carituṃ.</td>
+<td class="eng-col">“It’s too early to wander for alms in Rājagaha.</td>
+<td class="chinese-col">“现在去王舍城乞食还太早。</td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ yena gopakamoggallānassa brāhmaṇassa kammanto, yena gopakamoggallāno brāhmaṇo tenupasaṅkameyyan”ti.</td>
+<td class="eng-col">Why don’t I go to see the brahmin Moggallāna the Guardian at his place of work?”</td>
+<td class="chinese-col">何不去见守护者婆罗门目犍连的住所呢？”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā ānando yena gopakamoggallānassa brāhmaṇassa kammanto, yena gopakamoggallāno brāhmaṇo tenupasaṅkami.</td>
+<td class="eng-col">   So that’s what he did.</td>
+<td class="chinese-col">于是他就这么做了。</td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho gopakamoggallāno brāhmaṇo āyasmantaṃ ānandaṃ dūratova āgacchantaṃ.</td>
+<td class="eng-col">Moggallāna the Guardian saw Ānanda coming off in the distance</td>
+<td class="chinese-col">守护者目犍连远远地看到阿难走来，</td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col">对他说：</td>
+</tr>
+<tr>
+<td class="pali-col">“etu kho bhavaṃ ānando.</td>
+<td class="eng-col">“Come, Master Ānanda!</td>
+<td class="chinese-col">“来吧，阿难大师！</td>
+</tr>
+<tr>
+<td class="pali-col">Svāgataṃ bhoto ānandassa.</td>
+<td class="eng-col">Welcome, Master Ānanda!</td>
+<td class="chinese-col">欢迎，阿难大师！</td>
+</tr>
+<tr>
+<td class="pali-col">Cirassaṃ kho bhavaṃ ānando imaṃ pariyāyamakāsi yadidaṃ idhāgamanāya.</td>
+<td class="eng-col">It’s been a long time since you took the opportunity to come here.</td>
+<td class="chinese-col">你很久没有机会来这里了。</td>
+</tr>
+<tr>
+<td class="pali-col">Nisīdatu bhavaṃ ānando, idamāsanaṃ paññattan”ti.</td>
+<td class="eng-col">Please, sir, sit down, this seat is ready.”</td>
+<td class="chinese-col">先生，请坐，这个座位准备好了。”</td>
+</tr>
+<tr>
+<td class="pali-col">Nisīdi kho āyasmā ānando paññatte āsane.</td>
+<td class="eng-col">Ānanda sat down on the seat spread out,</td>
+<td class="chinese-col">阿难坐到了铺好的座位上，</td>
+</tr>
+<tr>
+<td class="pali-col">Gopakamoggallānopi kho brāhmaṇo aññataraṃ nīcaṃ āsanaṃ gahetvā ekamantaṃ nisīdi.</td>
+<td class="eng-col">while Moggallāna took a low seat and sat to one side.</td>
+<td class="chinese-col">目犍连则坐到了一边的一个低座上。</td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho gopakamoggallāno brāhmaṇo āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">Then he said to Ānanda:</td>
+<td class="chinese-col">然后他对阿难说：</td>
+</tr>
+<tr>
+<td class="pali-col">“atthi nu kho, bho ānanda, ekabhikkhupi tehi dhammehi sabbenasabbaṃ sabbathāsabbaṃ samannāgato yehi dhammehi samannāgato so bhavaṃ gotamo ahosi arahaṃ sammāsambuddho”ti?</td>
+<td class="eng-col">“Master Ānanda, is there even a single monk who has all the same qualities in each and every way as possessed by Master Gotama, the perfected one, the fully awakened Buddha?”</td>
+<td class="chinese-col">“阿难大师，有没有一位比丘，他的所有品质在各方面都与乔达摩大师，那位阿罗汉、完全觉悟的佛陀所具备的品质完全相同呢？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Natthi kho, brāhmaṇa, ekabhikkhupi tehi dhammehi sabbenasabbaṃ sabbathāsabbaṃ samannāgato yehi dhammehi samannāgato so bhagavā ahosi arahaṃ sammāsambuddho.</td>
+<td class="eng-col">“No, brahmin, there is not.</td>
+<td class="chinese-col">“婆罗门，没有。</td>
+</tr>
+<tr>
+<td class="pali-col">So hi, brāhmaṇa, bhagavā anuppannassa maggassa uppādetā, asañjātassa maggassa sañjanetā, anakkhātassa maggassa akkhātā, maggaññū, maggavidū, maggakovido;</td>
+<td class="eng-col">For the Blessed One gave rise to the unarisen path, gave birth to the unborn path, explained the unexplained path. He was the knower of the path, the discoverer of the path, the expert on the path.</td>
+<td class="chinese-col">因为世尊开辟了未曾开辟的道路，生起了未曾生起的道路，解释了未曾解释的道路。他是道路的知者，道路的发现者，道路的专家。</td>
+</tr>
+<tr>
+<td class="pali-col">maggānugā ca pana etarahi sāvakā viharanti pacchā samannāgatā”ti.</td>
+<td class="eng-col">And now the disciples live following the path; they acquire it later.”</td>
+<td class="chinese-col">而现在弟子们遵循着这条道路生活；他们是后来才获得它的。”</td>
+</tr>
+<tr>
+<td class="pali-col">Ayañca hidaṃ āyasmato ānandassa gopakamoggallānena brāhmaṇena saddhiṃ antarākathā vippakatā ahosi.</td>
+<td class="eng-col">But this conversation between Ānanda and Moggallāna the Guardian was left unfinished.</td>
+<td class="chinese-col">但阿难和守护者目犍连之间的这次谈话没有完成。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vassakāro brāhmaṇo magadhamahāmatto rājagahe kammante anusaññāyamāno yena gopakamoggallānassa brāhmaṇassa kammanto, yenāyasmā ānando tenupasaṅkami; upasaṅkamitvā āyasmatā ānandena saddhiṃ sammodi.</td>
+<td class="eng-col">  For the brahmin Vassakāra, a chief minister of Magadha, while supervising the work at Rājagaha, approached Ānanda at Moggallāna’s place of work and exchanged greetings with him.</td>
+<td class="chinese-col">因为摩揭陀国的首席大臣婆罗门跋阇迦罗，在监督王舍城的工程时，在目犍连的住所走近阿难，并与他互相问候。</td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vassakāro brāhmaṇo magadhamahāmatto āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side and said to Ānanda:</td>
+<td class="chinese-col">问候和礼貌的交谈结束后，他坐到一边，对阿难说：</td>
+</tr>
+<tr>
+<td class="pali-col">“kāya nuttha, bho ānanda, etarahi kathāya sannisinnā, kā ca pana vo antarākathā vippakatā”ti?</td>
+<td class="eng-col">“Master Ānanda, what were you sitting talking about just now? What conversation was unfinished?”</td>
+<td class="chinese-col">“阿难大师，你们刚才坐着谈论什么？是什么谈话没有完成？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Idha maṃ, brāhmaṇa, gopakamoggallāno brāhmaṇo evamāha:</td>
+<td class="eng-col">So Ānanda told him of the conversation that they were having when Vassakāra arrived. Vassakāra said:</td>
+<td class="chinese-col">于是阿难把他们正在进行的谈话告诉了他，当跋阇迦罗到达时。跋阇迦罗说：</td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi nu kho, bho ānanda, ekabhikkhupi tehi dhammehi sabbenasabbaṃ sabbathāsabbaṃ samannāgato yehi dhammehi samannāgato so bhavaṃ gotamo ahosi arahaṃ sammāsambuddho’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, ahaṃ, brāhmaṇa, gopakamoggallānaṃ brāhmaṇaṃ etadavocaṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi kho, brāhmaṇa, ekabhikkhupi tehi dhammehi sabbenasabbaṃ sabbathāsabbaṃ samannāgato yehi dhammehi samannāgato so bhagavā ahosi arahaṃ sammāsambuddho.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So hi, brāhmaṇa, bhagavā anuppannassa maggassa uppādetā, asañjātassa maggassa sañjanetā, anakkhātassa maggassa akkhātā, maggaññū, maggavidū, maggakovido;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">maggānugā ca pana etarahi sāvakā viharanti pacchā samannāgatā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho no, brāhmaṇa, gopakamoggallānena brāhmaṇena saddhiṃ antarākathā vippakatā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha tvaṃ anuppatto”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Atthi nu kho, bho ānanda, ekabhikkhupi tena bhotā gotamena ṭhapito:</td>
+<td class="eng-col">  “Master Ānanda, is there even a single monk who was appointed by Master Gotama, saying:</td>
+<td class="chinese-col">“阿难大师，有没有一位比丘是乔达摩大师指定的，说：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ vo mamaccayena paṭisaraṇaṃ bhavissatī’ti, yaṃ tumhe etarahi paṭipādeyyāthā”ti?</td>
+<td class="eng-col">‘This one will be your refuge when I have passed away,’ to whom you now turn?”</td>
+<td class="chinese-col">‘我去世后，这个人将是你们的依止’，你们现在转而依止他呢？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Natthi kho, brāhmaṇa, ekabhikkhupi tena bhagavatā jānatā passatā arahatā sammāsambuddhena ṭhapito:</td>
+<td class="eng-col">“No, there is not.”</td>
+<td class="chinese-col">“不，没有。”</td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ vo mamaccayena paṭisaraṇaṃ bhavissatī’ti, yaṃ mayaṃ etarahi paṭipādeyyāmā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Atthi pana, bho ānanda, ekabhikkhupi saṃghena sammato, sambahulehi therehi bhikkhūhi ṭhapito:</td>
+<td class="eng-col">“But is there even a single monk who has been elected to such a position by the Saṅgha and appointed by several senior monks?”</td>
+<td class="chinese-col">“但是，有没有一位比丘是由僧伽推选并由几位资深比丘任命的呢？”</td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ no bhagavato accayena paṭisaraṇaṃ bhavissatī’ti, yaṃ tumhe etarahi paṭipādeyyāthā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Natthi kho, brāhmaṇa, ekabhikkhupi saṃghena sammato, sambahulehi therehi bhikkhūhi ṭhapito:</td>
+<td class="eng-col">“No, there is not.”</td>
+<td class="chinese-col">“不，没有。”</td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ no bhagavato accayena paṭisaraṇaṃ bhavissatī’ti, yaṃ mayaṃ etarahi paṭipādeyyāmā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ appaṭisaraṇe ca pana, bho ānanda, ko hetu sāmaggiyā”ti?</td>
+<td class="eng-col">“But since you lack a refuge, Master Ānanda, what’s the reason for your harmony?”</td>
+<td class="chinese-col">“但是，阿难大师，既然你们缺乏依止，你们和睦的原因是什么？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho mayaṃ, brāhmaṇa, appaṭisaraṇā;</td>
+<td class="eng-col">“We don’t lack a refuge, brahmin,</td>
+<td class="chinese-col">“婆罗门，我们不缺乏依止，</td>
+</tr>
+<tr>
+<td class="pali-col">sappaṭisaraṇā mayaṃ, brāhmaṇa;</td>
+<td class="eng-col">we have a refuge.</td>
+<td class="chinese-col">我们有依止。</td>
+</tr>
+<tr>
+<td class="pali-col">dhammappaṭisaraṇā”ti.</td>
+<td class="eng-col">The teaching is our refuge.”</td>
+<td class="chinese-col">教法是我们的依止。”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Atthi nu kho, bho ānanda, ekabhikkhupi tena bhotā gotamena ṭhapito—</td>
+<td class="eng-col">   “But Master Ānanda, when asked whether there was even a single monk—either appointed by the Buddha,</td>
+<td class="chinese-col">“但是阿难大师，当被问及是否有任何一位比丘——无论是佛陀指定的，</td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vo mamaccayena paṭisaraṇaṃ bhavissatīti, yaṃ tumhe etarahi paṭipādeyyāthā’ti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iti puṭṭho samāno ‘natthi kho, brāhmaṇa, ekabhikkhupi tena bhagavatā jānatā passatā arahatā sammāsambuddhena ṭhapito—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vo mamaccayena paṭisaraṇaṃ bhavissatīti, yaṃ mayaṃ etarahi paṭipādeyyāmā’ti vadesi;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi pana, bho ānanda, ekabhikkhupi saṅghena sammato, sambahulehi therehi bhikkhūhi ṭhapito—</td>
+<td class="eng-col">or elected by the Saṅgha and appointed by several senior monks—</td>
+<td class="chinese-col">还是由僧伽选举并由几位资深比丘任命的——</td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ no bhagavato accayena paṭisaraṇaṃ bhavissatīti, yaṃ tumhe etarahi paṭipādeyyāthā’ti—</td>
+<td class="eng-col">who serves as your refuge after the Buddha passed away, to whom you now turn,</td>
+<td class="chinese-col">在佛陀去世后充当你们的依止，你们现在转而依止他时，</td>
+</tr>
+<tr>
+<td class="pali-col">iti puṭṭho samāno ‘natthi kho, brāhmaṇa, ekabhikkhupi saṅghena sammato, sambahulehi therehi bhikkhūhi ṭhapito—</td>
+<td class="eng-col">you replied, ‘No, there is not.’</td>
+<td class="chinese-col">你回答说，‘不，没有。’</td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ no bhagavato accayena paṭisaraṇaṃ bhavissatīti, yaṃ mayaṃ etarahi paṭipādeyyāmā’ti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vadesi;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘evaṃ appaṭisaraṇe ca pana, bho ānanda, ko hetu sāmaggiyā’ti iti puṭṭho samāno ‘na kho mayaṃ, brāhmaṇa, appaṭisaraṇā;</td>
+<td class="eng-col">But you say that the reason for your harmony is that you have</td>
+<td class="chinese-col">但是你说你们和睦的原因是你们拥有</td>
+</tr>
+<tr>
+<td class="pali-col">sappaṭisaraṇā mayaṃ, brāhmaṇa;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammappaṭisaraṇā’ti vadesi.</td>
+<td class="eng-col">the teaching as a refuge.</td>
+<td class="chinese-col">教法作为依止。</td>
+</tr>
+<tr>
+<td class="pali-col">Imassa pana, bho ānanda, bhāsitassa kathaṃ attho daṭṭhabbo”ti?</td>
+<td class="eng-col">How should I see the meaning of this statement?”</td>
+<td class="chinese-col">我该如何理解这句话的含义呢？”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Atthi kho, brāhmaṇa, tena bhagavatā jānatā passatā arahatā sammāsambuddhena bhikkhūnaṃ sikkhāpadaṃ paññattaṃ, pātimokkhaṃ uddiṭṭhaṃ.</td>
+<td class="eng-col"> “The Blessed One, who knows and sees, the perfected one, the fully awakened Buddha laid down training rules and recited the monastic code for the monks.</td>
+<td class="chinese-col">“世尊，知者、见者，阿罗汉、完全觉悟的佛陀，为比丘们制定了戒律并背诵了波罗提木叉。</td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ tadahuposathe yāvatikā ekaṃ gāmakhettaṃ upanissāya viharāma te sabbe ekajjhaṃ sannipatāma;</td>
+<td class="eng-col">On the day of the sabbath all of us who live in dependence on one village district gather together as one.</td>
+<td class="chinese-col">在布萨日，我们所有依靠一个村落地区生活的人都会聚集在一起。</td>
+</tr>
+<tr>
+<td class="pali-col">sannipatitvā yassa taṃ pavattati taṃ ajjhesāma.</td>
+<td class="eng-col">We invite one who has freshly rehearsed the code to recite it.</td>
+<td class="chinese-col">我们邀请一位刚复习过戒律的人来背诵。</td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiñce bhaññamāne hoti bhikkhussa āpatti hoti vītikkamo taṃ mayaṃ yathādhammaṃ yathānusiṭṭhaṃ kāremāti.</td>
+<td class="eng-col">If anyone remembers an offense or transgression while they’re reciting, we make them act in line with the teachings and in line with the instructions.</td>
+<td class="chinese-col">如果有人在背诵时想起过失或违犯，我们就让他们按照教法和指示行事。</td>
+</tr>
+<tr>
+<td class="pali-col">Na kira no bhavanto kārenti;</td>
+<td class="eng-col">It’s not the venerables that make us act,</td>
+<td class="chinese-col">不是尊者们让我们行动，</td>
+</tr>
+<tr>
+<td class="pali-col">dhammo no kāreti”.</td>
+<td class="eng-col">it’s the teaching that makes us act.”</td>
+<td class="chinese-col">是教法让我们行动。”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Atthi nu kho, bho ānanda, ekabhikkhupi yaṃ tumhe etarahi sakkarotha garuṃ karotha mānetha pūjetha; sakkatvā garuṃ katvā upanissāya viharathā”ti?</td>
+<td class="eng-col">  “Master Ānanda, is there even a single monk who you honor, respect, revere, venerate, and rely on?”</td>
+<td class="chinese-col">“阿难大师，有没有一位比丘是您尊敬、尊重、景仰、崇敬并依赖的？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Natthi kho, brāhmaṇa, ekabhikkhupi yaṃ mayaṃ etarahi sakkaroma garuṃ karoma mānema pūjema; sakkatvā garuṃ katvā upanissāya viharāmā”ti.</td>
+<td class="eng-col">“There is, brahmin.”</td>
+<td class="chinese-col">“婆罗门，有。”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Atthi nu kho, bho ānanda, ekabhikkhupi tena bhotā gotamena ṭhapito—</td>
+<td class="eng-col">  “But Master Ānanda, when asked whether there was even a single monk—either appointed by the Buddha,</td>
+<td class="chinese-col">“但是阿难大师，当被问及是否有任何一位比丘——无论是佛陀指定的，</td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vo mamaccayena paṭisaraṇaṃ bhavissatīti yaṃ tumhe etarahi paṭipādeyyāthā’ti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iti puṭṭho samāno ‘natthi kho, brāhmaṇa, ekabhikkhupi tena bhagavatā jānatā passatā arahatā sammāsambuddhena ṭhapito—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vo mamaccayena paṭisaraṇaṃ bhavissatīti yaṃ mayaṃ etarahi paṭipādeyyāmā’ti vadesi;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi pana, bho ānanda, ekabhikkhupi saṅghena sammato, sambahulehi therehi bhikkhūhi ṭhapito—</td>
+<td class="eng-col">or elected by the Saṅgha and appointed by several senior monks—</td>
+<td class="chinese-col">还是由僧伽选举并由几位资深比丘任命的——</td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ no bhagavato accayena paṭisaraṇaṃ bhavissatīti yaṃ tumhe etarahi paṭipādeyyāthā’ti—</td>
+<td class="eng-col">who serves as your refuge after the Buddha passed away, to whom you now turn,</td>
+<td class="chinese-col">在佛陀去世后充当你们的依止，你们现在转而依止他时，</td>
+</tr>
+<tr>
+<td class="pali-col">iti puṭṭho samāno ‘natthi kho, brāhmaṇa, ekabhikkhupi saṅghena sammato, sambahulehi therehi bhikkhūhi ṭhapito—</td>
+<td class="eng-col">you replied, ‘No, there is not.’</td>
+<td class="chinese-col">你回答说，‘不，没有。’</td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ no bhagavato accayena paṭisaraṇaṃ bhavissatīti yaṃ mayaṃ etarahi paṭipādeyyāmā’ti vadesi;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi nu kho, bho ānanda, ekabhikkhupi yaṃ tumhe etarahi sakkarotha garuṃ karotha mānetha pūjetha; sakkatvā garuṃ katvā upanissāya viharathā’ti—</td>
+<td class="eng-col">But when asked whether there is even a single monk who you honor, respect, revere, venerate, and rely on,</td>
+<td class="chinese-col">但当被问及是否有任何一位比丘是您尊敬、尊重、景仰、崇敬并依赖的，</td>
+</tr>
+<tr>
+<td class="pali-col">iti puṭṭho samāno ‘natthi kho, brāhmaṇa, ekabhikkhupi yaṃ mayaṃ etarahi sakkaroma garuṃ karoma mānema pūjema; sakkatvā garuṃ katvā upanissāya viharāmā’ti vadesi.</td>
+<td class="eng-col">you replied, ‘There is.’</td>
+<td class="chinese-col">你回答说，‘有。’</td>
+</tr>
+<tr>
+<td class="pali-col">Imassa pana, bho ānanda, bhāsitassa kathaṃ attho daṭṭhabbo”ti?</td>
+<td class="eng-col">How should I see the meaning of this statement?”</td>
+<td class="chinese-col">我该如何理解这句话的含义呢？”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Atthi kho, brāhmaṇa, tena bhagavatā jānatā passatā arahatā sammāsambuddhena dasa pasādanīyā dhammā akkhātā.</td>
+<td class="eng-col">  “There are ten inspiring things explained by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha.</td>
+<td class="chinese-col">“世尊，知者、见者，阿罗汉、完全觉悟的佛陀，解释了十种令人振奋的事物。</td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ no ime dhammā saṃvijjanti taṃ mayaṃ etarahi sakkaroma garuṃ karoma mānema pūjema; sakkatvā garuṃ katvā upanissāya viharāma.</td>
+<td class="eng-col">We honor anyone in whom these things are found.</td>
+<td class="chinese-col">我们尊敬任何具备这些事物的人。</td>
+</tr>
+<tr>
+<td class="pali-col">Katame dasa?</td>
+<td class="eng-col">What ten?</td>
+<td class="chinese-col">哪十种？</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idha, brāhmaṇa, bhikkhu sīlavā hoti, pātimokkhasaṃvarasaṃvuto viharati ācāragocarasampanno, aṇumattesu vajjesu bhayadassāvī, samādāya sikkhati sikkhāpadesu. (1)</td>
+<td class="eng-col">  It’s when a monk is ethical, restrained in the monastic code, and has appropriate behavior and means of collecting alms. Seeing danger in the slightest flaw, they keep the rules they’ve undertaken.</td>
+<td class="chinese-col">当一位比丘道德高尚，严守戒律，行为得体，乞食方式合宜。看到最微小的过失也有危险，他们遵守所承担的戒律。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bahussuto hoti sutadharo sutasannicayo.</td>
+<td class="eng-col">  They’re very learned, remembering and keeping what they’ve learned.</td>
+<td class="chinese-col">他们博学多闻，记住并保留所学。</td>
+</tr>
+<tr>
+<td class="pali-col">Ye te dhammā ādikalyāṇā, majjhekalyāṇā, pariyosānakalyāṇā, sātthaṃ, sabyañjanaṃ, kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ abhivadanti tathārūpāssa dhammā bahussutā honti dhātā vacasā paricitā manasānupekkhitā diṭṭhiyā suppaṭividdhā. (2)</td>
+<td class="eng-col">These teachings are good in the beginning, good in the middle, and good in the end, meaningful and well-phrased, describing a spiritual practice that’s entirely full and pure. They are very learned in such teachings, remembering them, reinforcing them by recitation, mentally scrutinizing them, and comprehending them theoretically.</td>
+<td class="chinese-col">这些教法在开始、中间和结尾都很好，有意义且措辞得当，描述了一种完全圆满纯净的精神修行。他们对这些教法博学多闻，记住它们，通过背诵来巩固它们，在心智上仔细审视它们，并在理论上理解它们。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Santuṭṭho hoti cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārehi. (3)</td>
+<td class="eng-col">  They’re content with robes, alms-food, lodgings, and medicines and supplies for the sick.</td>
+<td class="chinese-col">他们对袈裟、食物、住所和病人的医药用品感到满足。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Catunnaṃ jhānānaṃ ābhicetasikānaṃ diṭṭhadhammasukhavihārānaṃ nikāmalābhī hoti akicchalābhī akasiralābhī. (4)</td>
+<td class="eng-col">  They get the four jhānas—pleasureful jhānas in the present life that belong to the higher mind—when they want, without trouble or difficulty.</td>
+<td class="chinese-col">他们随心所欲、毫不费力地获得四种禅那——在今生属于高级心识的快乐禅那。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Anekavihitaṃ iddhividhaṃ paccanubhoti—ekopi hutvā bahudhā hoti, bahudhāpi hutvā eko hoti; āvibhāvaṃ tirobhāvaṃ; tirokuṭṭaṃ tiropākāraṃ tiropabbataṃ asajjamāno gacchati, seyyathāpi ākāse; pathaviyāpi ummujjanimujjaṃ karoti, seyyathāpi udake; udakepi abhijjamāne gacchati, seyyathāpi pathaviyaṃ; ākāsepi pallaṅkena kamati, seyyathāpi pakkhī sakuṇo; imepi candimasūriye evaṃmahiddhike evaṃmahānubhāve pāṇinā parimasati parimajjati, yāva brahmalokāpi kāyena vasaṃ vatteti. (5)</td>
+<td class="eng-col">   They wield the many kinds of psychic power: multiplying themselves and becoming one again; appearing and disappearing; going unimpeded through a wall, a rampart, or a mountain as if through space; diving in and out of the earth as if it were water; walking on water as if it were earth; flying cross-legged through the sky like a bird; touching and stroking with the hand the sun and moon, so mighty and powerful. They control the body as far as the Brahmā realm.</td>
+<td class="chinese-col">他们能运用多种神通：分身再合一；显现和消失；穿墙、穿堡垒、穿山如穿虚空；入地如入水；水上行走如履平地；盘腿飞行空中如鸟；手触日月，如此强大有力。他们能控制身体远至梵天界。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dibbāya sotadhātuyā visuddhāya atikkantamānusikāya ubho sadde suṇāti—dibbe ca mānuse ca, ye dūre santike ca. (6)</td>
+<td class="eng-col">  With clairaudience that is purified and superhuman, they hear both kinds of sounds, human and divine, whether near or far.</td>
+<td class="chinese-col">凭借清净超越人类的天耳通，他们能听到两种声音，人声和天声，无论远近。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Parasattānaṃ parapuggalānaṃ cetasā ceto paricca pajānāti. Sarāgaṃ vā cittaṃ ‘sarāgaṃ cittan’ti pajānāti, vītarāgaṃ vā cittaṃ ‘vītarāgaṃ cittan’ti pajānāti, sadosaṃ vā cittaṃ ‘sadosaṃ cittan’ti pajānāti, vītadosaṃ vā cittaṃ ‘vītadosaṃ cittan’ti pajānāti, samohaṃ vā cittaṃ ‘samohaṃ cittan’ti pajānāti, vītamohaṃ vā cittaṃ ‘vītamohaṃ cittan’ti pajānāti, saṅkhittaṃ vā cittaṃ ‘saṅkhittaṃ cittan’ti pajānāti, vikkhittaṃ vā cittaṃ ‘vikkhittaṃ cittan’ti pajānāti, mahaggataṃ vā cittaṃ ‘mahaggataṃ cittan’ti pajānāti, amahaggataṃ vā cittaṃ ‘amahaggataṃ cittan’ti pajānāti, sauttaraṃ vā cittaṃ ‘sauttaraṃ cittan’ti pajānāti, anuttaraṃ vā cittaṃ ‘anuttaraṃ cittan’ti pajānāti, samāhitaṃ vā cittaṃ ‘samāhitaṃ cittan’ti pajānāti, asamāhitaṃ vā cittaṃ ‘asamāhitaṃ cittan’ti pajānāti, vimuttaṃ vā cittaṃ ‘vimuttaṃ cittan’ti pajānāti, avimuttaṃ vā cittaṃ ‘avimuttaṃ cittan’ti pajānāti. (7)</td>
+<td class="eng-col">  They understand the minds of other beings and individuals, having comprehended them with their own mind. They understand mind with greed as ‘mind with greed’, and mind without greed as ‘mind without greed’. They understand mind with hate … mind without hate … mind with delusion … mind without delusion … contracted mind … scattered mind … expansive mind … unexpansive mind … mind that is not supreme … mind that is supreme … mind undistractified-&amp;-lucidified in samādhi … mind not undistractified-&amp;-lucidified in samādhi … freed mind … They understand unfreed mind as ‘unfreed mind’.</td>
+<td class="chinese-col">他们用自己的心理解其他众生和个体的思想，已然透彻。他们理解有贪欲的心为“有贪欲的心”，无贪欲的心为“无贪欲的心”。他们理解有瞋恚的心……无瞋恚的心……有愚痴的心……无愚痴的心……收缩的心……散乱的心……广大的心……不广大的心……不至上的心……至上的心……等持的心……非等持的心……解脱的心……他们理解未解脱的心为“未解脱的心”。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Anekavihitaṃ pubbenivāsaṃ anussarati, seyyathidaṃ—ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsampi jātiyo tiṃsampi jātiyo cattārīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe: ‘amutrāsiṃ evaṃnāmo evaṅgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto, so tato cuto amutra udapādiṃ; tatrāpāsiṃ evaṃnāmo evaṅgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto, so tato cuto idhūpapanno’ti. Iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati. (8)</td>
+<td class="eng-col">  They recollect many kinds of past lives. That is: one, two, three, four, five, ten, twenty, thirty, forty, fifty, a hundred, a thousand, a hundred thousand rebirths; many eons of the world contracting, many eons of the world evolving, many eons of the world contracting and evolving. They remember: ‘There, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn somewhere else. There, too, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn here.’ And so they recollect their many kinds of past lives, with features and details.</td>
+<td class="chinese-col">他们忆念多种宿世。即：一世、二世、三世、四世、五世、十世、二十世、三十世、四十世、五十世、一百世、一千世、十万世的轮回；许多世界坏劫，许多世界成劫，许多世界坏劫和成劫。他们忆念：‘在那里，我叫这个名字，我的种族是那个，我长这样，那是我的食物。我感受快乐和痛苦的方式是这样的，我的生命就是那样结束的。当我从那个地方去世后，我转生到另一个地方。在那里，我也叫这个名字，我的种族是那个，我长这样，那是我的食物。我感受快乐和痛苦的方式是这样的，我的生命就是那样结束的。当我从那个地方去世后，我转生到这里。’就这样，他们忆念多种宿世，有特征和细节。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe, sugate duggate yathākammūpage satte pajānāti. (9)</td>
+<td class="eng-col">  With clairvoyance that is purified and superhuman, they see sentient beings passing away and being reborn—inferior and superior, beautiful and ugly, in a good place or a bad place. They understand how sentient beings are reborn according to their deeds.</td>
+<td class="chinese-col">凭借清净超越人类的天眼通，他们能看到众生去世和投生——低劣和优越，美丽和丑陋，在善道或恶道。他们理解众生如何根据他们的业力投生。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati. (10)</td>
+<td class="eng-col">  They realize the undefiled freedom of heart and freedom by wisdom in this very life. And they live having realized it with their own insight due to the ending of defilements.</td>
+<td class="chinese-col">他们今生证得无漏心解脱和慧解脱。他们因烦恼的止息而以自己的洞察力证得并住于此。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ime kho, brāhmaṇa, tena bhagavatā jānatā passatā arahatā sammāsambuddhena dasa pasādanīyā dhammā akkhātā.</td>
+<td class="eng-col"> These are the ten inspiring things explained by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha.</td>
+<td class="chinese-col">这些是世尊，知者、见者，阿罗汉、完全觉悟的佛陀所解释的十种令人振奋的事物。</td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ no ime dhammā saṃvijjanti taṃ mayaṃ etarahi sakkaroma garuṃ karoma mānema pūjema; sakkatvā garuṃ katvā upanissāya viharāmā”ti.</td>
+<td class="eng-col">We honor anyone in whom these things are found, and rely on them.”</td>
+<td class="chinese-col">我们尊敬任何具备这些事物的人，并依赖他们。”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, vassakāro brāhmaṇo magadhamahāmatto upanandaṃ senāpatiṃ āmantesi:</td>
+<td class="eng-col">   When he had spoken, Vassakāra addressed General Upananda:</td>
+<td class="chinese-col">他说完后，跋阇迦罗对乌帕南达将军说：</td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññati bhavaṃ senāpati yadime bhonto sakkātabbaṃ sakkaronti, garuṃ kātabbaṃ garuṃ karonti,</td>
+<td class="eng-col">“What do you think, general?</td>
+<td class="chinese-col">“将军，你认为呢？</td>
+</tr>
+<tr>
+<td class="pali-col">mānetabbaṃ mānenti, pūjetabbaṃ pūjenti”?</td>
+<td class="eng-col">Do these venerables honor, respect, revere, and venerate those who are worthy?”</td>
+<td class="chinese-col">这些尊者是否尊敬、尊重、景仰、崇敬那些值得尊敬的人？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Tagghime bhonto sakkātabbaṃ sakkaronti, garuṃ kātabbaṃ garuṃ karonti, mānetabbaṃ mānenti, pūjetabbaṃ pūjenti.</td>
+<td class="eng-col">“Indeed they do.</td>
+<td class="chinese-col">“确实如此。</td>
+</tr>
+<tr>
+<td class="pali-col">Imañca hi te bhonto na sakkareyyuṃ na garuṃ kareyyuṃ na māneyyuṃ na pūjeyyuṃ;</td>
+<td class="eng-col">For if these venerables were not to honor, respect, revere, and venerate such a person,</td>
+<td class="chinese-col">因为如果这些尊者不尊敬、尊重、景仰、崇敬这样的人，</td>
+</tr>
+<tr>
+<td class="pali-col">atha kiñcarahi te bhonto sakkareyyuṃ garuṃ kareyyuṃ māneyyuṃ pūjeyyuṃ, sakkatvā garuṃ katvā mānetvā pūjetvā upanissāya vihareyyun”ti?</td>
+<td class="eng-col">then who exactly would they honor?”</td>
+<td class="chinese-col">那么他们究竟会尊敬谁呢？”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vassakāro brāhmaṇo magadhamahāmatto āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">  Then Vassakāra said to Ānanda:</td>
+<td class="chinese-col">然后跋阇迦罗对阿难说：</td>
+</tr>
+<tr>
+<td class="pali-col">“kahaṃ pana bhavaṃ ānando etarahi viharatī”ti?</td>
+<td class="eng-col">“Where are you staying at present?”</td>
+<td class="chinese-col">“你现在住在哪里？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Veḷuvane khohaṃ, brāhmaṇa, etarahi viharāmī”ti.</td>
+<td class="eng-col">“In the Bamboo Grove, brahmin.”</td>
+<td class="chinese-col">“婆罗门，在竹林精舍。”</td>
+</tr>
+<tr>
+<td class="pali-col">“Kacci pana, bho ānanda, veḷuvanaṃ ramaṇīyañceva appasaddañca appanigghosañca vijanavātaṃ manussarāhasseyyakaṃ paṭisallānasāruppan”ti?</td>
+<td class="eng-col">“I hope the Bamboo Grove is delightful, quiet and still, far from the madding crowd, remote from human settlements, and appropriate for retreat?”</td>
+<td class="chinese-col">“希望竹林精舍宜人、安静、远离尘嚣、远离人烟、适合隐居？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Taggha, brāhmaṇa, veḷuvanaṃ ramaṇīyañceva appasaddañca appanigghosañca vijanavātaṃ manussarāhasseyyakaṃ paṭisallānasāruppaṃ, yathā taṃ tumhādisehi rakkhakehi gopakehī”ti.</td>
+<td class="eng-col">“Indeed it is, brahmin. And it is like that owing to such protectors and guardians as yourself.”</td>
+<td class="chinese-col">“婆罗门，确实如此。正是因为有像您这样的保护者和守护者，它才能如此。”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Taggha, bho ānanda, veḷuvanaṃ ramaṇīyañceva appasaddañca appanigghosañca vijanavātaṃ manussarāhasseyyakaṃ paṭisallānasāruppaṃ, yathā taṃ bhavantehi jhāyīhi jhānasīlīhi.</td>
+<td class="eng-col"> “Surely, Master Ānanda, it is owing to the venerables who meditate, making a habit of doing jhāna.</td>
+<td class="chinese-col">“阿难大师，这当然是因为那些禅修的尊者，他们习惯于禅那。</td>
+</tr>
+<tr>
+<td class="pali-col">Jhāyino ceva bhavanto jhānasīlino ca.</td>
+<td class="eng-col">For the venerables do in fact meditate and make a habit of doing jhāna.</td>
+<td class="chinese-col">因为尊者们确实在禅修，并习惯于禅那。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ekamidāhaṃ, bho ānanda, samayaṃ so bhavaṃ gotamo vesāliyaṃ viharati mahāvane kūṭāgārasālāyaṃ.</td>
+<td class="eng-col"> This one time, Master Ānanda, Master Gotama was staying near Vesālī, at the Great Wood, in the hall with the peaked roof.</td>
+<td class="chinese-col">有一次，阿难大师，乔达摩大师住在毗舍离附近，在大林精舍，在尖顶堂里。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha khvāhaṃ, bho ānanda, yena mahāvanaṃ kūṭāgārasālā yena so bhavaṃ gotamo tenupasaṅkamiṃ.</td>
+<td class="eng-col">So I went there to see him.</td>
+<td class="chinese-col">于是我前去见他。</td>
+</tr>
+<tr>
+<td class="pali-col">Tatra ca pana so bhavaṃ gotamo anekapariyāyena jhānakathaṃ kathesi.</td>
+<td class="eng-col">And there he spoke about jhāna in many ways.</td>
+<td class="chinese-col">在那里，他以多种方式谈论禅那。</td>
+</tr>
+<tr>
+<td class="pali-col">Jhāyī ceva so bhavaṃ gotamo ahosi jhānasīlī ca.</td>
+<td class="eng-col">He meditated, and made a habit of doing jhāna.</td>
+<td class="chinese-col">他禅修，并习惯于禅那。</td>
+</tr>
+<tr>
+<td class="pali-col">Sabbañca pana so bhavaṃ gotamo jhānaṃ vaṇṇesī”ti.</td>
+<td class="eng-col">And he praised all kinds of jhāna.”</td>
+<td class="chinese-col">他赞扬了各种禅那。”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-c2b3840732" id="l24h-c2b3840732"><div class="l24-acc-summary"><h3 class="l24-acc-heading">( types of jhāna that are not praised: 5niv )</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Na ca kho, brāhmaṇa, so bhagavā sabbaṃ jhānaṃ vaṇṇesi, napi so bhagavā sabbaṃ jhānaṃ na vaṇṇesīti.</td>
+<td class="eng-col">   “No, brahmin, the Buddha did not praise all kinds of jhāna, nor did he dispraise all kinds of jhāna.</td>
+<td class="chinese-col">“不，婆罗门，佛陀没有赞扬所有种类的禅那，也没有贬低所有种类的禅那。</td>
+</tr>
+<tr>
+<td class="pali-col">Kathaṃ rūpañca, brāhmaṇa, so bhagavā jhānaṃ na vaṇṇesi?</td>
+<td class="eng-col">And what kind of jhāna did he not praise?</td>
+<td class="chinese-col">那么，他没有赞扬哪种禅那呢？</td>
+</tr>
+<tr>
+<td class="pali-col">Idha, brāhmaṇa, ekacco kāmarāgapariyuṭṭhitena cetasā viharati kāmarāgaparetena, uppannassa ca kāmarāgassa nissaraṇaṃ yathābhūtaṃ nappajānāti;</td>
+<td class="eng-col">It’s when someone’s heart is overcome and mired in sensual desire, and they don’t truly understand the escape from sensual desire that has arisen.</td>
+<td class="chinese-col">当某人的心被感官欲望所克服并深陷其中，而他们并没有真正理解脱离已生起的感官欲望的方法。</td>
+</tr>
+<tr>
+<td class="pali-col">so kāmarāgaṃyeva antaraṃ karitvā jhāyati pajjhāyati nijjhāyati apajjhāyati.</td>
+<td class="eng-col">Harboring sensual desire within they meditate and concentrate and contemplate and ruminate.</td>
+<td class="chinese-col">怀着感官欲望，他们禅修、专注、沉思、反省。</td>
+</tr>
+<tr>
+<td class="pali-col">Byāpādapariyuṭṭhitena cetasā viharati byāpādaparetena, uppannassa ca byāpādassa nissaraṇaṃ yathābhūtaṃ nappajānāti;</td>
+<td class="eng-col">Their heart is overcome and mired in ill will …</td>
+<td class="chinese-col">他们的心被瞋恚所克服并深陷其中……</td>
+</tr>
+<tr>
+<td class="pali-col">so byāpādaṃyeva antaraṃ karitvā jhāyati pajjhāyati nijjhāyati apajjhāyati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Thinamiddhapariyuṭṭhitena cetasā viharati thinamiddhaparetena, uppannassa ca thinamiddhassa nissaraṇaṃ yathābhūtaṃ nappajānāti;</td>
+<td class="eng-col">dullness and drowsiness …</td>
+<td class="chinese-col">昏沉和睡眠……</td>
+</tr>
+<tr>
+<td class="pali-col">so thinamiddhaṃyeva antaraṃ karitvā jhāyati pajjhāyati nijjhāyati apajjhāyati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uddhaccakukkuccapariyuṭṭhitena cetasā viharati uddhaccakukkuccaparetena, uppannassa ca uddhaccakukkuccassa nissaraṇaṃ yathābhūtaṃ nappajānāti;</td>
+<td class="eng-col">restlessness and remorse …</td>
+<td class="chinese-col">掉举和懊悔……</td>
+</tr>
+<tr>
+<td class="pali-col">so uddhaccakukkuccaṃyeva antaraṃ karitvā jhāyati pajjhāyati nijjhāyati apajjhāyati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vicikicchāpariyuṭṭhitena cetasā viharati vicikicchāparetena, uppannāya ca vicikicchāya nissaraṇaṃ yathābhūtaṃ nappajānāti;</td>
+<td class="eng-col">doubt, and they don’t truly know and see the escape from doubt that has arisen.</td>
+<td class="chinese-col">疑虑，而他们并没有真正知道和看到脱离已生起的疑虑的方法。</td>
+</tr>
+<tr>
+<td class="pali-col">so vicikicchaṃyeva antaraṃ karitvā jhāyati pajjhāyati nijjhāyati apajjhāyati.</td>
+<td class="eng-col">Harboring doubt within they meditate and concentrate and contemplate and ruminate.</td>
+<td class="chinese-col">怀着疑虑，他们禅修、专注、沉思、反省。</td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpaṃ kho, brāhmaṇa, so bhagavā jhānaṃ na vaṇṇesi.</td>
+<td class="eng-col">The Buddha didn’t praise this kind of jhāna.</td>
+<td class="chinese-col">佛陀没有赞扬这种禅那。</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-e72f684e22" id="l24h-e72f684e22"><div class="l24-acc-summary"><h3 class="l24-acc-heading">( types of jhāna that are praised: 4j )</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Kathaṃ rūpañca, brāhmaṇa, so bhagavā jhānaṃ vaṇṇesi?</td>
+<td class="eng-col">  And what kind of jhāna did he praise?</td>
+<td class="chinese-col">那么，他赞扬了哪种禅那呢？</td>
+</tr>
+<tr>
+<td class="pali-col">Idha, brāhmaṇa, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">It’s when a monk, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col">当一位比丘，全然地远离感官享乐，远离不善法，进入并安住于初禅，其中有离欲而生的喜和乐，以及寻和伺。</td>
+</tr>
+<tr>
+<td class="pali-col">Vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ …</td>
+<td class="eng-col">As the directed-thought and evaluation are stilled, they enter and remain in the second jhāna, which has the rapture and pleasure born of undistractible-lucidity, with internal clarity and confidence, and unified mind, without directing-thought and evaluation.</td>
+<td class="chinese-col">随着寻和伺的平息，他们进入并安住于第二禅，其中有由不散乱的明晰而生的喜和乐，内心清明自信，心念统一，没有寻和伺。</td>
+</tr>
+<tr>
+<td class="pali-col">tatiyaṃ jhānaṃ …</td>
+<td class="eng-col">And with the fading away of rapture, they enter and remain in the third jhāna, where they meditate with equanimity, rememberful and aware, personally experiencing the pleasure of which the noble ones declare, ‘Equanimous and rememberful, one meditates in pleasure.’</td>
+<td class="chinese-col">随着喜的消逝，他们进入并安住于第三禅，在那里他们以舍心禅修，具足正念和觉知，亲身体验圣者所宣称的“平等心和正念，禅修于乐”的快乐。</td>
+</tr>
+<tr>
+<td class="pali-col">catutthaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">Giving up pleasure and pain, and ending former happiness and sadness, they enter and remain in the fourth jhāna, without pleasure or pain, with pure equanimity and remembering.</td>
+<td class="chinese-col">舍弃乐和苦，并结束先前的快乐和悲伤，他们进入并安住于第四禅，没有乐或苦，只有纯净的平等心和正念。</td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpaṃ kho, brāhmaṇa, so bhagavā jhānaṃ vaṇṇesī”ti.</td>
+<td class="eng-col">The Buddha praised this kind of jhāna.”</td>
+<td class="chinese-col">佛陀赞扬了这种禅那。”</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Gārayhaṃ kira, bho ānanda, so bhavaṃ gotamo jhānaṃ garahi, pāsaṃsaṃ pasaṃsi.</td>
+<td class="eng-col">   “Well, Master Ānanda, it seems that Master Gotama criticized the kind of jhāna that deserves criticism and praised that deserving of praise.</td>
+<td class="chinese-col">“那么，阿难大师，看来乔达摩大师批评了该受批评的禅那，并赞扬了该受赞扬的禅那。</td>
+</tr>
+<tr>
+<td class="pali-col">Handa ca dāni mayaṃ, bho ānanda, gacchāma;</td>
+<td class="eng-col">Well, now, Master Ānanda, I must go.</td>
+<td class="chinese-col">那么，阿难大师，我必须走了。</td>
+</tr>
+<tr>
+<td class="pali-col">bahukiccā mayaṃ bahukaraṇīyā”ti.</td>
+<td class="eng-col">I have many duties, and much to do.”</td>
+<td class="chinese-col">我有很多公务，很多事情要做。”</td>
+</tr>
+<tr>
+<td class="pali-col">“Yassadāni tvaṃ, brāhmaṇa, kālaṃ maññasī”ti.</td>
+<td class="eng-col">“Please, brahmin, go at your convenience.”</td>
+<td class="chinese-col">“婆罗门，请便。”</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vassakāro brāhmaṇo magadhamahāmatto āyasmato ānandassa bhāsitaṃ abhinanditvā anumoditvā uṭṭhāyāsanā pakkāmi.</td>
+<td class="eng-col">Then Vassakāra the brahmin, having approved and agreed with what Venerable Ānanda said, got up from his seat and left.</td>
+<td class="chinese-col">于是婆罗门跋阇迦罗，赞同并认可了阿难尊者所说的话，从座位上起身离开了。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho gopakamoggallāno brāhmaṇo acirapakkante vassakāre brāhmaṇe magadhamahāmatte āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">  Soon after he had left, Moggallāna the Guardian said to Ānanda:</td>
+<td class="chinese-col">他离开后不久，守护者目犍连对阿难说：</td>
+</tr>
+<tr>
+<td class="pali-col">“yaṃ no mayaṃ bhavantaṃ ānandaṃ apucchimhā taṃ no bhavaṃ ānando na byākāsī”ti.</td>
+<td class="eng-col">“You still haven’t answered my question.”</td>
+<td class="chinese-col">“你还没有回答我的问题。”</td>
+</tr>
+<tr>
+<td class="pali-col">“Nanu te, brāhmaṇa, avocumhā:</td>
+<td class="eng-col">“But brahmin, didn’t I say:</td>
+<td class="chinese-col">“但是婆罗门，我不是说过吗：</td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi kho, brāhmaṇa, ekabhikkhupi tehi dhammehi sabbenasabbaṃ sabbathāsabbaṃ samannāgato yehi dhammehi samannāgato so bhagavā ahosi arahaṃ sammāsambuddho.</td>
+<td class="eng-col">‘There is no single monk who has all the same qualities in each and every way as possessed by Master Gotama, the perfected one, the fully awakened Buddha.</td>
+<td class="chinese-col">‘没有一位比丘，他的所有品质在各方面都与乔达摩大师，那位阿罗汉、完全觉悟的佛陀所具备的品质完全相同。</td>
+</tr>
+<tr>
+<td class="pali-col">So hi, brāhmaṇa, bhagavā anuppannassa maggassa uppādetā, asañjātassa maggassa sañjanetā, anakkhātassa maggassa akkhātā, maggaññū, maggavidū, maggakovido.</td>
+<td class="eng-col">For the Blessed One gave rise to the unarisen path, gave birth to the unborn path, explained the unexplained path. He was the knower of the path, the discoverer of the path, the expert on the path.</td>
+<td class="chinese-col">因为世尊开辟了未曾开辟的道路，生起了未曾生起的道路，解释了未曾解释的道路。他是道路的知者，道路的发现者，道路的专家。</td>
+</tr>
+<tr>
+<td class="pali-col">Maggānugā ca pana etarahi sāvakā viharanti pacchā samannāgatā’”ti.</td>
+<td class="eng-col">And now the disciples live following the path; they acquire it later.’”</td>
+<td class="chinese-col">而现在弟子们遵循着这条道路生活；他们是后来才获得它的。’”</td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [108 - MN 108 Gopaka-moggallāna]
+end of section [With Moggallāna the Guardian]
+end of section [( types of jhāna that are praised: 4j )]"><small><i>end of section [108 - MN 108 Gopaka-moggallāna]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

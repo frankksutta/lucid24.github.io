@@ -1,0 +1,82 @@
+<div id="resetPreferencesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 280px;">
+        <div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+        
+        <div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+            <button onclick="resetAllPreferences()" 
+                    style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+            <div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+        </div>
+        
+        <div style="padding: 8px 16px;">
+            <div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetThemeOnly()" 
+                        style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetFontFamiliesOnly()" 
+                        style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetFontOnly()" 
+                        style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetSpacingOnly()" 
+                        style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetMarginsOnly()" 
+                        style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+            </div>
+        </div>
+        
+        <div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+            
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+                <input type="radio" name="prefScope" value="page" checked style="margin-right: 4px;">
+                📄 This page only
+            </label>
+            
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+                <input type="radio" name="prefScope" value="global" style="margin-right: 4px;">
+                🌐 All Lucid24 pages
+            </label>
+            
+            <div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+        </div>
+        
+        <div style="text-align: center; padding: 8px;">
+            <button onclick="hideAllSubmenus()" 
+                    style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+        </div>
+     </div>
+</div>
+
+<!-- end of menu container -->

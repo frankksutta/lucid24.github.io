@@ -1,0 +1,2159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#15" title="15 -  DN 15 Mahā-nidāna: The Great Discourse on Causation">15 Mahā-nidāna</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#15.1" title="15.1 -  Dependent Origination">15.1 -  Dependent Origination</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#15.2" title="15.2 -  Describing the Self">15.2 -  Describing the Self</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#15.3" title="15.3 -  Not Describing the Self">15.3 -  Not Describing the Self</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#15.4" title="15.4 -  Regarding a Self">15.4 -  Regarding a Self</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#15.5" title="15.5 -  Planes of Consciousness">15.5 -  Planes of Consciousness</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#15.6" title="15.6 -  The Eight Liberations">15.6 -  The Eight Liberations</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="15" id="15"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 15 Mahā-nidāna: The Great Discourse on Causation</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-89b4780940"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#15.1">15.1 - Dependent Origination</a></li><li class="l24-toc-li" data-l24-node-id="n-ceda03ce06"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c32694adb5">15.2 - Describing the Self</a></li><li class="l24-toc-li" data-l24-node-id="n-71795c911d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#15.3">15.3 - Not Describing the Self</a></li><li class="l24-toc-li" data-l24-node-id="n-38d0045241"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#15.4">15.4 - Regarding a Self</a></li><li class="l24-toc-li" data-l24-node-id="n-7763288ab9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b143f66023">15.5 - Planes of Consciousness</a></li><li class="l24-toc-li" data-l24-node-id="n-92d4218511"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-6f982274e5">15.6 - The Eight Liberations</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1VT_VuFdzrqaD4LNkY-SSUinCfDINpV8qFF-1NARwIT6ZBl6-0yG1-kdn8zoBuB0SMDECB-ZHMfaUvK1HQN2u5UM1ivqm9bgf175nfOKp8dCHaA9KDsq08pvqAMlWCpthANr-wDWJGDgxXJr9yiCDb_eO5VcgzMXp3vwv1GYuRS6D0DczRiJAwz3jJHc/s320/g3.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dīgha Nikāya 15</td>
+<td class="eng-col">Long Discourses 15</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="15.1" id="15.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">15.1 – Dependent Origination</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Mahānidānasutta</td>
+<td class="eng-col">The Great Discourse on Causation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">1. Paṭiccasamuppāda</td>
+<td class="eng-col">1. Dependent Origination</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā kurūsu viharati kammāsadhammaṃ nāma kurūnaṃ nigamo.</td>
+<td class="eng-col">At one time the Buddha was staying in the land of the Kurus, near the Kuru town named Kammāsadamma.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā ānando yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Ānanda went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“acchariyaṃ, bhante, abbhutaṃ, bhante.</td>
+<td class="eng-col">“It’s incredible, sir, it’s amazing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāva gambhīro cāyaṃ, bhante, paṭiccasamuppādo gambhīrāvabhāso ca, atha ca pana me uttānakuttānako viya khāyatī”ti.</td>
+<td class="eng-col">in that this dependent origination is deep and appears deep, yet to me it seems as plain as can be.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Mā hevaṃ, ānanda, avaca, mā hevaṃ, ānanda, avaca.</td>
+<td class="eng-col">“Don’t say that, Ānanda, don’t say that!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gambhīro cāyaṃ, ānanda, paṭiccasamuppādo gambhīrāvabhāso ca.</td>
+<td class="eng-col">This dependent origination is deep and appears deep.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etassa, ānanda, dhammassa ananubodhā appaṭivedhā evamayaṃ pajā tantākulakajātā kulagaṇṭhikajātā muñjapabbajabhūtā apāyaṃ duggatiṃ vinipātaṃ saṃsāraṃ nātivattati.</td>
+<td class="eng-col">It is because of not understanding and not comprehending this teaching that this population has become tangled like string, knotted like a ball of thread, and matted like rushes and reeds, and it doesn’t escape the places of loss, the bad places, the underworld, transmigration.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā jarāmaraṇan’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col">  When asked, ‘Is there a specific condition for old age and death?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā jarāmaraṇan’ti iti ce vadeyya, ‘jātipaccayā jarāmaraṇan’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for old age and death?’ you should answer, ‘Rebirth is a condition for old age and death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā jātī’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col">  When asked, ‘Is there a specific condition for rebirth?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā jātī’ti iti ce vadeyya, ‘bhavapaccayā jātī’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for rebirth?’ you should answer, ‘Continued existence is a condition for rebirth.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā bhavo’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col"> When asked, ‘Is there a specific condition for continued existence?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā bhavo’ti iti ce vadeyya, ‘upādānapaccayā bhavo’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for continued existence?’ you should answer, ‘Grasping is a condition for continued existence.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā upādānan’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col"> When asked, ‘Is there a specific condition for grasping?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā upādānan’ti iti ce vadeyya, ‘taṇhāpaccayā upādānan’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for grasping?’ you should answer, ‘Craving is a condition for grasping.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā taṇhā’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col"> When asked, ‘Is there a specific condition for craving?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā taṇhā’ti iti ce vadeyya, ‘vedanāpaccayā taṇhā’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for craving?’ you should answer, ‘Feeling is a condition for craving.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā vedanā’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col"> When asked, ‘Is there a specific condition for feeling?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā vedanā’ti iti ce vadeyya, ‘phassapaccayā vedanā’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for feeling?’ you should answer, ‘Contact is a condition for feeling.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā phasso’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col"> When asked, ‘Is there a specific condition for contact?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā phasso’ti iti ce vadeyya, ‘nāmarūpapaccayā phasso’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for contact?’ you should answer, ‘Name and form are conditions for contact.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā nāmarūpan’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col"> When asked, ‘Is there a specific condition for name and form?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā nāmarūpan’ti iti ce vadeyya, ‘viññāṇapaccayā nāmarūpan’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for name and form?’ you should answer, ‘Consciousness is a condition for name and form.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Atthi idappaccayā viññāṇan’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ.</td>
+<td class="eng-col"> When asked, ‘Is there a specific condition for consciousness?’ you should answer, ‘There is.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃpaccayā viññāṇan’ti iti ce vadeyya, ‘nāmarūpapaccayā viññāṇan’ti iccassa vacanīyaṃ.</td>
+<td class="eng-col">If they say, ‘What is a condition for consciousness?’ you should answer, ‘Name and form are conditions for consciousness.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho, ānanda, nāmarūpapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ, nāmarūpapaccayā phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṃ, upādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti.</td>
+<td class="eng-col">   So: name and form are conditions for consciousness. Consciousness is a condition for name and form. Name and form are conditions for contact. Contact is a condition for feeling. Feeling is a condition for craving. Craving is a condition for grasping. Grasping is a condition for continued existence. Continued existence is a condition for rebirth. Rebirth is a condition for old age and death, sorrow, lamentation, pain, sadness, and distress to come to be.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evametassa kevalassa dukkhakkhandhassa samudayo hoti.</td>
+<td class="eng-col">That is how this entire mass of suffering originates.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Jātipaccayā jarāmaraṇan’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā jātipaccayā jarāmaraṇaṃ.</td>
+<td class="eng-col">  ‘Rebirth is a condition for old age and death’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jāti ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, seyyathidaṃ—</td>
+<td class="eng-col">Suppose there were totally and utterly no rebirth for anyone anywhere.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devānaṃ vā devattāya, gandhabbānaṃ vā gandhabbattāya, yakkhānaṃ vā yakkhattāya, bhūtānaṃ vā bhūtattāya, manussānaṃ vā manussattāya, catuppadānaṃ vā catuppadattāya, pakkhīnaṃ vā pakkhittāya, sarīsapānaṃ vā sarīsapattāya, tesaṃ tesañca hi, ānanda, sattānaṃ tadattāya jāti nābhavissa. Sabbaso jātiyā asati jātinirodhā api nu kho jarāmaraṇaṃ paññāyethā”ti?</td>
+<td class="eng-col">That is, there were no rebirth of sentient beings into their various realms—of gods, fairies, spirits, creatures, humans, quadrupeds, birds, or reptiles, each into their own realm. When there’s no rebirth at all, with the cessation of rebirth, would old age and death still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo jarāmaraṇassa, yadidaṃ jāti.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of old age and death, namely rebirth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Bhavapaccayā jātī’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā bhavapaccayā jāti.</td>
+<td class="eng-col">  ‘Continued existence is a condition for rebirth’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavo ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, seyyathidaṃ—</td>
+<td class="eng-col">Suppose there were totally and utterly no continued existence for anyone anywhere.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāmabhavo vā rūpabhavo vā arūpabhavo vā, sabbaso bhave asati bhavanirodhā api nu kho jāti paññāyethā”ti?</td>
+<td class="eng-col">That is, continued existence in the sensual realm, the realm of luminous form, or the formless realm. When there’s no continued existence at all, with the cessation of continued existence, would rebirth still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo jātiyā, yadidaṃ bhavo.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of rebirth, namely continued existence.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Upādānapaccayā bhavo’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā upādānapaccayā bhavo.</td>
+<td class="eng-col">   ‘Grasping is a condition for continued existence’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upādānañca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, seyyathidaṃ—</td>
+<td class="eng-col">Suppose there were totally and utterly no grasping for anyone anywhere.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāmupādānaṃ vā diṭṭhupādānaṃ vā sīlabbatupādānaṃ vā attavādupādānaṃ vā, sabbaso upādāne asati upādānanirodhā api nu kho bhavo paññāyethā”ti?</td>
+<td class="eng-col">That is, grasping at sensual pleasures, views, precepts and observances, and theories of a self. When there’s no grasping at all, with the cessation of grasping, would continued existence still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo bhavassa, yadidaṃ upādānaṃ.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of continued existence, namely grasping.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Taṇhāpaccayā upādānan’ti iti kho panetaṃ vuttaṃ tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā taṇhāpaccayā upādānaṃ.</td>
+<td class="eng-col">  ‘Craving is a condition for grasping’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhā ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, seyyathidaṃ—</td>
+<td class="eng-col">Suppose there were totally and utterly no craving for anyone anywhere.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpataṇhā saddataṇhā gandhataṇhā rasataṇhā phoṭṭhabbataṇhā dhammataṇhā, sabbaso taṇhāya asati taṇhānirodhā api nu kho upādānaṃ paññāyethā”ti?</td>
+<td class="eng-col">That is, craving for sights, sounds, smells, tastes, touches, and thoughts. When there’s no craving at all, with the cessation of craving, would grasping still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo upādānassa, yadidaṃ taṇhā.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of grasping, namely craving.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Vedanāpaccayā taṇhā’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā vedanāpaccayā taṇhā.</td>
+<td class="eng-col">  ‘Feeling is a condition for craving’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanā ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, seyyathidaṃ—</td>
+<td class="eng-col">Suppose there were totally and utterly no feeling for anyone anywhere.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhusamphassajā vedanā sotasamphassajā vedanā ghānasamphassajā vedanā jivhāsamphassajā vedanā kāyasamphassajā vedanā manosamphassajā vedanā, sabbaso vedanāya asati vedanānirodhā api nu kho taṇhā paññāyethā”ti?</td>
+<td class="eng-col">That is, feeling born of contact through the eye, ear, nose, tongue, body, and mind. When there’s no feeling at all, with the cessation of feeling, would craving still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo taṇhāya, yadidaṃ vedanā.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of craving, namely feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho panetaṃ, ānanda, vedanaṃ paṭicca taṇhā, taṇhaṃ paṭicca pariyesanā, pariyesanaṃ paṭicca lābho, lābhaṃ paṭicca vinicchayo, vinicchayaṃ paṭicca chandarāgo, chandarāgaṃ paṭicca ajjhosānaṃ, ajjhosānaṃ paṭicca pariggaho, pariggahaṃ paṭicca macchariyaṃ, macchariyaṃ paṭicca ārakkho.</td>
+<td class="eng-col">   So it is, Ānanda, that feeling is a cause of craving. Craving is a cause of seeking. Seeking is a cause of gaining material possessions. Gaining material possessions is a cause of assessing. Assessing is a cause of desire and lust. Desire and lust is a cause of attachment. Attachment is a cause of possessiveness. Possessiveness is a cause of stinginess. Stinginess is a cause of safeguarding.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ārakkhādhikaraṇaṃ daṇḍādānasatthādānakalahaviggahavivādatuvaṃtuvaṃpesuññamusāvādā aneke pāpakā akusalā dhammā sambhavanti.</td>
+<td class="eng-col">Owing to safeguarding, many bad, unskillful things come to be: taking up the rod and the sword, quarrels, arguments, and fights, accusations, divisive speech, and lies.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Ārakkhādhikaraṇaṃ daṇḍādānasatthādānakalahaviggahavivādatuvaṃtuvaṃpesuññamusāvādā aneke pāpakā akusalā dhammā sambhavantī’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā ārakkhādhikaraṇaṃ daṇḍādānasatthādānakalahaviggahavivādatuvaṃtuvaṃpesuññamusāvādā aneke pāpakā akusalā dhammā sambhavanti.</td>
+<td class="eng-col">  ‘Owing to safeguarding, many bad, unskillful things come to be: taking up the rod and the sword, quarrels, arguments, and fights, accusations, divisive speech, and lies’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ārakkho ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso ārakkhe asati ārakkhanirodhā api nu kho daṇḍādānasatthādānakalahaviggahavivādatuvaṃtuvaṃpesuññamusāvādā aneke pāpakā akusalā dhammā sambhaveyyun”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no safeguarding for anyone anywhere. When there’s no safeguarding at all, with the cessation of safeguarding, would those many bad, unskillful things still come to be?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo daṇḍādānasatthādānakalahaviggahavivādatuvaṃtuvaṃpesuññamusāvādānaṃ anekesaṃ pāpakānaṃ akusalānaṃ dhammānaṃ sambhavāya yadidaṃ ārakkho.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition for the origination of those many bad, unskillful things, namely safeguarding.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Macchariyaṃ paṭicca ārakkho’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā macchariyaṃ paṭicca ārakkho.</td>
+<td class="eng-col">  ‘Stinginess is a cause of safeguarding’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Macchariyañca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso macchariye asati macchariyanirodhā api nu kho ārakkho paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no stinginess for anyone anywhere. When there’s no stinginess at all, with the cessation of stinginess, would safeguarding still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo ārakkhassa, yadidaṃ macchariyaṃ.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of safeguarding, namely stinginess.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Pariggahaṃ paṭicca macchariyan’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā pariggahaṃ paṭicca macchariyaṃ.</td>
+<td class="eng-col">   ‘Possessiveness is a cause of stinginess’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pariggaho ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso pariggahe asati pariggahanirodhā api nu kho macchariyaṃ paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no possessiveness for anyone anywhere. When there’s no possessiveness at all, with the cessation of possessiveness, would stinginess still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo macchariyassa, yadidaṃ pariggaho.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of stinginess, namely possessiveness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Ajjhosānaṃ paṭicca pariggaho’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā ajjhosānaṃ paṭicca pariggaho.</td>
+<td class="eng-col">  ‘Attachment is a cause of possessiveness’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhosānañca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso ajjhosāne asati ajjhosānanirodhā api nu kho pariggaho paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no attachment for anyone anywhere. When there’s no attachment at all, with the cessation of attachment, would possessiveness still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo pariggahassa—yadidaṃ ajjhosānaṃ.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of possessiveness, namely attachment.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Chandarāgaṃ paṭicca ajjhosānan’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā chandarāgaṃ paṭicca ajjhosānaṃ.</td>
+<td class="eng-col">  ‘Desire and lust is a cause of attachment’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Chandarāgo ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso chandarāge asati chandarāganirodhā api nu kho ajjhosānaṃ paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no desire and lust for anyone anywhere. When there’s no desire and lust at all, with the cessation of desire and lust, would attachment still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo ajjhosānassa, yadidaṃ chandarāgo.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of attachment, namely desire and lust.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Vinicchayaṃ paṭicca chandarāgo’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā vinicchayaṃ paṭicca chandarāgo.</td>
+<td class="eng-col">   ‘Assessing is a cause of desire and lust’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vinicchayo ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso vinicchaye asati vinicchayanirodhā api nu kho chandarāgo paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no assessing for anyone anywhere. When there’s no assessing at all, with the cessation of assessing, would desire and lust still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo chandarāgassa, yadidaṃ vinicchayo.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of desire and lust, namely assessing.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Lābhaṃ paṭicca vinicchayo’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā lābhaṃ paṭicca vinicchayo.</td>
+<td class="eng-col">  ‘Gaining material possessions is a cause of assessing’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābho ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso lābhe asati lābhanirodhā api nu kho vinicchayo paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no gaining of material possessions for anyone anywhere. When there’s no gaining of material possessions at all, with the cessation of gaining material possessions, would assessing still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo vinicchayassa, yadidaṃ lābho.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of assessing, namely the gaining of material possessions.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Pariyesanaṃ paṭicca lābho’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā pariyesanaṃ paṭicca lābho.</td>
+<td class="eng-col">  ‘Seeking is a cause of gaining material possessions’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pariyesanā ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, sabbaso pariyesanāya asati pariyesanānirodhā api nu kho lābho paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were totally and utterly no seeking for anyone anywhere. When there’s no seeking at all, with the cessation of seeking, would the gaining of material possessions still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo lābhassa, yadidaṃ pariyesanā.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of gaining material possessions, namely seeking.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Taṇhaṃ paṭicca pariyesanā’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā taṇhaṃ paṭicca pariyesanā.</td>
+<td class="eng-col">  ‘Craving is a cause of seeking’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhā ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, seyyathidaṃ—</td>
+<td class="eng-col">Suppose there were totally and utterly no craving for anyone anywhere.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāmataṇhā bhavataṇhā vibhavataṇhā, sabbaso taṇhāya asati taṇhānirodhā api nu kho pariyesanā paññāyethā”ti?</td>
+<td class="eng-col">That is, craving for sensual pleasures, craving for continued existence, and craving to end existence. When there’s no craving at all, with the cessation of craving, would seeking still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo pariyesanāya, yadidaṃ taṇhā.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of seeking, namely craving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, ānanda, ime dve dhammā dvayena vedanāya ekasamosaraṇā bhavanti.</td>
+<td class="eng-col">And so, Ānanda, these two things are united by the two aspects of feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Phassapaccayā vedanā’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā phassapaccayā vedanā.</td>
+<td class="eng-col">   ‘Contact is a condition for feeling’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Phasso ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici, seyyathidaṃ—</td>
+<td class="eng-col">Suppose there were totally and utterly no contact for anyone anywhere.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhusamphasso sotasamphasso ghānasamphasso jivhāsamphasso kāyasamphasso manosamphasso, sabbaso phasse asati phassanirodhā api nu kho vedanā paññāyethā”ti?</td>
+<td class="eng-col">That is, contact through the eye, ear, nose, tongue, body, and mind. When there’s no contact at all, with the cessation of contact, would craving still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo vedanāya, yadidaṃ phasso.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of feeling, namely contact.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Nāmarūpapaccayā phasso’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā nāmarūpapaccayā phasso.</td>
+<td class="eng-col">  ‘Name and form are conditions for contact’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yehi, ānanda, ākārehi yehi liṅgehi yehi nimittehi yehi uddesehi nāmakāyassa paññatti hoti, tesu ākāresu tesu liṅgesu tesu nimittesu tesu uddesesu asati api nu kho rūpakāye adhivacanasamphasso paññāyethā”ti?</td>
+<td class="eng-col">Suppose there were none of the features, attributes, signs, and details by which the category of mental phenomena is found. Would linguistic contact still be found in the category of physical phenomena?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yehi, ānanda, ākārehi yehi liṅgehi yehi nimittehi yehi uddesehi rūpakāyassa paññatti hoti, tesu ākāresu … pe … tesu uddesesu asati api nu kho nāmakāye paṭighasamphasso paññāyethā”ti?</td>
+<td class="eng-col">“Suppose there were none of the features, attributes, signs, and details by which the category of physical phenomena is found. Would impingement contact still be found in the category of mental phenomena?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yehi, ānanda, ākārehi … pe … yehi uddesehi nāmakāyassa ca rūpakāyassa ca paññatti hoti, tesu ākāresu … pe … tesu uddesesu asati api nu kho adhivacanasamphasso vā paṭighasamphasso vā paññāyethā”ti?</td>
+<td class="eng-col">“Suppose there were none of the features, attributes, signs, and details by which the categories of mental or physical phenomena are found. Would either linguistic contact or impingement contact still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yehi, ānanda, ākārehi … pe … yehi uddesehi nāmarūpassa paññatti hoti, tesu ākāresu … pe … tesu uddesesu asati api nu kho phasso paññāyethā”ti?</td>
+<td class="eng-col">“Suppose there were none of the features, attributes, signs, and details by which name and form are found. Would contact still be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo phassassa, yadidaṃ nāmarūpaṃ.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of contact, namely name and form.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Viññāṇapaccayā nāmarūpan’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā viññāṇapaccayā nāmarūpaṃ.</td>
+<td class="eng-col">   ‘Consciousness is a condition for name and form’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇañca hi, ānanda, mātukucchismiṃ na okkamissatha, api nu kho nāmarūpaṃ mātukucchismiṃ samuccissathā”ti?</td>
+<td class="eng-col">If consciousness were not conceived in the mother’s womb, would name and form coagulate there?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Viññāṇañca hi, ānanda, mātukucchismiṃ okkamitvā vokkamissatha, api nu kho nāmarūpaṃ itthattāya abhinibbattissathā”ti?</td>
+<td class="eng-col">“If consciousness, after being conceived in the mother’s womb, were to be miscarried, would name and form be born into this state of existence?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Viññāṇañca hi, ānanda, daharasseva sato vocchijjissatha kumārakassa vā kumārikāya vā, api nu kho nāmarūpaṃ vuddhiṃ virūḷhiṃ vepullaṃ āpajjissathā”ti?</td>
+<td class="eng-col">“If the consciousness of a young boy or girl were to be cut off, would name and form achieve growth, increase, and maturity?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo nāmarūpassa—yadidaṃ viññāṇaṃ.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of name and form, namely consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Nāmarūpapaccayā viññāṇan’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā nāmarūpapaccayā viññāṇaṃ.</td>
+<td class="eng-col">   ‘Name and form are conditions for consciousness’—that’s what I said. And this is a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇañca hi, ānanda, nāmarūpe patiṭṭhaṃ na labhissatha, api nu kho āyatiṃ jātijarāmaraṇaṃ dukkhasamudayasambhavo paññāyethā”ti?</td>
+<td class="eng-col">If consciousness were not to become established in name and form, would the coming to be of the origin of suffering—of rebirth, old age, and death in the future—be found?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo viññāṇassa yadidaṃ nāmarūpaṃ.</td>
+<td class="eng-col">“That’s why this is the cause, source, origin, and condition of consciousness, namely name and form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā kho, ānanda, jāyetha vā jīyetha vā mīyetha vā cavetha vā upapajjetha vā.</td>
+<td class="eng-col">This is the extent to which one may be reborn, grow old, die, pass away, or reappear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā adhivacanapatho, ettāvatā niruttipatho, ettāvatā paññattipatho, ettāvatā paññāvacaraṃ, ettāvatā vaṭṭaṃ vattati itthattaṃ paññāpanāya yadidaṃ nāmarūpaṃ saha viññāṇena aññamaññapaccayatā pavattati.</td>
+<td class="eng-col">This is how far the scope of language, terminology, and description extends; how far the sphere of wisdom extends; how far the cycle of rebirths continues so that this state of existence is to be found; namely, name and form together with consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="15.2"></div> <div class="end-of-section" title="end of section [15.1 -  Dependent Origination]"><small><i>end of section [15.1 -  Dependent Origination]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c32694adb5" id="l24h-c32694adb5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">15.2 – Describing the Self</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Attapaññatti</td>
+<td class="eng-col">2. Describing the Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā ca, ānanda, attānaṃ paññapento paññapeti?</td>
+<td class="eng-col">  How do those who describe the self describe it?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpiṃ vā hi, ānanda, parittaṃ attānaṃ paññapento paññapeti:</td>
+<td class="eng-col">They describe it as physical and limited:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rūpī me paritto attā’ti.</td>
+<td class="eng-col">‘My self is physical and limited.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpiṃ vā hi, ānanda, anantaṃ attānaṃ paññapento paññapeti:</td>
+<td class="eng-col">Or they describe it as physical and infinite:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rūpī me ananto attā’ti.</td>
+<td class="eng-col">‘My self is physical and infinite.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Arūpiṃ vā hi, ānanda, parittaṃ attānaṃ paññapento paññapeti:</td>
+<td class="eng-col">Or they describe it as formless and limited:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘arūpī me paritto attā’ti.</td>
+<td class="eng-col">‘My self is formless and limited.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Arūpiṃ vā hi, ānanda, anantaṃ attānaṃ paññapento paññapeti:</td>
+<td class="eng-col">Or they describe it as formless and infinite:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘arūpī me ananto attā’ti.</td>
+<td class="eng-col">‘My self is formless and infinite.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so rūpiṃ parittaṃ attānaṃ paññapento paññapeti.</td>
+<td class="eng-col">  Now, take those who describe the self as physical and limited.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so rūpiṃ parittaṃ attānaṃ paññapento paññapeti, tattha bhāviṃ vā so rūpiṃ parittaṃ attānaṃ paññapento paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa hoti.</td>
+<td class="eng-col">They describe the self as physical and limited in the present; or in some future life; or else they think: ‘Though it is not like that, I will ensure it is provided with what it needs to become like that.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, rūpiṃ parittattānudiṭṭhi anusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col">This being so, it’s appropriate to say that a view of self as physical and limited underlies them.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so rūpiṃ anantaṃ attānaṃ paññapento paññapeti.</td>
+<td class="eng-col"> Now, take those who describe the self as physical and infinite …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so rūpiṃ anantaṃ attānaṃ paññapento paññapeti, tattha bhāviṃ vā so rūpiṃ anantaṃ attānaṃ paññapento paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, rūpiṃ anantattānudiṭṭhi anusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so arūpiṃ parittaṃ attānaṃ paññapento paññapeti.</td>
+<td class="eng-col"> formless and limited …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so arūpiṃ parittaṃ attānaṃ paññapento paññapeti, tattha bhāviṃ vā so arūpiṃ parittaṃ attānaṃ paññapento paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, arūpiṃ parittattānudiṭṭhi anusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so arūpiṃ anantaṃ attānaṃ paññapento paññapeti.</td>
+<td class="eng-col">  formless and infinite.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so arūpiṃ anantaṃ attānaṃ paññapento paññapeti, tattha bhāviṃ vā so arūpiṃ anantaṃ attānaṃ paññapento paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa hoti.</td>
+<td class="eng-col">They describe the self as formless and infinite in the present; or in some future life; or else they think: ‘Though it is not like that, I will ensure it is provided with what it needs to become like that.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, arūpiṃ anantattānudiṭṭhi anusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col">This being so, it’s appropriate to say that a view of self as formless and infinite underlies them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā kho, ānanda, attānaṃ paññapento paññapeti.</td>
+<td class="eng-col">That’s how those who describe the self describe it.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="15.3" id="15.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">15.3 – Not Describing the Self</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Naattapaññatti</td>
+<td class="eng-col">3. Not Describing the Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā ca, ānanda, attānaṃ na paññapento na paññapeti?</td>
+<td class="eng-col">  How do those who don’t describe the self not describe it?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpiṃ vā hi, ānanda, parittaṃ attānaṃ na paññapento na paññapeti:</td>
+<td class="eng-col">They don’t describe it as physical and limited …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rūpī me paritto attā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpiṃ vā hi, ānanda, anantaṃ attānaṃ na paññapento na paññapeti:</td>
+<td class="eng-col">physical and infinite …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rūpī me ananto attā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Arūpiṃ vā hi, ānanda, parittaṃ attānaṃ na paññapento na paññapeti:</td>
+<td class="eng-col">formless and limited …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘arūpī me paritto attā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Arūpiṃ vā hi, ānanda, anantaṃ attānaṃ na paññapento na paññapeti:</td>
+<td class="eng-col">formless and infinite:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘arūpī me ananto attā’ti.</td>
+<td class="eng-col">‘My self is formless and infinite.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so rūpiṃ parittaṃ attānaṃ na paññapento na paññapeti.</td>
+<td class="eng-col">  Now, take those who don’t describe the self as physical and limited …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so rūpiṃ parittaṃ attānaṃ na paññapento na paññapeti, tattha bhāviṃ vā so rūpiṃ parittaṃ attānaṃ na paññapento na paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa na hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, rūpiṃ parittattānudiṭṭhi nānusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so rūpiṃ anantaṃ attānaṃ na paññapento na paññapeti.</td>
+<td class="eng-col"> physical and infinite …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so rūpiṃ anantaṃ attānaṃ na paññapento na paññapeti, tattha bhāviṃ vā so rūpiṃ anantaṃ attānaṃ na paññapento na paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa na hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, rūpiṃ anantattānudiṭṭhi nānusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so arūpiṃ parittaṃ attānaṃ na paññapento na paññapeti.</td>
+<td class="eng-col"> formless and limited …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so arūpiṃ parittaṃ attānaṃ na paññapento na paññapeti, tattha bhāviṃ vā so arūpiṃ parittaṃ attānaṃ na paññapento na paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa na hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, arūpiṃ parittattānudiṭṭhi nānusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so arūpiṃ anantaṃ attānaṃ na paññapento na paññapeti.</td>
+<td class="eng-col">  formless and infinite.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etarahi vā so arūpiṃ anantaṃ attānaṃ na paññapento na paññapeti, tattha bhāviṃ vā so arūpiṃ anantaṃ attānaṃ na paññapento na paññapeti, ‘atathaṃ vā pana santaṃ tathattāya upakappessāmī’ti iti vā panassa na hoti.</td>
+<td class="eng-col">They don’t describe the self as formless and infinite in the present; or in some future life; and they don’t think: ‘Though it is not like that, I will ensure it is provided with what it needs to become like that.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ santaṃ kho, ānanda, arūpiṃ anantattānudiṭṭhi nānusetīti iccālaṃ vacanāya.</td>
+<td class="eng-col">This being so, it’s appropriate to say that a view of self as formless and infinite doesn’t underlie them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā kho, ānanda, attānaṃ na paññapento na paññapeti.</td>
+<td class="eng-col">That’s how those who don’t describe the self don’t describe it.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="15.4" id="15.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">15.4 – Regarding a Self</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Attasamanupassanā</td>
+<td class="eng-col">4. Regarding a Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā ca, ānanda, attānaṃ samanupassamāno samanupassati?</td>
+<td class="eng-col">  How do those who regard the self regard it?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanaṃ vā hi, ānanda, attānaṃ samanupassamāno samanupassati:</td>
+<td class="eng-col">They regard feeling as self:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘vedanā me attā’ti.</td>
+<td class="eng-col">‘Feeling is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na heva kho me vedanā attā, appaṭisaṃvedano me attā’ti iti vā hi, ānanda, attānaṃ samanupassamāno samanupassati.</td>
+<td class="eng-col">Or they regard it like this: ‘Feeling is definitely not my self. My self does not experience feeling.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na heva kho me vedanā attā, nopi appaṭisaṃvedano me attā, attā me vediyati, vedanādhammo hi me attā’ti iti vā hi, ānanda, attānaṃ samanupassamāno samanupassati.</td>
+<td class="eng-col">Or they regard it like this: ‘Feeling is definitely not my self. But it’s not that my self does not experience feeling. My self feels, for my self is liable to feel.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so evamāha:</td>
+<td class="eng-col">  Now, as to those who say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘vedanā me attā’ti,</td>
+<td class="eng-col">‘Feeling is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so evamassa vacanīyo:</td>
+<td class="eng-col">You should say this to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tisso kho imā, āvuso, vedanā—</td>
+<td class="eng-col">‘Reverend, there are three feelings:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhā vedanā dukkhā vedanā adukkhamasukhā vedanā.</td>
+<td class="eng-col">pleasant, painful, and neutral.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāsaṃ kho tvaṃ tissannaṃ vedanānaṃ katamaṃ attato samanupassasī’ti?</td>
+<td class="eng-col">Which one of these do you regard as self?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, ānanda, samaye sukhaṃ vedanaṃ vedeti, neva tasmiṃ samaye dukkhaṃ vedanaṃ vedeti, na adukkhamasukhaṃ vedanaṃ vedeti;</td>
+<td class="eng-col">Ānanda, at a time when you feel a pleasant feeling, you don’t feel a painful or neutral feeling;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhaṃyeva tasmiṃ samaye vedanaṃ vedeti.</td>
+<td class="eng-col">you only feel a pleasant feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, ānanda, samaye dukkhaṃ vedanaṃ vedeti, neva tasmiṃ samaye sukhaṃ vedanaṃ vedeti, na adukkhamasukhaṃ vedanaṃ vedeti;</td>
+<td class="eng-col">At a time when you feel a painful feeling, you don’t feel a pleasant or neutral feeling;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dukkhaṃyeva tasmiṃ samaye vedanaṃ vedeti.</td>
+<td class="eng-col">you only feel a painful feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ, ānanda, samaye adukkhamasukhaṃ vedanaṃ vedeti, neva tasmiṃ samaye sukhaṃ vedanaṃ vedeti, na dukkhaṃ vedanaṃ vedeti;</td>
+<td class="eng-col">At a time when you feel a neutral feeling, you don’t feel a pleasant or painful feeling;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">adukkhamasukhaṃyeva tasmiṃ samaye vedanaṃ vedeti.</td>
+<td class="eng-col">you only feel a neutral feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sukhāpi kho, ānanda, vedanā aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā.</td>
+<td class="eng-col">   Pleasant feelings, painful feelings, and neutral feelings are all impermanent, conditioned, dependently originated, liable to end, vanish, fade away, and cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dukkhāpi kho, ānanda, vedanā aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adukkhamasukhāpi kho, ānanda, vedanā aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa sukhaṃ vedanaṃ vediyamānassa ‘eso me attā’ti hoti.</td>
+<td class="eng-col">When feeling a pleasant feeling they think: ‘This is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassāyeva sukhāya vedanāya nirodhā ‘byagā me attā’ti hoti.</td>
+<td class="eng-col">When their pleasant feeling ceases they think: ‘My self has disappeared.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dukkhaṃ vedanaṃ vediyamānassa ‘eso me attā’ti hoti.</td>
+<td class="eng-col">When feeling a painful feeling they think: ‘This is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassāyeva dukkhāya vedanāya nirodhā ‘byagā me attā’ti hoti.</td>
+<td class="eng-col">When their painful feeling ceases they think: ‘My self has disappeared.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adukkhamasukhaṃ vedanaṃ vediyamānassa ‘eso me attā’ti hoti.</td>
+<td class="eng-col">When feeling a neutral feeling they think: ‘This is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassāyeva adukkhamasukhāya vedanāya nirodhā ‘byagā me attā’ti hoti.</td>
+<td class="eng-col">When their neutral feeling ceases they think: ‘My self has disappeared.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti so diṭṭheva dhamme aniccasukhadukkhavokiṇṇaṃ uppādavayadhammaṃ attānaṃ samanupassamāno samanupassati, yo so evamāha: ‘vedanā me attā’ti.</td>
+<td class="eng-col">So those who say ‘feeling is my self’ regard as self that which is evidently impermanent, a mixture of pleasure and pain, and liable to rise and fall.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātihānanda, etena petaṃ nakkhamati: ‘vedanā me attā’ti samanupassituṃ.</td>
+<td class="eng-col">That’s why it’s not acceptable to regard feeling as self.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so evamāha:</td>
+<td class="eng-col">  Now, as to those who say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na heva kho me vedanā attā, appaṭisaṃvedano me attā’ti, so evamassa vacanīyo:</td>
+<td class="eng-col">‘Feeling is definitely not my self. My self does not experience feeling.’ You should say this to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yattha panāvuso, sabbaso vedayitaṃ natthi api nu kho, tattha “ayamahamasmī”ti siyā’”ti?</td>
+<td class="eng-col">‘But reverend, where there is nothing felt at all, would the thought “I am” occur there?’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, etena petaṃ nakkhamati: ‘na heva kho me vedanā attā, appaṭisaṃvedano me attā’ti samanupassituṃ.</td>
+<td class="eng-col">“That’s why it’s not acceptable to regard self as that which does not experience feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yo so evamāha:</td>
+<td class="eng-col">   Now, as to those who say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na heva kho me vedanā attā, nopi appaṭisaṃvedano me attā, attā me vediyati, vedanādhammo hi me attā’ti.</td>
+<td class="eng-col">‘Feeling is definitely not my self. But it’s not that my self does not experience feeling. My self feels, for my self is liable to feel.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa vacanīyo—</td>
+<td class="eng-col">You should say this to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanā ca hi, āvuso, sabbena sabbaṃ sabbathā sabbaṃ aparisesā nirujjheyyuṃ.</td>
+<td class="eng-col">‘Suppose feelings were to totally and utterly cease without anything left over.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaso vedanāya asati vedanānirodhā api nu kho tattha ‘ayamahamasmī’ti siyā”ti?</td>
+<td class="eng-col">When there’s no feeling at all, with the cessation of feeling, would the thought “I am this” occur there?’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātihānanda, etena petaṃ nakkhamati: ‘na heva kho me vedanā attā, nopi appaṭisaṃvedano me attā, attā me vediyati, vedanādhammo hi me attā’ti samanupassituṃ.</td>
+<td class="eng-col">“That’s why it’s not acceptable to regard self as that which is liable to feel.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yato kho, ānanda, bhikkhu neva vedanaṃ attānaṃ samanupassati, nopi appaṭisaṃvedanaṃ attānaṃ samanupassati, nopi ‘attā me vediyati, vedanādhammo hi me attā’ti samanupassati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evaṃ na samanupassanto na ca kiñci loke upādiyati,</td>
+<td class="eng-col">Not regarding anything in this way, they don’t grasp at anything in the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anupādiyaṃ na paritassati, aparitassaṃ paccattaññeva parinibbāyati,</td>
+<td class="eng-col">Not grasping, they’re not anxious. Not being anxious, they personally become nirvana'd.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānāti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vimuttacittaṃ kho, ānanda, bhikkhuṃ yo evaṃ vadeyya:</td>
+<td class="eng-col">It wouldn’t be appropriate to say that a monk whose mind is freed like this holds the following views:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā itissa diṭṭhī’ti, tadakallaṃ.</td>
+<td class="eng-col">‘A Realized One exists after death’;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na hoti tathāgato paraṃ maraṇā itissa diṭṭhī’ti, tadakallaṃ.</td>
+<td class="eng-col">‘A Realized One doesn’t exist after death’;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Hoti ca na ca hoti tathāgato paraṃ maraṇā itissa diṭṭhī’ti, tadakallaṃ.</td>
+<td class="eng-col">‘A Realized One both exists and doesn’t exist after death’;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Neva hoti na na hoti tathāgato paraṃ maraṇā itissa diṭṭhī’ti, tadakallaṃ.</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvatā, ānanda, adhivacanaṃ yāvatā adhivacanapatho, yāvatā nirutti yāvatā niruttipatho, yāvatā paññatti yāvatā paññattipatho, yāvatā paññā yāvatā paññāvacaraṃ, yāvatā vaṭṭaṃ, yāvatā vaṭṭati, tadabhiññāvimutto bhikkhu, tadabhiññāvimuttaṃ bhikkhuṃ ‘na jānāti na passati itissa diṭṭhī’ti, tadakallaṃ.</td>
+<td class="eng-col">A monk is freed by directly knowing this: how far language and the scope of language extend; how far terminology and the scope of terminology extend; how far description and the scope of description extend; how far wisdom and the sphere of wisdom extend; how far the cycle of rebirths and its continuation extend. It wouldn’t be appropriate to say that a monk freed by directly knowing this holds the view: ‘There is no such thing as knowing and seeing.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="15.5"></div> <div class="end-of-section" title="end of section [15.4 -  Regarding a Self]"><small><i>end of section [15.4 -  Regarding a Self]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b143f66023" id="l24h-b143f66023"><div class="l24-acc-summary"><h2 class="l24-acc-heading">15.5 – Planes of Consciousness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Sattaviññāṇaṭṭhiti</td>
+<td class="eng-col">5. Planes of Consciousness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Satta kho, ānanda, viññāṇaṭṭhitiyo, dve āyatanāni.</td>
+<td class="eng-col">   Ānanda, there are seven planes of consciousness and two dimensions.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamā satta?</td>
+<td class="eng-col">What seven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santānanda, sattā nānattakāyā nānattasaññino, seyyathāpi manussā, ekacce ca devā, ekacce ca vinipātikā.</td>
+<td class="eng-col">There are sentient beings that are diverse in body and diverse in perception, such as human beings, some gods, and some beings in the underworld.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ paṭhamā viññāṇaṭṭhiti.</td>
+<td class="eng-col">This is the first plane of consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santānanda, sattā nānattakāyā ekattasaññino, seyyathāpi devā brahmakāyikā paṭhamābhinibbattā.</td>
+<td class="eng-col">There are sentient beings that are diverse in body and unified in perception, such as the gods reborn in Brahmā’s Group through the first jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ dutiyā viññāṇaṭṭhiti.</td>
+<td class="eng-col">This is the second plane of consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santānanda, sattā ekattakāyā nānattasaññino, seyyathāpi devā ābhassarā.</td>
+<td class="eng-col">There are sentient beings that are unified in body and diverse in perception, such as the gods of streaming radiance.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ tatiyā viññāṇaṭṭhiti.</td>
+<td class="eng-col">This is the third plane of consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santānanda, sattā ekattakāyā ekattasaññino, seyyathāpi devā subhakiṇhā.</td>
+<td class="eng-col">There are sentient beings that are unified in body and unified in perception, such as the gods replete with glory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ catutthī viññāṇaṭṭhiti.</td>
+<td class="eng-col">This is the fourth plane of consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santānanda, sattā sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ‘ananto ākāso’ti ākāsānañcāyatanūpagā.</td>
+<td class="eng-col">There are sentient beings that have gone totally beyond perceptions of form. With the ending of perceptions of impingement, not focusing on perceptions of diversity, aware that ‘space is infinite’, they have been reborn in the dimension of infinite space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ pañcamī viññāṇaṭṭhiti.</td>
+<td class="eng-col">This is the fifth plane of consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santānanda, sattā sabbaso ākāsānañcāyatanaṃ samatikkamma ‘anantaṃ viññāṇan’ti viññāṇañcāyatanūpagā.</td>
+<td class="eng-col">There are sentient beings that have gone totally beyond the dimension of infinite space. Aware that ‘consciousness is infinite’, they have been reborn in the dimension of infinite consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ chaṭṭhī viññāṇaṭṭhiti.</td>
+<td class="eng-col">This is the sixth plane of consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santānanda, sattā sabbaso viññāṇañcāyatanaṃ samatikkamma ‘natthi kiñcī’ti ākiñcaññāyatanūpagā.</td>
+<td class="eng-col">There are sentient beings that have gone totally beyond the dimension of infinite consciousness. Aware that ‘there is nothing at all’, they have been reborn in the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ sattamī viññāṇaṭṭhiti.</td>
+<td class="eng-col">This is the seventh plane of consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asaññasattāyatanaṃ nevasaññānāsaññāyatanameva dutiyaṃ.</td>
+<td class="eng-col">Then there’s the dimension of non-percipient beings, and secondly, the dimension of neither perception nor non-perception.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatrānanda, yāyaṃ paṭhamā viññāṇaṭṭhiti nānattakāyā nānattasaññino, seyyathāpi manussā, ekacce ca devā, ekacce ca vinipātikā.</td>
+<td class="eng-col">   Now, regarding these seven planes of consciousness and two dimensions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo nu kho, ānanda, tañca pajānāti, tassā ca samudayaṃ pajānāti, tassā ca atthaṅgamaṃ pajānāti, tassā ca assādaṃ pajānāti, tassā ca ādīnavaṃ pajānāti, tassā ca nissaraṇaṃ pajānāti, kallaṃ nu tena tadabhinanditun”ti?</td>
+<td class="eng-col">is it appropriate for someone who understands them—and their origin, ending, gratification, drawback, and escape—to take pleasure in them?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante” … pe …</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“tatrānanda, yamidaṃ asaññasattāyatanaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo nu kho, ānanda, tañca pajānāti, tassa ca samudayaṃ pajānāti, tassa ca atthaṅgamaṃ pajānāti, tassa ca assādaṃ pajānāti, tassa ca ādīnavaṃ pajānāti, tassa ca nissaraṇaṃ pajānāti, kallaṃ nu tena tadabhinanditun”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tatrānanda, yamidaṃ nevasaññānāsaññāyatanaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo nu kho, ānanda, tañca pajānāti, tassa ca samudayaṃ pajānāti, tassa ca atthaṅgamaṃ pajānāti, tassa ca assādaṃ pajānāti, tassa ca ādīnavaṃ pajānāti, tassa ca nissaraṇaṃ pajānāti, kallaṃ nu tena tadabhinanditun”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yato kho, ānanda, bhikkhu imāsañca sattannaṃ viññāṇaṭṭhitīnaṃ imesañca dvinnaṃ āyatanānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ viditvā anupādā vimutto hoti, ayaṃ vuccatānanda, bhikkhu paññāvimutto.</td>
+<td class="eng-col">“When a monk, having truly understood the origin, ending, gratification, drawback, and escape regarding these seven planes of consciousness and these two dimensions, is freed by not grasping, they’re called a monk who is freed by wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="15.6"></div> <div class="end-of-section" title="end of section [15.5 -  Planes of Consciousness]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-6f982274e5" id="l24h-6f982274e5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">15.6 – The Eight Liberations</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Aṭṭhavimokkha</td>
+<td class="eng-col">6. The Eight Liberations</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aṭṭha kho ime, ānanda, vimokkhā.</td>
+<td class="eng-col">   Ānanda, there are these eight liberations.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame aṭṭha?</td>
+<td class="eng-col">What eight?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpī rūpāni passati</td>
+<td class="eng-col">Being physical, they see visions.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ paṭhamo vimokkho.</td>
+<td class="eng-col">This is the first liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattaṃ arūpasaññī bahiddhā rūpāni passati,</td>
+<td class="eng-col">Not perceiving form internally, they see visions externally.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ dutiyo vimokkho.</td>
+<td class="eng-col">This is the second liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Subhanteva adhimutto hoti,</td>
+<td class="eng-col">They’re focused only on beauty.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ tatiyo vimokkho.</td>
+<td class="eng-col">This is the third liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ‘ananto ākāso’ti ākāsānañcāyatanaṃ upasampajja viharati,</td>
+<td class="eng-col">Going totally beyond perceptions of form, with the ending of perceptions of impingement, not focusing on perceptions of diversity, aware that ‘space is infinite’, they enter and remain in the dimension of infinite space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ catuttho vimokkho.</td>
+<td class="eng-col">This is the fourth liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaso ākāsānañcāyatanaṃ samatikkamma ‘anantaṃ viññāṇan’ti viññāṇañcāyatanaṃ upasampajja viharati,</td>
+<td class="eng-col">Going totally beyond the dimension of infinite space, aware that ‘consciousness is infinite’, they enter and remain in the dimension of infinite consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ pañcamo vimokkho.</td>
+<td class="eng-col">This is the fifth liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaso viññāṇañcāyatanaṃ samatikkamma ‘natthi kiñcī’ti ākiñcaññāyatanaṃ upasampajja viharati,</td>
+<td class="eng-col">Going totally beyond the dimension of infinite consciousness, aware that ‘there is nothing at all’, they enter and remain in the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ chaṭṭho vimokkho.</td>
+<td class="eng-col">This is the sixth liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanaṃ upasampajja viharati,</td>
+<td class="eng-col">Going totally beyond the dimension of nothingness, they enter and remain in the dimension of neither perception nor non-perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ sattamo vimokkho.</td>
+<td class="eng-col">This is the seventh liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaso nevasaññānāsaññāyatanaṃ samatikkamma saññāvedayitanirodhaṃ upasampajja viharati,</td>
+<td class="eng-col">Going totally beyond the dimension of neither perception nor non-perception, they enter and remain in the cessation of perception and feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ aṭṭhamo vimokkho.</td>
+<td class="eng-col">This is the eighth liberation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, ānanda, aṭṭha vimokkhā.</td>
+<td class="eng-col">These are the eight liberations.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yato kho, ānanda, bhikkhu ime aṭṭha vimokkhe anulomampi samāpajjati, paṭilomampi samāpajjati, anulomapaṭilomampi samāpajjati, yatthicchakaṃ yadicchakaṃ yāvaticchakaṃ samāpajjatipi vuṭṭhātipi.</td>
+<td class="eng-col">  When a monk enters into and withdraws from these eight liberations—in forward order, in reverse order, and in forward and reverse order—wherever they wish, whenever they wish, and for as long as they wish;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āsavānañca khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati, ayaṃ vuccatānanda, bhikkhu ubhatobhāgavimutto.</td>
+<td class="eng-col">and when they realize the undefiled freedom of heart and freedom by wisdom in this very life, and live having realized it with their own insight due to the ending of defilements, they’re called a monk who is freed both ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāya ca, ānanda, ubhatobhāgavimuttiyā aññā ubhatobhāgavimutti uttaritarā vā paṇītatarā vā natthī”ti.</td>
+<td class="eng-col">And, Ānanda, there is no other freedom both ways that is better or finer than this.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Attamano āyasmā ānando bhagavato bhāsitaṃ abhinandīti.</td>
+<td class="eng-col">Satisfied, Venerable Ānanda was happy with what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [15 -  DN 15 Mahā-nidāna: The Great Discourse on Causation]
+end of section [15.6 -  The Eight Liberations]"><small><i>end of section [15 -  DN 15 Mahā-nidāna: The Great Discourse on Causation]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

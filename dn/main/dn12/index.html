@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#12" title="12 – DN 12 Lohicca: with Lohicca">12 Lohicca</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#12.1" title="12.1 -  Questioning Lohicca">12.1 -  Questioning Lohicca</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#12.2" title="12.2 -  Three Teachers Who Deserve to Be Reprimanded">12.2 -  Three Teachers Who Deserve to Be Reprimand…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#12.3" title="12.3 -  A Teacher Who Does Not Deserve to Be Reprimanded">12.3 -  A Teacher Who Does Not Deserve to Be Repri…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="(7sb awakening sequence)">(7sb awakening sequence)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="(4 jhānas)">(4 jhānas)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="12" id="12"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 12 Lohicca: with Lohicca</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-b2df57466e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#12.1">12.1 - Questioning Lohicca</a></li><li class="l24-toc-li" data-l24-node-id="n-a5e0048b3f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-8976f5d05e">12.2 - Three Teachers Who Deserve to Be Reprimanded</a></li><li class="l24-toc-li" data-l24-node-id="n-148715a6fc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-479a295399">12.3 - A Teacher Who Does Not Deserve to Be Reprimanded</a></li><li class="l24-toc-li" data-l24-node-id="n-9bd08cd8e6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-a6f877c93e">(7sb awakening sequence)</a></li><li class="l24-toc-li" data-l24-node-id="n-dd691f8019"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-87fcaec917">(4 jhānas)</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0EAyL6yS7D4xlnFihG_N44YUPgYMdTuOnVDvLpRWQq8-yODMap-JlUp9tvCYZZdkMp0QVWcRjcBl-6dYgLcLEPpMler2lTZRWD1nfEVZ2HTZm5umGFEqIhHMHA-6wE78X3Q93uEVw0IjF8NhBm7FYp5MeuBzNvQi02jAfunapJSNENZ7jPq8dmCxOj3c/s320/_4882b081-0dea-4bd8-a24a-93728056c834.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dīgha Nikāya 12</td>
+<td class="eng-col">Long Discourses 12</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Lohiccasutta</td>
+<td class="eng-col">With Lohicca</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā kosalesu cārikaṃ caramāno mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi yena sālavatikā tadavasari.</td>
+<td class="eng-col">At one time the Buddha was wandering in the land of the Kosalans together with a large Saṅgha of five hundred monks when he arrived at Sālavatikā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena lohicco brāhmaṇo sālavatikaṃ ajjhāvasati sattussadaṃ satiṇakaṭṭhodakaṃ sadhaññaṃ rājabhoggaṃ raññā pasenadinā kosalena dinnaṃ rājadāyaṃ brahmadeyyaṃ.</td>
+<td class="eng-col">Now at that time the brahmin Lohicca was living in Sālavatikā. It was a crown property given by King Pasenadi of Kosala, teeming with living creatures, full of hay, wood, water, and grain, a royal endowment of the highest quality.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena lohiccassa brāhmaṇassa evarūpaṃ pāpakaṃ diṭṭhigataṃ uppannaṃ hoti:</td>
+<td class="eng-col">  Now at that time Lohicca had the following harmful misconception:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idha samaṇo vā brāhmaṇo vā kusalaṃ dhammaṃ adhigaccheyya, kusalaṃ dhammaṃ adhigantvā na parassa āroceyya, kiñhi paro parassa karissati.</td>
+<td class="eng-col">“Should an ascetic or brahmin achieve some skillful quality, they ought not inform anyone else. For what can one person do for another?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma purāṇaṃ bandhanaṃ chinditvā aññaṃ navaṃ bandhanaṃ kareyya;</td>
+<td class="eng-col">Suppose someone cut off an old bond, only to create another new bond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ sampadamidaṃ pāpakaṃ lobhadhammaṃ vadāmi, kiñhi paro parassa karissatī”ti.</td>
+<td class="eng-col">That’s the consequence of such a wicked, greedy deed, I say. For what can one person do for another?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Assosi kho lohicco brāhmaṇo:</td>
+<td class="eng-col">   Lohicca heard:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“samaṇo khalu, bho, gotamo sakyaputto sakyakulā pabbajito kosalesu cārikaṃ caramāno mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi sālavatikaṃ anuppatto.</td>
+<td class="eng-col">“It seems the ascetic Gotama—a Sakyan, gone forth from a Sakyan family—has arrived at Sālavatikā, together with a large Saṅgha of five hundred monks.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kho pana bhavantaṃ gotamaṃ evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col">He has this good reputation:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’.</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ sassamaṇabrāhmaṇiṃ pajaṃ sadevamanussaṃ sayaṃ abhiññā sacchikatvā pavedeti.</td>
+<td class="eng-col">He has realized with his own insight this world—with its gods, Māras and Brahmās, this population with its ascetics and brahmins, gods and humans—and he makes it known to others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So dhammaṃ deseti ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ sātthaṃ sabyañjanaṃ kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāseti.</td>
+<td class="eng-col">He teaches Dhamma that’s good in the beginning, good in the middle, and good in the end, meaningful and well-phrased. And he reveals a spiritual practice that’s entirely full and pure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu kho pana tathārūpānaṃ arahataṃ dassanaṃ hotī”ti.</td>
+<td class="eng-col">It’s good to see such perfected ones.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho lohicco brāhmaṇo rosikaṃ nhāpitaṃ āmantesi:</td>
+<td class="eng-col">  Then Lohicca addressed his barber Rosika:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ehi tvaṃ, samma rosike, yena samaṇo gotamo tenupasaṅkama; upasaṅkamitvā mama vacanena samaṇaṃ gotamaṃ appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ puccha:</td>
+<td class="eng-col">“Here, dear Rosika, go to the ascetic Gotama and in my name bow with your head to his feet. Ask him if he is healthy and well, nimble, strong, and living comfortably.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘lohicco, bho gotama, brāhmaṇo bhavantaṃ gotamaṃ appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ pucchatī’ti;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañca vadehi—</td>
+<td class="eng-col">And then ask him whether he,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">adhivāsetu kira bhavaṃ gotamo lohiccassa brāhmaṇassa svātanāya bhattaṃ saddhiṃ bhikkhusaṃghenā”ti.</td>
+<td class="eng-col">together with the monk Saṅgha, might accept tomorrow’s meal from the brahmin Lohicca.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho rosikā nhāpito lohiccassa brāhmaṇassa paṭissutvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho rosikā nhāpito bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  “Yes, sir,” Rosika replied. He did as he was asked, and</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“lohicco, bhante, brāhmaṇo bhagavantaṃ appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ pucchati;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañca vadeti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">adhivāsetu kira, bhante, bhagavā lohiccassa brāhmaṇassa svātanāya bhattaṃ saddhiṃ bhikkhusaṃghenā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhivāsesi bhagavā tuṇhībhāvena.</td>
+<td class="eng-col">the Buddha consented in silence.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho rosikā nhāpito bhagavato adhivāsanaṃ viditvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā yena lohicco brāhmaṇo tenupasaṅkami; upasaṅkamitvā lohiccaṃ brāhmaṇaṃ etadavoca:</td>
+<td class="eng-col">   Then, knowing that the Buddha had accepted, Rosika got up from his seat, went to Lohicca, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“avocumhā kho mayaṃ bhoto vacanena taṃ bhagavantaṃ:</td>
+<td class="eng-col">“I gave the Buddha your message,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘lohicco, bhante, brāhmaṇo bhagavantaṃ appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ pucchati;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evañca vadeti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">adhivāsetu kira, bhante, bhagavā lohiccassa brāhmaṇassa svātanāya bhattaṃ saddhiṃ bhikkhusaṃghenā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhivutthañca pana tena bhagavatā”ti.</td>
+<td class="eng-col">and he accepted.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho lohicco brāhmaṇo tassā rattiyā accayena sake nivesane paṇītaṃ khādanīyaṃ bhojanīyaṃ paṭiyādāpetvā rosikaṃ nhāpitaṃ āmantesi:</td>
+<td class="eng-col">  And when the night had passed Lohicca had a variety of delicious foods prepared in his own home. Then he had the Buddha informed of the time, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ehi tvaṃ, samma rosike, yena samaṇo gotamo tenupasaṅkama; upasaṅkamitvā samaṇassa gotamassa kālaṃ ārocehi—</td>
+<td class="eng-col">“Here, dear Rosika, go to the ascetic Gotama and announce the time, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kālo, bho gotama, niṭṭhitaṃ bhattan”ti.</td>
+<td class="eng-col">‘Itʼs time, Master Gotama, the meal is ready.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho rosikā nhāpito lohiccassa brāhmaṇassa paṭissutvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi.</td>
+<td class="eng-col">“Yes, sir,” Rosika replied. He did as he was asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ ṭhito kho rosikā nhāpito bhagavato kālaṃ ārocesi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kālo, bhante, niṭṭhitaṃ bhattan”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya saddhiṃ bhikkhusaṅghena yena sālavatikā tenupasaṅkami.</td>
+<td class="eng-col"> Then the Buddha robed up in the morning and, taking his bowl and robe, went to Sālavatikā together with the Saṅgha of monks.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena rosikā nhāpito bhagavantaṃ piṭṭhito piṭṭhito anubandho hoti.</td>
+<td class="eng-col">Now, Rosika was following behind the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho rosikā nhāpito bhagavantaṃ etadavoca:</td>
+<td class="eng-col">and told him of Lohicca’s views, adding:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“lohiccassa, bhante, brāhmaṇassa evarūpaṃ pāpakaṃ diṭṭhigataṃ uppannaṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha samaṇo vā brāhmaṇo vā kusalaṃ dhammaṃ adhigaccheyya, kusalaṃ dhammaṃ adhigantvā na parassa āroceyya—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kiñhi paro parassa karissati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma purāṇaṃ bandhanaṃ chinditvā aññaṃ navaṃ bandhanaṃ kareyya;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ sampadamidaṃ pāpakaṃ lobhadhammaṃ vadāmi—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kiñhi paro parassa karissatī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu, bhante, bhagavā lohiccaṃ brāhmaṇaṃ etasmā pāpakā diṭṭhigatā vivecetū”ti.</td>
+<td class="eng-col">“Sir, please dissuade him from that harmful misconception.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Appeva nāma siyā, rosike, appeva nāma siyā, rosike”ti.</td>
+<td class="eng-col">“Hopefully that’ll happen, Rosika, hopefully that’ll happen.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā yena lohiccassa brāhmaṇassa nivesanaṃ tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi.</td>
+<td class="eng-col">   Then the Buddha approached Lohicca’s home, where he sat on the seat spread out.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho lohicco brāhmaṇo buddhappamukhaṃ bhikkhusaṅghaṃ paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi.</td>
+<td class="eng-col">Then Lohicca served and satisfied the monk Saṅgha headed by the Buddha with his own hands with a variety of delicious foods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="12.1" id="12.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">12.1 – Questioning Lohicca</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Lohiccabrāhmaṇānuyoga</td>
+<td class="eng-col">1. Questioning Lohicca</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho lohicco brāhmaṇo bhagavantaṃ bhuttāviṃ onītapattapāṇiṃ aññataraṃ nīcaṃ āsanaṃ gahetvā ekamantaṃ nisīdi.</td>
+<td class="eng-col"> When the Buddha had eaten and washed his hand and bowl, Lohicca took a low seat and sat to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho lohiccaṃ brāhmaṇaṃ bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saccaṃ kira te, lohicca, evarūpaṃ pāpakaṃ diṭṭhigataṃ uppannaṃ:</td>
+<td class="eng-col">“Is it really true, Lohicca, that you have such a harmful misconception:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha samaṇo vā brāhmaṇo vā kusalaṃ dhammaṃ adhigaccheyya, kusalaṃ dhammaṃ adhigantvā na parassa āroceyya, kiñhi paro parassa karissati.</td>
+<td class="eng-col">‘Should an ascetic or brahmin achieve some skillful quality, they ought not inform anyone else. For what can one person do for another?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma purāṇaṃ bandhanaṃ chinditvā aññaṃ navaṃ bandhanaṃ kareyya;</td>
+<td class="eng-col">Suppose someone cut off an old bond, only to create another new bond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ sampadamidaṃ pāpakaṃ lobhadhammaṃ vadāmi, kiñhi paro parassa karissatī’”ti?</td>
+<td class="eng-col">That’s the consequence of such a wicked, greedy deed, I say. For what can one person do for another?’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho gotama”.</td>
+<td class="eng-col">“Yes, Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, lohicca,</td>
+<td class="eng-col"> “What do you think, Lohicca?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nanu tvaṃ sālavatikaṃ ajjhāvasasī”ti?</td>
+<td class="eng-col">Do you reside in Sālavatikā?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho gotama”.</td>
+<td class="eng-col">“Yes, Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yo nu kho, lohicca, evaṃ vadeyya:</td>
+<td class="eng-col">“Lohicca, suppose someone were to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘lohicco brāhmaṇo sālavatikaṃ ajjhāvasati.</td>
+<td class="eng-col">‘The brahmin Lohicca reigns over Sālavatikā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yā sālavatikāya samudayasañjāti lohiccova taṃ brāhmaṇo ekako paribhuñjeyya, na aññesaṃ dadeyyā’ti.</td>
+<td class="eng-col">He alone should enjoy the revenues produced in Sālavatikā and not share them with anyone else.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vādī so ye taṃ upajīvanti, tesaṃ antarāyakaro vā hoti, no vā”ti?</td>
+<td class="eng-col">Would the person who spoke like that make it difficult for those whose living depends on you or not?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Antarāyakaro, bho gotama”.</td>
+<td class="eng-col"> “They would, Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Antarāyakaro samāno hitānukampī vā tesaṃ hoti ahitānukampī vā”ti?</td>
+<td class="eng-col">“But is someone who creates difficulties for others acting kindly or unkindly?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahitānukampī, bho gotama”.</td>
+<td class="eng-col">“Unkindly, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahitānukampissa mettaṃ vā tesu cittaṃ paccupaṭṭhitaṃ hoti sapattakaṃ vā”ti?</td>
+<td class="eng-col">“But does an unkind person have love in their heart or hostility?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sapattakaṃ, bho gotama”.</td>
+<td class="eng-col">“Hostility, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sapattake citte paccupaṭṭhite micchādiṭṭhi vā hoti sammādiṭṭhi vā”ti?</td>
+<td class="eng-col">“And when the heart is full of hostility, is there right view or wrong view?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Micchādiṭṭhi, bho gotama”.</td>
+<td class="eng-col">“Wrong view, Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Micchādiṭṭhissa kho ahaṃ, lohicca, dvinnaṃ gatīnaṃ aññataraṃ gatiṃ vadāmi—</td>
+<td class="eng-col">“An individual with wrong view is reborn in one of two places, I say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nirayaṃ vā tiracchānayoniṃ vā.</td>
+<td class="eng-col">hell or the animal realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, lohicca,</td>
+<td class="eng-col">  What do you think, Lohicca?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nanu rājā pasenadi kosalo kāsikosalaṃ ajjhāvasatī”ti?</td>
+<td class="eng-col">Does King Pasenadi reign over Kāsī and Kosala?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho gotama”.</td>
+<td class="eng-col">“Yes, Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yo nu kho, lohicca, evaṃ vadeyya:</td>
+<td class="eng-col">“Lohicca, suppose someone were to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rājā pasenadi kosalo kāsikosalaṃ ajjhāvasati;</td>
+<td class="eng-col">‘King Pasenadi reigns over Kāsī and Kosala.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā kāsikosale samudayasañjāti, rājāva taṃ pasenadi kosalo ekako paribhuñjeyya, na aññesaṃ dadeyyā’ti.</td>
+<td class="eng-col">He alone should enjoy the revenues produced in Kāsī and Kosala and not share them with anyone else.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vādī so ye rājānaṃ pasenadiṃ kosalaṃ upajīvanti tumhe ceva aññe ca, tesaṃ antarāyakaro vā hoti, no vā”ti?</td>
+<td class="eng-col">Would the person who spoke like that make it difficult for yourself and others whose living depends on King Pasenadi or not?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Antarāyakaro, bho gotama”.</td>
+<td class="eng-col">  “They would, Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Antarāyakaro samāno hitānukampī vā tesaṃ hoti ahitānukampī vā”ti?</td>
+<td class="eng-col">“But is someone who creates difficulties for others acting kindly or unkindly?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahitānukampī, bho gotama”.</td>
+<td class="eng-col">“Unkindly, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahitānukampissa mettaṃ vā tesu cittaṃ paccupaṭṭhitaṃ hoti sapattakaṃ vā”ti?</td>
+<td class="eng-col">“But does an unkind person have love in their heart or hostility?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sapattakaṃ, bho gotama”.</td>
+<td class="eng-col">“Hostility, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sapattake citte paccupaṭṭhite micchādiṭṭhi vā hoti sammādiṭṭhi vā”ti?</td>
+<td class="eng-col">“And when the heart is full of hostility, is there right view or wrong view?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Micchādiṭṭhi, bho gotama”.</td>
+<td class="eng-col">“Wrong view, Master Gotama.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Micchādiṭṭhissa kho ahaṃ, lohicca, dvinnaṃ gatīnaṃ aññataraṃ gatiṃ vadāmi—</td>
+<td class="eng-col">“An individual with wrong view is reborn in one of two places, I say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nirayaṃ vā tiracchānayoniṃ vā.</td>
+<td class="eng-col">hell or the animal realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kira, lohicca, yo evaṃ vadeyya:</td>
+<td class="eng-col">  So it seems, Lohicca, that should someone say such a thing either of Lohicca or of King Pasenadi,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘lohicco brāhmaṇo sālavatikaṃ ajjhāvasati;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā sālavatikāya samudayasañjāti, lohiccova taṃ brāhmaṇo ekako paribhuñjeyya, na aññesaṃ dadeyyā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādī so ye taṃ upajīvanti, tesaṃ antarāyakaro hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Antarāyakaro samāno ahitānukampī hoti, ahitānukampissa sapattakaṃ cittaṃ paccupaṭṭhitaṃ hoti, sapattake citte paccupaṭṭhite micchādiṭṭhi hoti.</td>
+<td class="eng-col">that is wrong view.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, lohicca, yo evaṃ vadeyya:</td>
+<td class="eng-col">In the same way, suppose someone were to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha samaṇo vā brāhmaṇo vā kusalaṃ dhammaṃ adhigaccheyya, kusalaṃ dhammaṃ adhigantvā na parassa āroceyya, kiñhi paro parassa karissati.</td>
+<td class="eng-col">‘Should an ascetic or brahmin achieve some skillful quality, they ought not inform anyone else. For what can one person do for another?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma purāṇaṃ bandhanaṃ chinditvā aññaṃ navaṃ bandhanaṃ kareyya … pe …</td>
+<td class="eng-col">Suppose someone cut off an old bond, only to create another new bond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">karissatī’ti.</td>
+<td class="eng-col">That’s the consequence of such a wicked, greedy deed, I say. For what can one person do for another?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādī so ye te kulaputtā tathāgatappaveditaṃ dhammavinayaṃ āgamma evarūpaṃ uḷāraṃ visesaṃ adhigacchanti, sotāpattiphalampi sacchikaronti, sakadāgāmiphalampi sacchikaronti, anāgāmiphalampi sacchikaronti, arahattampi sacchikaronti, ye cime dibbā gabbhā paripācenti dibbānaṃ bhavānaṃ abhinibbattiyā, tesaṃ antarāyakaro hoti, antarāyakaro samāno ahitānukampī hoti, ahitānukampissa sapattakaṃ cittaṃ paccupaṭṭhitaṃ hoti, sapattake citte paccupaṭṭhite micchādiṭṭhi hoti.</td>
+<td class="eng-col">Now, there are respectable persons who, relying on the teaching and training proclaimed by the Realized One, achieve a high distinction such as the following: they realize the fruit of stream-entry, the fruit of once-return, the fruit of non-return, or the fruit of perfection. And in addition, there are those who ripen the seeds for rebirth in a heavenly state. The person who spoke like that makes it difficult for them. They’re acting unkindly, their heart is full of hostility, and they have wrong view.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Micchādiṭṭhissa kho ahaṃ, lohicca, dvinnaṃ gatīnaṃ aññataraṃ gatiṃ vadāmi—</td>
+<td class="eng-col">An individual with wrong view is reborn in one of two places, I say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nirayaṃ vā tiracchānayoniṃ vā.</td>
+<td class="eng-col">hell or the animal realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="12.2"></div> <div class="end-of-section" title="end of section [12.1 -  Questioning Lohicca]"><small><i>end of section [12.1 -  Questioning Lohicca]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-8976f5d05e" id="l24h-8976f5d05e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">12.2 – Three Teachers Who Deserve to Be Reprimanded</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Tayocodanārahā</td>
+<td class="eng-col">2. Three Teachers Who Deserve to Be Reprimanded</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tayo khome, lohicca, satthāro, ye loke codanārahā;</td>
+<td class="eng-col">  Lohicca, there are three kinds of teachers in the world who deserve to be reprimanded.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo ca panevarūpe satthāro codeti, sā codanā bhūtā tacchā dhammikā anavajjā.</td>
+<td class="eng-col">When someone reprimands such teachers, the reprimand is true, substantive, legitimate, and blameless.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame tayo?</td>
+<td class="eng-col">What three?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, lohicca, ekacco satthā yassatthāya agārasmā anagāriyaṃ pabbajito hoti, svāssa sāmaññattho ananuppatto hoti.</td>
+<td class="eng-col">Firstly, take a teacher who has not reached the goal of the ascetic life for which they went forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So taṃ sāmaññatthaṃ ananupāpuṇitvā sāvakānaṃ dhammaṃ deseti:</td>
+<td class="eng-col">They teach their disciples:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idaṃ vo hitāya idaṃ vo sukhāyā’ti.</td>
+<td class="eng-col">‘This is for your welfare. This is for your happiness.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa sāvakā na sussūsanti, na sotaṃ odahanti, na aññā cittaṃ upaṭṭhapenti, vokkamma ca satthusāsanā vattanti.</td>
+<td class="eng-col">But their disciples don’t want to listen. They don’t pay attention or apply their minds to understand. They proceed having turned away from the teacher’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa codetabbo:</td>
+<td class="eng-col">That teacher deserves to be reprimanded:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘āyasmā kho yassatthāya agārasmā anagāriyaṃ pabbajito, so te sāmaññattho ananuppatto, taṃ tvaṃ sāmaññatthaṃ ananupāpuṇitvā sāvakānaṃ dhammaṃ desesi:</td>
+<td class="eng-col">‘Venerable, you haven’t reached the goal of the ascetic life; and when you teach disciples</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idaṃ vo hitāya idaṃ vo sukhāyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te sāvakā na sussūsanti, na sotaṃ odahanti, na aññā cittaṃ upaṭṭhapenti, vokkamma ca satthusāsanā vattanti.</td>
+<td class="eng-col">they proceed having turned away from the teacher’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma osakkantiyā vā ussakkeyya, parammukhiṃ vā āliṅgeyya;</td>
+<td class="eng-col">It’s like a man who makes advances on a woman though she pulls away, or embraces her though she turns her back.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ sampadamidaṃ pāpakaṃ lobhadhammaṃ vadāmi—</td>
+<td class="eng-col">That’s the consequence of such a wicked, greedy deed, I say. For what can one do for another?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kiñhi paro parassa karissatī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, lohicca, paṭhamo satthā, yo loke codanāraho;</td>
+<td class="eng-col">This is the first kind of teacher who deserves to be reprimanded.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo ca panevarūpaṃ satthāraṃ codeti, sā codanā bhūtā tacchā dhammikā anavajjā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, lohicca, idhekacco satthā yassatthāya agārasmā anagāriyaṃ pabbajito hoti, svāssa sāmaññattho ananuppatto hoti.</td>
+<td class="eng-col">   Furthermore, take a teacher who has not reached the goal of the ascetic life for which they went forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So taṃ sāmaññatthaṃ ananupāpuṇitvā sāvakānaṃ dhammaṃ deseti:</td>
+<td class="eng-col">They teach their disciples:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idaṃ vo hitāya, idaṃ vo sukhāyā’ti.</td>
+<td class="eng-col">‘This is for your welfare. This is for your happiness.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa sāvakā sussūsanti, sotaṃ odahanti, aññā cittaṃ upaṭṭhapenti, na ca vokkamma satthusāsanā vattanti.</td>
+<td class="eng-col">Their disciples do want to listen. They pay attention and apply their minds to understand. They don’t proceed having turned away from the teacher’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa codetabbo:</td>
+<td class="eng-col">That teacher deserves to be reprimanded:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘āyasmā kho yassatthāya agārasmā anagāriyaṃ pabbajito, so te sāmaññattho ananuppatto. Taṃ tvaṃ sāmaññatthaṃ ananupāpuṇitvā sāvakānaṃ dhammaṃ desesi:</td>
+<td class="eng-col">‘Venerable, you haven’t reached the goal of the ascetic life; and when you teach disciples</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idaṃ vo hitāya, idaṃ vo sukhāyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te sāvakā sussūsanti, sotaṃ odahanti, aññā cittaṃ upaṭṭhapenti, na ca vokkamma satthusāsanā vattanti.</td>
+<td class="eng-col">they don’t proceed having turned away from the teacher’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma sakaṃ khettaṃ ohāya paraṃ khettaṃ niddāyitabbaṃ maññeyya, evaṃ sampadamidaṃ pāpakaṃ lobhadhammaṃ vadāmi—kiñhi paro parassa karissatī’ti.</td>
+<td class="eng-col">It’s like someone who abandons their own field and presumes to weed someone else’s field. That’s the consequence of such a wicked, greedy deed, I say. For what can one do for another?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, lohicca, dutiyo satthā, yo, loke codanāraho;</td>
+<td class="eng-col">This is the second kind of teacher who deserves to be reprimanded.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo ca panevarūpaṃ satthāraṃ codeti, sā codanā bhūtā tacchā dhammikā anavajjā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, lohicca, idhekacco satthā yassatthāya agārasmā anagāriyaṃ pabbajito hoti, svāssa sāmaññattho anuppatto hoti.</td>
+<td class="eng-col">   Furthermore, take a teacher who has reached the goal of the ascetic life for which they went forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So taṃ sāmaññatthaṃ anupāpuṇitvā sāvakānaṃ dhammaṃ deseti:</td>
+<td class="eng-col">They teach their disciples:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idaṃ vo hitāya, idaṃ vo sukhāyā’ti.</td>
+<td class="eng-col">‘This is for your welfare. This is for your happiness.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa sāvakā na sussūsanti, na sotaṃ odahanti, na aññā cittaṃ upaṭṭhapenti, vokkamma ca satthusāsanā vattanti.</td>
+<td class="eng-col">But their disciples don’t want to listen. They don’t pay attention or apply their minds to understand. They proceed having turned away from the teacher’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa codetabbo:</td>
+<td class="eng-col">That teacher deserves to be reprimanded:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘āyasmā kho yassatthāya agārasmā anagāriyaṃ pabbajito, so te sāmaññattho anuppatto.</td>
+<td class="eng-col">‘Venerable, you have reached the goal of the ascetic life; yet when you teach disciples</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tvaṃ sāmaññatthaṃ anupāpuṇitvā sāvakānaṃ dhammaṃ desesi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idaṃ vo hitāya, idaṃ vo sukhāyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te sāvakā na sussūsanti, na sotaṃ odahanti, na aññā cittaṃ upaṭṭhapenti, vokkamma ca satthusāsanā vattanti.</td>
+<td class="eng-col">they proceed having turned away from the teacher’s instruction.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma purāṇaṃ bandhanaṃ chinditvā aññaṃ navaṃ bandhanaṃ kareyya;</td>
+<td class="eng-col">Suppose someone cut off an old bond, only to create another new bond.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ sampadamidaṃ pāpakaṃ lobhadhammaṃ vadāmi, kiñhi paro parassa karissatī’ti.</td>
+<td class="eng-col">That’s the consequence of such a wicked, greedy deed, I say. For what can one person do for another?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, lohicca, tatiyo satthā, yo loke codanāraho;</td>
+<td class="eng-col">This is the third kind of teacher who deserves to be reprimanded.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo ca panevarūpaṃ satthāraṃ codeti, sā codanā bhūtā tacchā dhammikā anavajjā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, lohicca, tayo satthāro, ye loke codanārahā,</td>
+<td class="eng-col">These are the three kinds of teachers in the world who deserve to be reprimanded.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo ca panevarūpe satthāro codeti, sā codanā bhūtā tacchā dhammikā anavajjā”ti.</td>
+<td class="eng-col">When someone reprimands such teachers, the reprimand is true, substantive, legitimate, and blameless.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="12.3"></div> <div class="end-of-section" title="end of section [12.2 -  Three Teachers Who Deserve to Be Reprimanded]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-479a295399" id="l24h-479a295399"><div class="l24-acc-summary"><h2 class="l24-acc-heading">12.3 – A Teacher Who Does Not Deserve to Be Reprimanded</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Nacodanārahasatthu</td>
+<td class="eng-col">3. A Teacher Who Does Not Deserve to Be Reprimanded</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, lohicco brāhmaṇo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  When he had spoken, Lohicca said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“atthi pana, bho gotama, koci satthā, yo loke nacodanāraho”ti?</td>
+<td class="eng-col">“But Master Gotama, is there a teacher in the world who does not deserve to be reprimanded?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Atthi kho, lohicca, satthā, yo loke nacodanāraho”ti.</td>
+<td class="eng-col">“There is, Lohicca.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo pana so, bho gotama, satthā, yo loke nacodanāraho”ti?</td>
+<td class="eng-col">“But who is that teacher?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha, lohicca, tathāgato loke uppajjati arahaṃ, sammāsambuddho … pe …</td>
+<td class="eng-col">   “It’s when a Realized One arises in the world, perfected, a fully awakened Buddha …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, lohicca, bhikkhu sīlasampanno hoti … pe …</td>
+<td class="eng-col">That’s how a monk is accomplished in ethics. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-a6f877c93e" id="l24h-a6f877c93e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">(7sb awakening sequence)</h2></div></div>
+<!-- File ../../../dn/dn02/7sb-hdr1.txt not found --><br/>
+…<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-87fcaec917" id="l24h-87fcaec917"><div class="l24-acc-summary"><h2 class="l24-acc-heading">(4 jhānas)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">… pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">paṭhamaṃ jhānaṃ upasampajja viharati …</td>
+<td class="eng-col">They enter and remain in the first jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yasmiṃ kho, lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati, ayampi kho, lohicca, satthā, yo loke nacodanāraho.</td>
+<td class="eng-col">A teacher under whom a disciple achieves such a high distinction is one who does not deserve to be reprimanded.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca panevarūpaṃ satthāraṃ codeti, sā codanā abhūtā atacchā adhammikā sāvajjā.</td>
+<td class="eng-col">When someone reprimands such a teacher, the reprimand is false, baseless, illegitimate, and blameworthy.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">… pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyaṃ jhānaṃ … pe …</td>
+<td class="eng-col">They enter and remain in the second jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatiyaṃ jhānaṃ … pe …</td>
+<td class="eng-col">third jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">catutthaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">fourth jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ kho, lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati, ayampi kho, lohicca, satthā, yo loke nacodanāraho, yo ca panevarūpaṃ satthāraṃ codeti, sā codanā abhūtā atacchā adhammikā sāvajjā.</td>
+<td class="eng-col">A teacher under whom a disciple achieves such a high distinction is one who does not deserve to be reprimanded. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">… pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ñāṇadassanāya cittaṃ abhinīharati abhininnāmeti …</td>
+<td class="eng-col">They extend and project the mind toward knowledge and vision …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yasmiṃ kho, lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati, ayampi kho, lohicca, satthā, yo loke nacodanāraho, yo ca panevarūpaṃ satthāraṃ codeti, sā codanā abhūtā atacchā adhammikā sāvajjā.</td>
+<td class="eng-col">A teacher under whom a disciple achieves such a high distinction is one who does not deserve to be reprimanded. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">… pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nāparaṃ itthattāyāti pajānāti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ kho, lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati, ayampi kho, lohicca, satthā, yo loke nacodanāraho, yo ca panevarūpaṃ satthāraṃ codeti, sā codanā abhūtā atacchā adhammikā sāvajjā”ti.</td>
+<td class="eng-col">A teacher under whom a disciple achieves such a high distinction is one who does not deserve to be reprimanded. When someone reprimands such a teacher, the reprimand is false, baseless, illegitimate, and blameworthy.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, lohicco brāhmaṇo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  When he had spoken, Lohicca said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“seyyathāpi, bho gotama, puriso purisaṃ narakapapātaṃ patantaṃ kesesu gahetvā uddharitvā thale patiṭṭhapeyya;</td>
+<td class="eng-col">“Suppose, Master Gotama, a person was on the verge of falling off a cliff, and another person were to grab them by the hair, pull them up, and place them on firm ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evamevāhaṃ bhotā gotamena narakapapātaṃ papatanto uddharitvā thale patiṭṭhāpito.</td>
+<td class="eng-col">In the same way, when I was falling off a cliff Master Gotama pulled me up and placed me on safe ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhikkantaṃ, bho gotama, abhikkantaṃ, bho gotama.</td>
+<td class="eng-col">Excellent, Master Gotama! Excellent!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bho gotama, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya: ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito.</td>
+<td class="eng-col">As if he were righting the overturned, or revealing the hidden, or pointing out the path to the lost, or lighting a lamp in the dark so people with good eyes can see what’s there, Master Gotama has made the Teaching clear in many ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Esāhaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅghañca.</td>
+<td class="eng-col">I go for refuge to Master Gotama, to the teaching, and to the monk Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upāsakaṃ maṃ bhavaṃ gotamo dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatan”ti.</td>
+<td class="eng-col">From this day forth, may Master Gotama remember me as a lay follower who has gone for refuge for life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [12 – DN 12 Lohicca: with Lohicca]"><small><i>end of section [12 – DN 12 Lohicca: with Lohicca]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

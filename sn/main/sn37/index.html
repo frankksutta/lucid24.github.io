@@ -1,0 +1,2194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#37" title="37 - SN 37 Mātugāma Saṃyutta: Connected Discourses on Wives and Mothers">SN 37 Mātugāma</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#37..1.." title="37..1.. - SN 37 vagga 1 Paṭhamapeyyāla: Abbreviated Texts">v1 Paṭhamapeyyāla</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.1" title="37.1 - SN 37.1 Mātugāma: A Female">37.1 Mātugāma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.2" title="37.2 - SN 37.2 Purisa: A Man">37.2 Purisa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.3" title="37.3 - SN 37.3 Āveṇikadukkha: Particular Suffering">37.3 Āveṇikadukkha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.4" title="37.4 - SN 37.4 Tīhidhammehi: Three Qualities">37.4 Tīhidhammehi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.5" title="37.5 - SN 37.5 Kodhana: Angry">37.5 Kodhana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.6" title="37.6 - SN 37.6 Upanāhī: Hostility">37.6 Upanāhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.7" title="37.7 - SN 37.7 Issukī: Envy">37.7 Issukī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.8" title="37.8 - SN 37.8 Maccharī: Stingy">37.8 Maccharī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.9" title="37.9 - SN 37.9 Aticārī: Adultery">37.9 Aticārī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.10" title="37.10 - SN 37.10 Dussīla: Unethical">37.10 Dussīla</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.11" title="37.11 - SN 37.11 Appassuta: Uneducated">37.11 Appassuta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.12" title="37.12 - SN 37.12 Kusīta: Lazy">37.12 Kusīta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.13" title="37.13 - SN 37.13 Muṭṭhassati: Unrememberful">37.13 Muṭṭhassati</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.14" title="37.14 - SN 37.14 Pañcavera: Five Threats">37.14 Pañcavera</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#37..2.." title="37..2.. - SN 37 vagga 2 Dutiyapeyyāla: second Abbreviated Texts">v2 Dutiyapeyyāla</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.15" title="37.15 - SN 37.15 Akkodhana: Free of Anger">37.15 Akkodhana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.16" title="37.16 - SN 37.16 Anupanāhī: Free of Hostility">37.16 Anupanāhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.17" title="37.17 - SN 37.17 Anissukī: Free of Envy">37.17 Anissukī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.18" title="37.18 - SN 37.18 Amaccharī: Free of Stinginess">37.18 Amaccharī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.19" title="37.19 - SN 37.19 Anaticārī: Not Adulterous">37.19 Anaticārī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.20" title="37.20 - SN 37.20 Susīla: Ethical">37.20 Susīla</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.21" title="37.21 - SN 37.21 Bahussuta: Educated">37.21 Bahussuta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.22" title="37.22 - SN 37.22 Āraddhavīriya: Energetic">37.22 Āraddhavīriya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.23" title="37.23 - SN 37.23 Upaṭṭhitassati: rememberful">37.23 Upaṭṭhitassati</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.24" title="37.24 - SN 37.24 Pañcasīla: Five Precepts">37.24 Pañcasīla</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-4" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#37..3.." title="37..3.. - SN 37 vagga 3 Bala: Powers">v3 Bala</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-4">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.25" title="37.25 - SN 37.25 Visārada: Assured">37.25 Visārada</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.26" title="37.26 - SN 37.26 Pasayha: Under Her Thumb">37.26 Pasayha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.27" title="37.27 - SN 37.27 Abhibhuyya: Mastered">37.27 Abhibhuyya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.28" title="37.28 - SN 37.28 Eka: One">37.28 Eka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.29" title="37.29 - SN 37.29 Aṅga: In That Respect">37.29 Aṅga</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.30" title="37.30 - SN 37.30 Nāsenti: They Send Her Away">37.30 Nāsenti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.31" title="37.31 - SN 37.31 Hetu: Cause">37.31 Hetu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.32" title="37.32 - SN 37.32 Ṭhāna: Things">37.32 Ṭhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.33" title="37.33 - SN 37.33 Pañcasīlavisārada: Living With Self-Assurance">37.33 Pañcasīlavisārada</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#37.34" title="37.34 - SN 37.34 Vaḍḍhī: Growth">37.34 Vaḍḍhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="37" id="37"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 37 Mātugāma Saṃyutta: Connected Discourses on Wives and Mothers</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1nAZFGGOjBHOdS3LtdBzcf20xgKuoGj2K&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="37..1.." id="37..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="37..1.. - SN 37 vagga 1 Paṭhamapeyyāla: Abbreviated Texts">§</abbr> – SN 37 vagga 1 Paṭhamapeyyāla: Abbreviated Texts</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-e0d09d5a4e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.1">37.1 - SN 37.1 Mātugāma: A Female</a></li><li class="l24-toc-li" data-l24-node-id="n-fd05b3c40e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.2">37.2 - SN 37.2 Purisa: A Man</a></li><li class="l24-toc-li" data-l24-node-id="n-dfc18cd77f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.3">37.3 - SN 37.3 Āveṇikadukkha: Particular Suffering</a></li><li class="l24-toc-li" data-l24-node-id="n-78fdbf0009"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.4">37.4 - SN 37.4 Tīhidhammehi: Three Qualities</a></li><li class="l24-toc-li" data-l24-node-id="n-2b73fa8dab"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.5">37.5 - SN 37.5 Kodhana: Angry</a></li><li class="l24-toc-li" data-l24-node-id="n-5a29180e15"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.6">37.6 - SN 37.6 Upanāhī: Hostility</a></li><li class="l24-toc-li" data-l24-node-id="n-e239eb4f86"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.7">37.7 - SN 37.7 Issukī: Envy</a></li><li class="l24-toc-li" data-l24-node-id="n-166041588f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.8">37.8 - SN 37.8 Maccharī: Stingy</a></li><li class="l24-toc-li" data-l24-node-id="n-ac6a3df70e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.9">37.9 - SN 37.9 Aticārī: Adultery</a></li><li class="l24-toc-li" data-l24-node-id="n-275ad25b15"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.10">37.10 - SN 37.10 Dussīla: Unethical</a></li><li class="l24-toc-li" data-l24-node-id="n-fe0d35bdd1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.11">37.11 - SN 37.11 Appassuta: Uneducated</a></li><li class="l24-toc-li" data-l24-node-id="n-359e1c250d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.12">37.12 - SN 37.12 Kusīta: Lazy</a></li><li class="l24-toc-li" data-l24-node-id="n-2870bdc45c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.13">37.13 - SN 37.13 Muṭṭhassati: Unrememberful</a></li><li class="l24-toc-li" data-l24-node-id="n-5d0a0c821f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.14">37.14 - SN 37.14 Pañcavera: Five Threats</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 37</td>
+<td class="eng-col">Linked Discourses 37</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">1. Paṭhamapeyyālavagga</td>
+<td class="eng-col">1. Abbreviated Texts</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.1" id="37.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.1 Mātugāma: A Female</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Mātugāmasutta</td>
+<td class="eng-col">1. A Female</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, bhikkhave, aṅgehi samannāgato mātugāmo ekantaamanāpo hoti purisassa.</td>
+<td class="eng-col"> “monks, when a female has five factors she is extremely undesirable to a man.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca rūpavā hoti, na ca bhogavā hoti, na ca sīlavā hoti, alaso ca hoti, pajañcassa na labhati—</td>
+<td class="eng-col">She’s not attractive, wealthy, or ethical; she’s idle, and she doesn’t beget children.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, bhikkhave, pañcahi aṅgehi samannāgato mātugāmo ekantaamanāpo hoti purisassa.</td>
+<td class="eng-col">When a female has these five factors she is extremely undesirable to a man.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pañcahi, bhikkhave, aṅgehi samannāgato mātugāmo ekantamanāpo hoti purisassa.</td>
+<td class="eng-col">When a female has five factors she is extremely desirable to a man.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpavā ca hoti, bhogavā ca hoti, sīlavā ca hoti, dakkho ca hoti analaso, pajañcassa labhati—</td>
+<td class="eng-col">She’s attractive, wealthy, and ethical; she’s skillful and tireless, and she begets children.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, bhikkhave, pañcahi aṅgehi samannāgato mātugāmo ekantamanāpo hoti purisassā”ti.</td>
+<td class="eng-col">When a female has these five factors she is extremely desirable to a man.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.2" id="37.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.2 Purisa: A Man</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Purisasutta</td>
+<td class="eng-col">2. A Man</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, bhikkhave, aṅgehi samannāgato puriso ekantaamanāpo hoti mātugāmassa.</td>
+<td class="eng-col">  “monks, when a man has five factors he is extremely undesirable to a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca rūpavā hoti, na ca bhogavā hoti, na ca sīlavā hoti, alaso ca hoti, pajañcassa na labhati—</td>
+<td class="eng-col">He’s not attractive, wealthy, or ethical; he’s idle, and he doesn’t beget children.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, bhikkhave, pañcahi aṅgehi samannāgato puriso ekantaamanāpo hoti mātugāmassa.</td>
+<td class="eng-col">When a man has these five factors he is extremely undesirable to a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pañcahi, bhikkhave, aṅgehi samannāgato puriso ekantamanāpo hoti mātugāmassa.</td>
+<td class="eng-col">When a man has five factors he is extremely desirable to a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpavā ca hoti, bhogavā ca hoti, sīlavā ca hoti, dakkho ca hoti analaso, pajañcassa labhati—</td>
+<td class="eng-col">He’s attractive, wealthy, and ethical; he’s skillful and tireless, and he begets children.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, bhikkhave, pañcahi aṅgehi samannāgato puriso ekantamanāpo hoti mātugāmassā”ti.</td>
+<td class="eng-col">When a man has these five factors he is extremely desirable to a female.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.3" id="37.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.3 Āveṇikadukkha: Particular Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Āveṇikadukkhasutta</td>
+<td class="eng-col">3. Particular Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, mātugāmassa āveṇikāni dukkhāni, yāni mātugāmo paccanubhoti, aññatreva purisehi.</td>
+<td class="eng-col"> “monks, there are these five kinds of suffering that particularly apply to females. They’re undergone by females and not by men.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, mātugāmo daharova samāno patikulaṃ gacchati, ñātakehi vinā hoti.</td>
+<td class="eng-col">Firstly, a female, while still young, goes to live with her husband’s family and is separated from her relatives.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ, bhikkhave, mātugāmassa paṭhamaṃ āveṇikaṃ dukkhaṃ, yaṃ mātugāmo paccanubhoti, aññatreva purisehi.</td>
+<td class="eng-col">This is the first kind of suffering that particularly applies to females.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puna caparaṃ, bhikkhave, mātugāmo utunī hoti.</td>
+<td class="eng-col">Furthermore, a female undergoes the menstrual cycle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ, bhikkhave, mātugāmassa dutiyaṃ āveṇikaṃ dukkhaṃ, yaṃ mātugāmo paccanubhoti, aññatreva purisehi.</td>
+<td class="eng-col">This is the second kind of suffering that particularly applies to females.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puna caparaṃ, bhikkhave, mātugāmo gabbhinī hoti.</td>
+<td class="eng-col">Furthermore, a female undergoes pregnancy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ, bhikkhave, mātugāmassa tatiyaṃ āveṇikaṃ dukkhaṃ, yaṃ mātugāmo paccanubhoti, aññatreva purisehi.</td>
+<td class="eng-col">This is the third kind of suffering that particularly applies to females.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puna caparaṃ, bhikkhave, mātugāmo vijāyati.</td>
+<td class="eng-col">Furthermore, a female gives birth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ, bhikkhave, mātugāmassa catutthaṃ āveṇikaṃ dukkhaṃ, yaṃ mātugāmo paccanubhoti, aññatreva purisehi.</td>
+<td class="eng-col">This is the fourth kind of suffering that particularly applies to females.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puna caparaṃ, bhikkhave, mātugāmo purisassa pāricariyaṃ upeti.</td>
+<td class="eng-col">Furthermore, a female provides services for a man.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho, bhikkhave, mātugāmassa pañcamaṃ āveṇikaṃ dukkhaṃ, yaṃ mātugāmo paccanubhoti, aññatreva purisehi.</td>
+<td class="eng-col">This is the fifth kind of suffering that particularly applies to females.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāni kho, bhikkhave, pañca mātugāmassa āveṇikāni dukkhāni, yāni mātugāmo paccanubhoti, aññatreva purisehī”ti.</td>
+<td class="eng-col">These are the five kinds of suffering that particularly apply to females. They’re undergone by females and not by men.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.4" id="37.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.4 Tīhidhammehi: Three Qualities</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Tīhidhammehisutta</td>
+<td class="eng-col">4. Three Qualities</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tīhi, bhikkhave, dhammehi samannāgato mātugāmo yebhuyyena kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col">  “monks, when females have three qualities females, when their body breaks up, after death, they are mostly reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi tīhi?</td>
+<td class="eng-col">What three?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, mātugāmo pubbaṇhasamayaṃ maccheramalapariyuṭṭhitena cetasā agāraṃ ajjhāvasati.</td>
+<td class="eng-col">A female lives at home with a heart full of the stain of stinginess in the morning, envy in the afternoon, and sexual desire in the evening.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Majjhanhikasamayaṃ issāpariyuṭṭhitena cetasā agāraṃ ajjhāvasati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāyanhasamayaṃ kāmarāgapariyuṭṭhitena cetasā agāraṃ ajjhāvasati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bhikkhave, tīhi dhammehi samannāgato mātugāmo yebhuyyena kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col">When females have these three qualities, when their body breaks up, after death, they are mostly reborn in a place of loss, a bad place, the underworld, hell.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.5" id="37.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.5 Kodhana: Angry</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Kodhanasutta</td>
+<td class="eng-col">5. Angry</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā anuruddho yena bhagavā tenupasaṅkami; upasaṅkamitvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā anuruddho bhagavantaṃ etadavoca:</td>
+<td class="eng-col"> Then Venerable Anuruddha went up to the Buddha, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāhaṃ, bhante, mātugāmaṃ passāmi dibbena cakkhunā visuddhena atikkantamānusakena kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjantaṃ.</td>
+<td class="eng-col">“Sometimes, sir, with my clairvoyance that’s purified and superhuman, I see that a female—when her body breaks up, after death—is reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katīhi nu kho, bhante, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti?</td>
+<td class="eng-col">How many qualities do females have so that they’re reborn in a place of loss, a bad place, the underworld, hell?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pañcahi kho, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col">  “Anuruddha, when females have five qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, kodhano ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">They’re earned-trustless, shameless, imprudent, angry, and witless.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col">When females have these five qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.6" id="37.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.6 Upanāhī: Hostility</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Upanāhīsutta</td>
+<td class="eng-col">6. Hostility</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, upanāhī ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, hostile, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.7" id="37.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.7 Issukī: Envy</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Issukīsutta</td>
+<td class="eng-col">7. Envy</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, issukī ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, envious, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.8" id="37.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.8 Maccharī: Stingy</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Maccharīsutta</td>
+<td class="eng-col">8. Stingy</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, maccharī ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, stingy, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.9" id="37.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.9 Aticārī: Adultery</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Aticārīsutta</td>
+<td class="eng-col">9. Adultery</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo … pe … apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, aticārī ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, adulterous, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo … pe … upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.10" id="37.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.10 Dussīla: Unethical</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Dussīlasutta</td>
+<td class="eng-col">10. Unethical</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, dussīlo ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, unethical, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.11" id="37.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.11 Appassuta: Uneducated</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Appassutasutta</td>
+<td class="eng-col">11. Uneducated</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, appassuto ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, uneducated, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.12" id="37.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.12 Kusīta: Lazy</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Kusītasutta</td>
+<td class="eng-col">12. Lazy</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, kusīto ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, lazy, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo … pe … apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.13" id="37.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.13 Muṭṭhassati: Unrememberful</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Muṭṭhassatisutta</td>
+<td class="eng-col">13. Unrememberful</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, muṭṭhassati ca hoti, duppañño ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustless, shameless, imprudent, unrememberful, and witless. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.14" id="37.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.14 Pañcavera: Five Threats</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Pañcaverasutta</td>
+<td class="eng-col">14. Five Threats</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo … pe … nirayaṃ upapajjati.</td>
+<td class="eng-col"> “Anuruddha, when females have five qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāṇātipātī ca hoti, adinnādāyī ca hoti, kāmesumicchācārī ca hoti, musāvādī ca hoti, surāmerayamajjappamādaṭṭhāyī ca hoti—</td>
+<td class="eng-col">They kill living creatures, steal, commit sexual misconduct, lie, and consume alcoholic drinks that cause negligence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjatī”ti.</td>
+<td class="eng-col">When females have these five qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="37..2.."></div> <div class="end-of-section" title="end of section [37..1.. - SN 37 vagga 1 Paṭhamapeyyāla: Abbreviated Texts]"><small><i>end of section [37..1.. - SN 37 vagga 1 Paṭhamapeyyāla: Abbreviated Texts]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-ffbbe961fd" id="l24h-ffbbe961fd"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="37..2.. - SN 37 vagga 2 Dutiyapeyyāla: second Abbreviated Texts">§</abbr> – SN 37 vagga 2 Dutiyapeyyāla: second Abbreviated Texts</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-65c91d035b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.15">37.15 - SN 37.15 Akkodhana: Free of Anger</a></li><li class="l24-toc-li" data-l24-node-id="n-fed27925f3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.16">37.16 - SN 37.16 Anupanāhī: Free of Hostility</a></li><li class="l24-toc-li" data-l24-node-id="n-38a165cde0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.17">37.17 - SN 37.17 Anissukī: Free of Envy</a></li><li class="l24-toc-li" data-l24-node-id="n-77eba83fc6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.18">37.18 - SN 37.18 Amaccharī: Free of Stinginess</a></li><li class="l24-toc-li" data-l24-node-id="n-6200db5d40"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.19">37.19 - SN 37.19 Anaticārī: Not Adulterous</a></li><li class="l24-toc-li" data-l24-node-id="n-f740b7fddd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.20">37.20 - SN 37.20 Susīla: Ethical</a></li><li class="l24-toc-li" data-l24-node-id="n-bf3b7248ac"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.21">37.21 - SN 37.21 Bahussuta: Educated</a></li><li class="l24-toc-li" data-l24-node-id="n-61b206bad4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.22">37.22 - SN 37.22 Āraddhavīriya: Energetic</a></li><li class="l24-toc-li" data-l24-node-id="n-045b9872e4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.23">37.23 - SN 37.23 Upaṭṭhitassati: rememberful</a></li><li class="l24-toc-li" data-l24-node-id="n-729c653656"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.24">37.24 - SN 37.24 Pañcasīla: Five Precepts</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyapeyyālavagga </td>
+<td class="eng-col">2. second Abbreviated Texts</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.15" id="37.15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.15 Akkodhana: Free of Anger</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Akkodhanasutta</td>
+<td class="eng-col">15. Free of Anger</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā anuruddho yena bhagavā tenupasaṅkami; upasaṅkamitvā … pe … ekamantaṃ nisinno kho āyasmā anuruddho bhagavantaṃ etadavoca:</td>
+<td class="eng-col"> Then Venerable Anuruddha went up to the Buddha … and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāhaṃ, bhante, mātugāmaṃ passāmi dibbena cakkhunā visuddhena atikkantamānusakena kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjantaṃ.</td>
+<td class="eng-col">“Sometimes, sir, with my clairvoyance that’s purified and superhuman, I see that a female—when her body breaks up, after death—is reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katīhi nu kho, bhante, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjatī”ti?</td>
+<td class="eng-col">How many qualities do females have so that they’re reborn in a good place, a heavenly realm?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pañcahi kho, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col">  “Anuruddha, when females have five qualities, when their body breaks up, after death, they are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saddho ca hoti, hirimā ca hoti, ottappī ca hoti, akkodhano ca hoti, paññavā ca hoti—</td>
+<td class="eng-col">They’re earned-trustful, conscientious, prudent, free of anger, and wise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjatī”ti.</td>
+<td class="eng-col">When females have these five qualities, when their body breaks up, after death, they are reborn in a good place, a heavenly realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.16" id="37.16"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.16 Anupanāhī: Free of Hostility</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">16. Anupanāhīsutta</td>
+<td class="eng-col">16. Free of Hostility</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saddho ca hoti, hirimā ca hoti, ottappī ca hoti, anupanāhī ca hoti, paññavā ca hoti—</td>
+<td class="eng-col">“… They’re earned-trustful, conscientious, prudent, free of hostility, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.17" id="37.17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.17 Anissukī: Free of Envy</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">17. Anissukīsutta</td>
+<td class="eng-col">17. Free of Envy</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saddho ca hoti, hirimā ca hoti, ottappī ca hoti, anissukī ca hoti, paññavā ca hoti … pe ….</td>
+<td class="eng-col">“… They’re earned-trustful, conscientious, prudent, free of envy, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.18" id="37.18"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.18 Amaccharī: Free of Stinginess</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">18. Amaccharīsutta</td>
+<td class="eng-col">18. Free of Stinginess</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Amaccharī ca hoti, paññavā ca hoti … pe ….</td>
+<td class="eng-col"> “… They’re earned-trustful, conscientious, prudent, free of stinginess, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.19" id="37.19"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.19 Anaticārī: Not Adulterous</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">19. Anaticārīsutta</td>
+<td class="eng-col">19. Not Adulterous</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anaticārī ca hoti, paññavā ca hoti … pe ….</td>
+<td class="eng-col"> “… They’re earned-trustful, conscientious, prudent, not adulterous, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.20" id="37.20"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.20 Susīla: Ethical</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">20. Susīlasutta</td>
+<td class="eng-col">20. Ethical</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sīlavā ca hoti, paññavā ca hoti … pe ….</td>
+<td class="eng-col"> “… They’re earned-trustful, conscientious, prudent, ethical, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.21" id="37.21"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.21 Bahussuta: Educated</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21. Bahussutasutta</td>
+<td class="eng-col">21. Educated</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bahussuto ca hoti, paññavā ca hoti … pe ….</td>
+<td class="eng-col"> “… They’re earned-trustful, conscientious, prudent, educated, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.22" id="37.22"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.22 Āraddhavīriya: Energetic</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">22. Āraddhavīriyasutta</td>
+<td class="eng-col">22. Energetic</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Āraddhavīriyo ca hoti, paññavā ca hoti … pe ….</td>
+<td class="eng-col"> “… They’re earned-trustful, conscientious, prudent, energetic, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.23" id="37.23"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.23 Upaṭṭhitassati: rememberful</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">23. Upaṭṭhitassatisutta</td>
+<td class="eng-col">23. rememberful</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Upaṭṭhitassati ca hoti, paññavā ca hoti … pe …</td>
+<td class="eng-col">  “… They’re earned-trustful, conscientious, prudent, rememberful, and wise. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.24" id="37.24"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.24 Pañcasīla: Five Precepts</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">24. Pañcasīlasutta</td>
+<td class="eng-col">24. Five Precepts</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col"> “Anuruddha, when females have five qualities, when their body breaks up, after death, they are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāṇātipātā paṭivirato ca hoti, adinnādānā paṭivirato ca hoti, kāmesumicchācārā paṭivirato ca hoti, musāvādā paṭivirato ca hoti, surāmerayamajjappamādaṭṭhānā paṭivirato ca hoti—</td>
+<td class="eng-col">They don’t kill living creatures, steal, commit sexual misconduct, lie, or consume alcoholic drinks that cause negligence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjatī”ti.</td>
+<td class="eng-col">When females have these five qualities, when their body breaks up, after death, they are reborn in a good place, a heavenly realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="37..3.."></div> <div class="end-of-section" title="end of section [37..2.. - SN 37 vagga 2 Dutiyapeyyāla: second Abbreviated Texts]"><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-addcfdbb26" id="l24h-addcfdbb26"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="37..3.. - SN 37 vagga 3 Bala: Powers">§</abbr> – SN 37 vagga 3 Bala: Powers</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-18c7f03591"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.25">37.25 - SN 37.25 Visārada: Assured</a></li><li class="l24-toc-li" data-l24-node-id="n-f95ad33b2e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.26">37.26 - SN 37.26 Pasayha: Under Her Thumb</a></li><li class="l24-toc-li" data-l24-node-id="n-a3c03fcfae"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.27">37.27 - SN 37.27 Abhibhuyya: Mastered</a></li><li class="l24-toc-li" data-l24-node-id="n-39a0d04f44"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.28">37.28 - SN 37.28 Eka: One</a></li><li class="l24-toc-li" data-l24-node-id="n-1001e320fe"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.29">37.29 - SN 37.29 Aṅga: In That Respect</a></li><li class="l24-toc-li" data-l24-node-id="n-945a90a0ba"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.30">37.30 - SN 37.30 Nāsenti: They Send Her Away</a></li><li class="l24-toc-li" data-l24-node-id="n-09b15f4a9a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.31">37.31 - SN 37.31 Hetu: Cause</a></li><li class="l24-toc-li" data-l24-node-id="n-0a4081ad9b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.32">37.32 - SN 37.32 Ṭhāna: Things</a></li><li class="l24-toc-li" data-l24-node-id="n-9bb49fb7a3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0cbc990b93">37.33 - SN 37.33 Pañcasīlavisārada: Living With Self-Assurance</a></li><li class="l24-toc-li" data-l24-node-id="n-d51c65c361"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#37.34">37.34 - SN 37.34 Vaḍḍhī: Growth</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">3. Balavagga</td>
+<td class="eng-col">3. Powers</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 37</td>
+<td class="eng-col">Linked Discourses 37</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.25" id="37.25"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.25 Visārada: Assured</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">25. Visāradasutta</td>
+<td class="eng-col">25. Assured</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, mātugāmassa balāni.</td>
+<td class="eng-col">  “monks, there are these five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalaṃ, bhogabalaṃ, ñātibalaṃ, puttabalaṃ, sīlabalaṃ—</td>
+<td class="eng-col">Attractiveness, wealth, relatives, children, and ethical behavior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imāni kho, bhikkhave, pañca mātugāmassa balāni.</td>
+<td class="eng-col">These are the five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bhikkhave, pañcahi balehi samannāgato mātugāmo visārado agāraṃ ajjhāvasatī”ti.</td>
+<td class="eng-col">A female living at home with these five qualities is self-assured.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.26" id="37.26"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.26 Pasayha: Under Her Thumb</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">26. Pasayhasutta</td>
+<td class="eng-col">26. Under Her Thumb</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, mātugāmassa balāni.</td>
+<td class="eng-col"> “monks, there are these five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalaṃ, bhogabalaṃ, ñātibalaṃ, puttabalaṃ, sīlabalaṃ—</td>
+<td class="eng-col">Attractiveness, wealth, relatives, children, and ethical behavior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imāni kho, bhikkhave, pañca mātugāmassa balāni.</td>
+<td class="eng-col">These are the five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bhikkhave, pañcahi balehi samannāgato mātugāmo sāmikaṃ pasayha agāraṃ ajjhāvasatī”ti.</td>
+<td class="eng-col">A female living at home with these five powers has her husband under her thumb.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.27" id="37.27"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.27 Abhibhuyya: Mastered</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">27. Abhibhuyyasutta</td>
+<td class="eng-col">27. Mastered</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, mātugāmassa balāni.</td>
+<td class="eng-col"> “monks, there are these five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalaṃ, bhogabalaṃ, ñātibalaṃ, puttabalaṃ, sīlabalaṃ—</td>
+<td class="eng-col">Attractiveness, wealth, relatives, children, and ethical behavior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imāni kho, bhikkhave, pañca mātugāmassa balāni.</td>
+<td class="eng-col">These are the five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bhikkhave, pañcahi balehi samannāgato mātugāmo sāmikaṃ abhibhuyya vattatī”ti.</td>
+<td class="eng-col">A female living at home with these five powers has her husband under her mastery.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.28" id="37.28"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.28 Eka: One</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">28. Ekasutta</td>
+<td class="eng-col">28. One</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ekena ca kho, bhikkhave, balena samannāgato puriso mātugāmaṃ abhibhuyya vattati.</td>
+<td class="eng-col"> “monks, when a man has one power he has a female under his mastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamena ekena balena?</td>
+<td class="eng-col">What one power?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Issariyabalena abhibhūtaṃ mātugāmaṃ neva rūpabalaṃ tāyati, na bhogabalaṃ tāyati, na ñātibalaṃ tāyati, na puttabalaṃ tāyati, na sīlabalaṃ tāyatī”ti.</td>
+<td class="eng-col">The power of sovereignty. Mastered by this, a female’s powers of attractiveness, wealth, relatives, children, and ethical behavior do not avail her.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.29" id="37.29"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.29 Aṅga: In That Respect</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">29. Aṅgasutta</td>
+<td class="eng-col">29. In That Respect</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, mātugāmassa balāni.</td>
+<td class="eng-col">  “monks, there are these five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalaṃ, bhogabalaṃ, ñātibalaṃ, puttabalaṃ, sīlabalaṃ.</td>
+<td class="eng-col">Attractiveness, wealth, relatives, children, and ethical behavior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, na ca bhogabalena—</td>
+<td class="eng-col">A female who has the power of attractiveness but not the power of wealth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena aparipūro hoti.</td>
+<td class="eng-col">is incomplete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato ca kho, bhikkhave, mātugāmo rūpabalena ca samannāgato hoti, bhogabalena ca—</td>
+<td class="eng-col">But when she has the power of attractiveness and the power of wealth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena paripūro hoti.</td>
+<td class="eng-col">she’s complete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, bhogabalena ca, na ca ñātibalena—</td>
+<td class="eng-col">A female who has the powers of attractiveness and wealth, but not the power of relatives</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena aparipūro hoti.</td>
+<td class="eng-col">is incomplete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato ca kho, bhikkhave, mātugāmo rūpabalena ca samannāgato hoti, bhogabalena ca, ñātibalena ca—</td>
+<td class="eng-col">But when she has the powers of attractiveness, wealth, and relatives</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena paripūro hoti.</td>
+<td class="eng-col">she’s complete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, bhogabalena ca, ñātibalena ca, na ca puttabalena—</td>
+<td class="eng-col">A female who has the powers of attractiveness, wealth, and relatives, but not the power of children</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena aparipūro hoti.</td>
+<td class="eng-col">is incomplete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato ca kho, bhikkhave, mātugāmo rūpabalena ca samannāgato hoti, bhogabalena ca, ñātibalena ca, puttabalena ca—</td>
+<td class="eng-col">But when she has the powers of attractiveness, wealth, relatives, and children</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena paripūro hoti.</td>
+<td class="eng-col">she’s complete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, bhogabalena ca, ñātibalena ca, puttabalena ca, na ca sīlabalena—</td>
+<td class="eng-col">A female who has the powers of attractiveness, wealth, relatives, and children, but not the power of ethical behavior</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena aparipūro hoti.</td>
+<td class="eng-col">is incomplete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato ca kho, bhikkhave, mātugāmo rūpabalena ca samannāgato hoti, bhogabalena ca, ñātibalena ca, puttabalena ca, sīlabalena ca—</td>
+<td class="eng-col">But when she has the powers of attractiveness, wealth, relatives, children, and ethical behavior</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tenaṅgena paripūro hoti.</td>
+<td class="eng-col">she’s complete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāni kho, bhikkhave, pañca mātugāmassa balānī”ti.</td>
+<td class="eng-col">These are the five powers of a female.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.30" id="37.30"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.30 Nāsenti: They Send Her Away</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">30. Nāsentisutta</td>
+<td class="eng-col">30. They Send Her Away</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, mātugāmassa balāni.</td>
+<td class="eng-col">  “monks, there are these five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalaṃ, bhogabalaṃ, ñātibalaṃ, puttabalaṃ, sīlabalaṃ.</td>
+<td class="eng-col">Attractiveness, wealth, relatives, children, and ethical behavior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, na ca sīlabalena, nāsenteva naṃ, kule na vāsenti.</td>
+<td class="eng-col">If a female has the power of attractiveness but not that of ethical behavior, the family will send her away, they won’t accommodate her.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, bhogabalena ca, na ca sīlabalena, nāsenteva naṃ, kule na vāsenti.</td>
+<td class="eng-col">If a female has the powers of attractiveness and wealth but not that of ethical behavior, the family will send her away, they won’t accommodate her.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, bhogabalena ca, ñātibalena ca, na ca sīlabalena, nāsenteva naṃ, kule na vāsenti.</td>
+<td class="eng-col">If a female has the powers of attractiveness, wealth, and relatives, but not that of ethical behavior, the family will send her away, they won’t accommodate her.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalena ca, bhikkhave, mātugāmo samannāgato hoti, bhogabalena ca, ñātibalena ca, puttabalena ca, na ca sīlabalena, nāsenteva naṃ, kule na vāsenti.</td>
+<td class="eng-col">If a female has the powers of attractiveness, wealth, relatives, and children, but not that of ethical behavior, the family will send her away, they won’t accommodate her.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlabalena ca, bhikkhave, mātugāmo samannāgato hoti, na ca rūpabalena, vāsenteva naṃ, kule na nāsenti.</td>
+<td class="eng-col">If a female has the power of ethical behavior but not that of attractiveness, the family will accommodate her, they won’t send her away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlabalena ca, bhikkhave, mātugāmo samannāgato hoti, na ca bhogabalena, vāsenteva naṃ, kule na nāsenti.</td>
+<td class="eng-col">If a female has the power of ethical behavior but not that of wealth, the family will accommodate her, they won’t send her away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlabalena ca, bhikkhave, mātugāmo samannāgato hoti, na ca ñātibalena, vāsenteva naṃ, kule na nāsenti.</td>
+<td class="eng-col">If a female has the power of ethical behavior but not that of relatives, the family will accommodate her, they won’t send her away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlabalena ca, bhikkhave, mātugāmo samannāgato hoti, na ca puttabalena, vāsenteva naṃ, kule na nāsenti.</td>
+<td class="eng-col">If a female has the power of ethical behavior but not that of children, the family will accommodate her, they won’t send her away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāni kho, bhikkhave, pañca mātugāmassa balānī”ti.</td>
+<td class="eng-col">These are the five powers of a female.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.31" id="37.31"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.31 Hetu: Cause</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">31. Hetusutta</td>
+<td class="eng-col">31. Cause</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, mātugāmassa balāni.</td>
+<td class="eng-col"> “monks, there are these five powers of a female.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpabalaṃ, bhogabalaṃ, ñātibalaṃ, puttabalaṃ, sīlabalaṃ.</td>
+<td class="eng-col">Attractiveness, wealth, relatives, children, and ethical behavior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na, bhikkhave, mātugāmo rūpabalahetu vā bhogabalahetu vā ñātibalahetu vā puttabalahetu vā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col">It is not because of the powers of attractiveness, wealth, relatives, or children that females, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sīlabalahetu kho, bhikkhave, mātugāmo kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col">It is because of the power of ethical behavior that females, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāni kho, bhikkhave, pañca mātugāmassa balānī”ti.</td>
+<td class="eng-col">These are the five powers of a female.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.32" id="37.32"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.32 Ṭhāna: Things</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">32. Ṭhānasutta</td>
+<td class="eng-col">32. Things</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcimāni, bhikkhave, ṭhānāni dullabhāni akatapuññena mātugāmena.</td>
+<td class="eng-col">  “monks, there are five things that are hard to get for females who have not made merit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyeyyanti—</td>
+<td class="eng-col">‘May I be born into a suitable family!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, paṭhamaṃ ṭhānaṃ dullabhaṃ akatapuññena mātugāmena.</td>
+<td class="eng-col">This is the first thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā patirūpaṃ kulaṃ gaccheyyanti—</td>
+<td class="eng-col">‘Having been born in a suitable family, may I marry into a suitable family!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, dutiyaṃ ṭhānaṃ dullabhaṃ akatapuññena mātugāmena.</td>
+<td class="eng-col">This is the second thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā, patirūpaṃ kulaṃ gantvā, asapatti agāraṃ ajjhāvaseyyanti—</td>
+<td class="eng-col">‘Having been born in a suitable family and married into a suitable family, may I live at home without a co-wife!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, tatiyaṃ ṭhānaṃ dullabhaṃ akatapuññena mātugāmena.</td>
+<td class="eng-col">This is the third thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā, patirūpaṃ kulaṃ gantvā, asapatti agāraṃ ajjhāvasantī puttavatī assanti—</td>
+<td class="eng-col">‘Having been born in a suitable family, and married into a suitable family, and living at home without a co-wife, may I have children!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, catutthaṃ ṭhānaṃ dullabhaṃ akatapuññena mātugāmena.</td>
+<td class="eng-col">This is the fourth thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā, patirūpaṃ kulaṃ gantvā, asapatti agāraṃ ajjhāvasantī puttavatī samānā sāmikaṃ abhibhuyya vatteyyanti—</td>
+<td class="eng-col">‘Having been born in a suitable family, and married into a suitable family, and living at home without a co-wife, and having had children, may I master my husband!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, pañcamaṃ ṭhānaṃ dullabhaṃ akatapuññena mātugāmena.</td>
+<td class="eng-col">This is the fifth thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāni kho, bhikkhave, pañca ṭhānāni dullabhāni akatapuññena mātugāmenāti.</td>
+<td class="eng-col">These are the five things that are hard to get for females who have not made merit.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcimāni, bhikkhave, ṭhānāni sulabhāni katapuññena mātugāmena.</td>
+<td class="eng-col">  There are five things that are easy to get for females who have made merit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamāni pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyeyyanti—</td>
+<td class="eng-col">‘May I be born into a suitable family!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, paṭhamaṃ ṭhānaṃ sulabhaṃ katapuññena mātugāmena.</td>
+<td class="eng-col">This is the first thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā patirūpaṃ kulaṃ gaccheyyanti—</td>
+<td class="eng-col">‘Having been born into a suitable family, may I marry into a suitable family!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, dutiyaṃ ṭhānaṃ sulabhaṃ katapuññena mātugāmena.</td>
+<td class="eng-col">This is the second thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā patirūpaṃ kulaṃ gantvā asapatti agāraṃ ajjhāvaseyyanti—</td>
+<td class="eng-col">‘Having been born into a suitable family and married into a suitable family, may I live at home without a co-wife!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, tatiyaṃ ṭhānaṃ sulabhaṃ katapuññena mātugāmena.</td>
+<td class="eng-col">This is the third thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā patirūpaṃ kulaṃ gantvā asapatti agāraṃ ajjhāvasantī puttavatī assanti—</td>
+<td class="eng-col">‘Having been born into a suitable family, and married into a suitable family, and living at home without a co-wife, may I have children!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, catutthaṃ ṭhānaṃ sulabhaṃ katapuññena mātugāmena.</td>
+<td class="eng-col">This is the fourth thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Patirūpe kule jāyitvā patirūpaṃ kulaṃ gantvā asapatti agāraṃ ajjhāvasantī puttavatī samānā sāmikaṃ abhibhuyya vatteyyanti—</td>
+<td class="eng-col">‘Having been born into a suitable family, and married into a suitable family, and living at home without a co-wife, and having had children, may I master my husband!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ, bhikkhave, pañcamaṃ ṭhānaṃ sulabhaṃ katapuññena mātugāmena.</td>
+<td class="eng-col">This is the fifth thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāni kho, bhikkhave, pañca ṭhānāni sulabhāni katapuññena mātugāmenā”ti.</td>
+<td class="eng-col">These are the five things that are easy to get for females who have made merit.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="37.33"></div> <div class="end-of-section" title="end of section [37.32 - SN 37.32 Ṭhāna: Things]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-0cbc990b93" id="l24h-0cbc990b93"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.33 Pañcasīlavisārada: Living With Self-Assurance</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">33. Pañcasīlavisāradasutta</td>
+<td class="eng-col">33. Living With Self-Assurance</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, bhikkhave, dhammehi samannāgato mātugāmo visārado agāraṃ ajjhāvasati.</td>
+<td class="eng-col"> “monks, a female living at home with five qualities is self-assured.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāṇātipātā paṭivirato ca hoti, adinnādānā paṭivirato ca hoti, kāmesumicchācārā paṭivirato ca hoti, musāvādā paṭivirato ca hoti, surāmerayamajjappamādaṭṭhānā paṭivirato ca hoti—</td>
+<td class="eng-col">She doesn’t kill living creatures, steal, commit sexual misconduct, lie, or consume alcoholic drinks that cause negligence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, bhikkhave, pañcahi dhammehi samannāgato mātugāmo visārado agāraṃ ajjhāvasatī”ti.</td>
+<td class="eng-col">A female living at home with these five qualities is self-assured.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="37.34" id="37.34"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 37.34 Vaḍḍhī: Growth</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">34. Vaḍḍhīsutta</td>
+<td class="eng-col">34. Growth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Pañcahi, bhikkhave, vaḍḍhīhi vaḍḍhamānā ariyasāvikā ariyāya vaḍḍhiyā vaḍḍhati sārādāyinī ca hoti varādāyinī ca kāyassa.</td>
+<td class="eng-col"> “monks, a female noble-one's-disciple who grows in five ways grows nobly, taking on what is essential and excellent in this life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi pañcahi?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saddhāya vaḍḍhati, sīlena vaḍḍhati, sutena vaḍḍhati, cāgena vaḍḍhati, paññāya vaḍḍhati—</td>
+<td class="eng-col">She grows in earned-trust, ethics, learning, generosity, and wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imehi kho, bhikkhave, pañcahi vaḍḍhīhi vaḍḍhamānā ariyasāvikā ariyāya vaḍḍhiyā vaḍḍhati, sārādāyinī ca hoti, varādāyinī ca kāyassāti.</td>
+<td class="eng-col">A female noble-one's-disciple who grows in these five ways grows nobly, taking on what is essential and excellent in this life.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saddhāya sīlena ca yādha vaḍḍhati,</td>
+<td class="eng-col"> When she grows in earned-trust and ethics,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paññāya cāgena sutena cūbhayaṃ;</td>
+<td class="eng-col">wisdom, and both generosity and learning—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā tādisī sīlavatī upāsikā,</td>
+<td class="eng-col">a virtuous laywoman such as she</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ādīyati sāramidheva attano”ti.</td>
+<td class="eng-col">takes on what is essential for herself in this life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mātugāmasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on females are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [37..3.. - SN 37 vagga 3 Bala: Powers]"><small><i>end of section [37..3.. - SN 37 vagga 3 Bala: Powers]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

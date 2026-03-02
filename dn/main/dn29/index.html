@@ -1,0 +1,3208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#29" title="29 – DN 29 Pāsādika: An Impressive Discourse">29 Pāsādika</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.1" title="29.1 -  The Teaching of the Unawakened">29.1 -  The Teaching of the Unawakened</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.2" title="29.2 -  The Teaching of the Awakened">29.2 -  The Teaching of the Awakened</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.3" title="29.3 -  When Disciples Have Regrets">29.3 -  When Disciples Have Regrets</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.4" title="29.4 -  When Disciples Have No Regrets">29.4 -  When Disciples Have No Regrets</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.5" title="29.5 -  On the Incomplete Spiritual Path, Etc.">29.5 -  On the Incomplete Spiritual Path, Etc.</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.6" title="29.6 -  Teachings Should be Recited in Concert">29.6 -  Teachings Should be Recited in Concert</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.7" title="29.7 -  Reaching Agreement">29.7 -  Reaching Agreement</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.8" title="29.8 -  The Reasons for Allowing Requisites">29.8 -  The Reasons for Allowing Requisites</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.9" title="29.9 -  Indulgence in Pleasure">29.9 -  Indulgence in Pleasure</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.10" title="29.10 -  The Benefits of Indulgence in Pleasure">29.10 -  The Benefits of Indulgence in Pleasure</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.11" title="29.11 -  Things Impossible for the Perfected">29.11 -  Things Impossible for the Perfected</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.12" title="29.12 -  Questions and Answers">29.12 -  Questions and Answers</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.13" title="29.13 -  The Undeclared Points">29.13 -  The Undeclared Points</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.14" title="29.14 -  The Declared Points">29.14 -  The Declared Points</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.15" title="29.15 -  Views of the Past">29.15 -  Views of the Past</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#29.16" title="29.16 -  Views of the Future">29.16 -  Views of the Future</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="29" id="29"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 29 Pāsādika: An Impressive Discourse</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-f45a0bc7d5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.1">29.1 - The Teaching of the Unawakened</a></li><li class="l24-toc-li" data-l24-node-id="n-92f87e87fc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-74545d9303">29.2 - The Teaching of the Awakened</a></li><li class="l24-toc-li" data-l24-node-id="n-84d9394810"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.3">29.3 - When Disciples Have Regrets</a></li><li class="l24-toc-li" data-l24-node-id="n-5903489ac7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.4">29.4 - When Disciples Have No Regrets</a></li><li class="l24-toc-li" data-l24-node-id="n-84e5802aa3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.5">29.5 - On the Incomplete Spiritual Path, Etc.</a></li><li class="l24-toc-li" data-l24-node-id="n-5f7a84a8b4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f54e8e8a0f">29.6 - Teachings Should be Recited in Concert</a></li><li class="l24-toc-li" data-l24-node-id="n-a2a4a8adf3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.7">29.7 - Reaching Agreement</a></li><li class="l24-toc-li" data-l24-node-id="n-53f30985b9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-db3b4bdb24">29.8 - The Reasons for Allowing Requisites</a></li><li class="l24-toc-li" data-l24-node-id="n-011cd9a9a0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.9">29.9 - Indulgence in Pleasure</a></li><li class="l24-toc-li" data-l24-node-id="n-ec41daddaf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-468bc13583">29.10 - The Benefits of Indulgence in Pleasure</a></li><li class="l24-toc-li" data-l24-node-id="n-0e923b98c5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.11">29.11 - Things Impossible for the Perfected</a></li><li class="l24-toc-li" data-l24-node-id="n-c8b91efaf7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.12">29.12 - Questions and Answers</a></li><li class="l24-toc-li" data-l24-node-id="n-8a13fd0234"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.13">29.13 - The Undeclared Points</a></li><li class="l24-toc-li" data-l24-node-id="n-d4b98fbaa4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.14">29.14 - The Declared Points</a></li><li class="l24-toc-li" data-l24-node-id="n-543a86f78b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#29.15">29.15 - Views of the Past</a></li><li class="l24-toc-li" data-l24-node-id="n-7c8646659e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-06a90b29bc">29.16 - Views of the Future</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsiZZ3pwK6hzTKiLOtUwxfQHQaEeuqAY0-yV-6RZr3tW0OvTKxQfL242eVz1kVQtR-JAS_la8qq2leY2sZQglC-FtqC_JAu39NrzY9HVN-ObupMqpODeog6uCQjonNamubYZi_5jSzPGoZl1bKrxzJOM8UutXtX94mfGPqs3ohYhw9Bp9Z367CjbgvtrI/s320/_76fce07e-a42b-4280-8520-085de280ae84.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 29</td>
+<td class="eng-col">Long Discourses 29</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pāsādikasutta</td>
+<td class="eng-col">An Impressive Discourse</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sakkesu viharati vedhaññā nāma sakyā, tesaṃ ambavane pāsāde.</td>
+<td class="eng-col">At one time the Buddha was staying in the land of the Sakyans in a stilt longhouse in a mango grove belonging to the Sakyan family named Vedhañña.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena nigaṇṭho nāṭaputto pāvāyaṃ adhunākālaṅkato hoti.</td>
+<td class="eng-col">   Now at that time the Nigaṇṭha Nātaputta had recently passed away at Pāvā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa kālaṃkiriyāya bhinnā nigaṇṭhā dvedhikajātā bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti:</td>
+<td class="eng-col">With his passing the Jain ascetics split, dividing into two factions, arguing, quarreling, and fighting, continually wounding each other with barbed words:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“na tvaṃ imaṃ dhammavinayaṃ ājānāsi, ahaṃ imaṃ dhammavinayaṃ ājānāmi, kiṃ tvaṃ imaṃ dhammavinayaṃ ājānissasi? Micchāpaṭipanno tvamasi, ahamasmi sammāpaṭipanno. Sahitaṃ me, asahitaṃ te. Purevacanīyaṃ pacchā avaca, pacchāvacanīyaṃ pure avaca. Adhiciṇṇaṃ te viparāvattaṃ, āropito te vādo, niggahito tvamasi, cara vādappamokkhāya, nibbeṭhehi vā sace pahosī”ti.</td>
+<td class="eng-col">“You don’t understand this teaching and training. I understand this teaching and training. What, you understand this teaching and training? You’re practicing wrong. I’m practicing right. I stay on topic, you don’t. You said last what you should have said first. You said first what you should have said last. What you’ve thought so much about has been disproved. Your doctrine is refuted. Go on, save your doctrine! You’re trapped; get yourself out of this—if you can!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vadhoyeva kho maññe nigaṇṭhesu nāṭaputtiyesu vattati.</td>
+<td class="eng-col">You’d think there was nothing but slaughter going on among the Jain ascetics.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yepi nigaṇṭhassa nāṭaputtassa sāvakā gihī odātavasanā, tepi nigaṇṭhesu nāṭaputtiyesu nibbinnarūpā virattarūpā paṭivānarūpā, yathā taṃ durakkhāte dhammavinaye duppavedite aniyyānike anupasamasaṃvattanike asammāsambuddhappavedite bhinnathūpe appaṭisaraṇe.</td>
+<td class="eng-col">And the Nigaṇṭha Nātaputta’s white-clothed lay disciples were disillusioned, dismayed, and disappointed in the Jain ascetics. They were equally disappointed with a teaching and training so poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha, with broken monument and without a refuge.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho cundo samaṇuddeso pāvāyaṃ vassaṃvuṭṭho yena sāmagāmo, yenāyasmā ānando tenupasaṅkami; upasaṅkamitvā āyasmantaṃ ānandaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho cundo samaṇuddeso āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">  And then, after completing the rainy season residence near Pāvā, the novice Cunda went to see Venerable Ānanda at Sāma village. He bowed, sat down to one side, and told him what had happened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“nigaṇṭho, bhante, nāṭaputto pāvāyaṃ adhunākālaṅkato.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa kālaṃkiriyāya bhinnā nigaṇṭhā dvedhikajātā … pe … bhinnathūpe appaṭisaraṇe”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, āyasmā ānando cundaṃ samaṇuddesaṃ etadavoca:</td>
+<td class="eng-col">  Ānanda said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“atthi kho idaṃ, āvuso cunda, kathāpābhataṃ bhagavantaṃ dassanāya.</td>
+<td class="eng-col">“Reverend Cunda, we should see the Buddha about this matter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyāmāvuso cunda, yena bhagavā tenupasaṅkamissāma; upasaṅkamitvā etamatthaṃ bhagavato ārocessāmā”ti.</td>
+<td class="eng-col">Come, let’s go to the Buddha and tell him about this.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”ti kho cundo samaṇuddeso āyasmato ānandassa paccassosi.</td>
+<td class="eng-col">“Yes, sir,” replied Cunda.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā ca ānando cundo ca samaṇuddeso yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  Then Ānanda and Cunda went to the Buddha, bowed, sat down to one side, and told him what had happened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ, bhante, cundo samaṇuddeso evamāha, ‘nigaṇṭho, bhante, nāṭaputto pāvāyaṃ adhunākālaṅkato,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassa kālaṅkiriyāya bhinnā nigaṇṭhā … pe … bhinnathūpe appaṭisaraṇe’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.1" id="29.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.1 – The Teaching of the Unawakened</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Asammāsambuddhappaveditadhammavinaya</td>
+<td class="eng-col">1. The Teaching of the Unawakened</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ hetaṃ, cunda, hoti durakkhāte dhammavinaye duppavedite aniyyānike anupasamasaṃvattanike asammāsambuddhappavedite.</td>
+<td class="eng-col">   “That’s what happens, Cunda, when a teaching and training is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, cunda, satthā ca hoti asammāsambuddho, dhammo ca durakkhāto duppavedito aniyyāniko anupasamasaṃvattaniko asammāsambuddhappavedito,</td>
+<td class="eng-col">Take the case where a teacher is not awakened, and the teaching is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvako ca tasmiṃ dhamme na dhammānudhammappaṭipanno viharati na sāmīcippaṭipanno na anudhammacārī, vokkamma ca tamhā dhammā vattati.</td>
+<td class="eng-col">A disciple in that teaching does not practice in line with the teachings, does not practice following that procedure, does not live in line with the teaching. They proceed having turned away from that teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa vacanīyo:</td>
+<td class="eng-col">You should say this to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tassa te, āvuso, lābhā, tassa te suladdhaṃ,</td>
+<td class="eng-col">‘You’re fortunate, reverend, you’re so very fortunate!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">satthā ca te asammāsambuddho, dhammo ca durakkhāto duppavedito aniyyāniko anupasamasaṃvattaniko asammāsambuddhappavedito.</td>
+<td class="eng-col">For your teacher is not awakened, and their teaching is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tvañca tasmiṃ dhamme na dhammānudhammappaṭipanno viharasi, na sāmīcippaṭipanno, na anudhammacārī, vokkamma ca tamhā dhammā vattasī’ti.</td>
+<td class="eng-col">But you don’t practice in line with that teaching, you don’t practice following that procedure, you don’t live in line with the teaching. You proceed having turned away from that teaching.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, cunda, satthāpi tattha gārayho, dhammopi tattha gārayho, sāvako ca tattha evaṃ pāsaṃso.</td>
+<td class="eng-col">In such a case the teacher and the teaching are to blame, but the disciple deserves praise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho, cunda, evarūpaṃ sāvakaṃ evaṃ vadeyya:</td>
+<td class="eng-col">Suppose someone was to say to such a disciple:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etāyasmā tathā paṭipajjatu, yathā te satthārā dhammo desito paññatto’ti.</td>
+<td class="eng-col">‘Come on, venerable, practice as taught and pointed out by your teacher.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca samādapeti, yañca samādapeti, yo ca samādapito tathattāya paṭipajjati. Sabbe te bahuṃ apuññaṃ pasavanti.</td>
+<td class="eng-col">The one who encourages, the one who they encourage, and the one who practices accordingly all make much bad karma.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ hetaṃ, cunda, hoti durakkhāte dhammavinaye duppavedite aniyyānike anupasamasaṃvattanike asammāsambuddhappavedite.</td>
+<td class="eng-col">It’s because that teaching and training is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idha pana, cunda, satthā ca hoti asammāsambuddho, dhammo ca durakkhāto duppavedito aniyyāniko anupasamasaṃvattaniko asammāsambuddhappavedito,</td>
+<td class="eng-col">   Take the case where a teacher is not awakened, and the teaching is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvako ca tasmiṃ dhamme dhammānudhammappaṭipanno viharati sāmīcippaṭipanno anudhammacārī, samādāya taṃ dhammaṃ vattati.</td>
+<td class="eng-col">A disciple in that teaching practices in line with the teachings, practices following that procedure, lives in line with the teaching. They proceed having undertaken that teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa vacanīyo:</td>
+<td class="eng-col">You should say this to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tassa te, āvuso, alābhā, tassa te dulladdhaṃ, satthā ca te asammāsambuddho, dhammo ca durakkhāto duppavedito aniyyāniko anupasamasaṃvattaniko asammāsambuddhappavedito.</td>
+<td class="eng-col">‘It’s your loss, reverend, it’s your misfortune! For your teacher is not awakened, and their teaching is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tvañca tasmiṃ dhamme dhammānudhammappaṭipanno viharasi sāmīcippaṭipanno anudhammacārī, samādāya taṃ dhammaṃ vattasī’ti.</td>
+<td class="eng-col">And you practice in line with that teaching, you practice following that procedure, you live in line with the teaching. You proceed having undertaken that teaching.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, cunda, satthāpi tattha gārayho, dhammopi tattha gārayho, sāvakopi tattha evaṃ gārayho.</td>
+<td class="eng-col">In such a case the teacher, the teaching, and the disciple are all to blame.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho, cunda, evarūpaṃ sāvakaṃ evaṃ vadeyya:</td>
+<td class="eng-col">Suppose someone was to say to such a disciple:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘addhāyasmā ñāyappaṭipanno ñāyamārādhessatī’ti.</td>
+<td class="eng-col">‘Clearly the venerable is practicing following the method and will succeed in completing that method.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca pasaṃsati, yañca pasaṃsati, yo ca pasaṃsito bhiyyoso mattāya vīriyaṃ ārabhati. Sabbe te bahuṃ apuññaṃ pasavanti.</td>
+<td class="eng-col">The one who praises, the one who they praise, and the one who, being praised, rouses up even more energy all make much bad karma.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhetaṃ, cunda, hoti durakkhāte dhammavinaye duppavedite aniyyānike anupasamasaṃvattanike asammāsambuddhappavedite.</td>
+<td class="eng-col">It’s because that teaching and training is poorly explained and poorly propounded, not emancipating, not leading to peace, proclaimed by someone who is not a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="29.2"></div> <div class="end-of-section" title="end of section [29.1 -  The Teaching of the Unawakened]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-74545d9303" id="l24h-74545d9303"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.2 – The Teaching of the Awakened</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Sammāsambuddhappaveditadhammavinaya</td>
+<td class="eng-col">2. The Teaching of the Awakened</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha pana, cunda, satthā ca hoti sammāsambuddho, dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito,</td>
+<td class="eng-col">  Take the case where a teacher is awakened, and the teaching is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvako ca tasmiṃ dhamme na dhammānudhammappaṭipanno viharati, na sāmīcippaṭipanno, na anudhammacārī, vokkamma ca tamhā dhammā vattati.</td>
+<td class="eng-col">A disciple in that teaching does not practice in line with the teachings, does not practice following that procedure, does not live in line with the teaching. They proceed having turned away from that teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa vacanīyo:</td>
+<td class="eng-col">You should say this to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tassa te, āvuso, alābhā, tassa te dulladdhaṃ, satthā ca te sammāsambuddho, dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito.</td>
+<td class="eng-col">‘It’s your loss, reverend, it’s your misfortune! For your teacher is awakened, and their teaching is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tvañca tasmiṃ dhamme na dhammānudhammappaṭipanno viharasi, na sāmīcippaṭipanno, na anudhammacārī, vokkamma ca tamhā dhammā vattasī’ti.</td>
+<td class="eng-col">But you don’t practice in line with that teaching, you don’t practice following that procedure, you don’t live in line with the teaching. You proceed having turned away from that teaching.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, cunda, satthāpi tattha pāsaṃso, dhammopi tattha pāsaṃso, sāvako ca tattha evaṃ gārayho.</td>
+<td class="eng-col">In such a case the teacher and the teaching deserve praise, but the disciple is to blame.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho, cunda, evarūpaṃ sāvakaṃ evaṃ vadeyya:</td>
+<td class="eng-col">Suppose someone was to say to such a disciple:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etāyasmā tathā paṭipajjatu yathā te satthārā dhammo desito paññatto’ti.</td>
+<td class="eng-col">‘Come on, venerable, practice as taught and pointed out by your teacher.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca samādapeti, yañca samādapeti, yo ca samādapito tathattāya paṭipajjati. Sabbe te bahuṃ puññaṃ pasavanti.</td>
+<td class="eng-col">The one who encourages, the one who they encourage, and the one who practices accordingly all make much merit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhetaṃ, cunda, hoti svākkhāte dhammavinaye suppavedite niyyānike upasamasaṃvattanike sammāsambuddhappavedite.</td>
+<td class="eng-col">It’s because that teaching and training is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idha pana, cunda, satthā ca hoti sammāsambuddho, dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito,</td>
+<td class="eng-col">   Take the case where a teacher is awakened, and the teaching is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvako ca tasmiṃ dhamme dhammānudhammappaṭipanno viharati sāmīcippaṭipanno anudhammacārī, samādāya taṃ dhammaṃ vattati.</td>
+<td class="eng-col">A disciple in that teaching practices in line with the teachings, practices following that procedure, lives in line with the teaching. They proceed having undertaken that teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evamassa vacanīyo:</td>
+<td class="eng-col">You should say this to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tassa te, āvuso, lābhā, tassa te suladdhaṃ,</td>
+<td class="eng-col">‘You’re fortunate, reverend, you’re so very fortunate!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">satthā ca te sammāsambuddho, dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito.</td>
+<td class="eng-col">For your teacher is awakened, and their teaching is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tvañca tasmiṃ dhamme dhammānudhammappaṭipanno viharasi sāmīcippaṭipanno anudhammacārī, samādāya taṃ dhammaṃ vattasī’ti.</td>
+<td class="eng-col">And you practice in line with that teaching, you practice following that procedure, you live in line with the teaching. You proceed having undertaken that teaching.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, cunda, satthāpi tattha pāsaṃso, dhammopi tattha pāsaṃso, sāvakopi tattha evaṃ pāsaṃso.</td>
+<td class="eng-col">In such a case the teacher, the teaching, and the disciple all deserve praise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho, cunda, evarūpaṃ sāvakaṃ evaṃ vadeyya:</td>
+<td class="eng-col">Suppose someone was to say to such a disciple:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘addhāyasmā ñāyappaṭipanno ñāyamārādhessatī’ti.</td>
+<td class="eng-col">‘Clearly the venerable is practicing following the method and will succeed in completing that method.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ca pasaṃsati, yañca pasaṃsati, yo ca pasaṃsito bhiyyoso mattāya vīriyaṃ ārabhati. Sabbe te bahuṃ puññaṃ pasavanti.</td>
+<td class="eng-col">The one who praises, the one who they praise, and the one who, being praised, rouses up even more energy all make much merit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evañhetaṃ, cunda, hoti svākkhāte dhammavinaye suppavedite niyyānike upasamasaṃvattanike sammāsambuddhappavedite.</td>
+<td class="eng-col">It’s because that teaching and training is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.3" id="29.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.3 – When Disciples Have Regrets</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Sāvakānutappasatthu</td>
+<td class="eng-col">3. When Disciples Have Regrets</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha pana, cunda, satthā ca loke udapādi arahaṃ sammāsambuddho, dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito,</td>
+<td class="eng-col">   Take the case where a teacher arises in the world who is perfected, a fully awakened Buddha. The teaching is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is fully awakened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aviññāpitatthā cassa honti sāvakā saddhamme, na ca tesaṃ kevalaṃ paripūraṃ brahmacariyaṃ āvikataṃ hoti uttānīkataṃ sabbasaṅgāhapadakataṃ sappāṭihīrakataṃ yāva devamanussehi suppakāsitaṃ.</td>
+<td class="eng-col">But the disciples haven’t inquired about the meaning of that good teaching. And the spiritual practice that’s entirely full and pure has not been disclosed and revealed to them with all its collected sayings, with its demonstrable basis, well proclaimed wherever there are gods and humans.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha nesaṃ satthuno antaradhānaṃ hoti.</td>
+<td class="eng-col">And then their teacher passes away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpo kho, cunda, satthā sāvakānaṃ kālaṅkato anutappo hoti.</td>
+<td class="eng-col">When such a teacher has passed away the disciples are tormented by regrets.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Satthā ca no loke udapādi arahaṃ sammāsambuddho, dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito, aviññāpitatthā camha saddhamme, na ca no kevalaṃ paripūraṃ brahmacariyaṃ āvikataṃ hoti uttānīkataṃ sabbasaṅgāhapadakataṃ sappāṭihīrakataṃ yāva devamanussehi suppakāsitaṃ.</td>
+<td class="eng-col">They think: ‘Our teacher was perfected, a fully awakened Buddha. His teaching was well explained, but we didn’t inquire about the meaning, and the spiritual practice was not fully disclosed to us.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha no satthuno antaradhānaṃ hotī’ti.</td>
+<td class="eng-col">And then our teacher passed away.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpo kho, cunda, satthā sāvakānaṃ kālaṅkato anutappo hoti.</td>
+<td class="eng-col">When such a teacher has passed away the disciples are tormented by regrets.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.4" id="29.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.4 – When Disciples Have No Regrets</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Sāvakānanutappasatthu</td>
+<td class="eng-col">4. When Disciples Have No Regrets</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha pana, cunda, satthā ca loke udapādi arahaṃ sammāsambuddho. Dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito.</td>
+<td class="eng-col">   Take the case where a teacher arises in the world who is perfected, a fully awakened Buddha. The teaching is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is fully awakened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāpitatthā cassa honti sāvakā saddhamme, kevalañca tesaṃ paripūraṃ brahmacariyaṃ āvikataṃ hoti uttānīkataṃ sabbasaṅgāhapadakataṃ sappāṭihīrakataṃ yāva devamanussehi suppakāsitaṃ.</td>
+<td class="eng-col">The disciples have inquired about the meaning of that good teaching. And the spiritual practice that’s entirely full and pure has been disclosed and revealed to them with all its collected sayings, with its demonstrable basis, well proclaimed wherever there are gods and humans.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha nesaṃ satthuno antaradhānaṃ hoti.</td>
+<td class="eng-col">And then their teacher passes away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpo kho, cunda, satthā sāvakānaṃ kālaṅkato ananutappo hoti.</td>
+<td class="eng-col">When such a teacher has passed away the disciples are free of regrets.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Satthā ca no loke udapādi arahaṃ sammāsambuddho.</td>
+<td class="eng-col">They think: ‘Our teacher was perfected, a fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito.</td>
+<td class="eng-col">His teaching was well explained,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāpitatthā camha saddhamme, kevalañca no paripūraṃ brahmacariyaṃ āvikataṃ hoti uttānīkataṃ sabbasaṅgāhapadakataṃ sappāṭihīrakataṃ yāva devamanussehi suppakāsitaṃ.</td>
+<td class="eng-col">we inquired about the meaning, and the spiritual practice was fully disclosed to us.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha no satthuno antaradhānaṃ hotī’ti.</td>
+<td class="eng-col">And then our teacher passed away.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evarūpo kho, cunda, satthā sāvakānaṃ kālaṅkato ananutappo hoti.</td>
+<td class="eng-col">When such a teacher has passed away the disciples are free of regrets.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.5" id="29.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.5 – On the Incomplete Spiritual Path, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Brahmacariyaaparipūrādikathā</td>
+<td class="eng-col">5. On the Incomplete Spiritual Path, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etehi cepi, cunda, aṅgehi samannāgataṃ brahmacariyaṃ hoti, no ca kho satthā hoti thero rattaññū cirapabbajito addhagato vayoanuppatto.</td>
+<td class="eng-col">  Now suppose, Cunda, that a spiritual path possesses those factors. But the teacher is not senior, long standing, long gone forth, advanced in years, and reached the final stage of life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ brahmacariyaṃ aparipūraṃ hoti tenaṅgena.</td>
+<td class="eng-col">Then that spiritual path is incomplete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yato ca kho, cunda, etehi ceva aṅgehi samannāgataṃ brahmacariyaṃ hoti, satthā ca hoti thero rattaññū cirapabbajito addhagato vayoanuppatto.</td>
+<td class="eng-col">  But when a spiritual path possesses those factors and the teacher is senior,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ brahmacariyaṃ paripūraṃ hoti tenaṅgena.</td>
+<td class="eng-col">then that spiritual path is complete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Etehi cepi, cunda, aṅgehi samannāgataṃ brahmacariyaṃ hoti, satthā ca hoti thero rattaññū cirapabbajito addhagato vayoanuppatto, no ca khvassa therā bhikkhū sāvakā honti viyattā vinītā visāradā pattayogakkhemā.</td>
+<td class="eng-col">  Now suppose that a spiritual path possesses those factors and the teacher is senior. But there are no senior monk disciples who are competent, educated, assured, have attained sanctuary,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Alaṃ samakkhātuṃ saddhammassa, alaṃ uppannaṃ parappavādaṃ sahadhammehi suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desetuṃ.</td>
+<td class="eng-col">who can rightly explain the true teaching, and who can legitimately and completely refute the doctrines of others that come up, and teach with a demonstrable basis.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ brahmacariyaṃ aparipūraṃ hoti tenaṅgena.</td>
+<td class="eng-col">Then that spiritual path is incomplete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yato ca kho, cunda, etehi ceva aṅgehi samannāgataṃ brahmacariyaṃ hoti, satthā ca hoti thero rattaññū cirapabbajito addhagato vayoanuppatto, therā cassa bhikkhū sāvakā honti viyattā vinītā visāradā pattayogakkhemā.</td>
+<td class="eng-col">  But when a spiritual path possesses those factors and the teacher is senior and there are competent senior monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Alaṃ samakkhātuṃ saddhammassa, alaṃ uppannaṃ parappavādaṃ sahadhammehi suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desetuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ brahmacariyaṃ paripūraṃ hoti tenaṅgena.</td>
+<td class="eng-col">then that spiritual path is complete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Etehi cepi, cunda, aṅgehi samannāgataṃ brahmacariyaṃ hoti, satthā ca hoti thero rattaññū cirapabbajito addhagato vayoanuppatto, therā cassa bhikkhū sāvakā honti viyattā vinītā visāradā pattayogakkhemā.</td>
+<td class="eng-col">   Now suppose that a spiritual path possesses those factors and the teacher is senior and there are competent senior monks.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Alaṃ samakkhātuṃ saddhammassa, alaṃ uppannaṃ parappavādaṃ sahadhammehi suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desetuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">No ca khvassa majjhimā bhikkhū sāvakā honti … pe …</td>
+<td class="eng-col">But there are no competent middle monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">majjhimā cassa bhikkhū sāvakā honti, no ca khvassa navā bhikkhū sāvakā honti … pe …</td>
+<td class="eng-col">junior monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">navā cassa bhikkhū sāvakā honti, no ca khvassa therā bhikkhuniyo sāvikā honti … pe …</td>
+<td class="eng-col">senior nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">therā cassa bhikkhuniyo sāvikā honti, no ca khvassa majjhimā bhikkhuniyo sāvikā honti … pe …</td>
+<td class="eng-col">middle nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">majjhimā cassa bhikkhuniyo sāvikā honti, no ca khvassa navā bhikkhuniyo sāvikā honti … pe …</td>
+<td class="eng-col">junior nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">navā cassa bhikkhuniyo sāvikā honti, no ca khvassa upāsakā sāvakā honti gihī odātavasanā brahmacārino … pe …</td>
+<td class="eng-col">celibate white-clothed laymen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upāsakā cassa sāvakā honti gihī odātavasanā brahmacārino, no ca khvassa upāsakā sāvakā honti gihī odātavasanā kāmabhogino … pe …</td>
+<td class="eng-col">white-clothed laymen enjoying sensual pleasures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upāsakā cassa sāvakā honti gihī odātavasanā kāmabhogino, no ca khvassa upāsikā sāvikā honti gihiniyo odātavasanā brahmacāriniyo … pe …</td>
+<td class="eng-col">celibate white-clothed laywomen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upāsikā cassa sāvikā honti gihiniyo odātavasanā brahmacāriniyo, no ca khvassa upāsikā sāvikā honti gihiniyo odātavasanā kāmabhoginiyo … pe …</td>
+<td class="eng-col">white-clothed laywomen enjoying sensual pleasures. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upāsikā cassa sāvikā honti gihiniyo odātavasanā kāmabhoginiyo, no ca khvassa brahmacariyaṃ hoti iddhañceva phītañca vitthārikaṃ bāhujaññaṃ puthubhūtaṃ yāva devamanussehi suppakāsitaṃ … pe …</td>
+<td class="eng-col">There are white-clothed laywomen enjoying sensual pleasures, but the spiritual path is not successful and prosperous, extensive, popular, widespread, and well proclaimed wherever there are gods and humans …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmacariyañcassa hoti iddhañceva phītañca vitthārikaṃ bāhujaññaṃ puthubhūtaṃ yāva devamanussehi suppakāsitaṃ, no ca kho lābhaggayasaggappattaṃ.</td>
+<td class="eng-col">the spiritual path is successful and prosperous, extensive, popular, widespread, and well proclaimed wherever there are gods and humans, but it has not reached the peak of material possessions and fame.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ brahmacariyaṃ aparipūraṃ hoti tenaṅgena.</td>
+<td class="eng-col">Then that spiritual path is incomplete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yato ca kho, cunda, etehi ceva aṅgehi samannāgataṃ brahmacariyaṃ hoti, satthā ca hoti thero rattaññū cirapabbajito addhagato vayoanuppatto, therā cassa bhikkhū sāvakā honti viyattā vinītā visāradā pattayogakkhemā.</td>
+<td class="eng-col">   But when a spiritual path possesses those factors and the teacher is senior and there are competent senior monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Alaṃ samakkhātuṃ saddhammassa, alaṃ uppannaṃ parappavādaṃ sahadhammehi suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desetuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Majjhimā cassa bhikkhū sāvakā honti …</td>
+<td class="eng-col">middle monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">navā cassa bhikkhū sāvakā honti …</td>
+<td class="eng-col">junior monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">therā cassa bhikkhuniyo sāvikā honti …</td>
+<td class="eng-col">senior nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">majjhimā cassa bhikkhuniyo sāvikā honti …</td>
+<td class="eng-col">middle nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">navā cassa bhikkhuniyo sāvikā honti …</td>
+<td class="eng-col">junior nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upāsakā cassa sāvakā honti … gihī odātavasanā brahmacārino.</td>
+<td class="eng-col">celibate laymen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upāsakā cassa sāvakā honti gihī odātavasanā kāmabhogino …</td>
+<td class="eng-col">laymen enjoying sensual pleasures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upāsikā cassa sāvikā honti gihiniyo odātavasanā brahmacāriniyo …</td>
+<td class="eng-col">celibate laywomen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upāsikā cassa sāvikā honti gihiniyo odātavasanā kāmabhoginiyo …</td>
+<td class="eng-col">laywomen enjoying sensual pleasures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmacariyañcassa hoti iddhañceva phītañca vitthārikaṃ bāhujaññaṃ puthubhūtaṃ yāva devamanussehi suppakāsitaṃ, lābhaggappattañca yasaggappattañca.</td>
+<td class="eng-col">and the spiritual path is successful and prosperous, extensive, popular, widespread, and well proclaimed wherever there are gods and humans, and it has reached the peak of material possessions and fame,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ brahmacariyaṃ paripūraṃ hoti tenaṅgena.</td>
+<td class="eng-col">then that spiritual path is complete in that respect.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ahaṃ kho pana, cunda, etarahi satthā loke uppanno arahaṃ sammāsambuddho.</td>
+<td class="eng-col">  I, Cunda, am a teacher who has arisen in the world today, perfected and fully awakened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo ca svākkhāto suppavedito niyyāniko upasamasaṃvattaniko sammāsambuddhappavedito.</td>
+<td class="eng-col">The teaching is well explained and well propounded, emancipating, leading to peace, proclaimed by someone who is fully awakened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāpitatthā ca me sāvakā saddhamme, kevalañca tesaṃ paripūraṃ brahmacariyaṃ āvikataṃ uttānīkataṃ sabbasaṅgāhapadakataṃ sappāṭihīrakataṃ yāva devamanussehi suppakāsitaṃ.</td>
+<td class="eng-col">My disciples have inquired about the meaning of that good teaching. And the spiritual practice that’s entirely full and pure has been disclosed and revealed to them with all its collected sayings, with its demonstrable basis, well proclaimed wherever there are gods and humans.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ kho pana, cunda, etarahi satthā thero rattaññū cirapabbajito addhagato vayoanuppatto.</td>
+<td class="eng-col">I am a teacher today who is senior, long standing, long gone forth, advanced in years, and have reached the final stage of life.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Santi kho pana me, cunda, etarahi therā bhikkhū sāvakā honti viyattā vinītā visāradā pattayogakkhemā.</td>
+<td class="eng-col">   I have today disciples who are competent senior monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Alaṃ samakkhātuṃ saddhammassa, alaṃ uppannaṃ parappavādaṃ sahadhammehi suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desetuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi kho pana me, cunda, etarahi majjhimā bhikkhū sāvakā …</td>
+<td class="eng-col">middle monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi navā bhikkhū sāvakā …</td>
+<td class="eng-col">junior monks,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi therā bhikkhuniyo sāvikā …</td>
+<td class="eng-col">senior nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi majjhimā bhikkhuniyo sāvikā …</td>
+<td class="eng-col">middle nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi navā bhikkhuniyo sāvikā …</td>
+<td class="eng-col">junior nuns,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi upāsakā sāvakā gihī odātavasanā brahmacārino …</td>
+<td class="eng-col">celibate laymen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi upāsakā sāvakā gihī odātavasanā kāmabhogino …</td>
+<td class="eng-col">laymen enjoying sensual pleasures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi upāsikā sāvikā gihiniyo odātavasanā brahmacāriniyo …</td>
+<td class="eng-col">celibate laywomen,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">santi kho pana me, cunda, etarahi upāsikā sāvikā gihiniyo odātavasanā kāmabhoginiyo …</td>
+<td class="eng-col">and laywomen enjoying sensual pleasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">etarahi kho pana me, cunda, brahmacariyaṃ iddhañceva phītañca vitthārikaṃ bāhujaññaṃ puthubhūtaṃ yāva devamanussehi suppakāsitaṃ.</td>
+<td class="eng-col">Today my spiritual life is successful and prosperous, extensive, popular, widespread, and well proclaimed wherever there are gods and humans.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yāvatā kho, cunda, etarahi satthāro loke uppannā, nāhaṃ, cunda, aññaṃ ekasatthārampi samanupassāmi evaṃlābhaggayasaggappattaṃ yatharivāhaṃ.</td>
+<td class="eng-col">  Of all the teachers in the world today, Cunda, I don’t see even a single one who has reached the peak of material possessions and fame like me.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvatā kho pana, cunda, etarahi saṅgho vā gaṇo vā loke uppanno;</td>
+<td class="eng-col">Of all the spiritual communities and groups in the world today, Cunda, I don’t see even a single one who has reached the pinnacle of material possessions and fame like the mendicant Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāhaṃ, cunda, aññaṃ ekasaṅghampi samanupassāmi evaṃlābhaggayasaggappattaṃ yatharivāyaṃ, cunda, bhikkhusaṅgho.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho taṃ, cunda, sammā vadamāno vadeyya:</td>
+<td class="eng-col">And if there’s any spiritual path of which it may be rightly said that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sabbākārasampannaṃ sabbākāraparipūraṃ anūnamanadhikaṃ svākkhātaṃ kevalaṃ paripūraṃ brahmacariyaṃ suppakāsitan’ti.</td>
+<td class="eng-col">it’s endowed with all good qualities, complete in all good qualities, neither too little nor too much, well explained, whole, full, and well propounded,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idameva taṃ sammā vadamāno vadeyya:</td>
+<td class="eng-col">it’s of this spiritual path that this should be said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sabbākārasampannaṃ … pe … suppakāsitan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Udako sudaṃ, cunda, rāmaputto evaṃ vācaṃ bhāsati:</td>
+<td class="eng-col">   Uddaka, son of Rāma, used to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘passaṃ na passatī’ti.</td>
+<td class="eng-col">‘Seeing, one does not see.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiñca passaṃ na passatīti?</td>
+<td class="eng-col">But seeing what does one not see?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khurassa sādhunisitassa talamassa passati, dhārañca khvassa na passati.</td>
+<td class="eng-col">You can see the blade of a well-sharpened razor, but not the edge.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati:</td>
+<td class="eng-col">Thus it is said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘passaṃ na passatī’ti.</td>
+<td class="eng-col">‘Seeing, one does not see.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho panetaṃ, cunda, udakena rāmaputtena bhāsitaṃ hīnaṃ gammaṃ pothujjanikaṃ anariyaṃ anatthasaṃhitaṃ khurameva sandhāya.</td>
+<td class="eng-col">But that saying of Uddaka’s is low, crude, ordinary, ignoble, and pointless, as it’s only concerning a razor.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca taṃ, cunda, sammā vadamāno vadeyya:</td>
+<td class="eng-col">If there’s anything of which it may be rightly said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘passaṃ na passatī’ti, idameva taṃ sammā vadamāno vadeyya:</td>
+<td class="eng-col">‘Seeing, one does not see,’ it’s of this that it should be said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘passaṃ na passatī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiñca passaṃ na passatīti?</td>
+<td class="eng-col">Seeing what does one not see?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ sabbākārasampannaṃ sabbākāraparipūraṃ anūnamanadhikaṃ svākkhātaṃ kevalaṃ paripūraṃ brahmacariyaṃ suppakāsitanti, iti hetaṃ passati.</td>
+<td class="eng-col">One sees this: a spiritual path endowed with all good qualities, complete in all good qualities, neither too little nor too much, well explained, whole, full, and well propounded.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idamettha apakaḍḍheyya, evaṃ taṃ parisuddhataraṃ assāti, iti hetaṃ na passati.</td>
+<td class="eng-col">One does not see this: anything that, were it to be removed, would make it purer.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idamettha upakaḍḍheyya, evaṃ taṃ paripūraṃ assāti, iti hetaṃ na passati.</td>
+<td class="eng-col">One does not see this: anything that, were it to be added, would make it more complete.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati, cunda:</td>
+<td class="eng-col">Thus it is rightly said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘passaṃ na passatī’ti.</td>
+<td class="eng-col">‘Seeing, one does not see.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho taṃ, cunda, sammā vadamāno vadeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sabbākārasampannaṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmacariyaṃ suppakāsitan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idameva taṃ sammā vadamāno vadeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sabbākārasampannaṃ sabbākāraparipūraṃ anūnamanadhikaṃ svākkhātaṃ kevalaṃ paripūraṃ brahmacariyaṃ suppakāsitan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="29.6"></div> <div class="end-of-section" title="end of section [29.5 -  On the Incomplete Spiritual Path, Etc.]"><small><i>end of section [29.5 -  On the Incomplete Spiritual Path, Etc.]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f54e8e8a0f" id="l24h-f54e8e8a0f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.6 – Teachings Should be Recited in Concert</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Saṅgāyitabbadhamma</td>
+<td class="eng-col">6. Teachings Should be Recited in Concert</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha, cunda, ye vo mayā dhammā abhiññā desitā, tattha sabbeheva saṅgamma samāgamma atthena atthaṃ byañjanena byañjanaṃ saṅgāyitabbaṃ na vivaditabbaṃ, yathayidaṃ brahmacariyaṃ addhaniyaṃ assa ciraṭṭhitikaṃ, tadassa bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānaṃ.</td>
+<td class="eng-col">   So, Cunda, you should all come together and recite in concert, without disputing, those things I have taught you from my direct knowledge, comparing meaning with meaning and phrasing with phrasing, so that this spiritual path may last for a long time. That would be for the welfare and happiness of the people, for the benefit, welfare, and happiness of gods and humans.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame ca te, cunda, dhammā mayā abhiññā desitā, yattha sabbeheva saṅgamma samāgamma atthena atthaṃ byañjanena byañjanaṃ saṅgāyitabbaṃ na vivaditabbaṃ, yathayidaṃ brahmacariyaṃ addhaniyaṃ assa ciraṭṭhitikaṃ, tadassa bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānaṃ?</td>
+<td class="eng-col">And what are those things I have taught from my direct knowledge?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—cattāro satipaṭṭhānā, cattāro sammappadhānā, cattāro iddhipādā, pañcindriyāni, pañca balāni, satta bojjhaṅgā, ariyo aṭṭhaṅgiko maggo.</td>
+<td class="eng-col">They are the four kinds of remembering meditation, the four right efforts, the four bases of psychic power, the five faculties, the five powers, the seven awakening factors, and the noble eightfold path.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho te, cunda, dhammā mayā abhiññā desitā.</td>
+<td class="eng-col">These are the things I have taught from my own direct knowledge.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha sabbeheva saṅgamma samāgamma atthena atthaṃ byañjanena byañjanaṃ saṅgāyitabbaṃ na vivaditabbaṃ, yathayidaṃ brahmacariyaṃ addhaniyaṃ assa ciraṭṭhitikaṃ, tadassa bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.7" id="29.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.7 – Reaching Agreement</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Saññāpetabbavidhi</td>
+<td class="eng-col">7. Reaching Agreement</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesañca vo, cunda, samaggānaṃ sammodamānānaṃ avivadamānānaṃ sikkhataṃ aññataro sabrahmacārī saṃghe dhammaṃ bhāseyya.</td>
+<td class="eng-col">  Suppose one of those spiritual companions who is training in harmony and mutual appreciation, without fighting, were to recite the teaching in the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra ce tumhākaṃ evamassa:</td>
+<td class="eng-col">Now, you might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ kho āyasmā atthañceva micchā gaṇhāti, byañjanāni ca micchā ropetī’ti.</td>
+<td class="eng-col">‘This venerable misconstrues the meaning and mistakes the phrasing.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa neva abhinanditabbaṃ na paṭikkositabbaṃ, anabhinanditvā appaṭikkositvā so evamassa vacanīyo:</td>
+<td class="eng-col">You should neither approve nor dismiss them, but say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imassa nu kho, āvuso, atthassa imāni vā byañjanāni etāni vā byañjanāni katamāni opāyikatarāni, imesañca byañjanānaṃ ayaṃ vā attho eso vā attho katamo opāyikataro’ti?</td>
+<td class="eng-col">‘Reverend, if this is the meaning, the phrasing may either be this or that: which is more fitting? And if this is the phrasing, the meaning may be either this or that: which is more fitting?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ce evaṃ vadeyya:</td>
+<td class="eng-col">Suppose they reply:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imassa kho, āvuso, atthassa imāneva byañjanāni opāyikatarāni, yā ceva etāni; imesañca byañjanānaṃ ayameva attho opāyikataro, yā ceva eso’ti.</td>
+<td class="eng-col">‘This phrasing fits the meaning better than that. And this meaning fits the phrasing better than that.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So neva ussādetabbo na apasādetabbo, anussādetvā anapasādetvā sveva sādhukaṃ saññāpetabbo tassa ca atthassa tesañca byañjanānaṃ nisantiyā.</td>
+<td class="eng-col">Without flattering or rebuking them, you should carefully convince them by examining that meaning and that phrasing.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aparopi ce, cunda, sabrahmacārī saṅghe dhammaṃ bhāseyya.</td>
+<td class="eng-col">   Suppose another spiritual companion were to recite the teaching in the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra ce tumhākaṃ evamassa:</td>
+<td class="eng-col">Now, you might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ kho āyasmā atthañhi kho micchā gaṇhāti byañjanāni sammā ropetī’ti.</td>
+<td class="eng-col">‘This venerable misconstrues the meaning but gets the phrasing right.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa neva abhinanditabbaṃ na paṭikkositabbaṃ, anabhinanditvā appaṭikkositvā so evamassa vacanīyo:</td>
+<td class="eng-col">You should neither approve nor dismiss them, but say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imesaṃ nu kho, āvuso, byañjanānaṃ ayaṃ vā attho eso vā attho katamo opāyikataro’ti?</td>
+<td class="eng-col">‘Reverend, if this is the phrasing, the meaning may be either this or that: which is more fitting?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ce evaṃ vadeyya:</td>
+<td class="eng-col">Suppose they reply:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imesaṃ kho, āvuso, byañjanānaṃ ayameva attho opāyikataro, yā ceva eso’ti.</td>
+<td class="eng-col">‘This meaning fits the phrasing better than that.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So neva ussādetabbo na apasādetabbo, anussādetvā anapasādetvā sveva sādhukaṃ saññāpetabbo tasseva atthassa nisantiyā.</td>
+<td class="eng-col">Without flattering or rebuking, you should carefully convince them by examining that meaning.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aparopi ce, cunda, sabrahmacārī saṅghe dhammaṃ bhāseyya.</td>
+<td class="eng-col">  Suppose another spiritual companion were to recite the teaching in the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra ce tumhākaṃ evamassa:</td>
+<td class="eng-col">Now, you might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ kho āyasmā atthañhi kho sammā gaṇhāti byañjanāni micchā ropetī’ti.</td>
+<td class="eng-col">‘This venerable construes the meaning correctly but mistakes the phrasing.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa neva abhinanditabbaṃ na paṭikkositabbaṃ; anabhinanditvā appaṭikkositvā so evamassa vacanīyo:</td>
+<td class="eng-col">You should neither approve nor dismiss them, but say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imassa nu kho, āvuso, atthassa imāni vā byañjanāni etāni vā byañjanāni katamāni opāyikatarānī’ti?</td>
+<td class="eng-col">‘Reverend, if this is the meaning, the phrasing may be either this or that: which is more fitting?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ce evaṃ vadeyya:</td>
+<td class="eng-col">Suppose they reply:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imassa kho, āvuso, atthassa imāneva byañjanāni opayikatarāni, yā ceva etānī’ti.</td>
+<td class="eng-col">‘This phrasing fits the meaning better than that.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So neva ussādetabbo na apasādetabbo; anussādetvā anapasādetvā sveva sādhukaṃ saññāpetabbo tesaññeva byañjanānaṃ nisantiyā.</td>
+<td class="eng-col">Without flattering or rebuking, you should carefully convince them by examining that phrasing.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aparopi ce, cunda, sabrahmacārī saṅghe dhammaṃ bhāseyya.</td>
+<td class="eng-col">  Suppose another spiritual companion were to recite the teaching in the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra ce tumhākaṃ evamassa:</td>
+<td class="eng-col">Now, you might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ kho āyasmā atthañceva sammā gaṇhāti byañjanāni ca sammā ropetī’ti.</td>
+<td class="eng-col">‘This venerable construes the meaning correctly and gets the phrasing right.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa ‘sādhū’ti bhāsitaṃ abhinanditabbaṃ anumoditabbaṃ;</td>
+<td class="eng-col">Saying ‘Good!’ you should applaud and cheer that mendicant’s statement,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassa ‘sādhū’ti bhāsitaṃ abhinanditvā anumoditvā so evamassa vacanīyo:</td>
+<td class="eng-col">and then say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘lābhā no, āvuso, suladdhaṃ no, āvuso,</td>
+<td class="eng-col">‘We are fortunate, reverend, so very fortunate</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye mayaṃ āyasmantaṃ tādisaṃ sabrahmacāriṃ passāma evaṃ atthupetaṃ byañjanupetan’ti.</td>
+<td class="eng-col">to see a venerable such as yourself, so well-versed in the meaning and the phrasing, as one of our spiritual companions!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="29.8"></div> <div class="end-of-section" title="end of section [29.7 -  Reaching Agreement]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-db3b4bdb24" id="l24h-db3b4bdb24"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.8 – The Reasons for Allowing Requisites</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Paccayānuññātakāraṇa</td>
+<td class="eng-col">8. The Reasons for Allowing Requisites</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na vo ahaṃ, cunda, diṭṭhadhammikānaṃyeva āsavānaṃ saṃvarāya dhammaṃ desemi.</td>
+<td class="eng-col">   Cunda, I do not teach you solely for restraining defilements that affect the present life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na panāhaṃ, cunda, samparāyikānaṃyeva āsavānaṃ paṭighātāya dhammaṃ desemi.</td>
+<td class="eng-col">Nor do I teach solely for protecting against defilements that affect lives to come.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Diṭṭhadhammikānaṃ cevāhaṃ, cunda, āsavānaṃ saṃvarāya dhammaṃ desemi;</td>
+<td class="eng-col">I teach both for restraining defilements that affect the present life and</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samparāyikānañca āsavānaṃ paṭighātāya.</td>
+<td class="eng-col">protecting against defilements that affect lives to come.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha, cunda, yaṃ vo mayā cīvaraṃ anuññātaṃ, alaṃ vo taṃ</td>
+<td class="eng-col">And that’s why I have allowed robes for you that suffice</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvadeva sītassa paṭighātāya, uṇhassa paṭighātāya, ḍaṃsamakasavātātapasarīsapasamphassānaṃ paṭighātāya, yāvadeva hirikopīnapaṭicchādanatthaṃ.</td>
+<td class="eng-col">only for the sake of warding off cold and heat; for warding off the touch of flies, mosquitoes, wind, sun, and reptiles; and for covering the private parts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo vo mayā piṇḍapāto anuññāto, alaṃ vo so</td>
+<td class="eng-col">I have allowed alms-food for you that suffices</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvadeva imassa kāyassa ṭhitiyā yāpanāya vihiṃsūparatiyā brahmacariyānuggahāya, iti purāṇañca vedanaṃ paṭihaṅkhāmi, navañca vedanaṃ na uppādessāmi, yātrā ca me bhavissati anavajjatā ca phāsuvihāro ca.</td>
+<td class="eng-col">only to continue and sustain this body, avoid harm, and support spiritual practice; so that you will put an end to old discomfort and not give rise to new discomfort, and will keep on living blamelessly and at ease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ vo mayā senāsanaṃ anuññātaṃ, alaṃ vo taṃ</td>
+<td class="eng-col">I have allowed lodgings for you that suffice</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvadeva sītassa paṭighātāya, uṇhassa paṭighātāya, ḍaṃsamakasavātātapasarīsapasamphassānaṃ paṭighātāya, yāvadeva utuparissayavinodanapaṭisallānārāmatthaṃ.</td>
+<td class="eng-col">only for the sake of warding off cold and heat; for warding off the touch of flies, mosquitoes, wind, sun, and reptiles; and to shelter from harsh weather and enjoy retreat.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo vo mayā gilānapaccayabhesajjaparikkhāro anuññāto, alaṃ vo so</td>
+<td class="eng-col">I have allowed medicines and supplies for the sick for you that suffice</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāvadeva uppannānaṃ veyyābādhikānaṃ vedanānaṃ paṭighātāya abyāpajjaparamatāya.</td>
+<td class="eng-col">only for the sake of warding off the pains of illness and to promote good health.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.9" id="29.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.9 – Indulgence in Pleasure</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Sukhallikānuyoga</td>
+<td class="eng-col">9. Indulgence in Pleasure</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sukhallikānuyogamanuyuttā samaṇā sakyaputtiyā viharantī’ti.</td>
+<td class="eng-col">‘The ascetics who follow the Sakyan live indulging in pleasure.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘katamo so, āvuso, sukhallikānuyogo?</td>
+<td class="eng-col">‘What is that indulgence in pleasure?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sukhallikānuyogā hi bahū anekavihitā nānappakārakā’ti.</td>
+<td class="eng-col">For there are many different kinds of indulgence in pleasure.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cattārome, cunda, sukhallikānuyogā hīnā gammā pothujjanikā anariyā anatthasaṃhitā na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattanti.</td>
+<td class="eng-col">  These four kinds of indulgence in pleasure, Cunda, are low, crude, ordinary, ignoble, and pointless. They don’t lead to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idha, cunda, ekacco bālo pāṇe vadhitvā vadhitvā attānaṃ sukheti pīṇeti.</td>
+<td class="eng-col">  It’s when some fool makes themselves happy and pleased by killing living creatures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ paṭhamo sukhallikānuyogo.</td>
+<td class="eng-col">This is the first kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, cunda, idhekacco adinnaṃ ādiyitvā ādiyitvā attānaṃ sukheti pīṇeti.</td>
+<td class="eng-col">   Furthermore, someone makes themselves happy and pleased by theft.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ dutiyo sukhallikānuyogo.</td>
+<td class="eng-col">This is the second kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, cunda, idhekacco musā bhaṇitvā bhaṇitvā attānaṃ sukheti pīṇeti.</td>
+<td class="eng-col">  Furthermore, someone makes themselves happy and pleased by lying.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ tatiyo sukhallikānuyogo.</td>
+<td class="eng-col">This is the third kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, cunda, idhekacco pañcahi kāmaguṇehi samappito samaṅgībhūto paricāreti.</td>
+<td class="eng-col">  Furthermore, someone amuses themselves, supplied and provided with the five kinds of sensual stimulation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ catuttho sukhallikānuyogo.</td>
+<td class="eng-col">This is the fourth kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ime kho, cunda, cattāro sukhallikānuyogā hīnā gammā pothujjanikā anariyā anatthasaṃhitā na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattanti.</td>
+<td class="eng-col">  These are the four kinds of indulgence in pleasure that are low, crude, ordinary, ignoble, and pointless. They don’t lead to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ime cattāro sukhallikānuyoge anuyuttā samaṇā sakyaputtiyā viharantī’ti.</td>
+<td class="eng-col">‘The ascetics who follow the Sakyan live indulging in pleasure in these four ways.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te vo ‘mā hevaṃ’ tissu vacanīyā.</td>
+<td class="eng-col">They should be told, ‘Not so!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na te vo sammā vadamānā vadeyyuṃ, abbhācikkheyyuṃ asatā abhūtena.</td>
+<td class="eng-col">It isn’t right to say that about you; it misrepresents you with an untruth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cattārome, cunda, sukhallikānuyogā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattanti.</td>
+<td class="eng-col">  These four kinds of indulgence in pleasure, when developed and cultivated, lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idha, cunda, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  It’s when a mendicant, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ paṭhamo sukhallikānuyogo.</td>
+<td class="eng-col">This is the first kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, cunda, bhikkhu vitakkavicārānaṃ vūpasamā … pe … dutiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  Furthermore, as the directed-thought and evaluation are stilled, a mendicant enters and remains in the second jhāna. It has the rapture and pleasure born of undistractible-lucidity, with internal clarity and confidence, and unification of mind, without directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ dutiyo sukhallikānuyogo.</td>
+<td class="eng-col">This is the second kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, cunda, bhikkhu pītiyā ca virāgā … pe … tatiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  Furthermore, with the fading away of rapture, a mendicant enters and remains in the third jhāna. They meditate with equanimity, rememberful and aware, personally experiencing pleasure with the flesh and blood physical body of which the noble ones declare, ‘Equanimous and rememberful, one meditates in pleasure.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ tatiyo sukhallikānuyogo.</td>
+<td class="eng-col">This is the third kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, cunda, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā … pe … catutthaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">   Furthermore, giving up pleasure and pain, and ending former happiness and sadness, a mendicant enters and remains in the fourth jhāna. It is without pleasure or pain, with pure equanimity and remembering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ catuttho sukhallikānuyogo.</td>
+<td class="eng-col">This is the fourth kind of indulgence in pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ime kho, cunda, cattāro sukhallikānuyogā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattanti.</td>
+<td class="eng-col">  These are the four kinds of indulgence in pleasure which, when developed and cultivated, lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ime cattāro sukhallikānuyoge anuyuttā samaṇā sakyaputtiyā viharantī’ti.</td>
+<td class="eng-col">‘The ascetics who follow the Sakyan live indulging in pleasure in these four ways.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te vo ‘evaṃ’ tissu vacanīyā.</td>
+<td class="eng-col">They should be told, ‘Exactly so!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammā te vo vadamānā vadeyyuṃ, na te vo abbhācikkheyyuṃ asatā abhūtena.</td>
+<td class="eng-col">It’s right to say that about you; it doesn’t misrepresent you with an untruth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="29.10"></div> <div class="end-of-section" title="end of section [29.9 -  Indulgence in Pleasure]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-468bc13583" id="l24h-468bc13583"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.10 – The Benefits of Indulgence in Pleasure</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Sukhallikānuyogānisaṃsa</td>
+<td class="eng-col">10. The Benefits of Indulgence in Pleasure</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ime panāvuso, cattāro sukhallikānuyoge anuyuttānaṃ viharataṃ kati phalāni katānisaṃsā pāṭikaṅkhā’ti?</td>
+<td class="eng-col">‘How many fruits and benefits may be expected by those who live indulging in pleasure in these four ways?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ime kho, āvuso, cattāro sukhallikānuyoge anuyuttānaṃ viharataṃ cattāri phalāni cattāro ānisaṃsā pāṭikaṅkhā.</td>
+<td class="eng-col">‘Four benefits may be expected by those who live indulging in pleasure in these four ways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāvuso, bhikkhu tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpanno hoti avinipātadhammo niyato sambodhiparāyaṇo.</td>
+<td class="eng-col">Firstly, with the ending of three fetters a mendicant becomes a stream-enterer, not liable to be reborn in the underworld, bound for awakening.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ paṭhamaṃ phalaṃ, paṭhamo ānisaṃso.</td>
+<td class="eng-col">This is the first fruit and benefit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puna caparaṃ, āvuso, bhikkhu tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmī hoti, sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karoti.</td>
+<td class="eng-col">Furthermore, a mendicant—with the ending of three fetters, and the weakening of greed, hate, and delusion—becomes a once-returner. They come back to this world once only, then make an end of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ dutiyaṃ phalaṃ, dutiyo ānisaṃso.</td>
+<td class="eng-col">This is the second fruit and benefit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puna caparaṃ, āvuso, bhikkhu pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā.</td>
+<td class="eng-col">Furthermore, with the ending of the five lower fetters, a mendicant is reborn spontaneously and will become nirvana'd there, not liable to return from that world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ tatiyaṃ phalaṃ, tatiyo ānisaṃso.</td>
+<td class="eng-col">This is the third fruit and benefit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puna caparaṃ, āvuso, bhikkhu āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati.</td>
+<td class="eng-col">Furthermore, a mendicant realizes the undefiled freedom of heart and freedom by wisdom in this very life, and lives having realized it with their own insight due to the ending of defilements.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ catutthaṃ phalaṃ catuttho ānisaṃso.</td>
+<td class="eng-col">This is the fourth fruit and benefit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, āvuso, cattāro sukhallikānuyoge anuyuttānaṃ viharataṃ imāni cattāri phalāni, cattāro ānisaṃsā pāṭikaṅkhā’ti.</td>
+<td class="eng-col">These four benefits may be expected by those who live indulging in pleasure in these four ways.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.11" id="29.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.11 – Things Impossible for the Perfected</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Khīṇāsavaabhabbaṭhāna</td>
+<td class="eng-col">11. Things Impossible for the Perfected</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">   It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aṭṭhitadhammā samaṇā sakyaputtiyā viharantī’ti.</td>
+<td class="eng-col">‘The ascetics who follow the Sakyan are inconsistent.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi kho, āvuso, tena bhagavatā jānatā passatā arahatā sammāsambuddhena sāvakānaṃ dhammā desitā paññattā yāvajīvaṃ anatikkamanīyā.</td>
+<td class="eng-col">‘Reverends, these things have been taught and pointed out for his disciples by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha, not to be transgressed so long as life lasts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, āvuso, indakhīlo vā ayokhīlo vā gambhīranemo sunikhāto acalo asampavedhī;</td>
+<td class="eng-col">Suppose there was a boundary pillar or an iron pillar with deep foundations, firmly embedded, imperturbable and unshakable.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, āvuso, tena bhagavatā jānatā passatā arahatā sammāsambuddhena sāvakānaṃ dhammā desitā paññattā yāvajīvaṃ anatikkamanīyā.</td>
+<td class="eng-col">In the same way, these things have been taught and pointed out for his disciples by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha, not to be transgressed so long as life lasts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo so, āvuso, bhikkhu arahaṃ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṃyojano sammadaññāvimutto, abhabbo so nava ṭhānāni ajjhācarituṃ.</td>
+<td class="eng-col">A mendicant who is perfected—with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their own true goal, utterly ended the fetters of rebirth, and is rightly freed through enlightenment—can’t transgress in nine respects.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhabbo, āvuso, khīṇāsavo bhikkhu sañcicca pāṇaṃ jīvitā voropetuṃ; abhabbo khīṇāsavo bhikkhu adinnaṃ theyyasaṅkhātaṃ ādiyituṃ; abhabbo khīṇāsavo bhikkhu methunaṃ dhammaṃ paṭisevituṃ; abhabbo khīṇāsavo bhikkhu sampajānamusā bhāsituṃ; abhabbo khīṇāsavo bhikkhu sannidhikārakaṃ kāme paribhuñjituṃ, seyyathāpi pubbe āgārikabhūto; abhabbo khīṇāsavo bhikkhu chandāgatiṃ gantuṃ; abhabbo khīṇāsavo bhikkhu dosāgatiṃ gantuṃ; abhabbo khīṇāsavo bhikkhu mohāgatiṃ gantuṃ; abhabbo khīṇāsavo bhikkhu bhayāgatiṃ gantuṃ.</td>
+<td class="eng-col">A mendicant with defilements ended can’t deliberately take the life of a living creature, take something with the intention to steal, have sex, tell a deliberate lie, or store up goods for their own enjoyment like they did as a lay person. And they can’t make decisions prejudiced by favoritism, hostility, stupidity, or cowardice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo so, āvuso, bhikkhu arahaṃ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṃyojano sammadaññāvimutto, abhabbo so imāni nava ṭhānāni ajjhācaritun’ti.</td>
+<td class="eng-col">A mendicant who is perfected can’t transgress in these nine respects.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.12" id="29.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.12 – Questions and Answers</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Pañhābyākaraṇa</td>
+<td class="eng-col">12. Questions and Answers</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">   It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atītaṃ kho addhānaṃ ārabbha samaṇo gotamo atīrakaṃ ñāṇadassanaṃ paññapeti, no ca kho anāgataṃ addhānaṃ ārabbha atīrakaṃ ñāṇadassanaṃ paññapeti, tayidaṃ kiṃsu tayidaṃ kathaṃsū’ti?</td>
+<td class="eng-col">‘The ascetic Gotama demonstrates boundless knowledge and vision of the past, but not of the future. What’s up with that?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca aññatitthiyā paribbājakā aññavihitakena ñāṇadassanena aññavihitakaṃ ñāṇadassanaṃ paññapetabbaṃ maññanti yathariva bālā abyattā.</td>
+<td class="eng-col">Those wanderers, like incompetent fools, seem to imagine that one kind of knowledge and vision can be demonstrated by means of another kind of knowledge and vision.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atītaṃ kho, cunda, addhānaṃ ārabbha tathāgatassa satānusāriñāṇaṃ hoti;</td>
+<td class="eng-col">Regarding the past, the Realized One has knowledge stemming from memory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so yāvatakaṃ ākaṅkhati tāvatakaṃ anussarati.</td>
+<td class="eng-col">He recollects as far as he wants.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anāgatañca kho addhānaṃ ārabbha tathāgatassa bodhijaṃ ñāṇaṃ uppajjati:</td>
+<td class="eng-col">Regarding the future, the Realized One has the knowledge born of awakening:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayamantimā jāti, natthi dāni punabbhavo’ti.</td>
+<td class="eng-col">‘This is my last rebirth. Now there are no more future lives.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atītañcepi, cunda, hoti abhūtaṃ atacchaṃ anatthasaṃhitaṃ, na taṃ tathāgato byākaroti.</td>
+<td class="eng-col">If a question about the past is untrue, false, and pointless, the Realized One does not reply.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atītañcepi, cunda, hoti bhūtaṃ tacchaṃ anatthasaṃhitaṃ, tampi tathāgato na byākaroti.</td>
+<td class="eng-col">If a question about the past is true and substantive, but pointless, he does not reply.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atītañcepi, cunda, hoti bhūtaṃ tacchaṃ atthasaṃhitaṃ, tatra kālaññū tathāgato hoti tassa pañhassa veyyākaraṇāya.</td>
+<td class="eng-col">If a question about the past is true, substantive, and beneficial, he knows the right time to reply.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anāgatañcepi, cunda, hoti abhūtaṃ atacchaṃ anatthasaṃhitaṃ, na taṃ tathāgato byākaroti … pe … tassa pañhassa veyyākaraṇāya.</td>
+<td class="eng-col">And the Realized One replies to questions about the future or the present in the same way.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paccuppannañcepi, cunda, hoti abhūtaṃ atacchaṃ anatthasaṃhitaṃ, na taṃ tathāgato byākaroti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paccuppannañcepi, cunda, hoti bhūtaṃ tacchaṃ anatthasaṃhitaṃ, tampi tathāgato na byākaroti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paccuppannañcepi, cunda, hoti bhūtaṃ tacchaṃ atthasaṃhitaṃ, tatra kālaññū tathāgato hoti tassa pañhassa veyyākaraṇāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho, cunda, atītānāgatapaccuppannesu dhammesu tathāgato kālavādī bhūtavādī atthavādī dhammavādī vinayavādī, tasmā ‘tathāgato’ti vuccati.</td>
+<td class="eng-col">  And so the Realized One has speech that’s well-timed, true, meaningful, in line with the teaching and training. That’s why he’s called the ‘Realized One’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca kho, cunda, sadevakassa lokassa samārakassa sabrahmakassa sassamaṇabrāhmaṇiyā pajāya sadevamanussāya diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā, sabbaṃ tathāgatena abhisambuddhaṃ,</td>
+<td class="eng-col">In this world—with its gods, Māras, and Brahmās, this population with its ascetics and brahmins, its gods and humans—whatever is seen, heard, thought, cognized, searched, and explored by the mind, all that has been understood by the Realized One.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tasmā ‘tathāgato’ti vuccati.</td>
+<td class="eng-col">That’s why he’s called the ‘Realized One’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca, cunda, rattiṃ tathāgato anuttaraṃ sammāsambodhiṃ abhisambujjhati, yañca rattiṃ anupādisesāya nibbānadhātuyā parinibbāyati, yaṃ etasmiṃ antare bhāsati lapati niddisati. Sabbaṃ taṃ tatheva hoti no aññathā,</td>
+<td class="eng-col">From the night when the Realized One understands the supreme perfect awakening until the night he becomes fully nirvana'd—through the natural principle of nirvana, without anything left over—everything he speaks, says, and expresses is real, not otherwise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tasmā ‘tathāgato’ti vuccati.</td>
+<td class="eng-col">That’s why he’s called the ‘Realized One’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathāvādī, cunda, tathāgato tathākārī, yathākārī tathāvādī.</td>
+<td class="eng-col">The Realized One does as he says, and says as he does.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti yathāvādī tathākārī, yathākārī tathāvādī, tasmā ‘tathāgato’ti vuccati.</td>
+<td class="eng-col">Since this is so, that’s why he’s called the ‘Realized One’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sadevake loke, cunda, samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya tathāgato abhibhū anabhibhūto aññadatthudaso vasavattī, tasmā ‘tathāgato’ti vuccati.</td>
+<td class="eng-col">In this world—with its gods, Māras and Brahmās, this generation with its ascetics and brahmins, gods and humans—the Realized One is the undefeated, the champion, the universal seer, the wielder of power.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.13" id="29.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.13 – The Undeclared Points</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Abyākataṭṭhāna</td>
+<td class="eng-col">13. The Undeclared Points</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">   It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ nu kho, āvuso, hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan’ti?</td>
+<td class="eng-col">‘Is this your view: “A Realized One exists after death. This is the only truth, everything else is wrong”?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, āvuso, bhagavatā:</td>
+<td class="eng-col">‘Reverend, this has not been declared by the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan”’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  The wanderers might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāvuso, na hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan’ti?</td>
+<td class="eng-col">‘Then is this your view: “A Realized One doesn’t exist after death. This is the only truth, everything else is wrong”?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, āvuso, bhagavatā abyākataṃ:</td>
+<td class="eng-col">‘This too has not been declared by the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“na hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan”’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  The wanderers might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāvuso, hoti ca na ca hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan’ti?</td>
+<td class="eng-col">‘Then is this your view: “A Realized One both exists and doesn’t exist after death. This is the only truth, everything else is wrong”?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, āvuso, bhagavatā:</td>
+<td class="eng-col">‘This too has not been declared by the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“hoti ca na ca hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan”’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  The wanderers might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāvuso, neva hoti na na hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan’ti?</td>
+<td class="eng-col">‘Then is this your view: “A Realized One neither exists nor doesn’t exist after death. This is the only truth, everything else is wrong”?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, āvuso, bhagavatā abyākataṃ:</td>
+<td class="eng-col">‘This too has not been declared by the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“neva hoti na na hoti tathāgato paraṃ maraṇā, idameva saccaṃ moghamaññan”’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  The wanderers might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kasmā panetaṃ, āvuso, samaṇena gotamena abyākatan’ti?</td>
+<td class="eng-col">‘But why has this not been declared by the ascetic Gotama?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hetaṃ, āvuso, atthasaṃhitaṃ na dhammasaṃhitaṃ na ādibrahmacariyakaṃ na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattati, tasmā taṃ bhagavatā abyākatan’ti.</td>
+<td class="eng-col">‘Because it’s not beneficial or relevant to the fundamentals of the spiritual life. It doesn’t lead to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana. That’s why it hasn’t been declared by the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.14" id="29.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.14 – The Declared Points</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Byākataṭṭhāna</td>
+<td class="eng-col">14. The Declared Points</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">  It’s possible that wanderers who follow other paths might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāvuso, samaṇena gotamena byākatan’ti?</td>
+<td class="eng-col">‘But what has been declared by the ascetic Gotama?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idaṃ dukkhanti kho, āvuso, bhagavatā byākataṃ, ayaṃ dukkhasamudayoti kho, āvuso, bhagavatā byākataṃ, ayaṃ dukkhanirodhoti kho, āvuso, bhagavatā byākataṃ, ayaṃ dukkhanirodhagāminī paṭipadāti kho, āvuso, bhagavatā byākatan’ti.</td>
+<td class="eng-col">‘What has been declared by the Buddha is this: “This is suffering”—“This is the origin of suffering”—“This is the cessation of suffering”—“This is the practice that leads to the cessation of suffering.”’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, cunda, vijjati, yaṃ aññatitthiyā paribbājakā evaṃ vadeyyuṃ:</td>
+<td class="eng-col">   The wanderers might say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kasmā panetaṃ, āvuso, samaṇena gotamena byākatan’ti?</td>
+<td class="eng-col">‘But why has this been declared by the ascetic Gotama?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃvādino, cunda, aññatitthiyā paribbājakā evamassu vacanīyā:</td>
+<td class="eng-col">You should say to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etañhi, āvuso, atthasaṃhitaṃ, etaṃ dhammasaṃhitaṃ, etaṃ ādibrahmacariyakaṃ ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati. Tasmā taṃ bhagavatā byākatan’ti.</td>
+<td class="eng-col">‘Because it’s beneficial and relevant to the fundamentals of the spiritual life. It leads to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana. That’s why it has been declared by the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="29.15" id="29.15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.15 – Views of the Past</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Pubbantasahagatadiṭṭhinissaya</td>
+<td class="eng-col">15. Views of the Past</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yepi te, cunda, pubbantasahagatā diṭṭhinissayā, tepi vo mayā byākatā, yathā te byākātabbā.</td>
+<td class="eng-col">   Cunda, I have explained to you as they should be explained the views that some rely on regarding the past.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā ca te na byākātabbā, kiṃ vo ahaṃ te tathā byākarissāmi?</td>
+<td class="eng-col">Shall I explain them to you in the wrong way?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yepi te, cunda, aparantasahagatā diṭṭhinissayā, tepi vo mayā byākatā, yathā te byākātabbā.</td>
+<td class="eng-col">I have explained to you as they should be explained the views that some rely on regarding the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā ca te na byākātabbā, kiṃ vo ahaṃ te tathā byākarissāmi?</td>
+<td class="eng-col">Shall I explain them to you in the wrong way?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame ca te, cunda, pubbantasahagatā diṭṭhinissayā, ye vo mayā byākatā, yathā te byākātabbā.</td>
+<td class="eng-col">What are the views that some rely on regarding the past?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā ca te na byākātabbā, kiṃ vo ahaṃ te tathā byākarissāmi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi kho, cunda, eke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">There are some ascetics and brahmins who have this doctrine and view:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato attā ca loko ca, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">‘The self and the cosmos are eternal. This is the only truth, everything else is wrong.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi pana, cunda, eke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">There are some ascetics and brahmins who have this doctrine and view:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato attā ca loko ca … pe …</td>
+<td class="eng-col">‘The self and the cosmos are not eternal,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato ca asassato ca attā ca loko ca …</td>
+<td class="eng-col">or both eternal and not eternal,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva sassato nāsassato attā ca loko ca …</td>
+<td class="eng-col">or neither eternal nor not eternal.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkato attā ca loko ca …</td>
+<td class="eng-col">The self and the cosmos are made by oneself,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paraṃkato attā ca loko ca …</td>
+<td class="eng-col">or made by another,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkato ca paraṃkato ca attā ca loko ca …</td>
+<td class="eng-col">or made by both oneself and another,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asayaṅkāro aparaṅkāro adhiccasamuppanno attā ca loko ca, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">or they have arisen by chance, not made by oneself or another.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Sassataṃ sukhadukkhaṃ …</td>
+<td class="eng-col">Pleasure and pain are eternal,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asassataṃ sukhadukkhaṃ …</td>
+<td class="eng-col">or not eternal,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassatañca asassatañca sukhadukkhaṃ …</td>
+<td class="eng-col">or both eternal and not eternal,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nevasassataṃ nāsassataṃ sukhadukkhaṃ …</td>
+<td class="eng-col">or neither eternal nor not eternal.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkataṃ sukhadukkhaṃ …</td>
+<td class="eng-col">Pleasure and pain are made by oneself,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paraṃkataṃ sukhadukkhaṃ …</td>
+<td class="eng-col">or made by another,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkatañca paraṃkatañca sukhadukkhaṃ …</td>
+<td class="eng-col">or made by both oneself and another,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asayaṃkāraṃ aparaṅkāraṃ adhiccasamuppannaṃ sukhadukkhaṃ, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">or they have arisen by chance, not made by oneself or another. This is the only truth, everything else is wrong.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatra, cunda, ye te samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">  Regarding this, I go up to the ascetics and brahmins whose view is that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato attā ca loko ca, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">the self and the cosmos are eternal,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ upasaṅkamitvā evaṃ vadāmi:</td>
+<td class="eng-col">and say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi nu kho idaṃ, āvuso, vuccati:</td>
+<td class="eng-col">‘Reverends, is this what you say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sassato attā ca loko cā”’ti?</td>
+<td class="eng-col">“The self and the cosmos are eternal”?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca kho te evamāhaṃsu:</td>
+<td class="eng-col">But when they say: ‘Yes!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">This is the only truth, everything else is wrong,’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tesaṃ nānujānāmi.</td>
+<td class="eng-col">I don’t acknowledge that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññathāsaññinopi hettha, cunda, santeke sattā.</td>
+<td class="eng-col">Because there are beings who have different opinions on this topic.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāyapi kho ahaṃ, cunda, paññattiyā neva attanā samasamaṃ samanupassāmi kuto bhiyyo.</td>
+<td class="eng-col">I don’t see any such expositions that are equal to my own, still less superior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tattha bhiyyo yadidaṃ adhipaññatti.</td>
+<td class="eng-col">Rather, I am the one who is superior when it comes to the higher exposition.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatra, cunda, ye te samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">   Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato attā ca loko ca …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato ca asassato ca attā ca loko ca …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nevasassato nāsassato attā ca loko ca …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkato attā ca loko ca …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paraṃkato attā ca loko ca …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkato ca paraṃkato ca attā ca loko ca …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asayaṅkāro aparaṅkāro adhiccasamuppanno attā ca loko ca …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassataṃ sukhadukkhaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asassataṃ sukhadukkhaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassatañca asassatañca sukhadukkhaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nevasassataṃ nāsassataṃ sukhadukkhaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkataṃ sukhadukkhaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paraṃkataṃ sukhadukkhaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃkatañca paraṃkatañca sukhadukkhaṃ …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asayaṃkāraṃ aparaṅkāraṃ adhiccasamuppannaṃ sukhadukkhaṃ, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ upasaṅkamitvā evaṃ vadāmi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi nu kho idaṃ, āvuso, vuccati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asayaṃkāraṃ aparaṅkāraṃ adhiccasamuppannaṃ sukhadukkhan”’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca kho te evamāhaṃsu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tesaṃ nānujānāmi.</td>
+<td class="eng-col">And in each case, I don’t acknowledge that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññathāsaññinopi hettha, cunda, santeke sattā.</td>
+<td class="eng-col">Because there are beings who have different opinions on this topic.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāyapi kho ahaṃ, cunda, paññattiyā neva attanā samasamaṃ samanupassāmi kuto bhiyyo.</td>
+<td class="eng-col">I don’t see any such expositions that are equal to my own, still less superior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tattha bhiyyo yadidaṃ adhipaññatti.</td>
+<td class="eng-col">Rather, I am the one who is superior when it comes to the higher exposition.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho te, cunda, pubbantasahagatā diṭṭhinissayā, ye vo mayā byākatā, yathā te byākātabbā.</td>
+<td class="eng-col">These are the views that some rely on regarding the past.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā ca te na byākātabbā, kiṃ vo ahaṃ te tathā byākarissāmi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="29.16"></div> <div class="end-of-section" title="end of section [29.15 -  Views of the Past]"><small><i>end of section [29.15 -  Views of the Past]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-06a90b29bc" id="l24h-06a90b29bc"><div class="l24-acc-summary"><h2 class="l24-acc-heading">29.16 – Views of the Future</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">16. Aparantasahagatadiṭṭhinissaya</td>
+<td class="eng-col">16. Views of the Future</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame ca te, cunda, aparantasahagatā diṭṭhinissayā, ye vo mayā byākatā, yathā te byākātabbā.</td>
+<td class="eng-col">   What are the views that some rely on regarding the future?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā ca te na byākātabbā, kiṃ vo ahaṃ te tathā byākarissāmi?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi, cunda, eke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">There are some ascetics and brahmins who have this doctrine and view:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rūpī attā hoti arogo paraṃ maraṇā, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">‘The self is physical and sound after death,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi pana, cunda, eke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘arūpī attā hoti …</td>
+<td class="eng-col">or it is non-physical,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpī ca arūpī ca attā hoti …</td>
+<td class="eng-col">or both physical and non-physical,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nevarūpī nārūpī attā hoti …</td>
+<td class="eng-col">or neither physical nor non-physical,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññī attā hoti …</td>
+<td class="eng-col">or percipient,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asaññī attā hoti …</td>
+<td class="eng-col">or non-percipient,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nevasaññīnāsaññī attā hoti …</td>
+<td class="eng-col">or neither percipient nor non-percipient,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">attā ucchijjati vinassati na hoti paraṃ maraṇā, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">or the self is annihilated and destroyed when the body breaks up, and doesn’t exist after death. This is the only truth, everything else is wrong.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra, cunda, ye te samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">Regarding this, I go up to the ascetics and brahmins whose view is that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rūpī attā hoti arogo paraṃ maraṇā, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">the self is physical and sound after death,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ upasaṅkamitvā evaṃ vadāmi:</td>
+<td class="eng-col">and say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi nu kho idaṃ, āvuso, vuccati:</td>
+<td class="eng-col">‘Reverends, is this what you say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“rūpī attā hoti arogo paraṃ maraṇā”’ti?</td>
+<td class="eng-col">“The self is physical and sound after death”?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca kho te evamāhaṃsu:</td>
+<td class="eng-col">But when they say: ‘Yes!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col">This is the only truth, other ideas are stupid,’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tesaṃ nānujānāmi.</td>
+<td class="eng-col">I don’t acknowledge that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññathāsaññinopi hettha, cunda, santeke sattā.</td>
+<td class="eng-col">Because there are beings who have different opinions on this topic.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāyapi kho ahaṃ, cunda, paññattiyā neva attanā samasamaṃ samanupassāmi kuto bhiyyo.</td>
+<td class="eng-col">I don’t see any such expositions that are equal to my own, still less superior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tattha bhiyyo yadidaṃ adhipaññatti.</td>
+<td class="eng-col">Rather, I am the one who is superior when it comes to the higher exposition.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tatra, cunda, ye te samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino:</td>
+<td class="eng-col">   Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘arūpī attā hoti …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpī ca arūpī ca attā hoti …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nevarūpīnārūpī attā hoti …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññī attā hoti …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asaññī attā hoti …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nevasaññīnāsaññī attā hoti …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">attā ucchijjati vinassati na hoti paraṃ maraṇā, idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāhaṃ upasaṅkamitvā evaṃ vadāmi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘atthi nu kho idaṃ, āvuso, vuccati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“attā ucchijjati vinassati na hoti paraṃ maraṇā”’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca kho te, cunda, evamāhaṃsu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idameva saccaṃ moghamaññan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tesaṃ nānujānāmi.</td>
+<td class="eng-col">And in each case, I don’t acknowledge that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññathāsaññinopi hettha, cunda, santeke sattā.</td>
+<td class="eng-col">Because there are beings who have different opinions on this topic.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imāyapi kho ahaṃ, cunda, paññattiyā neva attanā samasamaṃ samanupassāmi, kuto bhiyyo.</td>
+<td class="eng-col">I don’t see any such expositions that are equal to my own, still less superior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tattha bhiyyo yadidaṃ adhipaññatti.</td>
+<td class="eng-col">Rather, I am the one who is superior when it comes to the higher exposition.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho te, cunda, aparantasahagatā diṭṭhinissayā, ye vo mayā byākatā, yathā te byākātabbā.</td>
+<td class="eng-col">These are the views that some rely on regarding the future, which I have explained to you as they should be explained.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā ca te na byākātabbā, kiṃ vo ahaṃ te tathā byākarissāmi?</td>
+<td class="eng-col">Shall I explain them to you in the wrong way?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imesañca, cunda, pubbantasahagatānaṃ diṭṭhinissayānaṃ imesañca aparantasahagatānaṃ diṭṭhinissayānaṃ pahānāya samatikkamāya evaṃ mayā cattāro satipaṭṭhānā desitā paññattā.</td>
+<td class="eng-col">  I have taught and pointed out the four kinds of remembering meditation for giving up and going beyond all these views of the past and the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, cunda, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāsu vedanānupassī … pe …</td>
+<td class="eng-col">They meditate observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte cittānupassī … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañca, cunda, pubbantasahagatānaṃ diṭṭhinissayānaṃ imesañca aparantasahagatānaṃ diṭṭhinissayānaṃ pahānāya samatikkamāya. Evaṃ mayā ime cattāro satipaṭṭhānā desitā paññattā”ti.</td>
+<td class="eng-col">These are the four kinds of remembering meditation that I have taught for giving up and going beyond all these views of the past and the future.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā upavāṇo bhagavato piṭṭhito ṭhito hoti bhagavantaṃ bījayamāno.</td>
+<td class="eng-col">  Now at that time Venerable Upavāṇa was standing behind the Buddha fanning him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā upavāṇo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">He said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“acchariyaṃ, bhante, abbhutaṃ, bhante.</td>
+<td class="eng-col">“It’s incredible, sir, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāsādiko vatāyaṃ, bhante, dhammapariyāyo;</td>
+<td class="eng-col">This exposition of the teaching is impressive, sir,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">supāsādiko vatāyaṃ, bhante, dhammapariyāyo, ko nāmāyaṃ, bhante, dhammapariyāyo”ti?</td>
+<td class="eng-col">it is very impressive. Sir, what is the name of this exposition of the teaching?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tasmātiha tvaṃ, upavāṇa, imaṃ dhammapariyāyaṃ ‘pāsādiko’ tveva naṃ dhārehī”ti.</td>
+<td class="eng-col">“Well, Upavāṇa, you may remember this exposition of the teaching as ‘The Impressive Discourse’.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col">  That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Attamano āyasmā upavāṇo bhagavato bhāsitaṃ abhinandīti.</td>
+<td class="eng-col">Satisfied, Venerable Upavāṇa was happy with what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [29 – DN 29 Pāsādika: An Impressive Discourse]
+end of section [29.16 -  Views of the Future]"><small><i>end of section [29 – DN 29 Pāsādika: An Impressive Discourse]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

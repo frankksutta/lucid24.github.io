@@ -1,0 +1,3541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#44" title="44 - SN 44 Avyākata Saṃyutta: Connected Discourses on the Undetermined">SN 44 Avyākata</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#44..1.." title="44..1.. - SN 44 vagga 1 Abyākata: The Undeclared Points">v1 Abyākata</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.1" title="44.1 - SN 44.1 Khemā: With Khemā">44.1 Khemā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.2" title="44.2 - SN 44.2 Anurādha: With Anurādha">44.2 Anurādha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.3" title="44.3 - SN 44.3 Paṭhamasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (1st)">44.3 Paṭhamasāriputtakoṭṭhika</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.4" title="44.4 - SN 44.4 Dutiyasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (2nd)">44.4 Dutiyasāriputtakoṭṭhika</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.5" title="44.5 - SN 44.5 Tatiyasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (3rd)">44.5 Tatiyasāriputtakoṭṭhika</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.6" title="44.6 - SN 44.6 Catutthasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (4th)">44.6 Catutthasāriputtakoṭṭhika</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.7" title="44.7 - SN 44.7 Moggallāna: With Moggallāna">44.7 Moggallāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.8" title="44.8 - SN 44.8 Vacchagotta: With Vacchagotta">44.8 Vacchagotta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.9" title="44.9 - SN 44.9 Kutūhalasālā: The Debating Hall">44.9 Kutūhalasālā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.10" title="44.10 - SN 44.10 Ānanda: With Ānanda">44.10 Ānanda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#44.11" title="44.11 - SN 44.11 Sabhiyakaccāna: With Sabhiya Kaccāna">44.11 Sabhiyakaccāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:1;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#..5.." title="..5.. - Mahā-vaggo: great chapter (5 of 5)">v5 - Mahā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="44" id="44"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 44 Avyākata Saṃyutta: Connected Discourses on the Undetermined</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1Y1gAtRC3NPJ5bQTIPVFYH6RF8l6PwaqZ&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 44</td>
+<td class="eng-col">Linked Discourses 44</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h1" data-l24-acc-id="44..1.." id="44..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="44..1.. - SN 44 vagga 1 Abyākata: The Undeclared Points">§</abbr> – SN 44 vagga 1 Abyākata: The Undeclared Points</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3e5a2f6379"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#44.1">44.1 - SN 44.1 Khemā: With Khemā</a></li><li class="l24-toc-li" data-l24-node-id="n-d9ed4e6409"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-19e711393f">44.2 - SN 44.2 Anurādha: With Anurādha</a></li><li class="l24-toc-li" data-l24-node-id="n-d49f4107d2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-cee6ecadee">44.3 - SN 44.3 Paṭhamasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (1st)</a></li><li class="l24-toc-li" data-l24-node-id="n-fc06ed9973"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1020f799ee">44.4 - SN 44.4 Dutiyasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-9fb7044dba"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#44.5">44.5 - SN 44.5 Tatiyasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (3rd)</a></li><li class="l24-toc-li" data-l24-node-id="n-7d4daf3e88"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#44.6">44.6 - SN 44.6 Catutthasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (4th)</a></li><li class="l24-toc-li" data-l24-node-id="n-160d8c4f39"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1330989111">44.7 - SN 44.7 Moggallāna: With Moggallāna</a></li><li class="l24-toc-li" data-l24-node-id="n-a3531b1107"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ec553332a1">44.8 - SN 44.8 Vacchagotta: With Vacchagotta</a></li><li class="l24-toc-li" data-l24-node-id="n-5bb70d0b6c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-dfddbc8fc2">44.9 - SN 44.9 Kutūhalasālā: The Debating Hall</a></li><li class="l24-toc-li" data-l24-node-id="n-0db6e7496e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-18c03d9f12">44.10 - SN 44.10 Ānanda: With Ānanda</a></li><li class="l24-toc-li" data-l24-node-id="n-77f8c21f3d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#44.11">44.11 - SN 44.11 Sabhiyakaccāna: With Sabhiya Kaccāna</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Abyākatavagga</td>
+<td class="eng-col">1. The Undeclared Points</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="44.1" id="44.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.1 Khemā: With Khemā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Khemāsutta</td>
+<td class="eng-col">1. With Khemā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">  At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena khemā bhikkhunī kosalesu cārikaṃ caramānā antarā ca sāvatthiṃ antarā ca sāketaṃ toraṇavatthusmiṃ vāsaṃ upagatā hoti.</td>
+<td class="eng-col">At one time the nun Khemā was wandering in the land of the Kosalans between Sāvatthī and Sāketa when she took up residence in Toraṇavatthu.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho rājā pasenadi kosalo sāketā sāvatthiṃ gacchanto, antarā ca sāketaṃ antarā ca sāvatthiṃ toraṇavatthusmiṃ ekarattivāsaṃ upagacchi.</td>
+<td class="eng-col">Then King Pasenadi was traveling from Sāketa to Sāvatthī, and he too stayed in Toraṇavatthu for a single night.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho rājā pasenadi kosalo aññataraṃ purisaṃ āmantesi:</td>
+<td class="eng-col">Then King Pasenadi addressed a man:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ehi tvaṃ, ambho purisa, toraṇavatthusmiṃ tathārūpaṃ samaṇaṃ vā brāhmaṇaṃ vā jāna yamahaṃ ajja payirupāseyyan”ti.</td>
+<td class="eng-col">“Please, mister, check if there’s a suitable ascetic or brahmin in Toraṇavatthu to whom I can pay homage.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evaṃ, devā”ti kho so puriso rañño pasenadissa kosalassa paṭissutvā kevalakappaṃ toraṇavatthuṃ āhiṇḍanto nāddasa tathārūpaṃ samaṇaṃ vā brāhmaṇaṃ vā yaṃ rājā pasenadi kosalo payirupāseyya.</td>
+<td class="eng-col"> “Yes, Your Majesty,” replied that man. He searched all over Toraṇavatthu, but he couldn’t see a suitable ascetic or brahmin for the king to pay homage to.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho so puriso khemaṃ bhikkhuniṃ toraṇavatthusmiṃ vāsaṃ upagataṃ.</td>
+<td class="eng-col">But he saw that the nun Khemā was staying there,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna yena rājā pasenadi kosalo tenupasaṅkami; upasaṅkamitvā rājānaṃ pasenadiṃ kosalaṃ etadavoca:</td>
+<td class="eng-col">so he went to the king and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Natthi kho, deva, toraṇavatthusmiṃ tathārūpo samaṇo vā brāhmaṇo vā yaṃ devo payirupāseyya.</td>
+<td class="eng-col">  “Your Majesty, there’s no ascetic or brahmin in Toraṇavatthu for the king to pay homage to.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthi ca kho, deva, khemā nāma bhikkhunī, tassa bhagavato sāvikā arahato sammāsambuddhassa.</td>
+<td class="eng-col">But there is the nun Khemā, who’s a disciple of the Blessed One, the perfected one, the fully awakened Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassā kho pana ayyāya evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col">She has a good reputation as being</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘paṇḍitā, viyattā medhāvinī bahussutā cittakathā kalyāṇapaṭibhānā’ti.</td>
+<td class="eng-col">astute, competent, clever, learned, a brilliant speaker, and eloquent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ devo payirupāsatū”ti.</td>
+<td class="eng-col">Your Majesty may pay homage to her.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho rājā pasenadi kosalo yena khemā bhikkhunī tenupasaṅkami; upasaṅkamitvā khemaṃ bhikkhuniṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho rājā pasenadi kosalo khemaṃ bhikkhuniṃ etadavoca:</td>
+<td class="eng-col"> Then King Pasenadi of Kosala went up to the nun Khemā, bowed, sat down to one side, and said to her:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, ayye, hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">“Ma’am, does a Realized One exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, mahārāja, bhagavatā:</td>
+<td class="eng-col">“Great king, this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ panayye, na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">“Well then, does a Realized One not exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, mahārāja, abyākataṃ bhagavatā:</td>
+<td class="eng-col">“This too has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, ayye, hoti ca na ca hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">“Well then, does a Realized One both exist and not exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, mahārāja, bhagavatā:</td>
+<td class="eng-col">“This has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ panayye, neva hoti na na hoti tathāgato paraṃ maraṇā”ti.</td>
+<td class="eng-col">“Well then, does a Realized One neither exist nor not exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, mahārāja, abyākataṃ bhagavatā:</td>
+<td class="eng-col">“This too has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Kiṃ nu kho, ayye, hoti tathāgato paraṃ maraṇā’ti, iti puṭṭhā samānā:</td>
+<td class="eng-col">  “Ma’am, when asked these questions, you say</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, mahārāja, bhagavatā—</td>
+<td class="eng-col">that this has not been declared by the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ panayye, na hoti tathāgato paraṃ maraṇā’ti iti puṭṭhā samānā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, mahārāja, abyākataṃ bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ nu kho, ayye, hoti ca na ca hoti tathāgato paraṃ maraṇā’ti iti puṭṭhā samānā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, mahārāja, bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti ca na ca hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ panayye, neva hoti na na hoti tathāgato paraṃ maraṇā’ti iti puṭṭhā samānā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, mahārāja, abyākataṃ bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva hoti na na hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, ayye, hetu, ko paccayo yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col">What’s the cause, what’s the reason why this has not been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tena hi, mahārāja, taññevettha paṭipucchissāmi. Yathā te khameyya tathā naṃ byākareyyāsi.</td>
+<td class="eng-col"> “Well then, great king, I’ll ask you about this in return, and you can answer as you like.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, mahārāja,</td>
+<td class="eng-col">What do you think, great king?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthi te koci gaṇako vā muddiko vā saṅkhāyako vā yo pahoti gaṅgāya vālukaṃ gaṇetuṃ—</td>
+<td class="eng-col">Is there any accountant or finger-tallier or reckoner who can count the grains of sand in the Ganges, that is,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ettakā vālukā iti vā, ettakāni vālukasatāni iti vā, ettakāni vālukasahassāni iti vā, ettakāni vālukasatasahassāni iti vā”ti?</td>
+<td class="eng-col">how many grains of sand there are, how many hundreds or thousands or hundreds of thousands of grains of sand?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, ayye”.</td>
+<td class="eng-col">“No, ma’am.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Atthi pana te koci gaṇako vā muddiko vā saṅkhāyako vā yo pahoti mahāsamudde udakaṃ gaṇetuṃ—</td>
+<td class="eng-col">“Is there any accountant or finger-tallier or reckoner who can count the water in the ocean, that is,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ettakāni udakāḷhakāni iti vā, ettakāni udakāḷhakasatāni iti vā, ettakāni udakāḷhakasahassāni iti vā, ettakāni udakāḷhakasatasahassāni iti vā”ti?</td>
+<td class="eng-col">how many gallons of water there are, how many hundreds or thousands or hundreds of thousands of gallons of water?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, ayye”.</td>
+<td class="eng-col">“No, ma’am.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kissa hetu”?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Mahāyye, samuddo gambhīro appameyyo duppariyogāho”ti.</td>
+<td class="eng-col">Because the ocean is deep, immeasurable, and hard to fathom.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evameva kho, mahārāja, yena rūpena tathāgataṃ paññāpayamāno paññāpeyya taṃ rūpaṃ tathāgatassa pahīnaṃ ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṃkataṃ āyatiṃ anuppādadhammaṃ.</td>
+<td class="eng-col">“In the same way, great king, any form by which a Realized One might be described has been cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpasaṅkhāyavimutto kho, mahārāja, tathāgato gambhīro appameyyo duppariyogāho—</td>
+<td class="eng-col">A Realized One is freed from reckoning in terms of form. They’re deep, immeasurable, and hard to fathom,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpi mahāsamuddo.</td>
+<td class="eng-col">like the ocean.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘na hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipi na upeti.</td>
+<td class="eng-col">To say that after death, a Realized One exists, or doesn’t exist, or both exists and doesn’t exist, or neither exists nor doesn’t exist: none of these apply.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yāya vedanāya tathāgataṃ paññāpayamāno paññāpeyya, sā vedanā tathāgatassa pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">  Any feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāsaṅkhāyavimutto, mahārāja, tathāgato gambhīro appameyyo duppariyogāho—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpi mahāsamuddo.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘na hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipi na upeti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yāya saññāya tathāgataṃ … pe …</td>
+<td class="eng-col"> perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yehi saṅkhārehi tathāgataṃ paññāpayamāno paññāpeyya, te saṅkhārā tathāgatassa pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅkhārasaṅkhāyavimutto kho, mahārāja, tathāgato gambhīro appameyyo duppariyogāho—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpi mahāsamuddo.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘na hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipi na upeti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yena viññāṇena tathāgataṃ paññāpayamāno paññāpeyya taṃ viññāṇaṃ tathāgatassa pahīnaṃ ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhammaṃ.</td>
+<td class="eng-col"> consciousness by which a Realized One might be described has been cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇasaṅkhāyavimutto kho, mahārāja, tathāgato gambhīro appameyyo duppariyogāho—</td>
+<td class="eng-col">A Realized One is freed from reckoning in terms of consciousness. They’re deep, immeasurable, and hard to fathom,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpi mahāsamuddo.</td>
+<td class="eng-col">like the ocean.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘na hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipi na upeti, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipi na upetī”ti.</td>
+<td class="eng-col">To say that after death, a Realized One exists, or doesn’t exist, or both exists and doesn’t exist, or neither exists nor doesn’t exist: none of these apply.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho rājā pasenadi kosalo khemāya bhikkhuniyā bhāsitaṃ abhinanditvā anumoditvā uṭṭhāyāsanā khemaṃ bhikkhuniṃ abhivādetvā padakkhiṇaṃ katvā pakkāmi.</td>
+<td class="eng-col">Then King Pasenadi approved and agreed with what the nun Khemā said. Then he got up from his seat, bowed, and respectfully circled her, keeping her on his right, before leaving.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho rājā pasenadi kosalo aparena samayena yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho rājā pasenadi kosalo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  Then on a later occasion King Pasenadi of Kosala went up to the Buddha, bowed, and sat down to one side. He asked the Buddha exactly the same questions he had asked the nun Khemā, and received the same answers. Then he said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bhante, hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, mahārāja, mayā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bhante, na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, mahārāja, abyākataṃ mayā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, bhante, hoti ca na ca hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, mahārāja, mayā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bhante, neva hoti na na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, mahārāja, abyākataṃ mayā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Kiṃ nu kho, bhante, hoti tathāgato paraṃ maraṇā’ti iti puṭṭho samāno:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, mahārāja, mayā—hoti tathāgato paraṃ maraṇā’ti vadesi … pe ….</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Kiṃ pana, bhante, neva hoti na na hoti tathāgato paraṃ maraṇā’ti iti puṭṭho samāno:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, mahārāja, abyākataṃ mayā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva hoti na na hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, bhante, hetu, ko paccayo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Acchariyaṃ, bhante, abbhutaṃ, bhante.</td>
+<td class="eng-col">  “It’s incredible, sir, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yatra hi nāma satthu ceva sāvikāya ca atthena attho byañjanena byañjanaṃ saṃsandissati, samessati, na virodhayissati yadidaṃ aggapadasmiṃ.</td>
+<td class="eng-col">How the meaning and the phrasing of the teacher and the disciple fit together and agree without contradiction when it comes to the chief matter!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamidāhaṃ, bhante, samayaṃ khemaṃ bhikkhuniṃ upasaṅkamitvā etamatthaṃ apucchiṃ.</td>
+<td class="eng-col">This one time I went to the nun Khemā and asked her about this matter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāpi me ayyā etehi padehi etehi byañjanehi etamatthaṃ byākāsi, seyyathāpi bhagavā.</td>
+<td class="eng-col">And she explained it to me with these words and phrases, just like the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Acchariyaṃ, bhante, abbhutaṃ, bhante.</td>
+<td class="eng-col">It’s incredible, sir, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yatra hi nāma satthu ceva sāvikāya ca atthena attho byañjanena byañjanaṃ saṃsandissati, samessati, na virodhayissati yadidaṃ aggapadasmiṃ.</td>
+<td class="eng-col">How the meaning and the phrasing of the teacher and the disciple fit together and agree without contradiction when it comes to the chief matter!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Handa dāni mayaṃ, bhante, gacchāma.</td>
+<td class="eng-col">Well, now, sir, I must go.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahukiccā mayaṃ bahukaraṇīyā”ti.</td>
+<td class="eng-col">I have many duties, and much to do.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yassadāni tvaṃ, mahārāja, kālaṃ maññasī”ti.</td>
+<td class="eng-col">“Please, great king, go at your convenience.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho rājā pasenadi kosalo bhagavato bhāsitaṃ abhinanditvā anumoditvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā pakkāmīti.</td>
+<td class="eng-col">Then King Pasenadi approved and agreed with what the Buddha said. Then he got up from his seat, bowed, and respectfully circled him, keeping him on his right, before leaving.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="44.2"></div> <div class="end-of-section" title="end of section [44.1 - SN 44.1 Khemā: With Khemā]"><small><i>end of section [44.1 - SN 44.1 Khemā: With Khemā]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-19e711393f" id="l24h-19e711393f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.2 Anurādha: With Anurādha</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Anurādhasutta</td>
+<td class="eng-col">2. With Anurādha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā vesāliyaṃ viharati mahāvane kūṭāgārasālāyaṃ.</td>
+<td class="eng-col"> At one time the Buddha was staying near Vesālī, at the Great Wood, in the hall with the peaked roof.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā anurādho bhagavato avidūre araññakuṭikāyaṃ viharati.</td>
+<td class="eng-col">Now at that time Venerable Anurādha was staying not far from the Buddha in a wilderness hut.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā aññatitthiyā paribbājakā yenāyasmā anurādho tenupasaṅkamiṃsu; upasaṅkamitvā āyasmatā anurādhena saddhiṃ sammodiṃsu.</td>
+<td class="eng-col">Then several wanderers who follow other paths went up to Venerable Anurādha and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te aññatitthiyā paribbājakā āyasmantaṃ anurādhaṃ etadavocuṃ:</td>
+<td class="eng-col">When the greetings and polite conversation were over, they sat down to one side and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yo so, āvuso anurādha, tathāgato uttamapuriso paramapuriso paramapattipatto, taṃ tathāgato imesu catūsu ṭhānesu paññāpayamāno paññāpeti:</td>
+<td class="eng-col">“Reverend Anurādha, when a Realized One is describing a Realized One—a supreme person, highest of people, who has reached the highest point—they describe them in these four ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’ti vā, ‘na hoti tathāgato paraṃ maraṇā’ti vā, ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’ti vā, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti vā”ti?</td>
+<td class="eng-col">After death, a Realized One exists, or doesn’t exist, or both exists and doesn’t exist, or neither exists nor doesn’t exist.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yo so, āvuso, tathāgato uttamapuriso paramapuriso paramapattipatto, taṃ tathāgato aññatra imehi catūhi ṭhānehi paññāpayamāno paññāpeti:</td>
+<td class="eng-col">“Reverends, when a Realized One is describing a Realized One—a supreme person, highest of people, who has reached the highest point—they describe them other than these four ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’ti vā, ‘na hoti tathāgato paraṃ maraṇā’ti vā, ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’ti vā, neva hoti na na hoti tathāgato paraṃ maraṇāti vā”ti.</td>
+<td class="eng-col">After death, a Realized One exists, or doesn’t exist, or both exists and doesn’t exist, or neither exists nor doesn’t exist.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, te aññatitthiyā paribbājakā āyasmantaṃ anurādhaṃ etadavocuṃ:</td>
+<td class="eng-col">When he said this, the wanderers said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“so cāyaṃ bhikkhu navo bhavissati acirapabbajito, thero vā pana bālo abyatto”ti.</td>
+<td class="eng-col">“This monk must be junior, recently gone forth, or else a foolish, incompetent senior monk.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te aññatitthiyā paribbājakā āyasmantaṃ anurādhaṃ navavādena ca bālavādena ca apasādetvā uṭṭhāyāsanā pakkamiṃsu.</td>
+<td class="eng-col">Then, after rebuking Venerable Anurādha by calling him “junior” and “foolish”, the wanderers got up from their seat and left.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmato anurādhassa acirapakkantesu aññatitthiyesu paribbājakesu etadahosi:</td>
+<td class="eng-col">  Soon after they had left, Anurādha thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sace kho maṃ te aññatitthiyā paribbājakā uttariṃ puccheyyuṃ,</td>
+<td class="eng-col">“If those wanderers were to inquire further,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kathaṃ byākaramāno nu khvāhaṃ tesaṃ aññatitthiyānaṃ paribbājakānaṃ vuttavādī ceva bhagavato assaṃ, na ca bhagavantaṃ abhūtena abbhācikkheyyaṃ, dhammassa cānudhammaṃ byākareyyaṃ, na ca koci sahadhammiko vādānuvādo gārayhaṃ ṭhānaṃ āgaccheyyā”ti?</td>
+<td class="eng-col">how should I answer them so as to repeat what the Buddha has said, and not misrepresent him with an untruth? How should I explain in line with his teaching, so that there would be no legitimate grounds for rebuke and criticism?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā anurādho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā anurādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Anurādha went up to the Buddha, bowed, sat down to one side, and told him what had happened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāhaṃ, bhante, bhagavato avidūre araññakuṭikāyaṃ viharāmi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, sambahulā aññatitthiyā paribbājakā yenāhaṃ tenupasaṅkamiṃsu; upasaṅkamitvā mayā saddhiṃ sammodiṃsu.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho, bhante, te aññatitthiyā paribbājakā maṃ etadavocuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo so, āvuso anurādha, tathāgato uttamapuriso paramapuriso paramapattipatto, taṃ tathāgato imesu catūsu ṭhānesu paññāpayamāno paññāpeti:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“hoti tathāgato paraṃ maraṇā”ti vā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“neva hoti na na hoti tathāgato paraṃ maraṇā”ti vā’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vuttāhaṃ, bhante, te aññatitthiye paribbājake etadavocaṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo so, āvuso, tathāgato uttamapuriso paramapuriso paramapattipatto, taṃ tathāgato aññatra imehi catūhi ṭhānehi paññāpayamāno paññāpeti:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“hoti tathāgato paraṃ maraṇā”ti vā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“neva hoti na na hoti tathāgato paraṃ maraṇā”ti vā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhante, te aññatitthiyā paribbājakā maṃ etadavocuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘so cāyaṃ bhikkhu navo bhavissati acirapabbajito thero vā pana bālo abyatto’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho maṃ, bhante, te aññatitthiyā paribbājakā navavādena ca bālavādena ca apasādetvā uṭṭhāyāsanā pakkamiṃsu.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, bhante, acirapakkantesu tesu aññatitthiyesu paribbājakesu etadahosi:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sace kho maṃ te aññatitthiyā paribbājakā uttariṃ puccheyyuṃ, kathaṃ byākaramāno nu khvāhaṃ tesaṃ aññatitthiyānaṃ paribbājakānaṃ vuttavādī ceva bhagavato assaṃ, na ca bhagavantaṃ abhūtena abbhācikkheyyaṃ, dhammassa cānudhammaṃ byākareyyaṃ, na ca koci sahadhammiko vādānuvādo gārayhaṃ ṭhānaṃ āgaccheyyā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, anurādha,</td>
+<td class="eng-col"> “What do you think, Anurādha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col"> “Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col"> “But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col"> “Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col"> “But if it’s impermanent, suffering, and liable to fall apart, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"> “No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vedanā niccā vā aniccā vā”ti?</td>
+<td class="eng-col"> “Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">… pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saññā … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col"> “Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col"> “But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col"> “Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col"> “But if it’s impermanent, suffering, and liable to fall apart, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"> “No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tasmātiha, anurādha, yaṃ kiñci rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ rūpaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.</td>
+<td class="eng-col">  “So, Anurādha, you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all form—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yā kāci vedanā atītānāgatapaccuppannā … pe …</td>
+<td class="eng-col">Any kind of feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā kāci saññā … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye keci saṅkhārā … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.</td>
+<td class="eng-col">consciousness at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all consciousness—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ, anurādha, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati.</td>
+<td class="eng-col">Seeing this, a learned noble disciple grows disenchanted with form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbindaṃ virajjati; virāgā vimuccati; vimuttasmiṃ vimuttamiti ñāṇaṃ hoti.</td>
+<td class="eng-col">Being disenchanted, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānāti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, anurādha,</td>
+<td class="eng-col"> What do you think, Anurādha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">Do you regard the Realized One as form?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanaṃ tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">“Do you regard the Realized One as feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saññaṃ tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saṅkhāre tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Viññāṇaṃ tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">consciousness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, anurādha,</td>
+<td class="eng-col">“What do you think, Anurādha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpasmiṃ tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">Do you regard the Realized One as in form?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aññatra rūpā tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">“Or do you regard the Realized One as distinct from form?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanāya … pe …</td>
+<td class="eng-col">“Do you regard the Realized One as in feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatra vedanāya … pe …</td>
+<td class="eng-col">or distinct from feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya … pe …</td>
+<td class="eng-col">as in perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatra saññāya … pe …</td>
+<td class="eng-col">or distinct from perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu … pe …</td>
+<td class="eng-col">as in co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatra saṅkhārehi … pe …</td>
+<td class="eng-col">or distinct from co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇasmiṃ tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">as in consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aññatra viññāṇā tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">or as distinct from consciousness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, anurādha,</td>
+<td class="eng-col">  “What do you think, Anurādha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ, vedanaṃ, saññaṃ, saṅkhāre, viññāṇaṃ tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">Do you regard the Realized One as possessing form, feeling, perception, co-doings, and consciousness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, anurādha,</td>
+<td class="eng-col">“What do you think, Anurādha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ so arūpī avedano asaññī asaṅkhāro aviññāṇo tathāgatoti samanupassasī”ti?</td>
+<td class="eng-col">Do you regard the Realized One as one who is without form, feeling, perception, co-doings, and consciousness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ettha ca te, anurādha, diṭṭheva dhamme saccato thetato tathāgate anupalabbhiyamāne kallaṃ nu te taṃ veyyākaraṇaṃ—</td>
+<td class="eng-col">“In that case, Anurādha, since you don’t acknowledge the Realized One as a genuine fact in the present life, is it appropriate to declare:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo so, āvuso, tathāgato uttamapuriso paramapuriso paramapattipatto, taṃ tathāgato aññatra imehi catūhi ṭhānehi paññāpayamāno paññāpeti:</td>
+<td class="eng-col">‘Reverends, when a Realized One is describing a Realized One—a supreme person, highest of people, who has reached the highest point—they describe them other than these four ways:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’ti vā … pe …</td>
+<td class="eng-col">After death, a Realized One exists, or doesn’t exist, or both exists and doesn’t exist, or neither exists nor doesn’t exist’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti vā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sādhu sādhu, anurādha.</td>
+<td class="eng-col">“Good, good, Anurādha!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pubbe cāhaṃ, anurādha, etarahi ca dukkhañceva paññāpemi dukkhassa ca nirodhan”ti.</td>
+<td class="eng-col">In the past, as today, what I describe is suffering and the cessation of suffering.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="44.3"></div> <div class="end-of-section" title="end of section [44.2 - SN 44.2 Anurādha: With Anurādha]"><small><i>end of section [44.2 - SN 44.2 Anurādha: With Anurādha]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-cee6ecadee" id="l24h-cee6ecadee"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.3 Paṭhamasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (1st)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Paṭhamasāriputtakoṭṭhikasutta</td>
+<td class="eng-col">3. With Sāriputta and Koṭṭhita (1st)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā ca sāriputto, āyasmā ca mahākoṭṭhiko bārāṇasiyaṃ viharanti isipatane migadāye.</td>
+<td class="eng-col"> At one time Venerable Sāriputta and Venerable Mahākoṭṭhita were staying near Benares, in the deer park at Isipatana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahākoṭṭhiko sāyanhasamayaṃ paṭisallānā vuṭṭhito yenāyasmā sāriputto tenupasaṅkami; upasaṅkamitvā āyasmatā sāriputtena saddhiṃ sammodi.</td>
+<td class="eng-col">Then in the late afternoon, Venerable Mahākoṭṭhita came out of retreat, went to Venerable Sāriputta, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā mahākoṭṭhiko āyasmantaṃ sāriputtaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side, and said to Sāriputta:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, āvuso sāriputta, hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">  “Reverend Sāriputta, does a Realized One exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, āvuso, bhagavatā:</td>
+<td class="eng-col">“Reverend, this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ panāvuso, na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">“Well then, does a Realized One not exist after death? …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, āvuso, abyākataṃ bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, āvuso, hoti ca na ca hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">Does a Realized One both exist and not exist after death? …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, āvuso, bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ panāvuso, neva hoti na na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">Does a Realized One neither exist nor not exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, āvuso, abyākataṃ bhagavatā:</td>
+<td class="eng-col">“This too has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Kiṃ nu kho, āvuso, hoti tathāgato paraṃ maraṇā’ti iti puṭṭho samāno, ‘abyākataṃ kho etaṃ, āvuso, bhagavatā—</td>
+<td class="eng-col"> “Reverend, when asked these questions, you say that they have not been declared by the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti tathāgato paraṃ maraṇā’ti vadesi … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāvuso, neva hoti na na hoti tathāgato paraṃ maraṇā’ti iti puṭṭho samāno:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, āvuso, abyākataṃ bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva hoti na na hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, āvuso, hetu, ko paccayo yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col">What’s the cause, what’s the reason why they have not been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Hoti tathāgato paraṃ maraṇāti kho, āvuso, rūpagatametaṃ.</td>
+<td class="eng-col">  “Reverend, ‘does a Realized One exist after death?’ is included in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na hoti tathāgato paraṃ maraṇāti, rūpagatametaṃ.</td>
+<td class="eng-col">‘Does a Realized One not exist after death?’ is included in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti ca na ca hoti tathāgato paraṃ maraṇāti, rūpagatametaṃ.</td>
+<td class="eng-col">‘Does a Realized One both exist and not exist after death?’ is included in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neva hoti na na hoti tathāgato paraṃ maraṇāti, rūpagatametaṃ.</td>
+<td class="eng-col">‘Does a Realized One neither exist nor not exist after death?’ is included in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti tathāgato paraṃ maraṇāti kho, āvuso, vedanāgatametaṃ.</td>
+<td class="eng-col">‘Does a Realized One exist after death?’ is included in feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na hoti tathāgato paraṃ maraṇāti, vedanāgatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti ca na ca hoti tathāgato paraṃ maraṇāti, vedanāgatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neva hoti na na hoti tathāgato paraṃ maraṇāti, vedanāgatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti tathāgato paraṃ maraṇāti kho, āvuso, saññāgatametaṃ.</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na hoti tathāgato paraṃ maraṇāti, saññāgatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti ca na ca hoti tathāgato paraṃ maraṇāti, saññāgatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neva hoti na na hoti tathāgato paraṃ maraṇāti, saññāgatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti tathāgato paraṃ maraṇāti kho, āvuso, saṅkhāragatametaṃ.</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na hoti tathāgato paraṃ maraṇāti, saṅkhāragatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti ca na ca hoti tathāgato paraṃ maraṇāti, saṅkhāragatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neva hoti na na hoti tathāgato paraṃ maraṇāti, saṅkhāragatametaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti tathāgato paraṃ maraṇāti kho, āvuso, viññāṇagatametaṃ.</td>
+<td class="eng-col">consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na hoti tathāgato paraṃ maraṇāti, viññāṇagatametaṃ.</td>
+<td class="eng-col">‘Does a Realized One not exist after death?’ is included in consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hoti ca na ca hoti tathāgato paraṃ maraṇāti, viññāṇagatametaṃ.</td>
+<td class="eng-col">‘Does a Realized One both exist and not exist after death?’ is included in consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neva hoti na na hoti tathāgato paraṃ maraṇāti, viññāṇagatametaṃ.</td>
+<td class="eng-col">‘Does a Realized One neither exist nor not exist after death?’ is included in consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, āvuso, hetu ayaṃ paccayo, yenetaṃ abyākataṃ bhagavatā”ti.</td>
+<td class="eng-col">This is the cause, this is the reason why this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="44.4"></div> <div class="end-of-section" title="end of section [44.3 - SN 44.3 Paṭhamasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (1st)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-1020f799ee" id="l24h-1020f799ee"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.4 Dutiyasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Dutiyasāriputtakoṭṭhikasutta</td>
+<td class="eng-col">4. With Sāriputta and Koṭṭhita (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā ca sāriputto, āyasmā ca mahākoṭṭhiko bārāṇasiyaṃ viharanti isipatane migadāye … pe …</td>
+<td class="eng-col">  At one time Venerable Sāriputta and Venerable Mahākoṭṭhita were staying near Benares, in the deer park at Isipatana. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(sāyeva pucchā.)</td>
+<td class="eng-col">(The same down as far as:)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ko nu kho, āvuso, hetu, ko paccayo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col">“What’s the cause, reverend, what’s the reason why this has not been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, āvuso, ajānato apassato yathābhūtaṃ, rūpasamudayaṃ ajānato apassato yathābhūtaṃ, rūpanirodhaṃ ajānato apassato yathābhūtaṃ, rūpanirodhagāminiṃ paṭipadaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">“Reverend, not truly knowing and seeing form, its origin, its cessation, and the practice that leads to its cessation, one thinks ‘a Realized One exists after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">‘a Realized One doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">‘a Realized One both exists and doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanaṃ … pe …</td>
+<td class="eng-col">Not truly knowing or seeing feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññaṃ … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāre … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ ajānato apassato yathābhūtaṃ, viññāṇasamudayaṃ ajānato apassato yathābhūtaṃ, viññāṇanirodhaṃ ajānato apassato yathābhūtaṃ, viññāṇanirodhagāminiṃ paṭipadaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">consciousness, its origin, its cessation, and the practice that leads to its cessation, one thinks ‘a Realized One exists after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">‘a Realized One doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">‘a Realized One both exists and doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”tipissa hoti.</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rūpañca kho, āvuso, jānato passato yathābhūtaṃ, rūpasamudayaṃ jānato passato yathābhūtaṃ, rūpanirodhaṃ jānato passato yathābhūtaṃ, rūpanirodhagāminiṃ paṭipadaṃ jānato passato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti … pe …</td>
+<td class="eng-col"> Truly knowing and seeing form …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanaṃ … pe …</td>
+<td class="eng-col">feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññaṃ … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāre … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ jānato passato yathābhūtaṃ, viññāṇasamudayaṃ jānato passato yathābhūtaṃ, viññāṇanirodhaṃ jānato passato yathābhūtaṃ, viññāṇanirodhagāminiṃ paṭipadaṃ jānato passato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti;</td>
+<td class="eng-col">consciousness, its origin, its cessation, and the practice that leads to its cessation, one doesn’t think ‘a Realized One exists after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’tipissa na hoti;</td>
+<td class="eng-col">‘a Realized One doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipissa na hoti;</td>
+<td class="eng-col">‘a Realized One both exists and doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, āvuso, hetu ayaṃ paccayo, yenetaṃ abyākataṃ bhagavatā”ti.</td>
+<td class="eng-col">This is the cause, this is the reason why this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="44.5" id="44.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.5 Tatiyasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (3rd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Tatiyasāriputtakoṭṭhikasutta</td>
+<td class="eng-col">5. With Sāriputta and Koṭṭhita (3rd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā ca sāriputto, āyasmā ca mahākoṭṭhiko bārāṇasiyaṃ viharanti isipatane migadāye … pe …</td>
+<td class="eng-col">  At one time Venerable Sāriputta and Venerable Mahākoṭṭhita were staying near Benares, in the deer park at Isipatana. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(sāyeva pucchā.)</td>
+<td class="eng-col">(The same down as far as:)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ko nu kho, āvuso, hetu ko paccayo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col">“What’s the cause, reverend, what’s the reason why this has not been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpe kho, āvuso, avigatarāgassa avigatacchandassa avigatapemassa avigatapipāsassa avigatapariḷāhassa avigatataṇhassa ‘hoti tathāgato paraṃ maraṇā’tipissa hoti … pe …</td>
+<td class="eng-col">“Reverend, if you’re not rid of greed, desire, fondness, thirst, passion, and craving for form …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya … pe …</td>
+<td class="eng-col">feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe avigatarāgassa avigatacchandassa avigatapemassa avigatapipāsassa avigatapariḷāhassa avigatataṇhassa ‘hoti tathāgato paraṃ maraṇā’tipissa hoti … pe …</td>
+<td class="eng-col">consciousness, you think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpe ca kho, āvuso, vigatarāgassa … pe …</td>
+<td class="eng-col">If you are rid of greed for form …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāya … pe …</td>
+<td class="eng-col">feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe vigatarāgassa vigatacchandassa vigatapemassa vigatapipāsassa vigatapariḷāhassa vigatataṇhassa ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti … pe …</td>
+<td class="eng-col">consciousness, you don’t think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, āvuso, hetu, ayaṃ paccayo, yenetaṃ abyākataṃ bhagavatā”ti.</td>
+<td class="eng-col">This is the cause, this is the reason why this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="44.6" id="44.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.6 Catutthasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (4th)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Catutthasāriputtakoṭṭhikasutta</td>
+<td class="eng-col">6. With Sāriputta and Koṭṭhita (4th)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā ca sāriputto, āyasmā ca mahākoṭṭhiko bārāṇasiyaṃ viharanti isipatane migadāye.</td>
+<td class="eng-col"> At one time Venerable Sāriputta and Venerable Mahākoṭṭhita were staying near Benares, in the deer park at Isipatana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto sāyanhasamayaṃ paṭisallānā vuṭṭhito yenāyasmā mahākoṭṭhiko tenupasaṅkami; upasaṅkamitvā āyasmatā mahākoṭṭhikena saddhiṃ sammodi.</td>
+<td class="eng-col">Then in the late afternoon, Venerable Sāriputta came out of retreat, went to Venerable Mahākoṭṭhita, and they greeted each other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā sāriputto āyasmantaṃ mahākoṭṭhikaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side and said to Mahākoṭṭhita:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘kiṃ nu kho, āvuso koṭṭhika, hoti tathāgato paraṃ maraṇā’ti … pe …</td>
+<td class="eng-col">“Reverend Koṭṭhita, does a Realized One exist after death?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāvuso, neva hoti na na hoti tathāgato paraṃ maraṇā’ti iti puṭṭho samāno:</td>
+<td class="eng-col">“Reverend, when asked these questions, you say that this has not been declared by the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, āvuso, abyākataṃ bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva hoti na na hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, āvuso, hetu, ko paccayo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col">What’s the cause, what’s the reason why this has not been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpārāmassa kho, āvuso, rūparatassa rūpasammuditassa rūpanirodhaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">  “Reverend, if you like, love, and enjoy form, and don’t truly see the cessation of form, you think ‘a Realized One exists after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">‘a Realized One doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’tipissa hoti;</td>
+<td class="eng-col">‘a Realized One both exists and doesn’t exist after death’ or</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanārāmassa kho, āvuso, vedanāratassa vedanāsammuditassa, vedanānirodhaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti … pe …</td>
+<td class="eng-col">If you like, love, and enjoy feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññārāmassa kho, āvuso … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārārāmassa kho āvuso … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇārāmassa kho, āvuso, viññāṇaratassa viññāṇasammuditassa viññāṇanirodhaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti … pe …</td>
+<td class="eng-col">consciousness, and don’t truly see the cessation of consciousness, you think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Na rūpārāmassa kho, āvuso, na rūparatassa na rūpasammuditassa, rūpanirodhaṃ jānato passato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti … pe …</td>
+<td class="eng-col"> If you don’t like, love, and enjoy form …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na vedanārāmassa kho, āvuso … pe …</td>
+<td class="eng-col">feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na saññārāmassa kho, āvuso … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na saṅkhārārāmassa kho, āvuso … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na viññāṇārāmassa kho, āvuso, na viññāṇaratassa na viññāṇasammuditassa, viññāṇanirodhaṃ jānato passato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti … pe …</td>
+<td class="eng-col">consciousness, and you truly see the cessation of consciousness, you don’t think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, āvuso, hetu, ayaṃ paccayo, yenetaṃ abyākataṃ bhagavatā”ti.</td>
+<td class="eng-col">This is the cause, this is the reason why this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Siyā panāvuso, aññopi pariyāyo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col">  “But reverend, could there be another way of explaining why this was not declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Siyā, āvuso.</td>
+<td class="eng-col">“There could, reverend.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavārāmassa kho, āvuso, bhavaratassa bhavasammuditassa, bhavanirodhaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti … pe …</td>
+<td class="eng-col">If you like, love, and enjoy existence, and don’t truly see the cessation of continued existence, you think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na bhavārāmassa kho, āvuso, na bhavaratassa na bhavasammuditassa, bhavanirodhaṃ jānato passato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti … pe …</td>
+<td class="eng-col">If you don’t like, love, and enjoy existence, and you truly see the cessation of continued existence, you don’t think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, āvuso, pariyāyo, yenetaṃ abyākataṃ bhagavatā”ti.</td>
+<td class="eng-col">This too is a way of explaining why this was not declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Siyā panāvuso, aññopi pariyāyo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col"> “But reverend, could there be another way of explaining why this was not declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Siyā, āvuso.</td>
+<td class="eng-col">“There could, reverend.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Upādānārāmassa kho, āvuso, upādānaratassa upādānasammuditassa, upādānanirodhaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti … pe …</td>
+<td class="eng-col">If you like, love, and enjoy grasping, and don’t truly see the cessation of grasping, you think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na upādānārāmassa kho, āvuso, na upādānaratassa na upādānasammuditassa, upādānanirodhaṃ jānato passato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti … pe …</td>
+<td class="eng-col">If you don’t like, love, and enjoy grasping, and you truly see the cessation of grasping, you don’t think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva, hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, āvuso, pariyāyo, yenetaṃ abyākataṃ bhagavatā”ti.</td>
+<td class="eng-col">This too is a way of explaining why this was not declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Siyā panāvuso, aññopi pariyāyo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col">  “But reverend, could there be another way of explaining why this was not declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Siyā, āvuso.</td>
+<td class="eng-col">“There could, reverend.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhārāmassa kho, āvuso, taṇhāratassa taṇhāsammuditassa, taṇhānirodhaṃ ajānato apassato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa hoti … pe …</td>
+<td class="eng-col">If you like, love, and enjoy craving, and don’t truly see the cessation of craving, you think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na taṇhārāmassa kho, āvuso, na taṇhāratassa na taṇhāsammuditassa, taṇhānirodhaṃ jānato passato yathābhūtaṃ, ‘hoti tathāgato paraṃ maraṇā’tipissa na hoti … pe …</td>
+<td class="eng-col">If you don’t like, love, and enjoy craving, and you truly see the cessation of craving, you don’t think ‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipissa na hoti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, āvuso, pariyāyo, yenetaṃ abyākataṃ bhagavatā”ti.</td>
+<td class="eng-col">This too is a way of explaining why this was not declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Siyā panāvuso, aññopi pariyāyo, yenetaṃ abyākataṃ bhagavatā”ti?</td>
+<td class="eng-col"> “But reverend, could there be another way of explaining why this was not declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ettha dāni, āvuso sāriputta, ito uttari kiṃ icchasi?</td>
+<td class="eng-col">“Seriously, reverend, what more could you want?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhāsaṅkhayavimuttassa, āvuso sāriputta, bhikkhuno vaṭṭaṃ natthi paññāpanāyā”ti.</td>
+<td class="eng-col">For one who is freed due to the ending of craving, there is no cycle of rebirths to be found.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="44.7"></div> <div class="end-of-section" title="end of section [44.6 - SN 44.6 Catutthasāriputtakoṭṭhika: With Sāriputta and Koṭṭhita (4th)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-1330989111" id="l24h-1330989111"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.7 Moggallāna: With Moggallāna</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Moggallānasutta</td>
+<td class="eng-col">7. With Moggallāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmatā mahāmoggallānena saddhiṃ sammodi.</td>
+<td class="eng-col"> Then the wanderer Vacchagotta went up to Venerable Mahāmoggallāna, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vacchagotto paribbājako āyasmantaṃ mahāmoggallānaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side, and said to Mahāmoggallāna:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, bho moggallāna, sassato loko”ti?</td>
+<td class="eng-col">  “Master Moggallāna, is this right: ‘the world is eternal’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā:</td>
+<td class="eng-col">“Vaccha, this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho moggallāna, asassato loko”ti?</td>
+<td class="eng-col">“Then is this right: ‘the world is not eternal’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato loko’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, bho moggallāna, antavā loko”ti?</td>
+<td class="eng-col">‘the world is finite’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘antavā loko’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho moggallāna, anantavā loko”ti?</td>
+<td class="eng-col">‘the world is infinite’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘anantavā loko’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, bho moggallāna, taṃ jīvaṃ taṃ sarīran”ti?</td>
+<td class="eng-col">‘the soul and the body are identical’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘taṃ jīvaṃ taṃ sarīran’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho moggallāna, aññaṃ jīvaṃ aññaṃ sarīran”ti?</td>
+<td class="eng-col">‘the soul and the body are different things’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aññaṃ jīvaṃ aññaṃ sarīran’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, bho moggallāna, hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">‘a Realized One exists after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho moggallāna, na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">‘a Realized One doesn’t exist after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, bho moggallāna, hoti ca na ca hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">‘a Realized One both exists and doesn’t exist after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho moggallāna, neva hoti na na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col">“This too has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ko nu kho, bho moggallāna, hetu ko paccayo, yena aññatitthiyānaṃ paribbājakānaṃ evaṃ puṭṭhānaṃ evaṃ veyyākaraṇaṃ hoti—</td>
+<td class="eng-col">  “What’s the cause, Master Moggallāna, what’s the reason why the wanderers who follow other paths answer these questions when asked?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato lokoti vā, asassato lokoti vā, antavā lokoti vā, anantavā lokoti vā, taṃ jīvaṃ taṃ sarīranti vā, aññaṃ jīvaṃ aññaṃ sarīranti vā, hoti tathāgato paraṃ maraṇāti vā, na hoti tathāgato paraṃ maraṇāti vā, hoti ca na ca hoti tathāgato paraṃ maraṇāti vā, neva hoti na na hoti tathāgato paraṃ maraṇāti vā?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko pana, bho moggallāna, hetu ko paccayo, yena samaṇassa gotamassa evaṃ puṭṭhassa na evaṃ veyyākaraṇaṃ hoti—</td>
+<td class="eng-col">And what’s the cause, what’s the reason why the ascetic Gotama doesn’t answer these questions when asked?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato lokotipi, asassato lokotipi, antavā lokotipi, anantavā lokotipi, taṃ jīvaṃ taṃ sarīrantipi, aññaṃ jīvaṃ aññaṃ sarīrantipi, hoti tathāgato paraṃ maraṇātipi, na hoti tathāgato paraṃ maraṇātipi, hoti ca na ca hoti tathāgato paraṃ maraṇātipi, neva hoti na na hoti tathāgato paraṃ maraṇātipī”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aññatitthiyā kho, vaccha, paribbājakā cakkhuṃ ‘etaṃ mama, esohamasmi, eso me attā’ti samanupassanti … pe …</td>
+<td class="eng-col"> “Vaccha, the wanderers who follow other paths regard the eye like this: ‘This is mine, I am this, this is my self.’ They regard the ear … nose …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhaṃ ‘etaṃ mama, esohamasmi, eso me attā’ti samanupassanti … pe …</td>
+<td class="eng-col">tongue … body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manaṃ ‘etaṃ mama, esohamasmi, eso me attā’ti samanupassanti.</td>
+<td class="eng-col">mind like this: ‘This is mine, I am this, this is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā aññatitthiyānaṃ paribbājakānaṃ evaṃ puṭṭhānaṃ evaṃ veyyākaraṇaṃ hoti—</td>
+<td class="eng-col">That’s why they answer these questions when asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato lokoti vā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva hoti na na hoti tathāgato paraṃ maraṇāti vā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgato ca kho, vaccha, arahaṃ sammāsambuddho cakkhuṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti samanupassati … pe …</td>
+<td class="eng-col">The Realized One, the perfected one, the fully awakened Buddha regards the eye like this: ‘This is not mine, I am not this, this is not my self.’ He regards the ear … nose …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti samanupassati … pe …</td>
+<td class="eng-col">tongue … body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti samanupassati.</td>
+<td class="eng-col">mind like this: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā tathāgatassa evaṃ puṭṭhassa na evaṃ veyyākaraṇaṃ hoti—</td>
+<td class="eng-col">That’s why he doesn’t answer these questions when asked.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sassato lokotipi … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva hoti na na hoti tathāgato paraṃ maraṇātipī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako uṭṭhāyāsanā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṃ sammodi.</td>
+<td class="eng-col"> Then the wanderer Vacchagotta got up from his seat and went to the Buddha and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vacchagotto paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side. He asked the Buddha the same questions, and received the same answers. Then he said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bho gotama, sassato loko”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, mayā: ‘sassato loko’ti … pe ….</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho gotama, neva hoti na na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ mayā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Acchariyaṃ, bho gotama, abbhutaṃ, bho gotama.</td>
+<td class="eng-col">  “It’s incredible, Master Gotama, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yatra hi nāma satthu ca sāvakassa ca atthena attho byañjanena byañjanaṃ saṃsandissati samessati na virodhayissati, yadidaṃ aggapadasmiṃ.</td>
+<td class="eng-col">How the meaning and the phrasing of the teacher and the disciple fit together and agree without contradiction when it comes to the chief matter!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idānāhaṃ, bho gotama, samaṇaṃ mahāmoggallānaṃ upasaṅkamitvā etamatthaṃ apucchiṃ.</td>
+<td class="eng-col">Just now I went to the ascetic Mahāmoggallāna and asked him about this matter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṇopi me moggallāno etehi padehi etehi byañjanehi tamatthaṃ byākāsi, seyyathāpi bhavaṃ gotamo.</td>
+<td class="eng-col">And he explained it to me with these words and phrases, just like Master Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Acchariyaṃ, bho gotama, abbhutaṃ, bho gotama.</td>
+<td class="eng-col">It’s incredible, Master Gotama, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yatra hi nāma satthu ca sāvakassa ca atthena attho byañjanena byañjanaṃ saṃsandissati samessati na virodhayissati, yadidaṃ aggapadasmin”ti.</td>
+<td class="eng-col">How the meaning and the phrasing of the teacher and the disciple fit together and agree without contradiction when it comes to the chief matter!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="44.8"></div> <div class="end-of-section" title="end of section [44.7 - SN 44.7 Moggallāna: With Moggallāna]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-ec553332a1" id="l24h-ec553332a1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.8 Vacchagotta: With Vacchagotta</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Vacchagottasutta</td>
+<td class="eng-col">8. With Vacchagotta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṃ sammodi.</td>
+<td class="eng-col"> Then the wanderer Vacchagotta went up to the Buddha and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vacchagotto paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side, and said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bho gotama, sassato loko”ti?</td>
+<td class="eng-col">“Master Gotama, is this right: ‘the world is eternal’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, mayā: ‘sassato loko’ti … pe ….</td>
+<td class="eng-col">“This has not been declared by me, Vaccha.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho gotama, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">“Then is this right: ‘a Realized One neither exists nor doesn’t exist after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ mayā:</td>
+<td class="eng-col">“This too has not been declared by me.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ko nu kho, bho gotama, hetu, ko paccayo, yena aññatitthiyānaṃ paribbājakānaṃ evaṃ puṭṭhānaṃ evaṃ veyyākaraṇaṃ hoti:</td>
+<td class="eng-col"> “What’s the cause, Master Gotama, what’s the reason why the wanderers who follow other paths answer these questions when asked?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’ti vā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti vā?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko pana, bho gotama, hetu, ko paccayo, yena bhoto gotamassa evaṃ puṭṭhassa na evaṃ veyyākaraṇaṃ hoti:</td>
+<td class="eng-col">And what’s the cause, what’s the reason why Master Gotama doesn’t answer these questions when asked?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’tipi … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipī”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aññatitthiyā kho, vaccha, paribbājakā rūpaṃ attato samanupassanti, rūpavantaṃ vā attānaṃ, attani vā rūpaṃ, rūpasmiṃ vā attānaṃ.</td>
+<td class="eng-col">  “Vaccha, the wanderers who follow other paths regard form as self, self as having form, form in self, or self in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanaṃ attato samanupassanti … pe …</td>
+<td class="eng-col">They regard feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññaṃ … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāre … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ attato samanupassanti, viññāṇavantaṃ vā attānaṃ, attani vā viññāṇaṃ, viññāṇasmiṃ vā attānaṃ.</td>
+<td class="eng-col">consciousness as self, self as having consciousness, consciousness in self, or self in consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā aññatitthiyānaṃ paribbājakānaṃ evaṃ puṭṭhānaṃ evaṃ veyyākaraṇaṃ hoti:</td>
+<td class="eng-col">That’s why they answer these questions when asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’ti vā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti vā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgato ca kho, vaccha, arahaṃ sammāsambuddho na rūpaṃ attato samanupassati, na rūpavantaṃ vā attānaṃ, na attani vā rūpaṃ, na rūpasmiṃ vā attānaṃ.</td>
+<td class="eng-col">The Realized One doesn’t regard form as self, self as having form, form in self, or self in form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na vedanaṃ attato samanupassati … pe …</td>
+<td class="eng-col">He doesn’t regard feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na saññaṃ … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na saṅkhāre … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na viññāṇaṃ attato samanupassati, na viññāṇavantaṃ vā attānaṃ, na attani vā viññāṇaṃ, na viññāṇasmiṃ vā attānaṃ.</td>
+<td class="eng-col">consciousness as self, self as having consciousness, consciousness in self, or self in consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā tathāgatassa evaṃ puṭṭhassa na evaṃ veyyākaraṇaṃ hoti:</td>
+<td class="eng-col">That’s why he doesn’t answer these questions when asked.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’tipi … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’tipī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako uṭṭhāyāsanā yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmatā mahāmoggallānena saddhiṃ sammodi.</td>
+<td class="eng-col"> Then the wanderer Vacchagotta got up from his seat and went to Venerable Mahāmoggallāna, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vacchagotto paribbājako āyasmantaṃ mahāmoggallānaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side. He asked Mahāmoggallāna the same questions, and received the same answers. Then he said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bho moggallāna, sassato loko”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā: ‘sassato loko’ti … pe ….</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho moggallāna, ‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Acchariyaṃ, bho moggallāna, abbhutaṃ, bho moggallāna.</td>
+<td class="eng-col"> “It’s incredible, Master Moggallāna, it’s amazing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yatra hi nāma satthu ca sāvakassa ca atthena attho byañjanena byañjanaṃ saṃsandissati, samessati, na virodhayissati, yadidaṃ aggapadasmiṃ.</td>
+<td class="eng-col">How the meaning and the phrasing of the teacher and the disciple fit together and agree without contradiction when it comes to the chief matter!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idānāhaṃ, bho moggallāna, samaṇaṃ gotamaṃ upasaṅkamitvā etamatthaṃ apucchiṃ.</td>
+<td class="eng-col">Just now I went to the ascetic Gotama and asked him about this matter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṇopi me gotamo etehi padehi etehi byañjanehi etamatthaṃ byākāsi, seyyathāpi bhavaṃ moggallāno.</td>
+<td class="eng-col">And he explained it to me with these words and phrases, just like Master Moggallāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Acchariyaṃ, bho moggallāna, abbhutaṃ, bho moggallāna.</td>
+<td class="eng-col">It’s incredible, Master Moggallāna, it’s amazing!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yatra hi nāma satthu ca sāvakassa ca atthena attho byañjanena byañjanaṃ saṃsandissati samessati na virodhayissati, yadidaṃ aggapadasmin”ti.</td>
+<td class="eng-col">How the meaning and the phrasing of the teacher and the disciple fit together and agree without contradiction when it comes to the chief matter!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="44.9"></div> <div class="end-of-section" title="end of section [44.8 - SN 44.8 Vacchagotta: With Vacchagotta]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-dfddbc8fc2" id="l24h-dfddbc8fc2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.9 Kutūhalasālā: The Debating Hall</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Kutūhalasālāsutta</td>
+<td class="eng-col">9. The Debating Hall</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṃ sammodi.</td>
+<td class="eng-col">  Then the wanderer Vacchagotta went up to the Buddha and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vacchagotto paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side, and said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Purimāni, bho gotama, divasāni purimatarāni sambahulānaṃ nānātitthiyānaṃ samaṇabrāhmaṇānaṃ paribbājakānaṃ kutūhalasālāyaṃ sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi:</td>
+<td class="eng-col"> “Master Gotama, a few days ago several ascetics, brahmins, and wanderers who follow various other paths were sitting together in the debating hall, and this discussion came up among them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ kho pūraṇo kassapo saṅghī ceva gaṇī ca gaṇācariyo ca ñāto yasassī titthakaro sādhusammato bahujanassa.</td>
+<td class="eng-col">‘This Pūraṇa Kassapa leads an order and a community, and teaches a community. He’s a well-known and famous religious founder, regarded as holy by many people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sopi sāvakaṃ abbhatītaṃ kālaṅkataṃ upapattīsu byākaroti:</td>
+<td class="eng-col">When a disciple passes away, he declares that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asu amutra upapanno, asu amutra upapanno”ti.</td>
+<td class="eng-col">this one is reborn here, while that one is reborn there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yopissa sāvako uttamapuriso paramapuriso paramapattipatto tampi sāvakaṃ abbhatītaṃ kālaṅkataṃ upapattīsu byākaroti:</td>
+<td class="eng-col">And as for a disciple who is a supreme person, highest of people, having reached the highest point, when they pass away he also declares that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asu amutra upapanno, asu amutra upapanno”ti.</td>
+<td class="eng-col">this one is reborn here, while that one is reborn there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ayampi kho makkhali gosālo … pe …</td>
+<td class="eng-col">  This Makkhali Gosāla …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho nigaṇṭho nāṭaputto … pe …</td>
+<td class="eng-col">Nigaṇṭha Nāṭaputta …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho sañcayo belaṭṭhaputto … pe …</td>
+<td class="eng-col">Sañjaya Belaṭṭhiputta …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho pakudho kaccāno … pe …</td>
+<td class="eng-col">Pakudha Kaccāyana …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho ajito kesakambalo saṃghī ceva gaṇī ca gaṇācariyo ca ñāto yasassī titthakaro sādhusammato bahujanassa.</td>
+<td class="eng-col">Ajita Kesakambala leads an order and a community, and teaches a community. He’s a well-known and famous religious founder, regarded as holy by many people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sopi sāvakaṃ abbhatītaṃ kālaṅkataṃ upapattīsu byākaroti:</td>
+<td class="eng-col">When a disciple passes away, he declares that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asu amutra upapanno, asu amutra upapanno”ti.</td>
+<td class="eng-col">this one is reborn here, while that one is reborn there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yopissa sāvako uttamapuriso paramapuriso paramapattipatto tampi sāvakaṃ abbhatītaṃ kālaṅkataṃ upapattīsu byākaroti:</td>
+<td class="eng-col">And as for a disciple who is a supreme person, highest of people, having reached the highest point, when they pass away he also declares that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asu amutra upapanno, asu amutra upapanno”’ti.</td>
+<td class="eng-col">this one is reborn here, while that one is reborn there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ayampi kho samaṇo gotamo saṃghī ceva gaṇī ca gaṇācariyo ca ñāto yasassī titthakaro sādhusammato bahujanassa.</td>
+<td class="eng-col"> This ascetic Gotama leads an order and a community, and teaches a community. He’s a well-known and famous religious founder, regarded as holy by many people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sopi sāvakaṃ abbhatītaṃ kālaṅkataṃ upapattīsu byākaroti:</td>
+<td class="eng-col">When a disciple passes away, he declares that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asu amutra upapanno, asu amutra upapanno’ti.</td>
+<td class="eng-col">this one is reborn here, while that one is reborn there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yopissa sāvako uttamapuriso paramapuriso paramapattipatto tañca sāvakaṃ abbhatītaṃ kālaṅkataṃ upapattīsu na byākaroti:</td>
+<td class="eng-col">But as for a disciple who is a supreme person, highest of people, having reached the highest point, when they pass away he doesn’t declare that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asu amutra upapanno, asu amutra upapanno’ti.</td>
+<td class="eng-col">this one is reborn here, while that one is reborn there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Api ca kho naṃ evaṃ byākaroti:</td>
+<td class="eng-col">Rather, he declares that they have</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘acchecchi taṇhaṃ, vivattayi saṃyojanaṃ, sammā mānābhisamayā antamakāsi dukkhassā’ti.</td>
+<td class="eng-col">cut off craving, untied the fetters, and by rightly comprehending conceit have made an end of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, bho gotama, ahu deva kaṅkhā, ahu vicikicchā:</td>
+<td class="eng-col">I had doubt and uncertainty about that:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kathaṃ nāma samaṇassa gotamassa dhammo abhiññeyyo’”ti?</td>
+<td class="eng-col">‘How on earth can I understand the ascetic Gotama’s teaching?’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Alañhi te, vaccha, kaṅkhituṃ, alaṃ vicikicchituṃ.</td>
+<td class="eng-col"> “Vaccha, no wonder you’re doubting and uncertain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kaṅkhanīye ca pana te ṭhāne vicikicchā uppannā.</td>
+<td class="eng-col">Doubt has come up in you about an uncertain matter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saupādānassa khvāhaṃ, vaccha, upapattiṃ paññāpemi no anupādānassa.</td>
+<td class="eng-col">I describe rebirth for someone who grasps fuel, not for someone who doesn’t grasp fuel.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, vaccha, aggi saupādāno jalati, no anupādāno;</td>
+<td class="eng-col">It’s like a fire which only burns with fuel, not without fuel.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva khvāhaṃ, vaccha, saupādānassa upapattiṃ paññāpemi, no anupādānassā”ti.</td>
+<td class="eng-col">In the same way I describe rebirth for someone who grasps fuel, not for someone who doesn’t grasp fuel.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yasmiṃ, bho gotama, samaye acci vātena khittā dūrampi gacchati, imassa pana bhavaṃ gotamo kiṃ upādānasmiṃ paññāpetī”ti?</td>
+<td class="eng-col">  “But when a flame is blown away by the wind, what do you say is its fuel then?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yasmiṃ kho, vaccha, samaye acci vātena khittā dūrampi gacchati, tamahaṃ vātūpādānaṃ paññāpemi.</td>
+<td class="eng-col">“At such a time, I say that it’s fueled by wind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vāto hissa, vaccha, tasmiṃ samaye upādānaṃ hotī”ti.</td>
+<td class="eng-col">For the wind is its fuel then.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yasmiñca pana, bho gotama, samaye imañca kāyaṃ nikkhipati, satto ca aññataraṃ kāyaṃ anupapanno hoti, imassa pana bhavaṃ gotamo kiṃ upādānasmiṃ paññāpetī”ti?</td>
+<td class="eng-col">“But when someone who is attached has laid down this body and has not been reborn in one of the realms, what does Master Gotama say is their fuel then?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yasmiṃ kho, vaccha, samaye imañca kāyaṃ nikkhipati, satto ca aññataraṃ kāyaṃ anupapanno hoti, tamahaṃ taṇhūpādānaṃ vadāmi.</td>
+<td class="eng-col">“When someone who is attached has laid down this body, Vaccha, and has not been reborn in one of the realms, I say they’re fueled by craving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhā hissa, vaccha, tasmiṃ samaye upādānaṃ hotī”ti.</td>
+<td class="eng-col">For craving is their fuel then.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="44.10"></div> <div class="end-of-section" title="end of section [44.9 - SN 44.9 Kutūhalasālā: The Debating Hall]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-18c03d9f12" id="l24h-18c03d9f12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.10 Ānanda: With Ānanda</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Ānandasutta</td>
+<td class="eng-col">10. With Ānanda</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṃ sammodi.</td>
+<td class="eng-col"> Then the wanderer Vacchagotta went up to the Buddha and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vacchagotto paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side and said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bho gotama, atthattā”ti?</td>
+<td class="eng-col">“Master Gotama, does the self exist absolutely?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhagavā tuṇhī ahosi.</td>
+<td class="eng-col">But when he said this, the Buddha kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho gotama, natthattā”ti?</td>
+<td class="eng-col">“Then does the self not exist absolutely?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho bhagavā tuṇhī ahosi.</td>
+<td class="eng-col">But for a second time the Buddha kept silent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako uṭṭhāyāsanā pakkāmi.</td>
+<td class="eng-col">Then the wanderer Vacchagotta got up from his seat and left.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā ānando acirapakkante vacchagotte paribbājake bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  And then, not long after Vacchagotta had left, Venerable Ānanda said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho, bhante, bhagavā vacchagottassa paribbājakassa pañhaṃ puṭṭho na byākāsī”ti?</td>
+<td class="eng-col">“Sir, why didn’t you answer Vacchagotta’s question?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahañcānanda, vacchagottassa paribbājakassa ‘atthattā’ti puṭṭho samāno ‘atthattā’ti byākareyyaṃ, ye te, ānanda, samaṇabrāhmaṇā sassatavādā tesametaṃ saddhiṃ abhavissa.</td>
+<td class="eng-col">“Ānanda, when Vacchagotta asked me whether the self exists absolutely, if I had answered that ‘the self exists absolutely’ I would have been siding with the ascetics and brahmins who are eternalists.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañcānanda, vacchagottassa paribbājakassa ‘natthattā’ti puṭṭho samāno ‘natthattā’ti byākareyyaṃ, ye te, ānanda, samaṇabrāhmaṇā ucchedavādā tesametaṃ saddhiṃ abhavissa.</td>
+<td class="eng-col">When Vacchagotta asked me whether the self does not exist absolutely, if I had answered that ‘the self does not exist absolutely’ I would have been siding with the ascetics and brahmins who are annihilationists.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañcānanda, vacchagottassa paribbājakassa ‘atthattā’ti puṭṭho samāno ‘atthattā’ti byākareyyaṃ, api nu me taṃ, ānanda, anulomaṃ abhavissa ñāṇassa uppādāya:</td>
+<td class="eng-col">When Vacchagotta asked me whether the self exists absolutely, if I had answered that ‘the self exists absolutely’ would that have helped give rise to the knowledge that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sabbe dhammā anattā’”ti?</td>
+<td class="eng-col">all things are not-self?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahañcānanda, vacchagottassa paribbājakassa ‘natthattā’ti puṭṭho samāno ‘natthattā’ti byākareyyaṃ, sammūḷhassa, ānanda, vacchagottassa paribbājakassa bhiyyo sammohāya abhavissa:</td>
+<td class="eng-col">“When Vacchagotta asked me whether the self does not exist absolutely, if I had answered that ‘the self does not exist absolutely’, Vacchagotta—who is already confused—would have got even more confused, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahuvā me nūna pubbe attā, so etarahi natthī’”ti.</td>
+<td class="eng-col">‘It seems that the self that I once had no longer exists.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="44.11" id="44.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 44.11 Sabhiyakaccāna: With Sabhiya Kaccāna</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Sabhiyakaccānasutta</td>
+<td class="eng-col">11. With Sabhiya Kaccāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā sabhiyo kaccāno ñātike viharati giñjakāvasathe.</td>
+<td class="eng-col"> At one time Venerable Sabhiya Kaccāna was staying at Nādika in the brick house.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vacchagotto paribbājako yenāyasmā sabhiyo kaccāno tenupasaṅkami; upasaṅkamitvā āyasmatā sabhiyena kaccānena saddhiṃ sammodi.</td>
+<td class="eng-col">Then the wanderer Vacchagotta went up to him, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho vacchagotto paribbājako āyasmantaṃ sabhiyaṃ kaccānaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side, and said to Sabhiya Kaccāna:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu kho bho, kaccāna, hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">“Master Kaccāna, does a Realized One exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā:</td>
+<td class="eng-col">“Vaccha, this has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho kaccāna, na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">“Well then, does a Realized One not exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col">“This too has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, bho kaccāna, hoti ca na ca hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">  “Well then, does a Realized One both exist and not exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Abyākataṃ kho etaṃ, vaccha, bhagavatā:</td>
+<td class="eng-col">“This has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kiṃ pana, bho kaccāna, neva hoti na na hoti tathāgato paraṃ maraṇā”ti?</td>
+<td class="eng-col">“Well then, does a Realized One neither exist nor not exist after death?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Etampi kho, vaccha, abyākataṃ bhagavatā:</td>
+<td class="eng-col">“This too has not been declared by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Kiṃ nu kho, bho kaccāna, hoti tathāgato paraṃ maraṇā’ti, iti puṭṭho samāno:</td>
+<td class="eng-col"> “Master Kaccāna, when asked these questions, you say that this has not been declared by the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, vaccha, bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ pana, bho kaccāna, na hoti tathāgato paraṃ maraṇā’ti, iti puṭṭho samāno:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, vaccha, bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ nu kho, bho kaccāna, hoti ca na ca hoti tathāgato paraṃ maraṇā’ti, iti puṭṭho samāno:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘abyākataṃ kho etaṃ, vaccha, bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti ca na ca hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ pana, bho kaccāna, neva hoti na na hoti tathāgato paraṃ maraṇā’ti, iti puṭṭho samāno:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etampi kho, vaccha, abyākataṃ bhagavatā—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">neva hoti na na hoti tathāgato paraṃ maraṇā’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, bho kaccāna, hetu, ko paccayo, yenetaṃ abyākataṃ samaṇena gotamenā”ti?</td>
+<td class="eng-col">What’s the cause, what’s the reason why this has not been declared by the Buddha?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yo ca, vaccha, hetu, yo ca paccayo paññāpanāya rūpīti vā arūpīti vā saññīti vā asaññīti vā nevasaññīnāsaññīti vā, so ca hetu, so ca paccayo sabbena sabbaṃ sabbathā sabbaṃ aparisesaṃ nirujjheyya.</td>
+<td class="eng-col">“In order to describe him as ‘possessing form’ or ‘formless’ or ‘percipient’ or ‘non-percipient’ or ‘neither percipient nor non-percipient’, there must be some cause or reason for doing so. But if that cause and reason were to totally and utterly cease without anything left over,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kena naṃ paññāpayamāno paññāpeyya rūpīti vā arūpīti vā saññīti vā asaññīti vā nevasaññīnāsaññīti vā”ti.</td>
+<td class="eng-col">how could you describe him in any such terms?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kīvaciraṃ pabbajitosi, bho kaccānā”ti?</td>
+<td class="eng-col">“Master Kaccāna, how long has it been since you went forth?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Naciraṃ, āvuso, tīṇi vassānī”ti.</td>
+<td class="eng-col">“Not long, reverend: three years.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yassapassa, āvuso, etamettakena ettakameva tampassa bahu, ko pana vādo evaṃ abhikkante”ti.</td>
+<td class="eng-col">“Well, you’ve learned a lot already; and who can say what lies ahead!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abyākatasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on undeclared questions are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saḷāyatanavaggasaṃyuttapāḷi niṭṭhitā.</td>
+<td class="eng-col">The Book of the Aggregates is finished.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="..5.."></div> <div class="end-of-section" title="end of section [44..1.. - SN 44 vagga 1 Abyākata: The Undeclared Points]
+end of section [44.11 - SN 44.11 Sabhiyakaccāna: With Sabhiya Kaccāna]"><small><i>end of section [44..1.. - SN 44 vagga 1 Abyākata: The Undeclared Points]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="l24h-12478a62cd" id="l24h-12478a62cd"><div class="l24-acc-summary"><h1 class="l24-acc-heading"><abbr title="..5.. - Mahā-vaggo: great chapter (5 of 5)">§</abbr> – Mahā-vaggo: great chapter (5 of 5)</h1></div></div>
+<a href="../../../sn/esq/frn/index.html#45">SN‍-q <sup>45</sup></a> - SN 45 Magga Saṃyutta: Connected Discourses on the Path<br/>
+<a href="../../../sn/esq/frn/index.html#46">SN‍-q <sup>46</sup></a> - SN 46 Bojjhaṅga Saṃyutta: Connected Discourses on the Factors of Enlightenment<br/>
+<a href="../../../sn/esq/frn/index.html#47">SN‍-q <sup>47</sup></a> - SN 47 Satipaṭṭhāna Saṃyutta: Connected Discourses on the Foundations of Mindfulness<br/>
+<a href="../../../sn/esq/frn/index.html#48">SN‍-q <sup>48</sup></a> - SN 48 Indriya Saṃyutta: Connected Discourses on the Faculties<br/>
+<a href="../../../sn/esq/frn/index.html#49">SN‍-q <sup>49</sup></a> - SN 49 Sammappadhāna Saṃyutta: Connected Discourses on the Right Strivings<br/>
+<a href="../../../sn/esq/frn/index.html#50">SN‍-q <sup>50</sup></a> - SN 50 Bala Saṃyutta: Connected Discourses on the Powers<br/>
+<a href="../../../sn/esq/frn/index.html#51">SN‍-q <sup>51</sup></a> - SN 51 Iddhipāda Saṃyutta: Connected Discourses on the Bases for Spiritual Power<br/>
+<a href="../../../sn/esq/frn/index.html#52">SN‍-q <sup>52</sup></a> - SN 52 Anuruddha Saṃyutta: Connected Discourses with Anuruddha<br/>
+<a href="../../../sn/esq/frn/index.html#53">SN‍-q <sup>53</sup></a> - SN 53 Jhāna Saṃyutta: Connected Discourses on the Jhānas<br/>
+<a href="../../../sn/esq/frn/index.html#54">SN‍-q <sup>54</sup></a> - SN 54 Ānāpāna Saṃyutta: Connected Discourses on Breathing<br/>
+<a href="../../../sn/esq/frn/index.html#55">SN‍-q <sup>55</sup></a> - SN 55 Sotāpatti Saṃyutta: Connected Discourses on Stream-Entry<br/>
+<a href="../../../sn/esq/frn/index.html#56">SN‍-q <sup>56</sup></a> - SN 56 Sacca Saṃyutta: Connected Discourses on the Truths<br/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

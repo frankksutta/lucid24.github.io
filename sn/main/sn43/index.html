@@ -1,0 +1,2599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#43" title="43 - SN 43 Asaṅkhata Saṃyutta: Connected Discourses on the Unconditioned">SN 43 Asaṅkhata</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#43..1.." title="43..1.. - SN 43 vagga 1 Paṭhama: first (chapter)">v1 Paṭhama</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.1" title="43.1 - SN 43.1 Kāyagatāsati: rememberfulness of the Body">43.1 Kāyagatāsati</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.2" title="43.2 - SN 43.2 Samathavipassanā: Serenity and Discernment">43.2 Samathavipassanā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.3" title="43.3 - SN 43.3 Savitakkasavicāra: directing-thought and evaluation">43.3 Savitakkasavicāra</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.4" title="43.4 - SN 43.4 Suññatasamādhi: Emptiness undistractible-lucidity">43.4 Suññatasamādhi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.5" title="43.5 - SN 43.5 Satipaṭṭhāna: rememberfulness Meditation">43.5 Satipaṭṭhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.6" title="43.6 - SN 43.6 Samma-p-padhāna-: Right Efforts">43.6 Samma-p-padhāna-</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.7" title="43.7 - SN 43.7 Iddhipāda: Bases of Psychic Power">43.7 Iddhipāda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.8" title="43.8 - SN 43.8 Indriya: Faculties">43.8 Indriya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.9" title="43.9 - SN 43.9 Bala: Powers">43.9 Bala</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.10" title="43.10 - SN 43.10 Bojjhaṅga: Awakening Factors">43.10 Bojjhaṅga</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.11" title="43.11 - SN 43.11 Maggaṅga: The Path">43.11 Maggaṅga</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#43..2.." title="43..2.. - SN 43 vagga 2 Dutiya: The Second Chapter">v2 Dutiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.12" title="43.12 - SN 43.12 Asaṅkhata: The Unconditioned">43.12 Asaṅkhata</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.13" title="43.13 - SN 43.13 Anata: Uninclined">43.13 Anata</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#43.44" title="43.44 - SN 43.44 Parāyana: The Haven">43.44 Parāyana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="43" id="43"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 43 Asaṅkhata Saṃyutta: Connected Discourses on the Unconditioned</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1L3Vui0dsmwrR3zf676W4dwm7NqW0WPKT&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 43</td>
+<td class="eng-col">Linked Discourses 43</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h1" data-l24-acc-id="43..1.." id="43..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="43..1.. - SN 43 vagga 1 Paṭhama: first (chapter)">§</abbr> – SN 43 vagga 1 Paṭhama: first (chapter)</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3f46946e2c"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.1">43.1 - SN 43.1 Kāyagatāsati: rememberfulness of the Body</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-60175d3732"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-9384060b47"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.2">43.2 - SN 43.2 Samathavipassanā: Serenity and Discernment</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-161f795f5b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-2">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-286a24d431"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.3">43.3 - SN 43.3 Savitakkasavicāra: directing-thought and evaluation</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-0973550179"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-3">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-c9024aae34"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.4">43.4 - SN 43.4 Suññatasamādhi: Emptiness undistractible-lucidity</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-471d4cd159"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-4">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-d1c27a4059"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.5">43.5 - SN 43.5 Satipaṭṭhāna: rememberfulness Meditation</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-6c9239879f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-5">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-050718e1a0"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.6">43.6 - SN 43.6 Samma-p-padhāna-: Right Efforts</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-ce9f8e4a07"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-6">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-5cc85a9492"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.7">43.7 - SN 43.7 Iddhipāda: Bases of Psychic Power</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-b9b20c646c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-7">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-fcf19ce917"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.8">43.8 - SN 43.8 Indriya: Faculties</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-b544f84baa"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-8">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-7c4eb1cc02"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.9">43.9 - SN 43.9 Bala: Powers</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-7f38167b32"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-9">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-540ed8f8ce"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.10">43.10 - SN 43.10 Bojjhaṅga: Awakening Factors</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-4d8e48f3eb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-10">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-bd96f7bdba"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.11">43.11 - SN 43.11 Maggaṅga: The Path</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-322957bbda"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-11">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamavagga</td>
+<td class="eng-col">1. first (chapter)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.1" id="43.1"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.1 Kāyagatāsati: rememberfulness of the Body</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-aa1826010b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Kāyagatāsatisutta</td>
+<td class="eng-col">1. rememberfulness of the Body</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Asaṅkhatañca vo, bhikkhave, desessāmi asaṅkhatagāmiñca maggaṃ.</td>
+<td class="eng-col">“monks, I will teach you the unconditioned and the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col">Listen …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, asaṅkhataṃ?</td>
+<td class="eng-col">And what is the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo—</td>
+<td class="eng-col">The ending of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ vuccati, bhikkhave, asaṅkhataṃ.</td>
+<td class="eng-col">This is called the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col">And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāyagatāsati.</td>
+<td class="eng-col">rememberfulness of the body.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo.</td>
+<td class="eng-col">This is called the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6" id="l24h-2ea442b1f6"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+<!--  block8-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Iti kho, bhikkhave,</div> </td>
+<td>So, monks,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desitaṃ vo mayā a-saṅkhataṃ,</div> </td>
+<td>I’ve taught you the un-conditioned (and)    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desito a-saṅkhata-gāmi-maggo.</div> </td>
+<td>I’ve taught you the path that leads to the unconditioned.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Yaṃ, bhikkhave, satthārā karaṇīyaṃ</div> </td>
+<td>Monks, (what a) teacher should-do    </td>
+</tr>
+<tr>
+<td><div class="lan1n">sāvakānaṃ hitesinā anukampakena anukampaṃ upādāya,</div> </td>
+<td>(for the) disciples, out of compassion,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">kataṃ vo taṃ mayā.</div> </td>
+<td>done that I have.    </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.2" id="43.2"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.2 Samathavipassanā: Serenity and Discernment</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-68958b96a4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-2">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Samathavipassanāsutta</td>
+<td class="eng-col">2. Serenity and Discernment</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Asaṅkhatañca vo, bhikkhave, desessāmi asaṅkhatagāmiñca maggaṃ.</td>
+<td class="eng-col">  “monks, I will teach you the unconditioned and the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col">Listen …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, asaṅkhataṃ?</td>
+<td class="eng-col">And what is the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo—</td>
+<td class="eng-col">The ending of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ vuccati, bhikkhave, asaṅkhataṃ.</td>
+<td class="eng-col">This is called the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col">And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samatho ca vipassanā ca.</td>
+<td class="eng-col">Serenity and discernment.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">This is called the path that leads to the unconditioned. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-2" id="l24h-2ea442b1f6-2"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+<!--  block8-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Iti kho, bhikkhave,</div> </td>
+<td>So, monks,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desitaṃ vo mayā a-saṅkhataṃ,</div> </td>
+<td>I’ve taught you the un-conditioned (and)    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desito a-saṅkhata-gāmi-maggo.</div> </td>
+<td>I’ve taught you the path that leads to the unconditioned.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Yaṃ, bhikkhave, satthārā karaṇīyaṃ</div> </td>
+<td>Monks, (what a) teacher should-do    </td>
+</tr>
+<tr>
+<td><div class="lan1n">sāvakānaṃ hitesinā anukampakena anukampaṃ upādāya,</div> </td>
+<td>(for the) disciples, out of compassion,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">kataṃ vo taṃ mayā.</div> </td>
+<td>done that I have.    </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.3" id="43.3"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.3 Savitakkasavicāra: directing-thought and evaluation</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-f28ef6e251"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-3">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">3. Savitakkasavicārasutta</td>
+<td class="eng-col">3. directing-thought and evaluation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sa-vitakka-sa-vicāro samādhi,</td>
+<td class="eng-col">with directed-thought, with evaluation, (in the) undistractible-lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-vitakka-vicāra-matto samādhi,</td>
+<td class="eng-col">without directed-thought, with some evaluation (in the) undistractible-lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-vitakka-a-vicāro samādhi—</td>
+<td class="eng-col">without directed-thought, without evaluation (in the) undistractible-lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">this (is) called, monks, un-conditioned-path.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-3" id="l24h-2ea442b1f6-3"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+<!--  block9-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.4" id="43.4"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.4 Suññatasamādhi: Emptiness undistractible-lucidity</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-bec832ca54"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-4">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">4. Suññatasamādhisutta</td>
+<td class="eng-col">4. Emptiness undistractible-lucidity</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suññato samādhi, animitto samādhi, appaṇihito samādhi—ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">Emptiness undistractible-lucidity; signless undistractible-lucidity; undirected undistractible-lucidity. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-4" id="l24h-2ea442b1f6-4"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+<!--  block9-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.5" id="43.5"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.5 Satipaṭṭhāna: rememberfulness Meditation</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-8968c0834f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-5">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">5. Satipaṭṭhānasutta</td>
+<td class="eng-col">5. rememberfulness Meditation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāro satipaṭṭhānā. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">The four kinds of rememberfulness meditation. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-5" id="l24h-2ea442b1f6-5"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+<!--  block9-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.6" id="43.6"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.6 Samma-p-padhāna-: Right Efforts</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-6d74042176"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-6">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">6. Samma-p-padhāna-sutta</td>
+<td class="eng-col">6. Right Efforts</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāro sammappadhānā. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">The four right efforts. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-6" id="l24h-2ea442b1f6-6"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+<!--  block9-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.7" id="43.7"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.7 Iddhipāda: Bases of Psychic Power</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-b275a21ba1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-7">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">7. Iddhipādasutta</td>
+<td class="eng-col">7. Bases of Psychic Power</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāro iddhipādā. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">The four bases of psychic power. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-7" id="l24h-2ea442b1f6-7"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+<!--  block9-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.8" id="43.8"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.8 Indriya: Faculties</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-8db070856b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-8">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">8. Indriyasutta</td>
+<td class="eng-col">8. Faculties</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col">  “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pañcindriyāni. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">The five faculties. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-8" id="l24h-2ea442b1f6-8"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+(… here are roots of trees… do jhāna… )<br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.9" id="43.9"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.9 Bala: Powers</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-5d2da052ff"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-9">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">9. Balasutta</td>
+<td class="eng-col">9. Powers</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pañca balāni. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">The five powers. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-9" id="l24h-2ea442b1f6-9"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+(… here are roots of trees… do jhāna… )<br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.10" id="43.10"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.10 Bojjhaṅga: Awakening Factors</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-ab9621c693"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-10">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">10. Bojjhaṅgasutta</td>
+<td class="eng-col">10. Awakening Factors</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Satta bojjhaṅgā. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe ….</td>
+<td class="eng-col">The seven awakening factors. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-10" id="l24h-2ea442b1f6-10"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+(… what a teacher should do out of compassion …)<br/>
+(… here are roots of trees… do jhāna… )<br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.11" id="43.11"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.11 Maggaṅga: The Path</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-37b7e2b021"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-11">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">11. Maggaṅgasutta</td>
+<td class="eng-col">11. The Path</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"> “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ariyo aṭṭhaṅgiko maggo.</td>
+<td class="eng-col">The noble eightfold path.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo.</td>
+<td class="eng-col">This is called the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-11" id="l24h-2ea442b1f6-11"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+<!--  block8-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Iti kho, bhikkhave,</div> </td>
+<td>So, monks,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desitaṃ vo mayā a-saṅkhataṃ,</div> </td>
+<td>I’ve taught you the un-conditioned (and)    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desito a-saṅkhata-gāmi-maggo.</div> </td>
+<td>I’ve taught you the path that leads to the unconditioned.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Yaṃ, bhikkhave, satthārā karaṇīyaṃ</div> </td>
+<td>Monks, (what a) teacher should-do    </td>
+</tr>
+<tr>
+<td><div class="lan1n">sāvakānaṃ hitesinā anukampakena anukampaṃ upādāya,</div> </td>
+<td>(for the) disciples, out of compassion,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">kataṃ vo taṃ mayā.</div> </td>
+<td>done that I have.    </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<div id="43..2.."></div> <div class="end-of-section" title="end of section [43..1.. - SN 43 vagga 1 Paṭhama: first (chapter)]"><small><i>end of section [43..1.. - SN 43 vagga 1 Paṭhama: first (chapter)]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-cb5409fdfb" id="l24h-cb5409fdfb"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="43..2.. - SN 43 vagga 2 Dutiya: The Second Chapter">§</abbr> – SN 43 vagga 2 Dutiya: The Second Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-fc929e73aa"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#43.12">43.12 - SN 43.12 Asaṅkhata: The Unconditioned</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3930778f2e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-12">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-89b76732ae"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-4054c1e365">43.13 - SN 43.13 Anata: Uninclined</a></li><li class="l24-toc-li" data-l24-node-id="n-ae01415b62"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#l24h-d9eed0284e">43.44 - SN 43.44 Parāyana: The Haven</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-228fb0f7be"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-13">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyavagga</td>
+<td class="eng-col">2. The Second Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+Same as 11 suttas in Vagga 1, and then repeats it for other synonyms for nirvana besides a-sankhata (un-conditioned)<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="43.12" id="43.12"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.12 Asaṅkhata: The Unconditioned</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-ada40ed554"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-12">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">12. Asaṅkhatasutta</td>
+<td class="eng-col">12. The Unconditioned</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Asaṅkhatañca vo, bhikkhave, desessāmi asaṅkhatagāmiñca maggaṃ.</td>
+<td class="eng-col">  “monks, I will teach you the unconditioned and the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col">Listen …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, asaṅkhataṃ?</td>
+<td class="eng-col">And what is the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo—</td>
+<td class="eng-col">The ending of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ vuccati, bhikkhave, asaṅkhataṃ.</td>
+<td class="eng-col">This is called the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col">And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samatho.</td>
+<td class="eng-col">Serenity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo.</td>
+<td class="eng-col">This is called the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-12" id="l24h-2ea442b1f6-12"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+<!--  block8-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Iti kho, bhikkhave,</div> </td>
+<td>So, monks,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desitaṃ vo mayā a-saṅkhataṃ,</div> </td>
+<td>I’ve taught you the un-conditioned (and)    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desito a-saṅkhata-gāmi-maggo.</div> </td>
+<td>I’ve taught you the path that leads to the unconditioned.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Yaṃ, bhikkhave, satthārā karaṇīyaṃ</div> </td>
+<td>Monks, (what a) teacher should-do    </td>
+</tr>
+<tr>
+<td><div class="lan1n">sāvakānaṃ hitesinā anukampakena anukampaṃ upādāya,</div> </td>
+<td>(for the) disciples, out of compassion,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">kataṃ vo taṃ mayā.</div> </td>
+<td>done that I have.    </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Asaṅkhatañca vo, bhikkhave, desessāmi asaṅkhatagāmiñca maggaṃ.</td>
+<td class="eng-col"> “monks, I will teach you the unconditioned and the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col">Listen …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, asaṅkhataṃ?</td>
+<td class="eng-col">And what is the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo—</td>
+<td class="eng-col">The ending of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ vuccati, bhikkhave, asaṅkhataṃ.</td>
+<td class="eng-col">This is called the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col">And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vipassanā.</td>
+<td class="eng-col">Discernment.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo.</td>
+<td class="eng-col">This is called the path that leads to the unconditioned. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, desitaṃ vo mayā asaṅkhataṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vo amhākaṃ anusāsanīti. (1.2)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col">  “And what is the path that leads to the unconditioned?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Savitakko savicāro samādhi.</td>
+<td class="eng-col">undistractible-lucidity with directing-thought and evaluation. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Avitakko vicāramatto samādhi.</td>
+<td class="eng-col">undistractible-lucidity without directing-thought, but just evaluation. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Avitakko avicāro samādhi. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.3–5.)</td>
+<td class="eng-col">undistractible-lucidity without directing-thought or evaluation. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suññato samādhi.</td>
+<td class="eng-col">Emptiness undistractible-lucidity. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Animitto samādhi.</td>
+<td class="eng-col">Signless undistractible-lucidity. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appaṇihito samādhi. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.6–8.)</td>
+<td class="eng-col">Undirected undistractible-lucidity. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">A monk meditates by observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu vedanāsu vedanānupassī viharati … pe …</td>
+<td class="eng-col">A monk meditates by observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu citte cittānupassī viharati … pe …</td>
+<td class="eng-col">A monk meditates by observing an aspect of the mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu dhammesu dhammānupassī viharati … pe … ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.9–12.)</td>
+<td class="eng-col">A monk meditates by observing an aspect of principles …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu anuppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ anuppādāya chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati.</td>
+<td class="eng-col">A monk generates enthusiasm, tries, makes an effort, exerts the mind, and strives so that bad, unskillful qualities don’t arise. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu uppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ pahānāya chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati.</td>
+<td class="eng-col">A monk generates enthusiasm, tries, makes an effort, exerts the mind, and strives so that bad, unskillful qualities are given up. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu anuppannānaṃ kusalānaṃ dhammānaṃ uppādāya chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati.</td>
+<td class="eng-col">A monk generates enthusiasm, tries, makes an effort, exerts the mind, and strives so that skillful qualities arise. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu uppannānaṃ kusalānaṃ dhammānaṃ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.13–16.)</td>
+<td class="eng-col">A monk generates enthusiasm, tries, makes an effort, exerts the mind, and strives so that skillful qualities that have arisen remain, are not lost, but increase, mature, and are fulfilled by development.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu chandasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">A monk develops the basis of psychic power that has undistractible-lucidity due to enthusiasm, and active effort. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu vīriyasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">A monk develops the basis of psychic power that has undistractible-lucidity due to energy …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu cittasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">undistractible-lucidity due to mental development …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu vīmaṃsasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.17–20.)</td>
+<td class="eng-col">undistractible-lucidity due to inquiry, and active effort. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu saddhindriyaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ.</td>
+<td class="eng-col">A monk develops the faculty of faith, which relies on seclusion, fading away, and cessation, and ripens as letting go. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu vīriyindriyaṃ bhāveti vivekanissitaṃ … pe …</td>
+<td class="eng-col">A monk develops the faculty of energy …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu satindriyaṃ bhāveti … pe …</td>
+<td class="eng-col">rememberfulness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu samādhindriyaṃ bhāveti … pe …</td>
+<td class="eng-col">undistractible-lucidity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu paññindriyaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.21–25.)</td>
+<td class="eng-col">wisdom, which relies on seclusion, fading away, and cessation, and ripens as letting go. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu saddhābalaṃ bhāveti vivekanissitaṃ … pe …</td>
+<td class="eng-col">A monk develops the power of faith …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu vīriyabalaṃ bhāveti … pe …</td>
+<td class="eng-col">energy …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu satibalaṃ bhāveti … pe …</td>
+<td class="eng-col">rememberfulness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu samādhibalaṃ bhāveti … pe …</td>
+<td class="eng-col">undistractible-lucidity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu paññābalaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.26–30.)</td>
+<td class="eng-col">wisdom, which relies on seclusion, fading away, and cessation, and ripens as letting go. …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu satisambojjhaṅgaṃ bhāveti vivekanissitaṃ … pe …</td>
+<td class="eng-col">A monk develops the awakening factor of rememberfulness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu dhammavicayasambojjhaṅgaṃ bhāveti … pe …</td>
+<td class="eng-col">investigation of principles …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vīriyasambojjhaṅgaṃ bhāveti … pe …</td>
+<td class="eng-col">energy …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pītisambojjhaṅgaṃ bhāveti … pe …</td>
+<td class="eng-col">rapture …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">passaddhisambojjhaṅgaṃ bhāveti … pe …</td>
+<td class="eng-col">pacification …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samādhisambojjhaṅgaṃ bhāveti … pe …</td>
+<td class="eng-col">undistractible-lucidity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsambojjhaṅgaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …. (1.31–37.)</td>
+<td class="eng-col">equanimity, which relies on seclusion, fading away, and cessation, and ripens as letting go.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ.</td>
+<td class="eng-col">A monk develops right view …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu sammāsaṅkappaṃ bhāveti … pe …</td>
+<td class="eng-col">right thought …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammāvācaṃ bhāveti … pe …</td>
+<td class="eng-col">right speech …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammākammantaṃ bhāveti … pe …</td>
+<td class="eng-col">right action …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammāājīvaṃ bhāveti … pe …</td>
+<td class="eng-col">right livelihood …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammāvāyāmaṃ bhāveti … pe …</td>
+<td class="eng-col">right effort …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammāsatiṃ bhāveti … pe …</td>
+<td class="eng-col">right rememberfulness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asaṅkhatañca vo, bhikkhave, desessāmi asaṅkhatagāmiñca maggaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, asaṅkhataṃ … pe …?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, asaṅkhatagāmimaggo?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu sammāsamādhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ.</td>
+<td class="eng-col">right undistractible-lucidity, which relies on seclusion, fading away, and cessation, and ripens as letting go.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo.</td>
+<td class="eng-col">This is called the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, desitaṃ vo mayā asaṅkhataṃ, desito asaṅkhatagāmimaggo.</td>
+<td class="eng-col">So, monks, I’ve taught you the unconditioned and the path that leads to the unconditioned.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ, bhikkhave, satthārā karaṇīyaṃ sāvakānaṃ hitesinā anukampakena anukampaṃ upādāya, kataṃ vo taṃ mayā.</td>
+<td class="eng-col">Out of compassion, I’ve done what a teacher should do who wants what’s best for their disciples.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni. Jhāyatha, bhikkhave, mā pamādattha; mā pacchā vippaṭisārino ahuvattha. Ayaṃ vo amhākaṃ anusāsanī”ti. (1.38–45)</td>
+<td class="eng-col">Here are these roots of trees, and here are these empty huts. Practice jhāna, monks! Don’t be negligent! Don’t regret it later! This is my instruction to you.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="43.13"></div> <div class="end-of-section" title="end of section [43.12 - SN 43.12 Asaṅkhata: The Unconditioned]
+end of section [(refrain: do Jhāna! Dont’ be heedless!)]"><small><i>end of section [43.12 - SN 43.12 Asaṅkhata: The Unconditioned]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-4054c1e365" id="l24h-4054c1e365"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 43.13 Anata: Uninclined</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Anatasutta</td>
+<td class="eng-col">13. Uninclined</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anatañca vo, bhikkhave, desessāmi, anatagāmiñca maggaṃ.</td>
+<td class="eng-col"> “monks, I will teach you the uninclined …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, anataṃ … pe …”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Yathā asaṅkhataṃ tathā vitthāretabbaṃ.) (2)</td>
+<td class="eng-col">(This should be expanded in detail as with the unconditioned in the previous chapter.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">14–​43. Anāsavādisutta</td>
+<td class="eng-col">14–​43. Undefiled, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anāsavañca vo, bhikkhave, desessāmi anāsavagāmiñca maggaṃ.</td>
+<td class="eng-col">  “monks, I will teach you the undefiled …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, anāsavaṃ … pe …. (3)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saccañca vo, bhikkhave, desessāmi saccagāmiñca maggaṃ.</td>
+<td class="eng-col"> the truth …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, saccaṃ … pe …. (4)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pārañca vo, bhikkhave, desessāmi pāragāmiñca maggaṃ.</td>
+<td class="eng-col"> the far shore …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, pāraṃ … pe …. (5)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nipuṇañca vo, bhikkhave, desessāmi nipuṇagāmiñca maggaṃ.</td>
+<td class="eng-col"> the subtle …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, nipuṇaṃ … pe …. (6)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sududdasañca vo, bhikkhave, desessāmi sududdasagāmiñca maggaṃ.</td>
+<td class="eng-col"> the very hard to see …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, sududdasaṃ … pe …. (7)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ajajjarañca vo, bhikkhave, desessāmi ajajjaragāmiñca maggaṃ.</td>
+<td class="eng-col"> the unaging …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, ajajjaraṃ … pe …. (8)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dhuvañca vo, bhikkhave, desessāmi dhuvagāmiñca maggaṃ.</td>
+<td class="eng-col">  the constant …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, dhuvaṃ … pe …. (9)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Apalokitañca vo, bhikkhave, desessāmi apalokitagāmiñca maggaṃ.</td>
+<td class="eng-col"> the not falling apart …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, apalokitaṃ … pe …. (10)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Anidassanañca vo, bhikkhave, desessāmi anidassanagāmiñca maggaṃ.</td>
+<td class="eng-col"> the invisible …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, anidassanaṃ … pe …. (11)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nippapañcañca vo, bhikkhave, desessāmi nippapañcagāmiñca maggaṃ.</td>
+<td class="eng-col"> the unproliferated …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, nippapañcaṃ … pe …? (12)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Santañca vo, bhikkhave, desessāmi santagāmiñca maggaṃ.</td>
+<td class="eng-col"> the peaceful …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, santaṃ … pe …. (13)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Amatañca vo, bhikkhave, desessāmi amatagāmiñca maggaṃ.</td>
+<td class="eng-col"> the deathless …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, amataṃ … pe …. (14)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Paṇītañca vo, bhikkhave, desessāmi paṇītagāmiñca maggaṃ.</td>
+<td class="eng-col"> the sublime …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, paṇītaṃ … pe …. (15)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sivañca vo, bhikkhave, desessāmi sivagāmiñca maggaṃ.</td>
+<td class="eng-col"> the pleasureful …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, sivaṃ … pe …. (16)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Khemañca vo, bhikkhave, desessāmi khemagāmiñca maggaṃ.</td>
+<td class="eng-col">  the sanctuary …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, khemaṃ … pe …. (17)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṇhākkhayañca vo, bhikkhave, desessāmi taṇhākkhayagāmiñca maggaṃ.</td>
+<td class="eng-col"> the ending of craving …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, taṇhākkhayaṃ … pe …? (18)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Acchariyañca vo, bhikkhave, desessāmi acchariyagāmiñca maggaṃ.</td>
+<td class="eng-col"> the incredible …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, acchariyaṃ … pe …. (19)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abbhutañca vo, bhikkhave, desessāmi abbhutagāmiñca maggaṃ.</td>
+<td class="eng-col"> the amazing …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, abbhutaṃ … pe …. (20)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Anītikañca vo, bhikkhave, desessāmi anītikagāmiñca maggaṃ.</td>
+<td class="eng-col"> the untroubled …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, anītikaṃ … pe …. (21)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Anītikadhammañca vo, bhikkhave, desessāmi anītikadhammagāmiñca maggaṃ.</td>
+<td class="eng-col"> the not liable to trouble …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, anītikadhammaṃ … pe …. (22)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nibbānañca vo, bhikkhave, desessāmi nibbānagāmiñca maggaṃ.</td>
+<td class="eng-col"> nirvana …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, nibbānaṃ … pe …. (23)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abyābajjhañca vo, bhikkhave, desessāmi abyābajjhagāmiñca maggaṃ.</td>
+<td class="eng-col"> the unafflicted …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, abyābajjhaṃ … pe …. (24)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Virāgañca vo, bhikkhave, desessāmi virāgagāmiñca maggaṃ.</td>
+<td class="eng-col"> dispassion …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, virāgo … pe …? (25)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Suddhiñca vo, bhikkhave, desessāmi suddhigāmiñca maggaṃ.</td>
+<td class="eng-col">  purity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamā ca, bhikkhave, suddhi … pe …. (26)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Muttiñca vo, bhikkhave, desessāmi muttigāmiñca maggaṃ.</td>
+<td class="eng-col"> freedom …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamā ca, bhikkhave, mutti … pe …. (27)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Anālayañca vo, bhikkhave, desessāmi anālayagāmiñca maggaṃ.</td>
+<td class="eng-col"> not clinging …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamo ca, bhikkhave, anālayo … pe …. (28)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dīpañca vo, bhikkhave, desessāmi dīpagāmiñca maggaṃ.</td>
+<td class="eng-col"> the island …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, dīpaṃ … pe …. (29)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Leṇañca vo, bhikkhave, desessāmi leṇagāmiñca maggaṃ.</td>
+<td class="eng-col"> the protection …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, leṇaṃ … pe …. (30)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tāṇañca vo, bhikkhave, desessāmi tāṇagāmiñca maggaṃ.</td>
+<td class="eng-col"> the shelter …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, tāṇaṃ … pe …. (31)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saraṇañca vo, bhikkhave, desessāmi saraṇagāmiñca maggaṃ.</td>
+<td class="eng-col"> the refuge …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha. Katamañca, bhikkhave, saraṇaṃ … pe …. (32)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="43.44"></div> <div class="end-of-section" title="end of section [43.13 - SN 43.13 Anata: Uninclined]"><small><i>end of section [43.13 - SN 43.13 Anata: Uninclined]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h2" data-l24-acc-id="l24h-d9eed0284e" id="l24h-d9eed0284e"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 43.44 Parāyana: The Haven</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-4d39259507"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2ea442b1f6-13">(refrain: do Jhāna! Dont’ be heedless!)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">44. Parāyanasutta</td>
+<td class="eng-col">44. The Haven</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Parāyanañca vo, bhikkhave, desessāmi parāyanagāmiñca maggaṃ.</td>
+<td class="eng-col">  “monks, I will teach you the haven and the path that leads to the haven.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇātha.</td>
+<td class="eng-col">Listen …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca, bhikkhave, parāyanaṃ?</td>
+<td class="eng-col">And what is the haven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo—</td>
+<td class="eng-col">The ending of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idaṃ vuccati, bhikkhave, parāyanaṃ.</td>
+<td class="eng-col">This is called the haven.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, bhikkhave, parāyanagāmī maggo?</td>
+<td class="eng-col">And what is the path that leads to the haven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāyagatāsati.</td>
+<td class="eng-col">rememberfulness of the body.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ vuccati, bhikkhave, parāyanagāmimaggo.</td>
+<td class="eng-col">This is called the path that leads to the haven.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-2ea442b1f6-13" id="l24h-2ea442b1f6-13"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(refrain: do Jhāna! Dont’ be heedless!)</h4></div></div>
+<!--  block8-begin  --><table>
+<tbody><tr>
+<td><div class="lan1n">Iti kho, bhikkhave,</div> </td>
+<td>So, monks,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desitaṃ vo mayā a-saṅkhataṃ,</div> </td>
+<td>I’ve taught you the un-conditioned (and)    </td>
+</tr>
+<tr>
+<td><div class="lan1n">desito a-saṅkhata-gāmi-maggo.</div> </td>
+<td>I’ve taught you the path that leads to the unconditioned.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Yaṃ, bhikkhave, satthārā karaṇīyaṃ</div> </td>
+<td>Monks, (what a) teacher should-do    </td>
+</tr>
+<tr>
+<td><div class="lan1n">sāvakānaṃ hitesinā anukampakena anukampaṃ upādāya,</div> </td>
+<td>(for the) disciples, out of compassion,    </td>
+</tr>
+<tr>
+<td><div class="lan1n">kataṃ vo taṃ mayā.</div> </td>
+<td>done that I have.    </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><div class="lan1n">Etāni, bhikkhave, rukkha-mūlāni,</div> </td>
+<td>Here, monks, are tree-roots.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">etāni suññ'-āgārāni.</div> </td>
+<td>Here, (are these) empty-huts.    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Jhāyatha, bhikkhave,</div> </td>
+<td>(Practice) jhāna, monks!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pamādattha;</div> </td>
+<td>Don’t (be) negligent!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">mā pacchā vippaṭisārino ahuvattha.</div> </td>
+<td>Don’t later regret it!    </td>
+</tr>
+<tr>
+<td><div class="lan1n">Ayaṃ vo amhākaṃ anu-sāsanīti.</div> </td>
+<td>This is my instruction to you.”    </td>
+</tr>
+</tbody></table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">(Yathā asaṅkhataṃ tathā vitthāretabbaṃ.) (33)</td>
+<td class="eng-col">(This should be expanded as with the unconditioned.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Asaṅkhatasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on the unconditioned are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [43..2.. - SN 43 vagga 2 Dutiya: The Second Chapter]"><small><i>end of section [43..2.. - SN 43 vagga 2 Dutiya: The Second Chapter]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

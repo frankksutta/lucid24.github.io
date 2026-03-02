@@ -1,0 +1,2127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#18" title="18 - SN 18 Rāhula Saṃyutta: Connected Discourses with Rāhula">SN 18 Rāhula</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#18..1.." title="18..1.. - SN 18 vagga 1 Paṭhama: The First Chapter">v1 Paṭhama</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.1" title="18.1 - SN 18.1 Cakkhu: The Eye, Etc.">18.1 Cakkhu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.2" title="18.2 - SN 18.2 Rūpa: Sights, Etc.">18.2 Rūpa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.3" title="18.3 - SN 18.3 Viññāṇa: Consciousness">18.3 Viññāṇa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.4" title="18.4 - SN 18.4 Samphassa: Contact">18.4 Samphassa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.5" title="18.5 - SN 18.5 Vedanā: Feeling">18.5 Vedanā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.6" title="18.6 - SN 18.6 Saññā: Perceptions">18.6 Saññā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.7" title="18.7 - SN 18.7 Sañcetanā: Intention">18.7 Sañcetanā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.8" title="18.8 - SN 18.8 Taṇhā: Craving">18.8 Taṇhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.9" title="18.9 - SN 18.9 Dhātu: Elements">18.9 Dhātu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.10" title="18.10 - SN 18.10 Khandha: The Aggregates">18.10 Khandha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#18..2.." title="18..2.. - SN 18 vagga 2 Dutiya: The Second Chapter">v2 Dutiya</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.11" title="18.11 - SN 18.11 Cakkhu: The Eye, Etc.">18.11 Cakkhu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.21" title="18.21 - SN 18.21 Anusaya: Tendency">18.21 Anusaya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.22" title="18.22 - SN 18.22 Apagata: Rid of Conceit">18.22 Apagata</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="18" id="18"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 18 Rāhula Saṃyutta: Connected Discourses with Rāhula</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1GI32zE2jLRv1agXoFjXN-aWgxg_f7bNC&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from b.sujato)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 18</td>
+<td class="eng-col">Linked Discourses 18</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h1" data-l24-acc-id="18..1.." id="18..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="18..1.. - SN 18 vagga 1 Paṭhama: The First Chapter">§</abbr> – SN 18 vagga 1 Paṭhama: The First Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-c13253a2c7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.1">18.1 - SN 18.1 Cakkhu: The Eye, Etc.</a></li><li class="l24-toc-li" data-l24-node-id="n-6f1ab97a7c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-9312d9b3e7">18.2 - SN 18.2 Rūpa: Sights, Etc.</a></li><li class="l24-toc-li" data-l24-node-id="n-4f6fc1684f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.3">18.3 - SN 18.3 Viññāṇa: Consciousness</a></li><li class="l24-toc-li" data-l24-node-id="n-c30d977199"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.4">18.4 - SN 18.4 Samphassa: Contact</a></li><li class="l24-toc-li" data-l24-node-id="n-a861a9a5a3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.5">18.5 - SN 18.5 Vedanā: Feeling</a></li><li class="l24-toc-li" data-l24-node-id="n-ea9e6cf75f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.6">18.6 - SN 18.6 Saññā: Perceptions</a></li><li class="l24-toc-li" data-l24-node-id="n-cffd118f68"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.7">18.7 - SN 18.7 Sañcetanā: Intention</a></li><li class="l24-toc-li" data-l24-node-id="n-9600e67e03"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.8">18.8 - SN 18.8 Taṇhā: Craving</a></li><li class="l24-toc-li" data-l24-node-id="n-59c746a202"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.9">18.9 - SN 18.9 Dhātu: Elements</a></li><li class="l24-toc-li" data-l24-node-id="n-a6136adb8f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.10">18.10 - SN 18.10 Khandha: The Aggregates</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamavagga</td>
+<td class="eng-col">1. The First Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.1" id="18.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.1 Cakkhu: The Eye, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Cakkhusutta</td>
+<td class="eng-col">1. The Eye, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">  So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā rāhulo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā rāhulo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Rāhula went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato dhammaṃ sutvā eko vūpakaṭṭho appamatto ātāpī pahitatto vihareyyan”ti.</td>
+<td class="eng-col">“Sir, may the Buddha please teach me Dhamma in brief. When I’ve heard it, I’ll live alone, withdrawn, assiduous, ardent, and resolute.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">  “What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhuṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is the eye permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sotaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col"> “Is the ear permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe ….</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ghānaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“Is the nose permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Jivhā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">“Is the tongue permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kāyo nicco vā anicco vā”ti?</td>
+<td class="eng-col">“Is the body permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anicco, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Mano nicco vā anicco vā”ti?</td>
+<td class="eng-col">“Is the mind permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anicco, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evaṃ passaṃ, rāhula, sutavā ariyasāvako cakkhusmimpi nibbindati … pe … sotasmimpi nibbindati … ghānasmimpi nibbindati … jivhāyapi nibbindati … kāyasmimpi nibbindati … manasmimpi nibbindati;</td>
+<td class="eng-col"> “Seeing this, a learned noble disciple grows disenchanted with the eye, the ear, the nose, the tongue, the body, and the mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbindaṃ virajjati; virāgā vimuccati; vimuttasmiṃ vimuttamiti ñāṇaṃ hoti.</td>
+<td class="eng-col">Being disenchanted, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Etena peyyālena dasa suttantā kātabbā.)</td>
+<td class="eng-col">(The ten discourses of this series should be treated in the same way.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="18.2"></div> <div class="end-of-section" title="end of section [18.1 - SN 18.1 Cakkhu: The Eye, Etc.]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-9312d9b3e7" id="l24h-9312d9b3e7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.2 Rūpa: Sights, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Rūpasutta</td>
+<td class="eng-col">2. Sights, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Are sights permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddā …</td>
+<td class="eng-col">“… sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhā …</td>
+<td class="eng-col">smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasā …</td>
+<td class="eng-col">tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbā …</td>
+<td class="eng-col">touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Are thoughts permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako rūpesupi nibbindati … saddesupi nibbindati … gandhesupi nibbindati … rasesupi nibbindati … phoṭṭhabbesupi nibbindati … dhammesupi nibbindati;</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with sights, sounds, smells, tastes, touches, and thoughts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbindaṃ virajjati … pe …</td>
+<td class="eng-col">Being disenchanted, desire fades away. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.3" id="18.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.3 Viññāṇa: Consciousness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Viññāṇasutta</td>
+<td class="eng-col">3. Consciousness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhuviññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is eye consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sotaviññāṇaṃ … pe …</td>
+<td class="eng-col">“… ear consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ghānaviññāṇaṃ …</td>
+<td class="eng-col">nose consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhāviññāṇaṃ …</td>
+<td class="eng-col">tongue consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyaviññāṇaṃ …</td>
+<td class="eng-col">body consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manoviññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is mind consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako cakkhuviññāṇasmimpi nibbindati … pe … sotaviññāṇasmimpi nibbindati … ghānaviññāṇasmimpi nibbindati … jivhāviññāṇasmimpi nibbindati … kāyaviññāṇasmimpi nibbindati … manoviññāṇasmimpi nibbindati;</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with eye consciousness, ear consciousness, nose consciousness, tongue consciousness, body consciousness, and mind consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbindaṃ virajjati … pe …</td>
+<td class="eng-col">Being disenchanted, desire fades away. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.4" id="18.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.4 Samphassa: Contact</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Samphassasutta</td>
+<td class="eng-col">4. Contact</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhusamphasso nicco vā anicco vā”ti?</td>
+<td class="eng-col">Is eye contact permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anicco, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sotasamphasso … pe …</td>
+<td class="eng-col">“… ear contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ghānasamphasso …</td>
+<td class="eng-col">nose contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhāsamphasso …</td>
+<td class="eng-col">tongue contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyasamphasso …</td>
+<td class="eng-col">body contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manosamphasso nicco vā anicco vā”ti?</td>
+<td class="eng-col">Is mind contact permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anicco, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako cakkhusamphassasmimpi nibbindati … pe … sotasamphassasmimpi nibbindati … ghānasamphassasmimpi nibbindati … jivhāsamphassasmimpi nibbindati … kāyasamphassasmimpi nibbindati … manosamphassasmimpi nibbindati;</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with eye contact, ear contact, nose contact, tongue contact, body contact, and mind contact.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbindaṃ virajjati … pe …</td>
+<td class="eng-col">Being disenchanted, desire fades away. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.5" id="18.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.5 Vedanā: Feeling</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Vedanāsutta</td>
+<td class="eng-col">5. Feeling</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhusamphassajā vedanā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is feeling born of eye contact permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sotasamphassajā vedanā … pe …</td>
+<td class="eng-col">“… feeling born of ear contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ghānasamphassajā vedanā …</td>
+<td class="eng-col">feeling born of nose contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhāsamphassajā vedanā …</td>
+<td class="eng-col">feeling born of tongue contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyasamphassajā vedanā …</td>
+<td class="eng-col">feeling born of body contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manosamphassajā vedanā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is feeling born of mind contact permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako cakkhusamphassajāya vedanāyapi nibbindati … pe … sota … ghāna … jivhā … kāya … manosamphassajāya vedanāyapi nibbindati … pe …</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with feeling born of eye contact, ear contact, nose contact, tongue contact, body contact, and mind contact. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.6" id="18.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.6 Saññā: Perceptions</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Saññāsutta</td>
+<td class="eng-col">6. Perceptions</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpasaññā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is perception of sights permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saddasaññā … pe …</td>
+<td class="eng-col">“… perception of sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhasaññā …</td>
+<td class="eng-col">perception of smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasasaññā …</td>
+<td class="eng-col">perception of tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbasaññā …</td>
+<td class="eng-col">perception of touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammasaññā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is perception of thoughts permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako rūpasaññāyapi nibbindati … pe … saddasaññāyapi nibbindati … gandhasaññāyapi nibbindati … rasasaññāyapi nibbindati … phoṭṭhabbasaññāyapi nibbindati … dhammasaññāyapi nibbindati … pe …</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with the perception of sights, sounds, smells, tastes, touches, and thoughts. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.7" id="18.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.7 Sañcetanā: Intention</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Sañcetanāsutta</td>
+<td class="eng-col">7. Intention</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpasañcetanā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is intention regarding sights permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saddasañcetanā … pe …</td>
+<td class="eng-col">“… intention regarding sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhasañcetanā …</td>
+<td class="eng-col">intention regarding smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasasañcetanā …</td>
+<td class="eng-col">intention regarding tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbasañcetanā …</td>
+<td class="eng-col">intention regarding touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammasañcetanā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is intention regarding thoughts permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako rūpasañcetanāyapi nibbindati … pe … saddasañcetanāyapi nibbindati … gandhasañcetanāyapi nibbindati … rasasañcetanāyapi nibbindati … phoṭṭhabbasañcetanāyapi nibbindati … dhammasañcetanāyapi nibbindati … pe …</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with intention regarding sights, sounds, smells, tastes, touches, and thoughts. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.8" id="18.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.8 Taṇhā: Craving</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Taṇhāsutta</td>
+<td class="eng-col">8. Craving</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpataṇhā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is craving for sights permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saddataṇhā … pe …</td>
+<td class="eng-col">“… craving for sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhataṇhā …</td>
+<td class="eng-col">craving for smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasataṇhā …</td>
+<td class="eng-col">craving for tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbataṇhā …</td>
+<td class="eng-col">craving for touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammataṇhā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is craving for thoughts permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako rūpataṇhāyapi nibbindati … pe … saddataṇhāyapi nibbindati … gandhataṇhāyapi nibbindati … rasataṇhāyapi nibbindati … phoṭṭhabbataṇhāyapi nibbindati … dhammataṇhāyapi nibbindati … pe …</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with craving for sights, sounds, smells, tastes, touches, and thoughts. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.9" id="18.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.9 Dhātu: Elements</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Dhātusutta</td>
+<td class="eng-col">9. Elements</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pathavīdhātu niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is the earth element permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“āpodhātu … pe …</td>
+<td class="eng-col">“… the water element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tejodhātu …</td>
+<td class="eng-col">the fire element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vāyodhātu …</td>
+<td class="eng-col">the air element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ākāsadhātu …</td>
+<td class="eng-col">the space element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇadhātu niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Is the consciousness element permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako pathavīdhātuyāpi nibbindati … pe … āpodhātuyāpi nibbindati … tejodhātuyāpi nibbindati … vāyodhātuyāpi nibbindati … ākāsadhātuyāpi nibbindati … viññāṇadhātuyāpi nibbindati … pe …</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with the earth element, water element, fire element, air element, space element, and consciousness element …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pajānātī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.10" id="18.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.10 Khandha: The Aggregates</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Khandhasutta</td>
+<td class="eng-col">10. The Aggregates</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“vedanā … pe …</td>
+<td class="eng-col">“… feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ, rāhula, sutavā ariyasāvako rūpasmimpi nibbindati … pe … vedanāyapi nibbindati … saññāyapi nibbindati … saṅkhāresupi nibbindati … viññāṇasmimpi nibbindati;</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbindaṃ virajjati; virāgā vimuccati; vimuttasmiṃ vimuttamiti ñāṇaṃ hoti.</td>
+<td class="eng-col">Being disenchanted, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="18..2.."></div> <div class="end-of-section" title="end of section [18..1.. - SN 18 vagga 1 Paṭhama: The First Chapter]"><small><i>end of section [18..1.. - SN 18 vagga 1 Paṭhama: The First Chapter]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-9bf4b48099" id="l24h-9bf4b48099"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="18..2.. - SN 18 vagga 2 Dutiya: The Second Chapter">§</abbr> – SN 18 vagga 2 Dutiya: The Second Chapter</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-adfa31b737"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.11">18.11 - SN 18.11 Cakkhu: The Eye, Etc.</a></li><li class="l24-toc-li" data-l24-node-id="n-2d568a3a09"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7a0c44d57f">18.21 - SN 18.21 Anusaya: Tendency</a></li><li class="l24-toc-li" data-l24-node-id="n-fa242e757a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.22">18.22 - SN 18.22 Apagata: Rid of Conceit</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyavagga</td>
+<td class="eng-col">2. The Second Chapter</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.11" id="18.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.11 Cakkhu: The Eye, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Cakkhusutta</td>
+<td class="eng-col">11. The Eye, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">   So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā rāhulo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho āyasmantaṃ rāhulaṃ bhagavā etadavoca:</td>
+<td class="eng-col">Then Venerable Rāhula went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhuṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is the eye permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sotaṃ … pe …</td>
+<td class="eng-col">“… the ear …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ghānaṃ …</td>
+<td class="eng-col">the nose …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhā …</td>
+<td class="eng-col">the tongue …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyo …</td>
+<td class="eng-col">the body …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mano nicco vā anicco vā”ti?</td>
+<td class="eng-col">Is the mind permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anicco, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ passaṃ, rāhula, sutavā ariyasāvako cakkhusmimpi nibbindati … pe … sotasmimpi nibbindati … ghānasmimpi nibbindati … jivhāyapi nibbindati … kāyasmimpi nibbindati … manasmimpi nibbindati;</td>
+<td class="eng-col">“Seeing this, a learned noble disciple grows disenchanted with the eye, the ear, the nose, the tongue, the body, and the mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbindaṃ virajjati; virāgā vimuccati; vimuttasmiṃ vimuttamiti ñāṇaṃ hoti.</td>
+<td class="eng-col">Being disenchanted, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Etena peyyālena dasa suttantā kātabbā.)</td>
+<td class="eng-col">(The ten discourses of this series should be treated in the same way.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">12–​20. Rūpādisuttanavaka</td>
+<td class="eng-col">12–20. The Nine Discourses on Sights, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, rāhula,</td>
+<td class="eng-col">“What do you think, Rāhula?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpā niccā vā aniccā vā”ti?</td>
+<td class="eng-col">Are sights permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccā, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddā …</td>
+<td class="eng-col">“… sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhā …</td>
+<td class="eng-col">smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasā …</td>
+<td class="eng-col">tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbā …</td>
+<td class="eng-col">touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammā ….</td>
+<td class="eng-col">thoughts …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Cakkhuviññāṇaṃ … pe …</td>
+<td class="eng-col"> “… eye consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sotaviññāṇaṃ …</td>
+<td class="eng-col">ear consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ghānaviññāṇaṃ …</td>
+<td class="eng-col">nose consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhāviññāṇaṃ …</td>
+<td class="eng-col">tongue consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyaviññāṇaṃ …</td>
+<td class="eng-col">body consciousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manoviññāṇaṃ ….</td>
+<td class="eng-col">mind consciousness …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cakkhusamphasso … pe …</td>
+<td class="eng-col"> “… eye contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sotasamphasso …</td>
+<td class="eng-col">ear contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ghānasamphasso …</td>
+<td class="eng-col">nose contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhāsamphasso …</td>
+<td class="eng-col">tongue contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyasamphasso …</td>
+<td class="eng-col">body contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manosamphasso ….</td>
+<td class="eng-col">mind contact …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cakkhusamphassajā vedanā … pe …</td>
+<td class="eng-col"> “… feeling born of eye contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sotasamphassajā vedanā …</td>
+<td class="eng-col">feeling born of ear contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ghānasamphassajā vedanā …</td>
+<td class="eng-col">feeling born of nose contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jivhāsamphassajā vedanā …</td>
+<td class="eng-col">feeling born of tongue contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyasamphassajā vedanā …</td>
+<td class="eng-col">feeling born of body contact …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">manosamphassajā vedanā ….</td>
+<td class="eng-col">feeling born of mind contact …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rūpasaññā … pe …</td>
+<td class="eng-col"> “… perception of sights …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddasaññā …</td>
+<td class="eng-col">perception of sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhasaññā …</td>
+<td class="eng-col">perception of smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasasaññā …</td>
+<td class="eng-col">perception of tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbasaññā …</td>
+<td class="eng-col">perception of touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammasaññā ….</td>
+<td class="eng-col">perception of thoughts …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rūpasañcetanā … pe …</td>
+<td class="eng-col"> “… intention regarding sights …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddasañcetanā …</td>
+<td class="eng-col">intention regarding sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhasañcetanā …</td>
+<td class="eng-col">intention regarding smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasasañcetanā …</td>
+<td class="eng-col">intention regarding tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbasañcetanā …</td>
+<td class="eng-col">intention regarding touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammasañcetanā ….</td>
+<td class="eng-col">intention regarding thoughts …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rūpataṇhā … pe …</td>
+<td class="eng-col"> “… craving for sights …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saddataṇhā …</td>
+<td class="eng-col">craving for sounds …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhataṇhā …</td>
+<td class="eng-col">craving for smells …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rasataṇhā …</td>
+<td class="eng-col">craving for tastes …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbataṇhā …</td>
+<td class="eng-col">craving for touches …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammataṇhā ….</td>
+<td class="eng-col">craving for thoughts …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pathavīdhātu … pe …</td>
+<td class="eng-col"> “… the earth element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āpodhātu …</td>
+<td class="eng-col">the water element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tejodhātu …</td>
+<td class="eng-col">the fire element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vāyodhātu …</td>
+<td class="eng-col">the air element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ākāsadhātu …</td>
+<td class="eng-col">the space element …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇadhātu ….</td>
+<td class="eng-col">the consciousness element …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rūpaṃ … pe …</td>
+<td class="eng-col">  “… form …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanā …</td>
+<td class="eng-col">feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ passaṃ rāhula … pe …</td>
+<td class="eng-col">“Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyā’ti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="18.21"></div> <div class="end-of-section" title="end of section [18.11 - SN 18.11 Cakkhu: The Eye, Etc.]"><small><i>end of section [18.11 - SN 18.11 Cakkhu: The Eye, Etc.]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-7a0c44d57f" id="l24h-7a0c44d57f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.21 Anusaya: Tendency</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21. Anusayasutta</td>
+<td class="eng-col">21. Tendency</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ viharati.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā rāhulo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā rāhulo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Rāhula went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kathaṃ nu kho, bhante, jānato kathaṃ passato</td>
+<td class="eng-col">“Sir, how does one know and see so that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imasmiñca sa-viññāṇake kāye</td>
+<td class="eng-col">regarding one's conscious body</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahiddhā ca sabba-nimittesu</td>
+<td class="eng-col">and all external signs [of all external objects]</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṅ-kāra--</td>
+<td class="eng-col">there's no construction of "I, myself", </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">--mamaṅ-kāra--</td>
+<td class="eng-col">no construction of "my [possessions]",</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">--mān'-ānusayā na hontī”ti?</td>
+<td class="eng-col">no underlying tendency to conceit?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ kiñci, rāhula, rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ rūpaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya passati.</td>
+<td class="eng-col">“Rāhula, one truly sees any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all form—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yā kāci vedanā … pe …</td>
+<td class="eng-col">One truly sees any kind of feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā kāci saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye keci saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya passati.</td>
+<td class="eng-col">consciousness at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all consciousness—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, rāhula, jānato evaṃ passato imasmiñca saviññāṇake kāye bahiddhā ca sabbanimittesu ahaṅkāramamaṅkāramānānusayā na hontī”ti.</td>
+<td class="eng-col">That’s how to know and see so that there’s no ego, possessiveness, or underlying tendency to conceit for this conscious body and all external stimuli.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.22" id="18.22"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 18.22 Apagata: Rid of Conceit</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">22. Apagatasutta</td>
+<td class="eng-col">22. Rid of Conceit</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā rāhulo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā rāhulo bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Rāhula went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kathaṃ nu kho, bhante, jānato kathaṃ passato imasmiṃ ca saviññāṇake kāye bahiddhā ca sabbanimittesu ahaṅkāramamaṅkāramānāpagataṃ mānasaṃ hoti vidhā samatikkantaṃ santaṃ suvimuttan”ti?</td>
+<td class="eng-col">“Sir, how does one know and see so that the mind is rid of ego, possessiveness, and conceit for this conscious body and all external stimuli; and going beyond discrimination, it’s peaceful and well freed?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ kiñci, rāhula, rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā sabbaṃ rūpaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya disvā anupādā vimutto hoti.</td>
+<td class="eng-col">“Rāhula, when one truly sees any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all form—with right understanding: ‘This is not mine, I am not this, this is not my self,’ one is freed by not grasping.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yā kāci vedanā … pe …</td>
+<td class="eng-col"> When one truly sees any kind of feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā kāci saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye keci saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya disvā anupādā vimutto hoti.</td>
+<td class="eng-col">When one truly sees any kind of consciousness at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all consciousness—with right understanding: ‘This is not mine, I am not this, this is not my self,’ one is freed by not grasping.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, rāhula, jānato evaṃ passato imasmiñca saviññāṇake kāye bahiddhā ca sabbanimittesu ahaṅkāramamaṅkāramānāpagataṃ mānasaṃ hoti vidhā samatikkantaṃ santaṃ suvimuttan”ti.</td>
+<td class="eng-col">That’s how to know and see so that the mind is rid of ego, possessiveness, and conceit for this conscious body and all external stimuli; and going beyond discrimination, it’s peaceful and well freed.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rāhulasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses with Rāhula are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [18..2.. - SN 18 vagga 2 Dutiya: The Second Chapter]"><small><i>end of section [18..2.. - SN 18 vagga 2 Dutiya: The Second Chapter]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

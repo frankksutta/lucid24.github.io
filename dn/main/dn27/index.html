@@ -1,0 +1,2411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#27" title="27 -  DN 27 Aggañña: The Origin of the World">27 Aggañña</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.1" title="27.1 -  Purification in the Four Castes">27.1 -  Purification in the Four Castes</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.2" title="27.2 -  Solid Nectar Appears">27.2 -  Solid Nectar Appears</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.3" title="27.3 -  The Moon and Sun Appear">27.3 -  The Moon and Sun Appear</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.4" title="27.4 -  Ground-Sprouts">27.4 -  Ground-Sprouts</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.5" title="27.5 -  Bursting Pods">27.5 -  Bursting Pods</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.6" title="27.6 -  Ripe Untilled Rice">27.6 -  Ripe Untilled Rice</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.7" title="27.7 -  Gender Appears">27.7 -  Gender Appears</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.8" title="27.8 -  Sexual Intercourse">27.8 -  Sexual Intercourse</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.9" title="27.9 -  Dividing the Fields">27.9 -  Dividing the Fields</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.10" title="27.10 -  The Elected King">27.10 -  The Elected King</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.11" title="27.11 -  The Circle of Brahmins">27.11 -  The Circle of Brahmins</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.12" title="27.12 -  The Circle of Merchants">27.12 -  The Circle of Merchants</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.13" title="27.13 -  The Circle of Workers">27.13 -  The Circle of Workers</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.14" title="27.14 -  On Bad Conduct">27.14 -  On Bad Conduct</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#27.15" title="27.15 -  The Qualities That Lead to Awakening">27.15 -  The Qualities That Lead to Awakening</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="27" id="27"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 27 Aggañña: The Origin of the World</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-d4e062ad53"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.1">27.1 - Purification in the Four Castes</a></li><li class="l24-toc-li" data-l24-node-id="n-9c6e07494f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-d30a2562b1">27.2 - Solid Nectar Appears</a></li><li class="l24-toc-li" data-l24-node-id="n-045e75fbb5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.3">27.3 - The Moon and Sun Appear</a></li><li class="l24-toc-li" data-l24-node-id="n-ec48e3dd3c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.4">27.4 - Ground-Sprouts</a></li><li class="l24-toc-li" data-l24-node-id="n-8902c4f185"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.5">27.5 - Bursting Pods</a></li><li class="l24-toc-li" data-l24-node-id="n-f05243c34d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.6">27.6 - Ripe Untilled Rice</a></li><li class="l24-toc-li" data-l24-node-id="n-7f17d1e04f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.7">27.7 - Gender Appears</a></li><li class="l24-toc-li" data-l24-node-id="n-44ead2b384"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.8">27.8 - Sexual Intercourse</a></li><li class="l24-toc-li" data-l24-node-id="n-db7c266295"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.9">27.9 - Dividing the Fields</a></li><li class="l24-toc-li" data-l24-node-id="n-61fa581c06"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-8acf075f6c">27.10 - The Elected King</a></li><li class="l24-toc-li" data-l24-node-id="n-960df67987"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.11">27.11 - The Circle of Brahmins</a></li><li class="l24-toc-li" data-l24-node-id="n-95cbad6a5f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.12">27.12 - The Circle of Merchants</a></li><li class="l24-toc-li" data-l24-node-id="n-dbf9eb31e5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.13">27.13 - The Circle of Workers</a></li><li class="l24-toc-li" data-l24-node-id="n-6c53767afc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.14">27.14 - On Bad Conduct</a></li><li class="l24-toc-li" data-l24-node-id="n-9384730c7b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#27.15">27.15 - The Qualities That Lead to Awakening</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT5ksTgN2Cgs8Kv8Bl-mFAG8DtDAcRwenwP7xzgnX2KWELpiJvfwOfZ_Wf_ZRfLAOFt4fpJ4FzOPyeLcNG7Q5C1iVlVh9iNkzKPxmn_FCcHhoWdAZnwZTqjgxwIZEiXefHrXUroyOpjzbPkWBYnlpFrRZjZzhG5mJjstZ6BsVLd6-mvMm6WoRnrh2jic0/s320/_bbfd4450-c08b-4f37-83ec-b54b24ebb5e8.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 27</td>
+<td class="eng-col">Long Discourses 27</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aggaññasutta</td>
+<td class="eng-col">The Origin of the World</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati pubbārāme migāramātupāsāde.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in the Eastern Monastery, in the stilt longhouse of Migāra’s mother.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena vāseṭṭhabhāradvājā bhikkhūsu parivasanti bhikkhubhāvaṃ ākaṅkhamānā.</td>
+<td class="eng-col">Now at that time Vāseṭṭha and Bhāradvāja were living on probation among the mendicants in hopes of being ordained.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā sāyanhasamayaṃ paṭisallānā vuṭṭhito pāsādā orohitvā pāsādapacchāyāyaṃ abbhokāse caṅkamati.</td>
+<td class="eng-col">Then in the late afternoon, the Buddha came downstairs from the longhouse and was walking meditation in the open air, beneath the shade of the longhouse.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Addasā kho vāseṭṭho bhagavantaṃ sāyanhasamayaṃ paṭisallānā vuṭṭhitaṃ pāsādā orohitvā pāsādapacchāyāyaṃ abbhokāse caṅkamantaṃ.</td>
+<td class="eng-col">  Vāseṭṭha saw him</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna bhāradvājaṃ āmantesi:</td>
+<td class="eng-col">and said to Bhāradvāja:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ, āvuso bhāradvāja, bhagavā sāyanhasamayaṃ paṭisallānā vuṭṭhito pāsādā orohitvā pāsādapacchāyāyaṃ abbhokāse caṅkamati.</td>
+<td class="eng-col">“Reverend Bhāradvāja, the Buddha is walking meditation in the open air, beneath the shade of the longhouse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyāmāvuso bhāradvāja, yena bhagavā tenupasaṅkamissāma;</td>
+<td class="eng-col">Come, reverend, let’s go to the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appeva nāma labheyyāma bhagavato santikā dhammiṃ kathaṃ savanāyā”ti.</td>
+<td class="eng-col">Hopefully we’ll get to hear a Dhamma talk from him.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evamāvuso”ti kho bhāradvājo vāseṭṭhassa paccassosi.</td>
+<td class="eng-col">“Yes, reverend,” replied Bhāradvāja.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vāseṭṭhabhāradvājā yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā bhagavantaṃ abhivādetvā bhagavantaṃ caṅkamantaṃ anucaṅkamiṃsu.</td>
+<td class="eng-col">  So they went to the Buddha, bowed, and walked beside him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā vāseṭṭhaṃ āmantesi:</td>
+<td class="eng-col">Then the Buddha said to Vāseṭṭha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“tumhe khvattha, vāseṭṭha, brāhmaṇajaccā brāhmaṇakulīnā brāhmaṇakulā agārasmā anagāriyaṃ pabbajitā, kacci vo, vāseṭṭha, brāhmaṇā na akkosanti na paribhāsantī”ti?</td>
+<td class="eng-col">“Vāseṭṭha, you are both brahmins by birth and clan, and have gone forth from the lay life to homelessness from a brahmin family. I hope you don’t have to suffer abuse and insults from the brahmins.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taggha no, bhante, brāhmaṇā akkosanti paribhāsanti attarūpāya paribhāsāya paripuṇṇāya, no aparipuṇṇāyā”ti.</td>
+<td class="eng-col">“Actually, sir, the brahmins do insult and abuse us with their typical insults to the fullest extent.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yathā kathaṃ pana vo, vāseṭṭha, brāhmaṇā akkosanti paribhāsanti attarūpāya paribhāsāya paripuṇṇāya, no aparipuṇṇāyā”ti?</td>
+<td class="eng-col">“But how do the brahmins insult you?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Brāhmaṇā, bhante, evamāhaṃsu:</td>
+<td class="eng-col">“Sir, the brahmins say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇova seṭṭho vaṇṇo, hīnā aññe vaṇṇā.</td>
+<td class="eng-col">‘Only brahmins are the highest caste; other castes are inferior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇova sukko vaṇṇo, kaṇhā aññe vaṇṇā.</td>
+<td class="eng-col">Only brahmins are the light caste; other castes are dark.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇāva sujjhanti, no abrāhmaṇā.</td>
+<td class="eng-col">Only brahmins are purified, not others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇāva brahmuno puttā orasā mukhato jātā brahmajā brahmanimmitā brahmadāyādā.</td>
+<td class="eng-col">Only brahmins are Brahmā’s rightful sons, born of his mouth, born of Brahmā, created by Brahmā, heirs of Brahmā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te tumhe seṭṭhaṃ vaṇṇaṃ hitvā hīnamattha vaṇṇaṃ ajjhupagatā, yadidaṃ muṇḍake samaṇake ibbhe kaṇhe bandhupādāpacce.</td>
+<td class="eng-col">You’ve both abandoned the best caste to join an inferior caste, namely these shavelings, fake ascetics, riffraff, black spawn from the feet of our Kinsman.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tayidaṃ na sādhu, tayidaṃ nappatirūpaṃ, yaṃ tumhe seṭṭhaṃ vaṇṇaṃ hitvā hīnamattha vaṇṇaṃ ajjhupagatā yadidaṃ muṇḍake samaṇake ibbhe kaṇhe bandhupādāpacce’ti.</td>
+<td class="eng-col">This is not right, it’s not proper!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho no, bhante, brāhmaṇā akkosanti paribhāsanti attarūpāya paribhāsāya paripuṇṇāya, no aparipuṇṇāyā”ti.</td>
+<td class="eng-col">That’s how the brahmins insult us.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Taggha vo, vāseṭṭha, brāhmaṇā porāṇaṃ assarantā evamāhaṃsu:</td>
+<td class="eng-col">   “Actually, Vāseṭṭha, the brahmins are forgetting their tradition when they say this to you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇova seṭṭho vaṇṇo, hīnā aññe vaṇṇā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇova sukko vaṇṇo, kaṇhā aññe vaṇṇā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇāva sujjhanti, no abrāhmaṇā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇāva brahmuno puttā orasā mukhato jātā brahmajā brahmanimmitā brahmadāyādā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dissanti kho pana, vāseṭṭha, brāhmaṇānaṃ brāhmaṇiyo utuniyopi gabbhiniyopi vijāyamānāpi pāyamānāpi.</td>
+<td class="eng-col">For brahmin women are seen menstruating, being pregnant, giving birth, and breast-feeding.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca brāhmaṇā yonijāva samānā evamāhaṃsu:</td>
+<td class="eng-col">Yet even though they’re born from a brahmin womb they say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇova seṭṭho vaṇṇo, hīnā aññe vaṇṇā;</td>
+<td class="eng-col">‘Only brahmins are the highest caste; other castes are inferior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇova sukko vaṇṇo, kaṇhā aññe vaṇṇā;</td>
+<td class="eng-col">Only brahmins are the light caste; other castes are dark.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇāva sujjhanti, no abrāhmaṇā;</td>
+<td class="eng-col">Only brahmins are purified, not others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇāva brahmuno puttā orasā mukhato jātā brahmajā brahmanimmitā brahmadāyādā’ti.</td>
+<td class="eng-col">Only brahmins are Brahmā’s rightful sons, born of his mouth, born of Brahmā, created by Brahmā, heirs of Brahmā.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te brahmānañceva abbhācikkhanti, musā ca bhāsanti, bahuñca apuññaṃ pasavanti.</td>
+<td class="eng-col">They misrepresent the brahmins, speak falsely, and make much bad karma.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.1" id="27.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.1 – Purification in the Four Castes</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Catuvaṇṇasuddhi</td>
+<td class="eng-col">1. Purification in the Four Castes</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattārome, vāseṭṭha, vaṇṇā—</td>
+<td class="eng-col">  Vāseṭṭha, there are these four castes:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khattiyā, brāhmaṇā, vessā, suddā.</td>
+<td class="eng-col">aristocrats, brahmins, merchants, and workers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khattiyopi kho, vāseṭṭha, idhekacco pāṇātipātī hoti adinnādāyī kāmesumicchācārī musāvādī pisuṇavāco pharusavāco samphappalāpī abhijjhālu byāpannacitto micchādiṭṭhī.</td>
+<td class="eng-col">Some aristocrats kill living creatures, steal, and commit sexual misconduct. They use speech that’s false, divisive, harsh, and nonsensical. And they’re covetous, malicious, with wrong view.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, yeme dhammā akusalā akusalasaṅkhātā sāvajjā sāvajjasaṅkhātā asevitabbā asevitabbasaṅkhātā naalamariyā naalamariyasaṅkhātā kaṇhā kaṇhavipākā viññugarahitā, khattiyepi te idhekacce sandissanti.</td>
+<td class="eng-col">These things are unskillful, blameworthy, not to be cultivated, unworthy of the noble ones—and are reckoned as such. They are dark deeds with dark results, criticized by sensible people. Such things are seen in some aristocrats.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col">And they are also seen among some brahmins,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vessopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col">merchants,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddopi kho, vāseṭṭha, idhekacco pāṇātipātī hoti adinnādāyī kāmesumicchācārī musāvādī pisuṇavāco pharusavāco samphappalāpī abhijjhālu byāpannacitto micchādiṭṭhī.</td>
+<td class="eng-col">and workers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, yeme dhammā akusalā akusalasaṅkhātā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kaṇhā kaṇhavipākā viññugarahitā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddepi te idhekacce sandissanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Khattiyopi kho, vāseṭṭha, idhekacco pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato, kāmesumicchācārā paṭivirato, musāvādā paṭivirato, pisuṇāya vācāya paṭivirato, pharusāya vācāya paṭivirato, samphappalāpā paṭivirato, anabhijjhālu abyāpannacitto, sammādiṭṭhī.</td>
+<td class="eng-col">   But some aristocrats refrain from killing living creatures, stealing, and committing sexual misconduct. They refrain from speech that’s false, divisive, harsh, and nonsensical. And they’re content, kind-hearted, with right view.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, yeme dhammā kusalā kusalasaṅkhātā anavajjā anavajjasaṅkhātā sevitabbā sevitabbasaṅkhātā alamariyā alamariyasaṅkhātā sukkā sukkavipākā viññuppasatthā, khattiyepi te idhekacce sandissanti.</td>
+<td class="eng-col">These things are skillful, blameless, to be cultivated, worthy of the noble ones—and are reckoned as such. They are bright deeds with bright results, praised by sensible people. Such things are seen in some aristocrats.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col">And they are also seen among some brahmins,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vessopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col">merchants,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddopi kho, vāseṭṭha, idhekacco pāṇātipātā paṭivirato hoti … pe …</td>
+<td class="eng-col">and workers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anabhijjhālu, abyāpannacitto, sammādiṭṭhī.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, yeme dhammā kusalā kusalasaṅkhātā anavajjā anavajjasaṅkhātā sevitabbā sevitabbasaṅkhātā alamariyā alamariyasaṅkhātā sukkā sukkavipākā viññuppasatthā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddepi te idhekacce sandissanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imesu kho, vāseṭṭha, catūsu vaṇṇesu evaṃ ubhayavokiṇṇesu vattamānesu kaṇhasukkesu dhammesu viññugarahitesu ceva viññuppasatthesu ca yadettha brāhmaṇā evamāhaṃsu:</td>
+<td class="eng-col">  Both these things occur like this, mixed up in these four castes—the dark and the bright, that which is praised and that which is criticized by sensible people. Yet of this the brahmins say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘brāhmaṇova seṭṭho vaṇṇo, hīnā aññe vaṇṇā;</td>
+<td class="eng-col">‘Only brahmins are the highest caste; other castes are inferior.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇova sukko vaṇṇo, kaṇhā aññe vaṇṇā;</td>
+<td class="eng-col">Only brahmins are the light caste; other castes are dark.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇāva sujjhanti, no abrāhmaṇā;</td>
+<td class="eng-col">Only brahmins are purified, not others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brāhmaṇāva brahmuno puttā orasā mukhato jātā brahmajā brahmanimmitā brahmadāyādā’ti.</td>
+<td class="eng-col">Only brahmins are Brahmā’s rightful sons, born of his mouth, born of Brahmā, created by Brahmā, heirs of Brahmā.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tesaṃ viññū nānujānanti.</td>
+<td class="eng-col">Sensible people don’t acknowledge this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañhi, vāseṭṭha, catunnaṃ vaṇṇānaṃ yo hoti bhikkhu arahaṃ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṃyojano sammadaññāvimutto, so nesaṃ aggamakkhāyati dhammeneva, no adhammena.</td>
+<td class="eng-col">Because any mendicant from these four castes who is perfected—with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their own true goal, utterly ended the fetters of rebirth, and is rightly freed through enlightenment—is said to be the best by virtue of principle, not without principle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo hi, vāseṭṭha, seṭṭho janetasmiṃ, diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">For principle, Vāseṭṭha, is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tadamināpetaṃ, vāseṭṭha, pariyāyena veditabbaṃ, yathā dhammova seṭṭho janetasmiṃ, diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col"> And here’s a way to understand how this is so.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Jānāti kho, vāseṭṭha, rājā pasenadi kosalo:</td>
+<td class="eng-col">   King Pasenadi of Kosala knows that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘samaṇo gotamo anantarā sakyakulā pabbajito’ti.</td>
+<td class="eng-col">the ascetic Gotama has gone forth from the neighboring clan of the Sakyans.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sakyā kho pana, vāseṭṭha, rañño pasenadissa kosalassa anuyuttā bhavanti.</td>
+<td class="eng-col">And the Sakyans are his vassals.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karonti kho, vāseṭṭha, sakyā raññe pasenadimhi kosale nipaccakāraṃ abhivādanaṃ paccuṭṭhānaṃ añjalikammaṃ sāmīcikammaṃ.</td>
+<td class="eng-col">The Sakyans show deference to King Pasenadi by bowing down, rising up, greeting him with joined palms, and observing proper etiquette for him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, yaṃ karonti sakyā raññe pasenadimhi kosale nipaccakāraṃ abhivādanaṃ paccuṭṭhānaṃ añjalikammaṃ sāmīcikammaṃ, karoti taṃ rājā pasenadi kosalo tathāgate nipaccakāraṃ abhivādanaṃ paccuṭṭhānaṃ añjalikammaṃ sāmīcikammaṃ, na naṃ ‘sujāto samaṇo gotamo, dujjātohamasmi.</td>
+<td class="eng-col">Now, King Pasenadi shows the same kind of deference to the Realized One. But he doesn’t think: ‘The ascetic Gotama is well-born, I am ill-born.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Balavā samaṇo gotamo, dubbalohamasmi.</td>
+<td class="eng-col">He is powerful, I am weak.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāsādiko samaṇo gotamo, dubbaṇṇohamasmi.</td>
+<td class="eng-col">He is handsome, I am ugly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahesakkho samaṇo gotamo, appesakkhohamasmī’ti.</td>
+<td class="eng-col">He is influential, I am insignificant.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho naṃ dhammaṃyeva sakkaronto dhammaṃ garuṃ karonto dhammaṃ mānento dhammaṃ pūjento dhammaṃ apacāyamāno evaṃ rājā pasenadi kosalo tathāgate nipaccakāraṃ karoti, abhivādanaṃ paccuṭṭhānaṃ añjalikammaṃ sāmīcikammaṃ.</td>
+<td class="eng-col">Rather, in showing such deference to the Realized One he is only honoring, respecting, and venerating principle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imināpi kho etaṃ, vāseṭṭha, pariyāyena veditabbaṃ, yathā dhammova seṭṭho janetasmiṃ, diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">And here’s another way to understand how principle is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tumhe khvattha, vāseṭṭha, nānājaccā nānānāmā nānāgottā nānākulā agārasmā anagāriyaṃ pabbajitā.</td>
+<td class="eng-col">  Vāseṭṭha, you have different births, names, and clans, and have gone forth from the lay life to homelessness from different families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Ke tumhe’ti—puṭṭhā samānā ‘samaṇā sakyaputtiyāmhā’ti—paṭijānātha.</td>
+<td class="eng-col">When they ask you what you are, you claim to be ascetics, followers of the Sakyan.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho panassa, vāseṭṭha, tathāgate saddhā niviṭṭhā mūlajātā patiṭṭhitā daḷhā asaṃhāriyā samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmiṃ, tassetaṃ kallaṃ vacanāya:</td>
+<td class="eng-col">But only when someone has faith in the Realized One—settled, rooted, and planted deep, strong, not to be shifted by any ascetic or brahmin or god or Māra or Brahmā or by anyone in the world—is it appropriate for them to say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhagavatomhi putto oraso mukhato jāto dhammajo dhammanimmito dhammadāyādo’ti.</td>
+<td class="eng-col">‘I am the Buddha’s true-born child, born from his mouth, born of principle, created by principle, heir to principle.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgatassa hetaṃ, vāseṭṭha, adhivacanaṃ ‘dhammakāyo’ itipi, ‘brahmakāyo’ itipi, ‘dhammabhūto’ itipi, ‘brahmabhūto’ itipi.</td>
+<td class="eng-col">For these are terms for the Realized One: ‘the embodiment of truth’, and ‘the embodiment of holiness’, and ‘the one who has become the truth’, and ‘the one who has become holy’.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Hoti kho so, vāseṭṭha, samayo yaṃ kadāci karahaci dīghassa addhuno accayena ayaṃ loko saṃvaṭṭati.</td>
+<td class="eng-col">  There comes a time when, Vāseṭṭha, after a very long period has passed, this cosmos contracts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃvaṭṭamāne loke yebhuyyena sattā ābhassarasaṃvattanikā honti.</td>
+<td class="eng-col">As the cosmos contracts, sentient beings are mostly headed for the realm of streaming radiance.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te tattha honti manomayā pītibhakkhā sayaṃpabhā antalikkhacarā subhaṭṭhāyino ciraṃ dīghamaddhānaṃ tiṭṭhanti.</td>
+<td class="eng-col">There they are mind-made, feeding on rapture, self-luminous, moving through the sky, steadily glorious, and they remain like that for a very long time.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Hoti kho so, vāseṭṭha, samayo yaṃ kadāci karahaci dīghassa addhuno accayena ayaṃ loko vivaṭṭati.</td>
+<td class="eng-col">  There comes a time when, after a very long period has passed, this cosmos expands.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vivaṭṭamāne loke yebhuyyena sattā ābhassarakāyā cavitvā itthattaṃ āgacchanti.</td>
+<td class="eng-col">As the cosmos expands, sentient beings mostly pass away from that group of radiant deities and come back to this realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tedha honti manomayā pītibhakkhā sayaṃpabhā antalikkhacarā subhaṭṭhāyino ciraṃ dīghamaddhānaṃ tiṭṭhanti.</td>
+<td class="eng-col">Here they are mind-made, feeding on rapture, self-luminous, moving through the sky, steadily glorious, and they remain like that for a very long time.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="27.2"></div> <div class="end-of-section" title="end of section [27.1 -  Purification in the Four Castes]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-d30a2562b1" id="l24h-d30a2562b1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.2 – Solid Nectar Appears</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Rasapathavipātubhāva</td>
+<td class="eng-col">2. Solid Nectar Appears</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekodakībhūtaṃ kho pana, vāseṭṭha, tena samayena hoti andhakāro andhakāratimisā.</td>
+<td class="eng-col">  But the single mass of water at that time was utterly dark.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na candimasūriyā paññāyanti, na nakkhattāni tārakarūpāni paññāyanti, na rattindivā paññāyanti, na māsaḍḍhamāsā paññāyanti, na utusaṃvaccharā paññāyanti, na itthipumā paññāyanti, sattā sattātveva saṅkhyaṃ gacchanti.</td>
+<td class="eng-col">The moon and sun were not found, nor were stars and constellations, day and night, months and fortnights, years and seasons, or male and female. Beings were simply known as ‘beings’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho tesaṃ, vāseṭṭha, sattānaṃ kadāci karahaci dīghassa addhuno accayena rasapathavī udakasmiṃ samatani;</td>
+<td class="eng-col">After a very long period had passed, solid nectar curdled in the water.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpi nāma payaso tattassa nibbāyamānassa upari santānakaṃ hoti;</td>
+<td class="eng-col">It appeared just like the curd on top of hot milk as it cools.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva pāturahosi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā ahosi vaṇṇasampannā gandhasampannā rasasampannā, seyyathāpi nāma sampannaṃ vā sappi sampannaṃ vā navanītaṃ evaṃvaṇṇā ahosi.</td>
+<td class="eng-col">It was beautiful, fragrant, and delicious, like ghee or butter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma khuddamadhuṃ aneḷakaṃ;</td>
+<td class="eng-col">And it was as sweet as pure manuka honey.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evamassādā ahosi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, vāseṭṭha, aññataro satto lolajātiko:</td>
+<td class="eng-col">Now, one of those beings was reckless.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho, kimevidaṃ bhavissatī’ti rasapathaviṃ aṅguliyā sāyi.</td>
+<td class="eng-col">Thinking, ‘Oh my, what might this be?’ they tasted the solid nectar with their finger.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa rasapathaviṃ aṅguliyā sāyato acchādesi, taṇhā cassa okkami.</td>
+<td class="eng-col">They enjoyed it, and craving was born in them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññepi kho, vāseṭṭha, sattā tassa sattassa diṭṭhānugatiṃ āpajjamānā rasapathaviṃ aṅguliyā sāyiṃsu.</td>
+<td class="eng-col">And other beings, following that being’s example, tasted solid nectar with their fingers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ rasapathaviṃ aṅguliyā sāyataṃ acchādesi, taṇhā ca tesaṃ okkami.</td>
+<td class="eng-col">They too enjoyed it, and craving was born in them.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.3" id="27.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.3 – The Moon and Sun Appear</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Candimasūriyādipātubhāva</td>
+<td class="eng-col">3. The Moon and Sun Appear</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā rasapathaviṃ hatthehi āluppakārakaṃ upakkamiṃsu paribhuñjituṃ.</td>
+<td class="eng-col">   Then those beings started to eat the solid nectar, breaking it into lumps.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho te, vāseṭṭha, sattā rasapathaviṃ hatthehi āluppakārakaṃ upakkamiṃsu paribhuñjituṃ.</td>
+<td class="eng-col">But when they did this</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha tesaṃ sattānaṃ sayaṃpabhā antaradhāyi.</td>
+<td class="eng-col">their luminosity vanished.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sayaṃpabhāya antarahitāya candimasūriyā pāturahesuṃ.</td>
+<td class="eng-col">And with the vanishing of their luminosity the moon and sun appeared,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Candimasūriyesu pātubhūtesu nakkhattāni tārakarūpāni pāturahesuṃ.</td>
+<td class="eng-col">stars and constellations appeared,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nakkhattesu tārakarūpesu pātubhūtesu rattindivā paññāyiṃsu.</td>
+<td class="eng-col">days and nights were distinguished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rattindivesu paññāyamānesu māsaḍḍhamāsā paññāyiṃsu.</td>
+<td class="eng-col">and so were months and fortnights,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Māsaḍḍhamāsesu paññāyamānesu utusaṃvaccharā paññāyiṃsu.</td>
+<td class="eng-col">and years and seasons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettāvatā kho, vāseṭṭha, ayaṃ loko puna vivaṭṭo hoti.</td>
+<td class="eng-col">To this extent the world had evolved once more.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā rasapathaviṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu.</td>
+<td class="eng-col">  Then those beings eating the solid nectar, with that as their food and nourishment, remained for a very long time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā yathā kho te, vāseṭṭha, sattā rasapathaviṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu tathā tathā tesaṃ sattānaṃ rasapathaviṃ paribhuñjantānaṃ kharattañceva kāyasmiṃ okkami, vaṇṇavevaṇṇatā ca paññāyittha.</td>
+<td class="eng-col">But so long as they ate that solid nectar, their bodies became more solid and they diverged in appearance;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekidaṃ sattā vaṇṇavanto honti, ekidaṃ sattā dubbaṇṇā.</td>
+<td class="eng-col">some beautiful, some ugly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tattha ye te sattā vaṇṇavanto, te dubbaṇṇe satte atimaññanti:</td>
+<td class="eng-col">And the beautiful beings looked down on the ugly ones:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mayametehi vaṇṇavantatarā, amhehete dubbaṇṇatarā’ti.</td>
+<td class="eng-col">‘We’re more beautiful, they’re the ugly ones!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ vaṇṇātimānapaccayā mānātimānajātikānaṃ rasapathavī antaradhāyi.</td>
+<td class="eng-col">And the vanity of the beautiful ones made the solid nectar vanish.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rasāya pathaviyā antarahitāya sannipatiṃsu.</td>
+<td class="eng-col">They gathered together and bemoaned:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sannipatitvā anutthuniṃsu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aho rasaṃ, aho rasan’ti.</td>
+<td class="eng-col">‘Oh, what a taste! Oh, what a taste!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadetarahipi manussā kañcideva surasaṃ labhitvā evamāhaṃsu:</td>
+<td class="eng-col">And even today when people get something tasty they say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aho rasaṃ, aho rasan’ti.</td>
+<td class="eng-col">‘Oh, what a taste! Oh, what a taste!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadeva porāṇaṃ aggaññaṃ akkharaṃ anusaranti, na tvevassa atthaṃ ājānanti.</td>
+<td class="eng-col">They’re just remembering an ancient traditional saying, but they don’t understand what it means.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.4" id="27.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.4 – Ground-Sprouts</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Bhūmipappaṭakapātubhāva</td>
+<td class="eng-col">4. Ground-Sprouts</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho tesaṃ, vāseṭṭha, sattānaṃ rasāya pathaviyā antarahitāya bhūmipappaṭako pāturahosi.</td>
+<td class="eng-col">   When the solid nectar had vanished, ground-sprouts appeared to those beings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma ahicchattako; evameva pāturahosi.</td>
+<td class="eng-col">They appeared just like mushrooms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ahosi vaṇṇasampanno gandhasampanno rasasampanno, seyyathāpi nāma sampannaṃ vā sappi sampannaṃ vā navanītaṃ evaṃvaṇṇo ahosi.</td>
+<td class="eng-col">They were beautiful, fragrant, and delicious, like ghee or butter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma khuddamadhuṃ aneḷakaṃ; evamassādo ahosi.</td>
+<td class="eng-col">And they were as sweet as pure manuka honey.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā bhūmipappaṭakaṃ upakkamiṃsu paribhuñjituṃ.</td>
+<td class="eng-col"> Then those beings started to eat the ground-sprouts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te taṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu.</td>
+<td class="eng-col">With that as their food and nourishment, they remained for a very long time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā yathā kho te, vāseṭṭha, sattā bhūmipappaṭakaṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu tathā tathā tesaṃ sattānaṃ bhiyyoso mattāya kharattañceva kāyasmiṃ okkami, vaṇṇavevaṇṇatā ca paññāyittha.</td>
+<td class="eng-col">But so long as they ate those ground-sprouts, their bodies became more solid and they diverged in appearance;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekidaṃ sattā vaṇṇavanto honti, ekidaṃ sattā dubbaṇṇā.</td>
+<td class="eng-col">some beautiful, some ugly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tattha ye te sattā vaṇṇavanto, te dubbaṇṇe satte atimaññanti:</td>
+<td class="eng-col">And the beautiful beings looked down on the ugly ones:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mayametehi vaṇṇavantatarā, amhehete dubbaṇṇatarā’ti.</td>
+<td class="eng-col">‘We’re more beautiful, they’re the ugly ones!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ vaṇṇātimānapaccayā mānātimānajātikānaṃ bhūmipappaṭako antaradhāyi.</td>
+<td class="eng-col">And the vanity of the beautiful ones made the ground-sprouts vanish.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.5" id="27.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.5 – Bursting Pods</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Padālatāpātubhāva</td>
+<td class="eng-col">5. Bursting Pods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhūmipappaṭake antarahite padālatā pāturahosi, seyyathāpi nāma kalambukā; evameva pāturahosi.</td>
+<td class="eng-col"> When the ground-sprouts had vanished, bursting pods appeared, like the fruit of the kadam tree.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā ahosi vaṇṇasampannā gandhasampannā rasasampannā, seyyathāpi nāma sampannaṃ vā sappi sampannaṃ vā navanītaṃ evaṃvaṇṇā ahosi.</td>
+<td class="eng-col">They were beautiful, fragrant, and delicious, like ghee or butter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma khuddamadhuṃ aneḷakaṃ; evamassādā ahosi.</td>
+<td class="eng-col">And they were as sweet as pure manuka honey.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā padālataṃ upakkamiṃsu paribhuñjituṃ.</td>
+<td class="eng-col">   Then those beings started to eat the bursting pods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te taṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu.</td>
+<td class="eng-col">With that as their food and nourishment, they remained for a very long time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā yathā kho te, vāseṭṭha, sattā padālataṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu tathā tathā tesaṃ sattānaṃ bhiyyoso mattāya kharattañceva kāyasmiṃ okkami, vaṇṇavevaṇṇatā ca paññāyittha.</td>
+<td class="eng-col">But so long as they ate those bursting pods, their bodies became more solid and they diverged in appearance;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekidaṃ sattā vaṇṇavanto honti, ekidaṃ sattā dubbaṇṇā.</td>
+<td class="eng-col">some beautiful, some ugly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tattha ye te sattā vaṇṇavanto, te dubbaṇṇe satte atimaññanti:</td>
+<td class="eng-col">And the beautiful beings looked down on the ugly ones:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mayametehi vaṇṇavantatarā, amhehete dubbaṇṇatarā’ti.</td>
+<td class="eng-col">‘We’re more beautiful, they’re the ugly ones!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ vaṇṇātimānapaccayā mānātimānajātikānaṃ padālatā antaradhāyi.</td>
+<td class="eng-col">And the vanity of the beautiful ones made the bursting pods vanish.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Padālatāya antarahitāya sannipatiṃsu. Sannipatitvā anutthuniṃsu:</td>
+<td class="eng-col"> They gathered together and bemoaned:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahu vata no, ahāyi vata no padālatā’ti.</td>
+<td class="eng-col">‘Oh, what we’ve lost! Oh, what we’ve lost—those bursting pods!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadetarahipi manussā kenaci dukkhadhammena phuṭṭhā evamāhaṃsu:</td>
+<td class="eng-col">And even today when people experience suffering they say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahu vata no, ahāyi vata no’ti.</td>
+<td class="eng-col">‘Oh, what we’ve lost! Oh, what we’ve lost!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadeva porāṇaṃ aggaññaṃ akkharaṃ anusaranti, na tvevassa atthaṃ ājānanti.</td>
+<td class="eng-col">They’re just remembering an ancient traditional saying, but they don’t understand what it means.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.6" id="27.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.6 – Ripe Untilled Rice</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Akaṭṭhapākasālipātubhāva</td>
+<td class="eng-col">6. Ripe Untilled Rice</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho tesaṃ, vāseṭṭha, sattānaṃ padālatāya antarahitāya akaṭṭhapāko sāli pāturahosi akaṇo athuso suddho sugandho taṇḍulapphalo.</td>
+<td class="eng-col">  When the bursting pods had vanished, ripe untilled rice appeared to those beings. It had no powder or husk, pure and fragrant, with only the rice-grain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ taṃ sāyaṃ sāyamāsāya āharanti, pāto taṃ hoti pakkaṃ paṭivirūḷhaṃ.</td>
+<td class="eng-col">What they took for supper in the evening, by the morning had grown back and ripened.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ taṃ pāto pātarāsāya āharanti, sāyaṃ taṃ hoti pakkaṃ paṭivirūḷhaṃ;</td>
+<td class="eng-col">And what they took for breakfast in the morning had grown back and ripened by the evening,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāpadānaṃ paññāyati.</td>
+<td class="eng-col">so the cutting didn’t show.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā akaṭṭhapākaṃ sāliṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu.</td>
+<td class="eng-col">Then those beings eating the ripe untilled rice, with that as their food and nourishment, remained for a very long time.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.7" id="27.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.7 – Gender Appears</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Itthipurisaliṅgapātubhāva</td>
+<td class="eng-col">7. Gender Appears</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā yathā kho te, vāseṭṭha, sattā akaṭṭhapākaṃ sāliṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhaṃsu tathā tathā tesaṃ sattānaṃ bhiyyoso mattāya kharattañceva kāyasmiṃ okkami, vaṇṇavevaṇṇatā ca paññāyittha, itthiyā ca itthiliṅgaṃ pāturahosi purisassa ca purisaliṅgaṃ.</td>
+<td class="eng-col"> But so long as they ate that ripe untilled rice, their bodies became more solid and they diverged in appearance. And female characteristics appeared on women, while male characteristics appeared on men.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Itthī ca purisaṃ ativelaṃ upanijjhāyati puriso ca itthiṃ.</td>
+<td class="eng-col">Women spent too much time gazing at men, and men at women.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ ativelaṃ aññamaññaṃ upanijjhāyataṃ sārāgo udapādi, pariḷāho kāyasmiṃ okkami.</td>
+<td class="eng-col">They became lustful, and their bodies burned with fever.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te pariḷāhapaccayā methunaṃ dhammaṃ paṭiseviṃsu.</td>
+<td class="eng-col">Due to this fever they had sex with each other.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye kho pana te, vāseṭṭha, tena samayena sattā passanti methunaṃ dhammaṃ paṭisevante, aññe paṃsuṃ khipanti, aññe seṭṭhiṃ khipanti, aññe gomayaṃ khipanti:</td>
+<td class="eng-col">  Those who saw them having sex pelted them with dirt, ashes, or cow-dung, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘nassa asuci, nassa asucī’ti.</td>
+<td class="eng-col">‘Get lost, filth! Get lost, filth!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kathañhi nāma satto sattassa evarūpaṃ karissatī’ti.</td>
+<td class="eng-col">How on earth can one being do that to another?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadetarahipi manussā ekaccesu janapadesu vadhuyā nibbuyhamānāya aññe paṃsuṃ khipanti, aññe seṭṭhiṃ khipanti, aññe gomayaṃ khipanti.</td>
+<td class="eng-col">And even today people in some countries, when a bride is carried off, pelt her with dirt, ashes, or cow-dung.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadeva porāṇaṃ aggaññaṃ akkharaṃ anusaranti, na tvevassa atthaṃ ājānanti.</td>
+<td class="eng-col">They’re just remembering an ancient traditional saying, but they don’t understand what it means.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.8" id="27.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.8 – Sexual Intercourse</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Methunadhammasamācāra</td>
+<td class="eng-col">8. Sexual Intercourse</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhammasammataṃ kho pana, vāseṭṭha, tena samayena hoti, tadetarahi dhammasammataṃ.</td>
+<td class="eng-col">  What was reckoned as immoral at that time, these days is reckoned as moral.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, vāseṭṭha, tena samayena sattā methunaṃ dhammaṃ paṭisevanti, te māsampi dvemāsampi na labhanti gāmaṃ vā nigamaṃ vā pavisituṃ.</td>
+<td class="eng-col">The beings who had sex together weren’t allowed to enter a village or town for one or two months.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho te, vāseṭṭha, sattā tasmiṃ asaddhamme ativelaṃ pātabyataṃ āpajjiṃsu.</td>
+<td class="eng-col">Ever since they excessively threw themselves into immorality,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha agārāni upakkamiṃsu kātuṃ tasseva asaddhammassa paṭicchādanatthaṃ.</td>
+<td class="eng-col">they started to make buildings to hide their immoral deeds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, vāseṭṭha, aññatarassa sattassa alasajātikassa etadahosi:</td>
+<td class="eng-col">Then one of those beings of idle disposition thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ambho, kimevāhaṃ vihaññāmi sāliṃ āharanto sāyaṃ sāyamāsāya pāto pātarāsāya.</td>
+<td class="eng-col">‘Hey now, why should I be bothered to gather rice in the evening for supper, and in the morning for breakfast?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ sāliṃ āhareyyaṃ sakideva sāyapātarāsāyā’ti.</td>
+<td class="eng-col">Why don’t I gather rice for supper and breakfast all at once?’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho so, vāseṭṭha, satto sāliṃ āhāsi sakideva sāyapātarāsāya.</td>
+<td class="eng-col"> So that’s what he did.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, vāseṭṭha, aññataro satto yena so satto tenupasaṅkami; upasaṅkamitvā taṃ sattaṃ etadavoca:</td>
+<td class="eng-col">Then one of the other beings approached that being and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi, bho satta, sālāhāraṃ gamissāmā’ti.</td>
+<td class="eng-col">‘Come, good being, we shall go to gather rice.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Alaṃ, bho satta, āhato me sāli sakideva sāyapātarāsāyā’ti.</td>
+<td class="eng-col">‘There’s no need, good being! I gathered rice for supper and breakfast all at once.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho so, vāseṭṭha, satto tassa sattassa diṭṭhānugatiṃ āpajjamāno sāliṃ āhāsi sakideva dvīhāya. ‘Evampi kira, bho, sādhū’ti.</td>
+<td class="eng-col">So that being, following their example, gathered rice for two days all at once, thinking: ‘This seems fine.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, vāseṭṭha, aññataro satto yena so satto tenupasaṅkami; upasaṅkamitvā taṃ sattaṃ etadavoca:</td>
+<td class="eng-col">  Then one of the other beings approached that being and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi, bho satta, sālāhāraṃ gamissāmā’ti.</td>
+<td class="eng-col">‘Come, good being, we shall go to gather rice.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Alaṃ, bho satta, āhato me sāli sakideva dvīhāyā’ti.</td>
+<td class="eng-col">‘There’s no need, good being! I gathered rice for two days all at once.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho so, vāseṭṭha, satto tassa sattassa diṭṭhānugatiṃ āpajjamāno sāliṃ āhāsi sakideva catūhāya, ‘evampi kira, bho, sādhū’ti.</td>
+<td class="eng-col">So that being, following their example, gathered rice for four days all at once, thinking: ‘This seems fine.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, vāseṭṭha, aññataro satto yena so satto tenupasaṅkami; upasaṅkamitvā taṃ sattaṃ etadavoca:</td>
+<td class="eng-col"> Then one of the other beings approached that being and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi, bho satta, sālāhāraṃ gamissāmā’ti.</td>
+<td class="eng-col">‘Come, good being, we shall go to gather rice.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Alaṃ, bho satta, āhato me sāli sakideva catūhāyā’ti.</td>
+<td class="eng-col">‘There’s no need, good being! I gathered rice for four days all at once.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho so, vāseṭṭha, satto tassa sattassa diṭṭhānugatiṃ āpajjamāno sāliṃ āhāsi sakideva aṭṭhāhāya, ‘evampi kira, bho, sādhū’ti.</td>
+<td class="eng-col">So that being, following their example, gathered rice for eight days all at once, thinking: ‘This seems fine.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yato kho te, vāseṭṭha, sattā sannidhikārakaṃ sāliṃ upakkamiṃsu paribhuñjituṃ.</td>
+<td class="eng-col"> But when they started to store up rice to eat,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kaṇopi taṇḍulaṃ pariyonandhi, thusopi taṇḍulaṃ pariyonandhi;</td>
+<td class="eng-col">the rice grains became wrapped in powder and husk,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">lūnampi nappaṭivirūḷhaṃ, apadānaṃ paññāyittha, saṇḍasaṇḍā sālayo aṭṭhaṃsu.</td>
+<td class="eng-col">it didn’t grow back after reaping, the cutting showed, and the rice stood in clumps.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.9" id="27.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.9 – Dividing the Fields</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Sālivibhāga</td>
+<td class="eng-col">9. Dividing the Fields</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā sannipatiṃsu, sannipatitvā anutthuniṃsu:</td>
+<td class="eng-col">   Then those beings gathered together and bemoaned:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāpakā vata, bho, dhammā sattesu pātubhūtā.</td>
+<td class="eng-col">‘Oh, how wicked things have appeared among beings!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mayañhi pubbe manomayā ahumhā pītibhakkhā sayaṃpabhā antalikkhacarā subhaṭṭhāyino, ciraṃ dīghamaddhānaṃ aṭṭhamhā.</td>
+<td class="eng-col">For we used to be mind-made, feeding on rapture, self-luminous, moving through the sky, steadily glorious, and we remained like that for a very long time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ no amhākaṃ kadāci karahaci dīghassa addhuno accayena rasapathavī udakasmiṃ samatani.</td>
+<td class="eng-col">After a very long period had passed, solid nectar curdled in the water.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā ahosi vaṇṇasampannā gandhasampannā rasasampannā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ rasapathaviṃ hatthehi āluppakārakaṃ upakkamimha paribhuñjituṃ, tesaṃ no rasapathaviṃ hatthehi āluppakārakaṃ upakkamataṃ paribhuñjituṃ sayaṃpabhā antaradhāyi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sayaṃpabhāya antarahitāya candimasūriyā pāturahesuṃ, candimasūriyesu pātubhūtesu nakkhattāni tārakarūpāni pāturahesuṃ, nakkhattesu tārakarūpesu pātubhūtesu rattindivā paññāyiṃsu, rattindivesu paññāyamānesu māsaḍḍhamāsā paññāyiṃsu.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Māsaḍḍhamāsesu paññāyamānesu utusaṃvaccharā paññāyiṃsu.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ rasapathaviṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhamhā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ no pāpakānaṃyeva akusalānaṃ dhammānaṃ pātubhāvā rasapathavī antaradhāyi.</td>
+<td class="eng-col">But due to bad, unskillful things among us, the savory nectar vanished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rasapathaviyā antarahitāya bhūmipappaṭako pāturahosi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ahosi vaṇṇasampanno gandhasampanno rasasampanno.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ bhūmipappaṭakaṃ upakkamimha paribhuñjituṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ taṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhamhā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ no pāpakānaṃyeva akusalānaṃ dhammānaṃ pātubhāvā bhūmipappaṭako antaradhāyi.</td>
+<td class="eng-col">the ground-sprouts vanished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhūmipappaṭake antarahite padālatā pāturahosi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sā ahosi vaṇṇasampannā gandhasampannā rasasampannā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ padālataṃ upakkamimha paribhuñjituṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ taṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhamhā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ no pāpakānaṃyeva akusalānaṃ dhammānaṃ pātubhāvā padālatā antaradhāyi.</td>
+<td class="eng-col">the bursting pods vanished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Padālatāya antarahitāya akaṭṭhapāko sāli pāturahosi akaṇo athuso suddho sugandho taṇḍulapphalo.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ taṃ sāyaṃ sāyamāsāya āharāma, pāto taṃ hoti pakkaṃ paṭivirūḷhaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ taṃ pāto pātarāsāya āharāma, sāyaṃ taṃ hoti pakkaṃ paṭivirūḷhaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nāpadānaṃ paññāyittha.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mayaṃ akaṭṭhapākaṃ sāliṃ paribhuñjantā tambhakkhā tadāhārā ciraṃ dīghamaddhānaṃ aṭṭhamhā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ no pāpakānaṃyeva akusalānaṃ dhammānaṃ pātubhāvā kaṇopi taṇḍulaṃ pariyonandhi, thusopi taṇḍulaṃ pariyonandhi, lūnampi nappaṭivirūḷhaṃ, apadānaṃ paññāyittha, saṇḍasaṇḍā sālayo ṭhitā.</td>
+<td class="eng-col">and now the rice grains have become wrapped in powder and husk, it doesn’t grow back after reaping, the cutting shows, and the rice stands in clumps.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ sāliṃ vibhajeyyāma, mariyādaṃ ṭhapeyyāmā’ti.</td>
+<td class="eng-col">We’d better divide up the rice and set boundaries.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā sāliṃ vibhajiṃsu, mariyādaṃ ṭhapesuṃ.</td>
+<td class="eng-col">So that’s what they did.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, vāseṭṭha, aññataro satto lolajātiko sakaṃ bhāgaṃ parirakkhanto aññataraṃ bhāgaṃ adinnaṃ ādiyitvā paribhuñji.</td>
+<td class="eng-col">  Now, one of those beings was reckless. While guarding their own share they took another’s share without it being given, and ate it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aggahesuṃ, gahetvā etadavocuṃ:</td>
+<td class="eng-col">They grabbed the one who had done this and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāpakaṃ vata, bho satta, karosi, yatra hi nāma sakaṃ bhāgaṃ parirakkhanto aññataraṃ bhāgaṃ adinnaṃ ādiyitvā paribhuñjasi.</td>
+<td class="eng-col">‘You have done a bad thing, good being, in that while guarding your own share you took another’s share without it being given, and ate it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Māssu, bho satta, punapi evarūpamakāsī’ti.</td>
+<td class="eng-col">Do not do such a thing again.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bho’ti kho, vāseṭṭha, so satto tesaṃ sattānaṃ paccassosi.</td>
+<td class="eng-col">‘Yes, sirs,’ replied that being.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyampi kho, vāseṭṭha, so satto … pe …</td>
+<td class="eng-col">But for a second time,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatiyampi kho, vāseṭṭha, so satto sakaṃ bhāgaṃ parirakkhanto aññataraṃ bhāgaṃ adinnaṃ ādiyitvā paribhuñji.</td>
+<td class="eng-col">and a third time they did the same thing, and were told not to continue.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aggahesuṃ, gahetvā etadavocuṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāpakaṃ vata, bho satta, karosi, yatra hi nāma sakaṃ bhāgaṃ parirakkhanto aññataraṃ bhāgaṃ adinnaṃ ādiyitvā paribhuñjasi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Māssu, bho satta, punapi evarūpamakāsī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññe pāṇinā pahariṃsu, aññe leḍḍunā pahariṃsu, aññe daṇḍena pahariṃsu.</td>
+<td class="eng-col">And then they struck that being, some with fists, others with stones, and still others with rods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadagge kho, vāseṭṭha, adinnādānaṃ paññāyati, garahā paññāyati, musāvādo paññāyati, daṇḍādānaṃ paññāyati.</td>
+<td class="eng-col">From that day on stealing was found, and blaming and lying and the taking up of rods.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="27.10"></div> <div class="end-of-section" title="end of section [27.9 -  Dividing the Fields]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-8acf075f6c" id="l24h-8acf075f6c"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.10 – The Elected King</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Mahāsammatarājā</td>
+<td class="eng-col">10. The Elected King</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā sannipatiṃsu, sannipatitvā anutthuniṃsu:</td>
+<td class="eng-col">  Then those beings gathered together and bemoaned:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāpakā vata bho dhammā sattesu pātubhūtā, yatra hi nāma adinnādānaṃ paññāyissati, garahā paññāyissati, musāvādo paññāyissati, daṇḍādānaṃ paññāyissati.</td>
+<td class="eng-col">‘Oh, how wicked things have appeared among beings, in that stealing is found, and blaming and lying and the taking up of rods!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ ekaṃ sattaṃ sammanneyyāma, yo no sammā khīyitabbaṃ khīyeyya, sammā garahitabbaṃ garaheyya, sammā pabbājetabbaṃ pabbājeyya.</td>
+<td class="eng-col">Why don’t we elect one being who would rightly accuse those who deserve it, blame those who deserve it, and expel those who deserve it?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mayaṃ panassa sālīnaṃ bhāgaṃ anuppadassāmā’ti.</td>
+<td class="eng-col">We shall pay them with a share of rice.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho te, vāseṭṭha, sattā yo nesaṃ satto abhirūpataro ca dassanīyataro ca pāsādikataro ca mahesakkhataro ca taṃ sattaṃ upasaṅkamitvā etadavocuṃ:</td>
+<td class="eng-col">  Then those beings approached the being among them who was most attractive, good-looking, lovely, and illustrious, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi, bho satta, sammā khīyitabbaṃ khīya, sammā garahitabbaṃ garaha, sammā pabbājetabbaṃ pabbājehi.</td>
+<td class="eng-col">‘Come, good being, rightly accuse those who deserve it, blame those who deserve it, and banish those who deserve it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mayaṃ pana te sālīnaṃ bhāgaṃ anuppadassāmā’ti.</td>
+<td class="eng-col">We shall pay you with a share of rice.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, bho’ti kho, vāseṭṭha, so satto tesaṃ sattānaṃ paṭissuṇitvā sammā khīyitabbaṃ khīyi, sammā garahitabbaṃ garahi, sammā pabbājetabbaṃ pabbājesi.</td>
+<td class="eng-col">‘Yes, sirs,’ replied that being. They acted accordingly,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te panassa sālīnaṃ bhāgaṃ anuppadaṃsu.</td>
+<td class="eng-col">and were paid with a share of rice.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mahājanasammatoti kho, vāseṭṭha, ‘mahāsammato, mahāsammato’ tveva paṭhamaṃ akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">  ‘Elected by the people’, Vāseṭṭha, is the meaning of ‘elected one’, the first term to be specifically invented for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khettānaṃ adhipatīti kho, vāseṭṭha, ‘khattiyo, khattiyo’ tveva dutiyaṃ akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">‘Lord of the fields’ is the meaning of ‘aristocrat’, the second term to be specifically invented.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammena pare rañjetīti kho, vāseṭṭha, ‘rājā, rājā’ tveva tatiyaṃ akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">‘They please others with principle’ is the meaning of ‘king’, the third term to be specifically invented.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, evametassa khattiyamaṇḍalassa porāṇena aggaññena akkharena abhinibbatti ahosi tesaṃyeva sattānaṃ, anaññesaṃ. Sadisānaṃyeva, no asadisānaṃ. Dhammeneva, no adhammena.</td>
+<td class="eng-col">And that, Vāseṭṭha, is how the ancient traditional terms for the circle of aristocrats were created; for those very beings, not others; for those like them, not unlike; legitimately, not illegitimately.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo hi, vāseṭṭha, seṭṭho janetasmiṃ diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">For principle, Vāseṭṭha, is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.11" id="27.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.11 – The Circle of Brahmins</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Brāhmaṇamaṇḍala</td>
+<td class="eng-col">11. The Circle of Brahmins</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho tesaṃ, vāseṭṭha, sattānaṃyeva ekaccānaṃ etadahosi:</td>
+<td class="eng-col">   Then some of those same beings thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāpakā vata, bho, dhammā sattesu pātubhūtā, yatra hi nāma adinnādānaṃ paññāyissati, garahā paññāyissati, musāvādo paññāyissati, daṇḍādānaṃ paññāyissati, pabbājanaṃ paññāyissati.</td>
+<td class="eng-col">‘Oh, how wicked things have appeared among beings, in that stealing is found, and blaming and lying and the taking up of rods and banishment!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ pāpake akusale dhamme vāheyyāmā’ti.</td>
+<td class="eng-col">Why don’t we set aside bad, unskillful things?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te pāpake akusale dhamme vāhesuṃ.</td>
+<td class="eng-col">So that’s what they did.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāpake akusale dhamme vāhentīti kho, vāseṭṭha, ‘brāhmaṇā, brāhmaṇā’ tveva paṭhamaṃ akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">‘They set aside bad, unskillful things’ is the meaning of ‘brahmin’, the first term to be specifically invented for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te araññāyatane paṇṇakuṭiyo karitvā paṇṇakuṭīsu jhāyanti vītaṅgārā vītadhūmā pannamusalā sāyaṃ sāyamāsāya pāto pātarāsāya gāmanigamarājadhāniyo osaranti ghāsamesamānā.</td>
+<td class="eng-col">They built leaf huts in a wilderness region where they meditated pure and bright, without lighting cooking fires or digging the soil. They came down in the morning for breakfast and in the evening for supper to the village, town, or royal capital seeking a meal.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ghāsaṃ paṭilabhitvā punadeva araññāyatane paṇṇakuṭīsu jhāyanti.</td>
+<td class="eng-col">When they had obtained food they continued to meditate in the leaf huts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ manussā disvā evamāhaṃsu:</td>
+<td class="eng-col">When people noticed this they said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ime kho, bho, sattā araññāyatane paṇṇakuṭiyo karitvā paṇṇakuṭīsu jhāyanti, vītaṅgārā vītadhūmā pannamusalā sāyaṃ sāyamāsāya pāto pātarāsāya gāmanigamarājadhāniyo osaranti ghāsamesamānā.</td>
+<td class="eng-col">‘These beings build leaf huts in a wilderness region where they meditate pure and bright, without lighting cooking fires or digging the soil. They come down in the morning for breakfast and in the evening for supper to the village, town, or royal capital seeking a meal.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ghāsaṃ paṭilabhitvā punadeva araññāyatane paṇṇakuṭīsu jhāyantī’ti, jhāyantīti kho, vāseṭṭha, ‘jhāyakā, jhāyakā’ tveva dutiyaṃ akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">When they have obtained food they continue to meditate in the leaf huts.’ ‘They meditate’ is the meaning of ‘meditator’, the second term to be specifically invented for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃyeva kho, vāseṭṭha, sattānaṃ ekacce sattā araññāyatane paṇṇakuṭīsu taṃ jhānaṃ anabhisambhuṇamānā gāmasāmantaṃ nigamasāmantaṃ osaritvā ganthe karontā acchanti.</td>
+<td class="eng-col">But some of those beings were unable to keep up with their meditation in the leaf huts in the wilderness. They came down to the neighborhood of a village or town where they dwelt compiling texts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ manussā disvā evamāhaṃsu:</td>
+<td class="eng-col">When people noticed this they said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ime kho, bho, sattā araññāyatane paṇṇakuṭīsu taṃ jhānaṃ anabhisambhuṇamānā gāmasāmantaṃ nigamasāmantaṃ osaritvā ganthe karontā acchanti, na dānime jhāyantī’ti.</td>
+<td class="eng-col">‘These beings were unable to keep up with their meditation in the leaf huts in the wilderness. They came down to the neighborhood of a village or town where they dwelt compiling texts. Now they don’t meditate.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na dānime jhāyantīti kho, vāseṭṭha, ‘ajjhāyakā, ajjhāyakā’ tveva tatiyaṃ akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">‘Now they don’t meditate’ is the meaning of ‘reciter’, the third term to be specifically invented for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hīnasammataṃ kho pana, vāseṭṭha, tena samayena hoti, tadetarahi seṭṭhasammataṃ.</td>
+<td class="eng-col">What was reckoned as lesser at that time, these days is reckoned as better.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, evametassa brāhmaṇamaṇḍalassa porāṇena aggaññena akkharena abhinibbatti ahosi tesaṃyeva sattānaṃ, anaññesaṃ sadisānaṃyeva no asadisānaṃ dhammeneva, no adhammena.</td>
+<td class="eng-col">And that, Vāseṭṭha, is how the ancient traditional terms for the circle of brahmins were created; for those very beings, not others; for those like them, not unlike; legitimately, not illegitimately.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo hi, vāseṭṭha, seṭṭho janetasmiṃ diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">For principle, Vāseṭṭha, is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.12" id="27.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.12 – The Circle of Merchants</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Vessamaṇḍala</td>
+<td class="eng-col">12. The Circle of Merchants</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃyeva kho, vāseṭṭha, sattānaṃ ekacce sattā methunaṃ dhammaṃ samādāya visukammante payojesuṃ.</td>
+<td class="eng-col">  Some of those same beings, taking up an active sex life, applied themselves to various jobs.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Methunaṃ dhammaṃ samādāya visukammante payojentīti kho, vāseṭṭha, ‘vessā, vessā’ tveva akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">‘Having taken up an active sex life, they apply themselves to various jobs’ is the meaning of ‘merchant’, the term specifically invented for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, evametassa vessamaṇḍalassa porāṇena aggaññena akkharena abhinibbatti ahosi tesaññeva sattānaṃ anaññesaṃ sadisānaṃyeva, no asadisānaṃ, dhammeneva no adhammena.</td>
+<td class="eng-col">And that, Vāseṭṭha, is how the ancient traditional term for the circle of merchants was created; for those very beings, not others; for those like them, not unlike; legitimately, not illegitimately.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo hi, vāseṭṭha, seṭṭho janetasmiṃ diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">For principle, Vāseṭṭha, is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.13" id="27.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.13 – The Circle of Workers</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Suddamaṇḍala</td>
+<td class="eng-col">13. The Circle of Workers</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaññeva kho, vāseṭṭha, sattānaṃ ye te sattā avasesā te luddācārā khuddācārā ahesuṃ.</td>
+<td class="eng-col">  The remaining beings lived by hunting and menial tasks.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Luddācārā khuddācārāti kho, vāseṭṭha, ‘suddā, suddā’ tveva akkharaṃ upanibbattaṃ.</td>
+<td class="eng-col">‘They live by hunting and menial tasks’ is the meaning of ‘worker’, the term specifically invented for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, vāseṭṭha, evametassa suddamaṇḍalassa porāṇena aggaññena akkharena abhinibbatti ahosi tesaṃyeva sattānaṃ anaññesaṃ, sadisānaṃyeva no asadisānaṃ, dhammeneva, no adhammena.</td>
+<td class="eng-col">And that, Vāseṭṭha, is how the ancient traditional term for the circle of workers was created; for those very beings, not others; for those like them, not unlike; legitimately, not illegitimately.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo hi, vāseṭṭha, seṭṭho janetasmiṃ diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">For principle, Vāseṭṭha, is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ahu kho so, vāseṭṭha, samayo, yaṃ khattiyopi sakaṃ dhammaṃ garahamāno agārasmā anagāriyaṃ pabbajati:</td>
+<td class="eng-col">   There came a time when an aristocrat, brahmin, merchant, or worker, deprecating their own vocation, went forth from the lay life to homelessness, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘samaṇo bhavissāmī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vessopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddopi kho, vāseṭṭha, sakaṃ dhammaṃ garahamāno agārasmā anagāriyaṃ pabbajati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘samaṇo bhavissāmī’ti.</td>
+<td class="eng-col">‘I will be an ascetic.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, vāseṭṭha, catūhi maṇḍalehi samaṇamaṇḍalassa abhinibbatti ahosi, tesaṃyeva sattānaṃ anaññesaṃ, sadisānaṃyeva no asadisānaṃ, dhammeneva no adhammena.</td>
+<td class="eng-col">And that, Vāseṭṭha, is how these four circles were created; for those very beings, not others; for those like them, not unlike; legitimately, not illegitimately.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo hi, vāseṭṭha, seṭṭho janetasmiṃ diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">For principle, Vāseṭṭha, is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.14" id="27.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.14 – On Bad Conduct</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Duccaritādikathā</td>
+<td class="eng-col">14. On Bad Conduct</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khattiyopi kho, vāseṭṭha, kāyena duccaritaṃ caritvā vācāya duccaritaṃ caritvā manasā duccaritaṃ caritvā micchādiṭṭhiko micchādiṭṭhikammasamādāno micchādiṭṭhikammasamādānahetu kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col">  An aristocrat, brahmin, merchant, worker, or ascetic may do bad things by way of body, speech, and mind. They have wrong view, and they act out of that wrong view. And because of that, when their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vessopi kho, vāseṭṭha …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddopi kho, vāseṭṭha …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇopi kho, vāseṭṭha, kāyena duccaritaṃ caritvā vācāya duccaritaṃ caritvā manasā duccaritaṃ caritvā micchādiṭṭhiko micchādiṭṭhikammasamādāno micchādiṭṭhikammasamādānahetu kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Khattiyopi kho, vāseṭṭha, kāyena sucaritaṃ caritvā vācāya sucaritaṃ caritvā manasā sucaritaṃ caritvā sammādiṭṭhiko sammādiṭṭhikammasamādāno sammādiṭṭhikammasamādānahetu kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vessopi kho, vāseṭṭha …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddopi kho, vāseṭṭha …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇopi kho, vāseṭṭha, kāyena sucaritaṃ caritvā vācāya sucaritaṃ caritvā manasā sucaritaṃ caritvā sammādiṭṭhiko sammādiṭṭhikammasamādāno sammādiṭṭhikammasamādānahetu kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati.</td>
+<td class="eng-col">An aristocrat, brahmin, merchant, worker, or ascetic may do good things by way of body, speech, and mind. They have right view, and they act out of that right view. And because of that, when their body breaks up, after death, they’re reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="27.15" id="27.15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">27.15 – The Qualities That Lead to Awakening</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Bodhipakkhiyabhāvanā</td>
+<td class="eng-col">15. The Qualities That Lead to Awakening</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khattiyopi kho, vāseṭṭha, kāyena saṃvuto vācāya saṃvuto manasā saṃvuto sattannaṃ bodhipakkhiyānaṃ dhammānaṃ bhāvanamanvāya diṭṭheva dhamme parinibbāyati.</td>
+<td class="eng-col">  An aristocrat, brahmin, merchant, worker, or ascetic who is restrained in body, speech, and mind, and develops the seven qualities that lead to awakening, becomes nirvana'd in this very life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brāhmaṇopi kho, vāseṭṭha … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vessopi kho, vāseṭṭha …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suddopi kho, vāseṭṭha …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samaṇopi kho, vāseṭṭha, kāyena saṃvuto vācāya saṃvuto manasā saṃvuto sattannaṃ bodhipakkhiyānaṃ dhammānaṃ bhāvanamanvāya diṭṭheva dhamme parinibbāyati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imesañhi, vāseṭṭha, catunnaṃ vaṇṇānaṃ yo hoti bhikkhu arahaṃ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṃyojano sammadaññāvimutto, so nesaṃ aggamakkhāyati dhammeneva, no adhammena.</td>
+<td class="eng-col">  Any mendicant from these four castes who is perfected—with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their own true goal, utterly ended the fetters of rebirth, and is rightly freed through enlightenment—is said to be the best by virtue of principle, not without principle.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammo hi, vāseṭṭha, seṭṭho janetasmiṃ diṭṭhe ceva dhamme abhisamparāyañca.</td>
+<td class="eng-col">For principle, Vāseṭṭha, is the best thing about people in both this life and the next.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Brahmunā pesā, vāseṭṭha, sanaṅkumārena gāthā bhāsitā:</td>
+<td class="eng-col">  Brahmā Sanaṅkumāra also spoke this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Khattiyo seṭṭho janetasmiṃ,</td>
+<td class="eng-col"> ‘The aristocrat is best of those people</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye gottapaṭisārino;</td>
+<td class="eng-col">who take clan as the standard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vijjācaraṇasampanno,</td>
+<td class="eng-col">But one accomplished in knowledge and conduct</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so seṭṭho devamānuse’ti.</td>
+<td class="eng-col">is best of gods and humans.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sā kho panesā, vāseṭṭha, brahmunā sanaṅkumārena gāthā sugītā, no duggītā. Subhāsitā, no dubbhāsitā. Atthasaṃhitā, no anatthasaṃhitā. Anumatā mayā.</td>
+<td class="eng-col"> That verse was well sung by Brahmā Sanaṅkumāra, not poorly sung; well spoken, not poorly spoken; beneficial, not harmful, and I agree with it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahampi, vāseṭṭha, evaṃ vadāmi—</td>
+<td class="eng-col">I also say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Khattiyo seṭṭho janetasmiṃ,</td>
+<td class="eng-col">  The aristocrat is best of those people</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye gottapaṭisārino;</td>
+<td class="eng-col">who take clan as the standard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vijjācaraṇasampanno,</td>
+<td class="eng-col">But one accomplished in knowledge and conduct</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so seṭṭho devamānuse”ti.</td>
+<td class="eng-col">is best of gods and humans.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Attamanā vāseṭṭhabhāradvājā bhagavato bhāsitaṃ abhinandunti.</td>
+<td class="eng-col">Satisfied, Vāseṭṭha and Bhāradvāja were happy with what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [27 -  DN 27 Aggañña: The Origin of the World]"><small><i>end of section [27 -  DN 27 Aggañña: The Origin of the World]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

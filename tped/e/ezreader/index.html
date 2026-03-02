@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>EZ-Reader</title>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- CSS and theme system will be automatically added by Python script -->
+   
+   <!-- Shared CSS (suttas/css) -->
+   <link rel="stylesheet" href="../../../css/base.css">
+   <link rel="stylesheet" href="../../../css/layout.css">
+   <link rel="stylesheet" href="../../../css/components.css">
+   <link rel="stylesheet" href="../../../css/theme-overrides.css">
+
+   <!-- Shared JS (suttas/js) -->
+   <script src="../../../js/utils.js" defer></script>
+   <script src="../../../js/themes.js" defer></script>
+   <script src="../../../js/page-init.js" defer></script>
+
+<link rel="stylesheet" href="../../../css/base.css">
+<link rel="stylesheet" href="../../../css/layout.css">
+<link rel="stylesheet" href="../../../css/components.css">
+<link rel="stylesheet" href="../../../css/theme-overrides.css">
+
+<script src="../../../js/utils.js" defer></script>
+<script src="../../../js/sidebar.js" defer></script>
+<script src="../../../js/toc.js" defer></script>
+<script src="../../../js/page-init.js" defer></script>
+
+</head>
+<body>
+
+
+<div id="mySidebar" class="sidebar">
+
+    <div class="sidebar-nav">
+
+        <button class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="expandAll()" title="Expand all" aria-label="Expand all"></button>
+
+        <button class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="collapseAll()" title="Collapse all" aria-label="Collapse all"></button>
+
+        <button class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" aria-label="Close sidebar"></button>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#1" title="Home">1 Home</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#2" title="Major Texts">2 Major Texts</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#4" title="Four Noble Truths">4 Four Noble Truths</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#7" title="Seven Awakening Factors">7 Seven Awakening Factors</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#8" title="Noble Eightfold Path">8 Noble Eightfold Path</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#24" title="Samādhi 24/7, Assiduity">24 Samādhi 24/7, Assiduity</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#84" title="EBpedia, misc.">84 EBpedia, misc.</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="sticky">
+        <button id="tocHamburger" class="openbtn" data-toc-use="0" onclick="toggleNav()" title="toggle toc on/off">☰</button>&emsp; 
+<span class="monochrome-emoji">
+   <a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> >  <a href="../../../tped/index.html"><abbr title="EBT wikipedia, also serves as lucid24.org website index">EBpedia📚</abbr></a> > <b> <abbr title=Intelligent text formatting for digital device reading.> <span id="sutta-nav-hijack-target">EZ-Reader</span>  </abbr>  </b> 
+
+&emsp;&emsp; 
+        <form  style="display: inline;" onsubmit="load_sutta(document.getElementById('fname').value); return false;">
+            <label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+            <input type="text" id="fname" value="1" style="max-width:50px;">
+        </form>
+        <div class="menu-container">
+            <a href="#top" class="menu-button top-btn" title="Jump to top of page, table of contents" aria-label="Jump to top">🔝</a>
+        </div>
+</span> 
+        <div class="menu-container">
+            <button onclick="toggleLangMenu()" class="menu-button" title="Toggle languages">🌐</button>
+            <div id="langMenu" class="menu-content">
+                <a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+                <a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+                <a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+                <a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+                <div class="menu-divider"></div>
+                <a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+                <a href="#" onclick="showEnglish(); return false;">English only</a>
+                <a href="#" onclick="showChinese(); return false;">Chinese only</a>
+            </div>
+        </div>
+
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+     <button onclick="toggleSettingsMenu()" class="settings-btn" title="Settings">⚙️</button>
+     <div id="settingsMenu" class="menu-content">
+        <a href="#" id="themes-menu-link">🎨 Themes</a>
+        <a href="#" id="font-size-menu-link">📝 Font Size</a>
+        <a href="#" id="font-family-menu-link">🔤 Font Families</a>
+        <a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+        <a href="#" id="margins-menu-link">📏 Margins</a>
+        <div class="menu-divider"></div>
+        <a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+     </div>
+
+<div id="themesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div class="menu-section-header">Light Themes</div>
+        <div class="theme-item" data-theme="sepia">📜 Sepia</div>
+        <div class="theme-item" data-theme="light">☀️ Light</div>
+        <div class="theme-item" data-theme="cream">🥛 Cream</div>
+        
+        <div class="menu-section-header">Dark Themes</div>
+        <div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+        <div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+        <div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+        <div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+        <div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+     </div>
+     
+     <!-- Font Size Submenu -->
+
+<div id="fontSizeSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+            <button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+            <span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+            <button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+            <button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+        </div>
+     </div>
+
+     <!-- Font Family Submenu -->
+
+<div id="fontFamilySubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+        <div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+        
+        <!-- Pali Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+            <select id="pali-font-select" onchange="updatePaliFont(this.value)" 
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default">Default (System)</option>
+                <option value="times">Times New Roman</option>
+                <option value="georgia">Georgia (Serif)</option>
+                <option value="garamond">Garamond</option>
+                <option value="palatino">Palatino</option>
+                <option value="bookantiqua">Book Antiqua</option>
+                <option value="liberation">Liberation Serif</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+            </div>
+        </div>
+        
+        <!-- English Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+            <select id="english-font-select" onchange="updateEnglishFont(this.value)"
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default">Default (System)</option>
+                <option value="arial">Arial</option>
+                <option value="helvetica">Helvetica</option>
+                <option value="verdana">Verdana</option>
+                <option value="tahoma">Tahoma</option>
+                <option value="trebuchet">Trebuchet MS</option>
+                <option value="opensans">Open Sans</option>
+                <option value="lato">Lato</option>
+                <option value="roboto">Roboto</option>
+                <option value="times">Times New Roman</option>
+                <option value="georgia">Georgia</option>
+                <option value="cambria">Cambria</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+            </div>
+        </div>
+        
+        <!-- Chinese Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+            
+            <!-- Chinese Script Type -->
+            <div style="margin-bottom: 6px;">
+                <label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+                <div style="margin-top: 2px;">
+                    <label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+                        <input type="radio" name="chinese-script" value="traditional" checked onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+                        繁體 Traditional
+                    </label>
+                    <label style="display: inline-block; font-size: 10px; cursor: pointer;">
+                        <input type="radio" name="chinese-script" value="simplified" onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+                        简体 Simplified  
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Font Family Selection -->
+            <select id="chinese-font-select" onchange="updateChineseFont(this.value)"
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default-traditional">Default Traditional</option>
+                <option value="default-simplified">Default Simplified</option>
+                <option value="mingti">明體 Ming Ti (Traditional)</option>
+                <option value="kaiti">楷體 Kai Ti (Traditional)</option>
+                <option value="yahei">微軟雅黑 Microsoft YaHei</option>
+                <option value="simhei">SimHei 黑體</option>
+                <option value="simsun">SimSun 宋體</option>
+                <option value="pingfang">蘋方 PingFang</option>
+                <option value="noto">Noto CJK</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+            </div>
+        </div>
+        
+        <!-- Reset and Close -->
+        <div style="padding: 8px 16px; text-align: center;">
+            <button onclick="resetAllFontFamilies()" 
+                    style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+            <button onclick="hideAllSubmenus()" 
+                    style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+        </div>
+    </div>
+     
+     <!-- Line Spacing Submenu -->
+
+<div id="lineSpacingSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+            <button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+            <span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+            <button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+            <button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+        </div>
+     </div>
+     
+     <!-- Margins Submenu -->
+
+<div id="marginsSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+            <button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+            <span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+            <button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+            <button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+        </div>
+     </div>
+
+     <!-- Reset Preferences Submenu -->
+
+<div id="resetPreferencesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 280px;">
+        <div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+        
+        <div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+            <button onclick="resetAllPreferences()" 
+                    style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+            <div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+        </div>
+        
+        <div style="padding: 8px 16px;">
+            <div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetThemeOnly()" 
+                        style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetFontFamiliesOnly()" 
+                        style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetFontOnly()" 
+                        style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetSpacingOnly()" 
+                        style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+            </div>
+            
+            <div style="margin-bottom: 6px;">
+                <button onclick="resetMarginsOnly()" 
+                        style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+            </div>
+        </div>
+        
+        <div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+            
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+                <input type="radio" name="prefScope" value="page" checked style="margin-right: 4px;">
+                📄 This page only
+            </label>
+            
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+                <input type="radio" name="prefScope" value="global" style="margin-right: 4px;">
+                🌐 All Lucid24 pages
+            </label>
+            
+            <div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+        </div>
+        
+        <div style="text-align: center; padding: 8px;">
+            <button onclick="hideAllSubmenus()" 
+                    style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+        </div>
+     </div>
+</div>
+
+<!-- end of menu container -->
+
+</div>
+
+</div>
+
+
+
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+
+
+
+
+<div id="main">
+
+<!-- File html-body.htm2l not found --><h1>EZ-reader: </h1>
+<h4>sensible paragraph formatting standard for digital books</h4>
+<a href="ez_reader_js/index.html" title="works offline, on any browser. Just save the webpage this links to." style="display:inline-block;padding:18px 30px;border-radius:14px;border:2px solid #0ea5e9;background:linear-gradient(135deg,#0ea5e9,#2563eb);color:#fff;font-size:1.3em;font-weight:700;text-decoration:none">Free EZ-Reader generator</a><br>
+<br>
+<div style="display: flex; gap: 20px; align-items: start;">
+  <img class="img1" alt="pic for POJ" 
+      src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKLpzid1v1uXd1a5AkQRTDCkTFKxWNwtuZkCUhzIWskLyUjp6jCSSpNmojcH-jSYM9ajiTe2eJmJpF18rNrfLlX54wOFCT7YY5Um60-Zzjr5NkrX5xFdUFUCZaVX68FH7TYF3VsC-kMGqX6jlo_osE6TN76NROtPOIzN6qjU9ramZZ93MKCIhyphenhyphenuT7W1c4/w400-h400/Whisk_a92d49e938fdd88a3fb463a9ec070398dr.jpeg" 
+       style="width: 320px; height: 320px; flex-shrink: 0;" /> <div><br>
+<h4>Why doesn't everyone do it the 'ez way'? </h4>
+Back in the days of the printing press,<br>
+you cut down trees,<br>
+made paper,<br>
+printed text on paper.<br>
+<br>
+So to save on costs,<br>
+you tried to jam as much ink and word count<br>
+into a single page as you possibly can.<br>
+</div></div><br>
+<br>
+Newsflash.<br>
+<br>
+Most people don't read things on physical paper anymore.<br>
+On digital ink, you won't waste trees and physical paper<br>
+by arranging your digital text in an organized, readable manner.<br>
+<br>
+Demonstration with real world example <a href="../../../an/main/an10/index.html#10.3">AN <sup>10.3</sup></a>.<br>
+What's easier to read, and re-read as a reference looking for something particular:<br>
+<br>
+<h4>Sujato's version:</h4>
+“Mendicants, an unethical person, who lacks ethics, has destroyed a vital condition for having no regrets. When there are regrets, one who has regrets has destroyed a vital condition for joy. When there is no joy, one who lacks joy has destroyed a vital condition for rapture. When there is no rapture, one who lacks rapture has destroyed a vital condition for tranquility. When there is no tranquility, one who lacks tranquility has destroyed a vital condition for bliss. When there is no bliss, one who lacks bliss has destroyed a vital condition for right immersion. When there is no right immersion, one who lacks right immersion has destroyed a vital condition for true knowledge and vision. When there is no true knowledge and vision, one who lacks true knowledge and vision has destroyed a vital condition for disillusionment and dispassion. When there is no disillusionment and dispassion, one who lacks disillusionment and dispassion has destroyed a vital condition for knowledge and vision of freedom.<br>
+<br>
+<h4>Or Frank's EZ-reader formatting?</h4>
+1) “monks, an unethical person, who lacks ethics, has destroyed a vital condition for having no regrets.<br>
+2) When there are regrets, one who has regrets has destroyed a vital condition for joy.<br>
+3) When there is no joy, one who lacks joy has destroyed a vital condition for rapture.<br>
+4) When there is no rapture, one who lacks rapture has destroyed a vital condition for pacification.<br>
+5) When there is no pacification, one who lacks pacification has destroyed a vital condition for pleasure.<br>
+6) When there is no pleasure, one who lacks pleasure has destroyed a vital condition for right undistractible-lucidity.<br>
+7) When there is no right undistractible-lucidity, one who lacks right undistractible-lucidity has destroyed a vital condition for true knowledge and vision.<br>
+8) When there is no true knowledge and vision, one who lacks true knowledge and vision has destroyed a vital condition for disenchantment and dispassion.<br>
+9) When there is no disenchantment and dispassion, one who lacks disenchantment and dispassion<br>
+10) has destroyed a vital condition for knowledge and vision of freedom.<br>
+<br>
+<h4>Free yourself!</h4>
+<h3>Write digital text in an organized, easy to read manner.</h4>
+Your readers will thank you.<br>
+You’ll thank yourself.<br>
+Your editors will thank you for the much easier job of proof reading and catching other kinds of logical errors.<br>
+<br>
+<h4>Bonus tip</h4>
+Don’t be afraid of numbering lists.<br>
+It’s  not like you’re going to win a literary award or nobel prize just because you jam words in a huge paragraph in a prosey manner.<br>
+Your  readers will thank you for presenting information in an easy to digest way.<br>
+Sutta and Dhamma book readers care about nirvana and easy to consult references.<br>
+They don’t appreciate outdated unreadable formatting styles for obsolete printing press technology.<br>
+<br>
+<!-- 2) Card-style gradient button --><br>
+<a href="ez_reader_js/index.html" title="works offline, on any browser. Just save the webpage this links to." style="display:inline-block;padding:18px 30px;border-radius:14px;border:2px solid #0ea5e9;background:linear-gradient(135deg,#0ea5e9,#2563eb);color:#fff;font-size:1.3em;font-weight:700;text-decoration:none">Free EZ-Reader generator</a><br>
+<br>
+Try it here online.<br>
+Save the index.html link as “ez-reader-gen.html”, for your own offline use.<br>
+Just launch that file in your browser and it works offline.<br>
+Start writing in a style that’s clean and readable.<br>
+Your friends will thank you.<br>
+<br>
+<a href="https://notesonthedhamma.blogspot.com/2023/01/ez-reader-sensible-paragraph-formatting.html"><abbr title="tool tip1">🔗📝</abbr></a> EZ-reader announce<br>
+<br>
+<a href="https://drive.google.com/file/d/17J_FDmC3gidGlgctqD2vj_ROZ-RdXrOU/view?usp=drive_link"><abbr title="offsite link">🔗video clip, printing press vs. digital paper</abbr></a><br>
+
+<!-- JavaScript for Custom Sidebar Collapse Functionality -->
+<!-- Shared JS (suttas/js) -->
+<script src="../../../js/utils.js" defer></script>
+<script src="../../../js/themes.js" defer></script>
+<script src="../../../js/page-init.js" defer></script>
+
+</div>

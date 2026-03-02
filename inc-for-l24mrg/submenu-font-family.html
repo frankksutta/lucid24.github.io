@@ -1,0 +1,97 @@
+<div id="fontFamilySubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+        <div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+        
+        <!-- Pali Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+            <select id="pali-font-select" onchange="updatePaliFont(this.value)" 
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default">Default (System)</option>
+                <option value="times">Times New Roman</option>
+                <option value="georgia">Georgia (Serif)</option>
+                <option value="garamond">Garamond</option>
+                <option value="palatino">Palatino</option>
+                <option value="bookantiqua">Book Antiqua</option>
+                <option value="liberation">Liberation Serif</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+            </div>
+        </div>
+        
+        <!-- English Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+            <select id="english-font-select" onchange="updateEnglishFont(this.value)"
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default">Default (System)</option>
+                <option value="arial">Arial</option>
+                <option value="helvetica">Helvetica</option>
+                <option value="verdana">Verdana</option>
+                <option value="tahoma">Tahoma</option>
+                <option value="trebuchet">Trebuchet MS</option>
+                <option value="opensans">Open Sans</option>
+                <option value="lato">Lato</option>
+                <option value="roboto">Roboto</option>
+                <option value="times">Times New Roman</option>
+                <option value="georgia">Georgia</option>
+                <option value="cambria">Cambria</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+            </div>
+        </div>
+        
+        <!-- Chinese Font Selection -->
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+            
+            <!-- Chinese Script Type -->
+            <div style="margin-bottom: 6px;">
+                <label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+                <div style="margin-top: 2px;">
+                    <label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+                        <input type="radio" name="chinese-script" value="traditional" checked onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+                        繁體 Traditional
+                    </label>
+                    <label style="display: inline-block; font-size: 10px; cursor: pointer;">
+                        <input type="radio" name="chinese-script" value="simplified" onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+                        简体 Simplified  
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Font Family Selection -->
+            <select id="chinese-font-select" onchange="updateChineseFont(this.value)"
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+                <option value="default-traditional">Default Traditional</option>
+                <option value="default-simplified">Default Simplified</option>
+                <option value="mingti">明體 Ming Ti (Traditional)</option>
+                <option value="kaiti">楷體 Kai Ti (Traditional)</option>
+                <option value="yahei">微軟雅黑 Microsoft YaHei</option>
+                <option value="simhei">SimHei 黑體</option>
+                <option value="simsun">SimSun 宋體</option>
+                <option value="pingfang">蘋方 PingFang</option>
+                <option value="noto">Noto CJK</option>
+            </select>
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+            </div>
+        </div>
+        
+        <!-- Reset and Close -->
+        <div style="padding: 8px 16px; text-align: center;">
+            <button onclick="resetAllFontFamilies()" 
+                    style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+            <button onclick="hideAllSubmenus()" 
+                    style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+        </div>
+    </div>
+     
+     <!-- Line Spacing Submenu -->

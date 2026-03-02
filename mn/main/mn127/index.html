@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>MN-q: Majjhima Nikāya</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#127" title="127 - Anuruddha-sutta: Anuruddha">127 - Anuruddha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr edition="" nik="" power="" title="Majjhima" user=""> <span id="sutta-nav-hijack-target">MN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="127" id="127"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">MN 127 Anuruddha: (Chief disciple famous for divine eye)</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-43bb10a88b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.1">127.1 – (layman Pañcakaṅga invites Anuruddha for meal offering, accepted)</a></li><li class="l24-toc-li" data-l24-node-id="n-89c04624f0"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#127.2">127.2 - (layman asks if appamāṇā ceto-vimutti different than mahaggatā)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-613663fd81"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.2.1">127.2.1 – (layman thinks they are the same practice, just different name)</a></li><li class="l24-toc-li" data-l24-node-id="n-a5e52690a9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.2.2">127.2.2 – (Anuruddha corrects him, says they’re two different practices)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-bed94378c6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.3">127.3 – (Anuruddha explains ap-pamāṇā/measure-less refers to 4bv brahma-vihāra pervaded in 8 directions)</a></li><li class="l24-toc-li" data-l24-node-id="n-307c162e20"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.4">127.4 – (Anuruddha explains mahag-gatā/expansive is pervading 4bv in gradually larger space starting with one tree)</a></li><li class="l24-toc-li" data-l24-node-id="n-8b0a6c59eb"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#127.5">127.5 - (4 kinds of deva realm rebirth commensurate with appamāna and mahaggatā)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-5be009bc84"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.5.1">127.5.1 – (oil lamp simile: devas gather ↔ can see different colors of flame, but not different radiance)</a></li><li class="l24-toc-li" data-l24-node-id="n-868dfbe4d9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.5.2">127.5.2 – (oil lamp simile: devas leave gathering ↔ can see different colors of flame, and different power of radiance)</a></li><li class="l24-toc-li" data-l24-node-id="n-a4e917ae42"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.5.3">127.5.3 – (flies following luggage simile ↔ devas delight in radiance, but don’t assume permanent identity with it)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-cab070b9c1"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#127.6">127.6 – (Kaccana asks Anuruddha: are all devas reborn there limited or immeasurable?)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-a197c79b02"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.6.1">127.6.1 – (some are limited, some are limitless)</a></li><li class="l24-toc-li" data-l24-node-id="n-3bc8d30934"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.6.2">127.6.2 – (Why? Because some meditated pervading smaller space, some larger, some limtlesss)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-59bc0d4477"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#127.7">127.7 – (Kaccana asks Anuruddha: Do all the radiant deities have corrupted radiance, or some pure?)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-837c895a2c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.7.1">127.7.1 – (some are corrupted, some pure)</a></li><li class="l24-toc-li" data-l24-node-id="n-36b6de7882"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.7.2">127.7.2 – (Why? Because some did jhāna with more 5 hindrance corruption, some more pure)</a></li><li class="l24-toc-li" data-l24-node-id="n-40a70d7e21"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.7.3">127.7.3 – (simile of oil lamp, purity of oil and wick ↔ jhāna meditator purity free of 5niv)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-e2c1633e24"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.8">127.8 - (conclusion: Kaccana correctly guesses anuruddha is speaking from personal experience from conversation with devas)</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_u4aVs0hQpo2WLpJh7OhIlWYxOE04A3m5Z54RZTV4qbJGJej-euyNqPrSASlZgIuVe-TVEBQwtB3Q_FNE0SxylC0q2DSK5marOVnDBIxnQeWC4sBeNrnh41GhpS33ONTpwpklC0uFsMJiJnoBw_o2CkQpAW1_TEUbO5ql0ntFAATWe8V9wBQ8xXM6hM/s320/g1.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/> <div> <p></p> </div> </div><br/>
+<i><small>(2023 <a href="../../../tped/f/flipt/index.html#sp-fluent">SP-FLUENT</a> translation by <a href="../../../tped/w/whos-who/index.html#bfrn">frankk‍</a> derived from <a href="../../../tped/w/whos-who/index.html#bsuj">B. Sujato‍</a>)</small></i><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="127.1" id="127.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">127.1 – (layman Pañcakaṅga invites Anuruddha for meal offering, accepted)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Anuruddhasutta</td>
+<td class="eng-col">With Anuruddha</td>
+<td class="chinese-col">与阿那律</td>
+</tr>
+<tr>
+<td class="pali-col">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col">我听到了。曾几何时，佛陀住在舍卫城附近的祇园精舍，阿那邠坻迦的寺院。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho pañcakaṅgo thapati aññataraṁ purisaṁ āmantesi: “ehi tvaṁ, ambho purisa, yenāyasmā anuruddho tenupasaṅkama; upasaṅkamitvā mama vacanena āyasmato anuruddhassa pāde sirasā vandāhi: ‘pañcakaṅgo, bhante, thapati āyasmato anuruddhassa pāde sirasā vandatī’ti; evañca vadehi: ‘adhivāsetu kira, bhante, āyasmā anuruddho pañcakaṅgassa thapatissa svātanāya attacatuttho bhattaṁ; yena ca kira, bhante, āyasmā anuruddho pagevataraṁ āgaccheyya; pañcakaṅgo, bhante, thapati bahukicco bahukaraṇīyo rājakaraṇīyenā’”ti.</td>
+<td class="eng-col">And then the master builder Pañcakaṅga addressed a man, “Please, mister, go to Venerable Anuruddha, and in my name bow with your head to his feet. Say to him, ‘Sir, the master builder Pañcakaṅga bows with his head to your feet.’ And then ask him whether he might please accept tomorrow’s meal from Pañcakaṅga together with the monk Saṅgha. And ask whether he might please come earlier than usual, for Pañcakaṅga has many duties, and much work to do for the king.”</td>
+<td class="chinese-col">那时，匠师般遮根伽对一个人说：“请，先生，去尊者阿那律那里，以我的名义，五体投地向他请安。对他说：‘尊者，匠师般遮根伽五体投地向您请安。’然后问他是否可以与僧伽一起接受般遮根伽明天的供养。并问他是否可以比平时早点来，因为般遮根伽有许多职责，还有很多工作要为国王做。”</td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṁ, bhante”ti kho so puriso pañcakaṅgassa thapatissa paṭissutvā yenāyasmā anuruddho tenupasaṅkami; upasaṅkamitvā āyasmantaṁ anuruddhaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so puriso āyasmantaṁ anuruddhaṁ etadavoca: “pañcakaṅgo, bhante, thapati āyasmato anuruddhassa pāde sirasā vandati, evañca vadeti: ‘adhivāsetu kira, bhante, āyasmā anuruddho pañcakaṅgassa thapatissa svātanāya attacatuttho bhattaṁ; yena ca kira, bhante, āyasmā anuruddho pagevataraṁ āgaccheyya; pañcakaṅgo, bhante, thapati bahukicco bahukaraṇīyo rājakaraṇīyenā’”ti. Adhivāsesi kho āyasmā anuruddho tuṇhībhāvena.</td>
+<td class="eng-col">“Yes, sir,” that man replied. He did as Pañcakaṅga asked, and Venerable Anuruddha consented in silence.</td>
+<td class="chinese-col">“是，先生，”那人回答。他按照般遮根伽的要求做了，尊者阿那律默默地同意了。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā anuruddho tassā rattiyā accayena pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya yena pañcakaṅgassa thapatissa nivesanaṁ tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Atha kho pañcakaṅgo thapati āyasmantaṁ anuruddhaṁ paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi. Atha kho pañcakaṅgo thapati āyasmantaṁ anuruddhaṁ bhuttāviṁ onītapattapāṇiṁ aññataraṁ nīcaṁ āsanaṁ gahetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho pañcakaṅgo thapati āyasmantaṁ anuruddhaṁ etadavoca:</td>
+<td class="eng-col">Then when the night had passed, Anuruddha robed up in the morning and, taking his bowl and robe, went to Pañcakaṅga’s home, where he sat on the seat spread out. Then Pañcakaṅga served and satisfied Anuruddha with his own hands with a variety of delicious foods. When Anuruddha had eaten and washed his hands and bowl, Pañcakaṅga took a low seat, sat to one side, and said to him:</td>
+<td class="chinese-col">然后当夜幕降临，阿那律早上穿好衣服，拿着钵和袈裟，去了般遮根伽的家，坐在铺好的座位上。然后般遮根伽亲手用各种美味的食物侍奉并满足了阿那律。当阿那律吃完饭，洗完手和钵后，般遮根伽坐到一个矮座上，坐到一边，对他说：</td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="127.2" id="127.2"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">127.2 – (layman asks if appamāṇā ceto-vimutti different than mahaggatā)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-8dbbfb3497"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.2.1">127.2.1 – (layman thinks they are the same practice, just different name)</a></li><li class="l24-toc-li" data-l24-node-id="n-c94fc61527"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.2.2">127.2.2 – (Anuruddha corrects him, says they’re two different practices)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">“Idha maṁ, bhante, therā bhikkhū upasaṅkamitvā evamāhaṁsu: ‘appamāṇaṁ, gahapati, cetovimuttiṁ bhāvehī’ti. Variant: appamāṇaṁ, gahapati, cetovimuttiṁ bhāvehī’ti → appamāṇā gahapati cetovimutti bhāvetabbāti (mr)Ekacce therā evamāhaṁsu: ‘mahaggataṁ, gahapati, cetovimuttiṁ bhāvehī’ti. Yā cāyaṁ, bhante, appamāṇā cetovimutti yā ca mahaggatā cetovimutti— ime dhammā nānatthā ceva nānābyañjanā ca, udāhu ekatthā byañjanameva nānan”ti?</td>
+<td class="eng-col">“Sir, some senior monks have come to me and said, ‘Householder, develop the limitless release of heart.’ Others have said, ‘Householder, develop the expansive release of heart.’ Now, the limitless release of the heart and the expansive release of the heart: do these things differ in both meaning and phrasing? Or do they mean the same thing, and differ only in the phrasing?”</td>
+<td class="chinese-col">“尊者，有些资深比丘来找我说：‘居士，培养无限心解脱。’另一些人说：‘居士，培养广大心解脱。’现在，无限心解脱和广大心解脱：它们在意义和措辞上都有不同吗？还是它们意义相同，只是措辞不同？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, gahapati, taṁyevettha paṭibhātu, apaṇṇakante ito bhavissatī”ti.</td>
+<td class="eng-col">“Well then, householder, let me know what you think about this. Afterwards you’ll get it for sure.”</td>
+<td class="chinese-col">“那么，居士，告诉我你对此有什么看法。之后你肯定会明白的。”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.2.1" id="127.2.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.2.1">§2.1</abbr> – (layman thinks they are the same practice, just different name)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Mayhaṁ kho, bhante, evaṁ hoti: ‘yā cāyaṁ appamāṇā cetovimutti yā ca mahaggatā cetovimutti ime dhammā ekatthā byañjanameva nānan’”ti.</td>
+<td class="eng-col">“Sir, this is what I think. The limitless release of the heart and the expansive release of the heart mean the same thing, and differ only in the phrasing.”</td>
+<td class="chinese-col">“尊者，这就是我的看法。无限心解脱和广大心解脱意义相同，只是措辞不同。”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.2.2" id="127.2.2"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.2.2">§2.2</abbr> – (Anuruddha corrects him, says they’re two different practices)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Yā cāyaṁ, gahapati, appamāṇā cetovimutti yā ca mahaggatā cetovimutti ime dhammā nānatthā ceva nānābyañjanā ca. Tadamināpetaṁ, gahapati, pariyāyena veditabbaṁ yathā ime dhammā nānatthā ceva nānābyañjanā ca.</td>
+<td class="eng-col">“The limitless release of the heart and the expansive release of the heart differ in both meaning and phrasing. This is a way to understand how these things differ in both meaning and phrasing.</td>
+<td class="chinese-col">无限心解脱和广大心解脱在意义和措辞上都有不同。这是理解这些事物在意义和措辞上如何不同的方式。</td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="127.3" id="127.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">127.3 – (Anuruddha explains  ap-pamāṇā/measure-less refers to 4bv brahma-vihāra pervaded in 8 directions)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Katamā ca, gahapati, appamāṇā cetovimutti? Idha, gahapati, bhikkhu mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ tathā tatiyaṁ tathā catutthaṁ; iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyābajjhena pharitvā viharati. Karuṇāsahagatena cetasā … muditāsahagatena cetasā … upekkhāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ tathā tatiyaṁ tathā catutthaṁ; iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyābajjhena pharitvā viharati. Ayaṁ vuccati, gahapati, appamāṇā cetovimutti.</td>
+<td class="eng-col">And what is the limitless release of the heart? It’s when a monk meditates spreading a heart full of friendly-kindness to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of friendly-kindness to the whole world—abundant, expansive, limitless, free of enmity and ill will. They meditate spreading a heart full of compassion … They meditate spreading a heart full of rejoicing … They meditate spreading a heart full of equanimous-observation to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of equanimous-observation to the whole world—abundant, expansive, limitless, free of enmity and ill will. This is called the limitless release of the heart.</td>
+<td class="chinese-col">什么是无限心解脱？当比丘禅修时，将充满慈爱的心遍布一个方向，再到第二个，再到第三个，再到第四个。同样地，上方、下方、横向、处处、周遭，将充满慈爱的心遍布整个世界——广阔、广大、无限、无怨恨、无恶意。他们禅修时，将充满悲心……他们禅修时，将充满喜心……他们禅修时，将充满舍心遍布一个方向，再到第二个，再到第三个，再到第四个。同样地，上方、下方、横向、处处、周遭，将充满舍心遍布整个世界——广阔、广大、无限、无怨恨、无恶意。这被称为无限心解脱。</td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="127.4" id="127.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">127.4 – (Anuruddha explains  mahag-gatā/expansive is pervading 4bv in gradually larger space starting with one tree)</h2></div></div>
+(STED <a href="../../../sted/4bv/index.html">4bv☮️</a>)<br/>
+<table>
+<tr>
+<td class="pali-col">And what is the limitless release of the heart? It’s when a monk meditates spreading a heart full of love to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of love to the whole world—abundant, expansive, limitless, free of enmity and ill will. They meditate spreading a heart full of compassion … They meditate spreading a heart full of rejoicing … They meditate spreading a heart full of equanimous-observation to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of equanimous-observation to the whole world—abundant, expansive, limitless, free of enmity and ill will. This is called the limitless release of the heart.</td>
+<td class="eng-col">And what is the expansive release of the heart? It’s when a monk meditates determined on pervading the extent of a single tree root as expansive. This is called the expansive release of the heart. Also, a monk meditates determined on pervading the extent of two or three tree roots … a single village district … two or three village districts … a single kingdom … two or three kingdoms … this land surrounded by ocean. This too is called the expansive release of the heart. This is a way to understand how these things differ in both meaning and phrasing.</td>
+<td class="chinese-col">什么是广大心解脱？当比丘禅修时，决意遍布一棵树根的范围，使其广大。这被称为广大心解脱。此外，比丘禅修时，决意遍布两三棵树根的范围……一个村庄区域……两三个村庄区域……一个王国……两三个王国……这片被海洋环绕的土地。这也称为广大心解脱。这是理解这些事物在意义和措辞上如何不同的方式。</td>
+</tr>
+</table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="127.5" id="127.5"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">127.5 – (4 kinds of deva realm rebirth commensurate with appamāna and mahaggatā)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-83b7a0a7d2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.5.1">127.5.1 – (oil lamp simile: devas gather ↔ can see different colors of flame, but not different radiance)</a></li><li class="l24-toc-li" data-l24-node-id="n-d8e4a1556d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.5.2">127.5.2 – (oil lamp simile: devas leave gathering ↔ can see different colors of flame, and different power of radiance)</a></li><li class="l24-toc-li" data-l24-node-id="n-4f1e2d4270"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.5.3">127.5.3 – (flies following luggage simile ↔ devas delight in radiance, but don’t assume permanent identity with it)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Catasso kho imā gahapati, bhavūpapattiyo. Katamā catasso? Idha, gahapati, ekacco ‘parittābhā’ti pharitvā adhimuccitvā viharati. So kāyassa bhedā paraṁ maraṇā parittābhānaṁ devānaṁ sahabyataṁ upapajjati. Idha pana, gahapati, ekacco ‘appamāṇābhā’ti pharitvā adhimuccitvā viharati. So kāyassa bhedā paraṁ maraṇā appamāṇābhānaṁ devānaṁ sahabyataṁ upapajjati. Idha pana, gahapati, ekacco ‘saṅkiliṭṭhābhā’ti pharitvā adhimuccitvā viharati. So kāyassa bhedā paraṁ maraṇā saṅkiliṭṭhābhānaṁ devānaṁ sahabyataṁ upapajjati. Idha pana, gahapati, ekacco ‘parisuddhābhā’ti pharitvā adhimuccitvā viharati. So kāyassa bhedā paraṁ maraṇā parisuddhābhānaṁ devānaṁ sahabyataṁ upapajjati. Imā kho, gahapati, catasso bhavūpapattiyo.</td>
+<td class="eng-col">Householder, there are these four kinds of rebirth in a future life. What four? Take someone who meditates determined on pervading ‘limited radiance’. When their body breaks up, after death, they’re reborn in the company of the gods of limited radiance. Next, take someone who meditates determined on pervading ‘limitless radiance’. When their body breaks up, after death, they’re reborn in the company of the gods of limitless radiance. Next, take someone who meditates determined on pervading ‘corrupted radiance’. When their body breaks up, after death, they’re reborn in the company of the gods of corrupted radiance. Next, take someone who meditates determined on pervading ‘pure radiance’. When their body breaks up, after death, they’re reborn in the company of the gods of pure radiance. These are the four kinds of rebirth in a future life.</td>
+<td class="chinese-col">居士，未来生命有这四种投生。哪四种？取某人禅修时决意遍布“有限光明”。当他们的身体分解，死后，他们投生到有限光明天神的行列。其次，取某人禅修时决意遍布“无限光明”。当他们的身体分解，死后，他们投生到无限光明天神的行列。其次，取某人禅修时决意遍布“腐败光明”。当他们的身体分解，死后，他们投生到腐败光明天神的行列。其次，取某人禅修时决意遍布“纯粹光明”。当他们的身体分解，死后，他们投生到纯粹光明天神的行列。这些是未来生命中的四种投生。</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.5.1" id="127.5.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.5.1">§5.1</abbr> – (oil lamp simile: devas gather ↔ can see different colors of flame, but not different radiance)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Hoti kho so, gahapati, samayo, yā tā devatā ekajjhaṁ sannipatanti, tāsaṁ ekajjhaṁ sannipatitānaṁ vaṇṇanānattañhi kho paññāyati no ca ābhānānattaṁ. Seyyathāpi, gahapati, puriso sambahulāni telappadīpāni ekaṁ gharaṁ paveseyya. Tesaṁ ekaṁ gharaṁ pavesitānaṁ accinānattañhi kho paññāyetha, no ca ābhānānattaṁ; evameva kho, gahapati, hoti kho so samayo, yā tā devatā ekajjhaṁ sannipatanti tāsaṁ ekajjhaṁ sannipatitānaṁ vaṇṇanānattañhi kho paññāyati, no ca ābhānānattaṁ.</td>
+<td class="eng-col">There comes a time, householder, when the deities gather together as one. When they do so, a difference in their color is evident, but not in their radiance. It’s like when a person brings several oil lamps into one house. You can detect a difference in their flames, but not in their radiance. In the same way, when the deities gather together as one, a difference in their color is evident, but not in their radiance.</td>
+<td class="chinese-col">居士，有时众神会聚集在一起。当他们这样做时，他们的颜色会有所不同，但光芒不会。这就像一个人将几盏油灯带进一所房子里。你可以察觉到它们的火焰有所不同，但光芒不会。同样地，当众神聚集在一起时，他们的颜色会有所不同，但光芒不会。</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.5.2" id="127.5.2"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.5.2">§5.2</abbr> – (oil lamp simile: devas leave gathering ↔ can see different colors of flame, and different power of radiance)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Hoti kho so, gahapati, samayo, yā tā devatā tato vipakkamanti, tāsaṁ tato vipakkamantīnaṁ vaṇṇanānattañceva paññāyati ābhānānattañca. Seyyathāpi, gahapati, puriso tāni sambahulāni telappadīpāni tamhā gharā nīhareyya. Tesaṁ tato nīhatānaṁ accinānattañceva paññāyetha ābhānānattañca; Variant: nīhatānaṁ → nīharantānaṁ (bj, sya-all, km, pts1ed)evameva kho, gahapati, hoti kho so samayo, yā tā devatā tato vipakkamanti, tāsaṁ tato vipakkamantīnaṁ vaṇṇanānattañceva paññāyati ābhānānattañca.</td>
+<td class="eng-col">There comes a time when those deities go their separate ways. When they do so, a difference both in their color and also in their radiance is evident. It’s like when a person takes those several oil lamps out of that house. You can detect a difference both in their flames and also in their radiance. In the same way, when the deities go their separate ways, a difference both in their color and also in their radiance is evident.</td>
+<td class="chinese-col">有时那些天神会各自分开。当他们这样做时，他们的颜色和光芒都会有所不同。这就像一个人把那几盏油灯从房子里拿出来。你可以察觉到它们的火焰和光芒都有所不同。同样地，当那些天神各自分开时，他们的颜色和光芒都会有所不同。</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.5.3" id="127.5.3"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.5.3">§5.3</abbr> – (flies following luggage simile ↔ devas delight in radiance, but don’t assume permanent identity with it)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Na kho, gahapati, tāsaṁ devatānaṁ evaṁ hoti: Variant: tā → yā (mr)‘idaṁ amhākaṁ niccanti vā dhuvanti vā sassatanti vā’, api ca yattha yattheva tā devatā abhinivisanti tattha tattheva tā devatā abhiramanti. Seyyathāpi, gahapati, makkhikānaṁ kājena vā piṭakena vā harīyamānānaṁ na evaṁ hoti: ‘idaṁ amhākaṁ niccanti vā dhuvanti vā sassatanti vā’, api ca yattha yattheva tā makkhikā abhinivisanti tattha tattheva tā makkhikā abhiramanti; evameva kho, gahapati, tāsaṁ devatānaṁ na evaṁ hoti: ‘idaṁ amhākaṁ niccanti vā dhuvanti vā sassatanti vā’, api ca yattha yattheva tā devatā abhinivisanti tattha tattheva tā devatā abhiramantī”ti.</td>
+<td class="eng-col">It’s not that those deities think, ‘What we have is permanent, lasting, and eternal.’ Rather, wherever those deities cling, that’s where they take pleasure. It’s like when flies are being carried along on a carrying-pole or basket. It’s not that they think, ‘What we have is permanent, lasting, and eternal.’ Rather, wherever those flies cling, that’s where they take pleasure. In the same way, it’s not that those deities think, ‘What we have is permanent, lasting, and eternal.’ Rather, wherever those deities cling, that’s where they take pleasure.”</td>
+<td class="chinese-col">那些天神并非认为：“我们所拥有的东西是永恒的、持久的、不朽的。”而是，无论那些天神在哪里执着，他们就在哪里获得快乐。这就像苍蝇被担架或篮子运载着一样。它们并非认为：“我们所拥有的东西是永恒的、持久的、不朽的。”而是，无论那些苍蝇在哪里执着，它们就在哪里获得快乐。同样地，那些天神并非认为：“我们所拥有的东西是永恒的、持久的、不朽的。”而是，无论那些天神在哪里执着，他们就在哪里获得快乐。”</td>
+</tr>
+</table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="127.6" id="127.6"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">127.6 – (Kaccana asks Anuruddha: are all devas reborn there limited or immeasurable?)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-f95377c77d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.6.1">127.6.1 – (some are limited, some are limitless)</a></li><li class="l24-toc-li" data-l24-node-id="n-27e28ecd24"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.6.2">127.6.2 – (Why? Because some meditated pervading smaller space, some larger, some limtlesss)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Evaṁ vutte, āyasmā sabhiyo kaccāno āyasmantaṁ anuruddhaṁ etadavoca: Variant: sabhiyo kaccāno → abhiyo kaccāno (sya-all, pts1ed)</td>
+<td class="eng-col">When he had spoken, Venerable Abhiya Kaccāna said to Venerable Anuruddha:</td>
+<td class="chinese-col">说完，尊者阿毗耶·迦旃延对尊者阿那律说：</td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu, bhante anuruddha. Atthi ca me ettha uttariṁ paṭipucchitabbaṁ. Yā tā, bhante, devatā ābhā sabbā tā parittābhā udāhu santettha ekaccā devatā appamāṇābhā”ti?</td>
+<td class="eng-col">“Good, Venerable Anuruddha! I have a further question about this. Do all the radiant deities have limited radiance, or do some there have limitless radiance?”</td>
+<td class="chinese-col">“很好，尊者阿那律！我对此还有一个问题。所有的光明诸天都有有限的光明，还是其中有些有无限的光明？”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.6.1" id="127.6.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.6.1">§6.1</abbr> – (some are limited, some are limitless)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Tadaṅgena kho, āvuso kaccāna, santettha ekaccā devatā parittābhā, santi panettha ekaccā devatā appamāṇābhā”ti.</td>
+<td class="eng-col">“In that respect, Reverend Kaccāna, some deities there have limited radiance, while some have limitless radiance.”</td>
+<td class="chinese-col">“在那方面，迦旃延尊者，有些诸天有有限的光明，而有些有无限的光明。”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.6.2" id="127.6.2"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.6.2">§6.2</abbr> – (Why? Because some meditated pervading smaller space, some larger, some limtlesss)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Ko nu kho, bhante anuruddha, hetu ko paccayo yena tāsaṁ devatānaṁ ekaṁ devanikāyaṁ upapannānaṁ santettha ekaccā devatā parittābhā, santi panettha ekaccā devatā appamāṇābhā”ti?</td>
+<td class="eng-col">“What is the cause, Venerable Anuruddha, what is the reason why, when those deities have been reborn in a single order of gods, some deities there have limited radiance, while some have limitless radiance?”</td>
+<td class="chinese-col">“阿那律尊者，当那些天神投生到同一个天界时，有些天神光明有限，有些天神光明无限，这其中的原因是什么？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hāvuso kaccāna, taṁyevettha paṭipucchissāmi. Yathā te khameyya tathā naṁ byākareyyāsi. Taṁ kiṁ maññasi, āvuso kaccāna, yvāyaṁ bhikkhu yāvatā ekaṁ rukkhamūlaṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati, yo cāyaṁ bhikkhu yāvatā dve vā tīṇi vā rukkhamūlāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati— Variant: cāyaṁ → yopāyaṁ (mr)imāsaṁ ubhinnaṁ cittabhāvanānaṁ katamā cittabhāvanā mahaggatatarā”ti?</td>
+<td class="eng-col">“Well then, Reverend Kaccāna, I’ll ask you about this in return, and you can answer as you like. What do you think, Reverend Kaccāna? Which of these two kinds of mental development is more expansive: when a monk meditates determined on pervading as expansive the extent of a single tree root, or two or three tree roots?”</td>
+<td class="chinese-col">“那么，迦旃延尊者，我反过来问你，你可以随意回答。迦旃延尊者，你认为这两种心智发展哪一种更广阔：当比丘禅修时，决意遍布一棵树根的范围，使其广阔，还是两三棵树根的范围？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Yvāyaṁ, bhante, bhikkhu yāvatā dve vā tīṇi vā rukkhamūlāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati— ayaṁ imāsaṁ ubhinnaṁ cittabhāvanānaṁ mahaggatatarā”ti.</td>
+<td class="eng-col">“When a monk meditates on two or three tree roots.”</td>
+<td class="chinese-col">“当比丘禅修两三棵树根时。”</td>
+</tr>
+<tr>
+<td class="pali-col">“Taṁ kiṁ maññasi, āvuso kaccāna, yvāyaṁ bhikkhu yāvatā dve vā tīṇi vā rukkhamūlāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati, yo cāyaṁ bhikkhu yāvatā ekaṁ gāmakkhettaṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati— imāsaṁ ubhinnaṁ cittabhāvanānaṁ katamā cittabhāvanā mahaggatatarā”ti? “Yvāyaṁ, bhante, bhikkhu yāvatā ekaṁ gāmakkhettaṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati— ayaṁ imāsaṁ ubhinnaṁ cittabhāvanānaṁ mahaggatatarā”ti. “Taṁ kiṁ maññasi, āvuso kaccāna, yvāyaṁ bhikkhu yāvatā ekaṁ gāmakkhettaṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati, yo cāyaṁ bhikkhu yāvatā dve vā tīṇi vā gāmakkhettāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati— imāsaṁ ubhinnaṁ cittabhāvanānaṁ katamā cittabhāvanā mahaggatatarā”ti? “Yvāyaṁ, bhante, bhikkhu yāvatā dve vā tīṇi vā gāmakkhettāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati— ayaṁ imāsaṁ ubhinnaṁ cittabhāvanānaṁ mahaggatatarā”ti. “Taṁ kiṁ maññasi, āvuso kaccāna, yvāyaṁ bhikkhu yāvatā dve vā tīṇi vā gāmakkhettāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati, yo cāyaṁ bhikkhu yāvatā ekaṁ mahārajjaṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati— imāsaṁ ubhinnaṁ cittabhāvanānaṁ katamā cittabhāvanā mahaggatatarā”ti? “Yvāyaṁ, bhante, bhikkhu yāvatā ekaṁ mahārajjaṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati— ayaṁ imāsaṁ ubhinnaṁ cittabhāvanānaṁ mahaggatatarā”ti. “Taṁ kiṁ maññasi, āvuso kaccāna, yvāyaṁ bhikkhu yāvatā ekaṁ mahārajjaṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati, yo cāyaṁ bhikkhu yāvatā dve vā tīṇi vā mahārajjāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati— imāsaṁ ubhinnaṁ cittabhāvanānaṁ katamā cittabhāvanā mahaggatatarā”ti? “Yvāyaṁ, bhante, bhikkhu yāvatā dve vā tīṇi vā mahārajjāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati— ayaṁ imāsaṁ ubhinnaṁ cittabhāvanānaṁ mahaggatatarā”ti. “Taṁ kiṁ maññasi, āvuso kaccāna, yvāyaṁ bhikkhu yāvatā dve vā tīṇi vā mahārajjāni ‘mahaggatan’ti pharitvā adhimuccitvā viharati, yo cāyaṁ bhikkhu yāvatā samuddapariyantaṁ pathaviṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati— imāsaṁ ubhinnaṁ cittabhāvanānaṁ katamā cittabhāvanā mahaggatatarā”ti?</td>
+<td class="eng-col">“What do you think, Reverend Kaccāna? Which of these two kinds of mental development is more expansive: when a monk meditates determined on pervading as expansive the extent of two or three tree roots, or a single village district … two or three village districts … a single kingdom … two or three kingdoms … this land surrounded by ocean?”</td>
+<td class="chinese-col">“迦旃延尊者，你认为这两种心智发展哪一种更广阔：当比丘禅修时，决意遍布两三棵树根的范围，使其广阔，还是一个村庄区域……两三个村庄区域……一个王国……两三个王国……这片被海洋环绕的土地？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Yvāyaṁ, bhante, bhikkhu yāvatā samuddapariyantaṁ pathaviṁ ‘mahaggatan’ti pharitvā adhimuccitvā viharati— ayaṁ imāsaṁ ubhinnaṁ cittabhāvanānaṁ mahaggatatarā”ti?</td>
+<td class="eng-col">“When a monk meditates on this land surrounded by ocean.”</td>
+<td class="chinese-col">“当比丘禅修这片被海洋环绕的土地时。”</td>
+</tr>
+<tr>
+<td class="pali-col">“Ayaṁ kho, āvuso kaccāna, hetu ayaṁ paccayo, yena tāsaṁ devatānaṁ ekaṁ devanikāyaṁ upapannānaṁ santettha ekaccā devatā parittābhā, santi panettha ekaccā devatā appamāṇābhā”ti.</td>
+<td class="eng-col">“This is the cause, Reverend Kaccāna, this is the reason why, when those deities have been reborn in a single order of gods, some deities there have limited radiance, while some have limitless radiance.”</td>
+<td class="chinese-col">“这就是原因，迦旃延尊者，这就是那些天神投生到同一个天界时，有些天神光明有限，有些天神光明无限的原因。”</td>
+</tr>
+</table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="127.7" id="127.7"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">127.7 – (Kaccana asks Anuruddha: Do all the radiant deities have corrupted radiance, or some pure?)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-45eebbc965"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.7.1">127.7.1 – (some are corrupted, some pure)</a></li><li class="l24-toc-li" data-l24-node-id="n-44f63ea5e5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.7.2">127.7.2 – (Why? Because some did jhāna with more 5 hindrance corruption, some more pure)</a></li><li class="l24-toc-li" data-l24-node-id="n-4d5e09d4a0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#127.7.3">127.7.3 – (simile of oil lamp, purity of oil and wick ↔ jhāna meditator purity free of 5niv)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">“Sādhu, bhante anuruddha. Atthi ca me ettha uttariṁ paṭipucchitabbaṁ. Yāvatā, bhante, devatā ābhā sabbā tā saṅkiliṭṭhābhā udāhu santettha ekaccā devatā parisuddhābhā”ti? Variant: Yāvatā → yā tā (mr)</td>
+<td class="eng-col">“Good, Venerable Anuruddha! I have a further question about this. Do all the radiant deities have corrupted radiance, or do some there have pure radiance?”</td>
+<td class="chinese-col">“很好，尊者阿那律！我对此还有一个问题。所有的光明诸天都有腐败光明，还是其中有些有纯粹光明？”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.7.1" id="127.7.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.7.1">§7.1</abbr> – (some are corrupted, some pure)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Tadaṅgena kho, āvuso kaccāna, santettha ekaccā devatā saṅkiliṭṭhābhā, santi panettha ekaccā devatā parisuddhābhā”ti.</td>
+<td class="eng-col">“In that respect, Reverend Kaccāna, some deities there have corrupted radiance, while some have pure radiance.”</td>
+<td class="chinese-col">“在那方面，迦旃延尊者，有些诸天有腐败光明，而有些有纯粹光明。”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.7.2" id="127.7.2"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.7.2">§7.2</abbr> – (Why? Because some did jhāna with more 5 hindrance corruption, some more pure)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">“Ko nu kho, bhante, anuruddha, hetu ko paccayo, yena tāsaṁ devatānaṁ ekaṁ devanikāyaṁ upapannānaṁ santettha ekaccā devatā saṅkiliṭṭhābhā, santi panettha ekaccā devatā parisuddhābhā”ti?</td>
+<td class="eng-col">“What is the cause, Venerable Anuruddha, what is the reason why, when those deities have been reborn in a single order of gods, some deities there have corrupted radiance, while some have pure radiance?”</td>
+<td class="chinese-col">“阿那律尊者，当那些天神投生到同一个天界时，有些天神光明腐败，有些天神光明纯粹，这其中的原因是什么？”</td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hāvuso kaccāna, upamaṁ te karissāmi. Upamāyapidhekacce viññū purisā bhāsitassa atthaṁ ājānanti. Seyyathāpi, āvuso kaccāna, telappadīpassa jhāyato telampi aparisuddhaṁ vaṭṭipi aparisuddhā. So telassapi aparisuddhattā vaṭṭiyāpi aparisuddhattā andhandhaṁ viya jhāyati;</td>
+<td class="eng-col">“Well then, Reverend Kaccāna, I shall give you a simile. For by means of a simile some sensible people understand the meaning of what is said. Suppose an oil lamp was burning with impure oil and impure wick. Because of the impurity of the oil and the wick it burns dimly, as it were.</td>
+<td class="chinese-col">“那么，迦旃延尊者，我将给你一个比喻。因为通过比喻，一些明智的人能够理解所说之义。假设一盏油灯用不纯净的油和不纯净的灯芯燃烧。由于油和灯芯的不纯净，它燃烧得似乎很暗淡。</td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">evameva kho, āvuso kaccāna,</td>
+<td class="eng-col">In the same way,</td>
+<td class="chinese-col">同样地，</td>
+</tr>
+<tr>
+<td class="pali-col"> idhekacco bhikkhu ‘saṅkiliṭṭh-ābhā’ti pharitvā adhimuccitvā viharati,</td>
+<td class="eng-col"> take some monk who meditates determined on pervading ‘corrupted radiance’.</td>
+<td class="chinese-col">有些比丘禅修时，决意遍布“腐败光明”。</td>
+</tr>
+<tr>
+<td class="pali-col"> tassa kāyaduṭṭhullampi na suppaṭippassaddhaṁ hoti,</td>
+<td class="eng-col"> Their physical discomfort is not completely settled,</td>
+<td class="chinese-col">他们的身体不适并未完全平息，</td>
+</tr>
+<tr>
+<td class="pali-col"> thinamiddhampi na susamūhataṁ hoti,</td>
+<td class="eng-col"> their dullness and drowsiness is not completely eradicated,</td>
+<td class="chinese-col">他们的昏沉和瞌睡并未完全根除，</td>
+</tr>
+<tr>
+<td class="pali-col"> uddhaccakukkuccampi na suppaṭivinītaṁ hoti.</td>
+<td class="eng-col"> and their restlessness and remorse is not completely eliminated.</td>
+<td class="chinese-col">他们的躁动和悔恨并未完全消除。</td>
+</tr>
+<tr>
+<td class="pali-col"> So kāyaduṭṭhullassapi na suppaṭippassaddhattā thinamiddhassapi na susamūhatattā uddhaccakukkuccassapi na suppaṭivinītattā andhandhaṁ viya jhāyati.</td>
+<td class="eng-col"> Because of this they practice jhāna dimly, as it were.</td>
+<td class="chinese-col">因此，他们禅修时似乎很昏暗。</td>
+</tr>
+<tr>
+<td class="pali-col"> So kāyassa bhedā paraṁ maraṇā</td>
+<td class="eng-col"> When their body breaks up, after death,</td>
+<td class="chinese-col">当他们的身体分解，死后，</td>
+</tr>
+<tr>
+<td class="pali-col"> saṅkiliṭṭhābhānaṁ devānaṁ sahabyataṁ upapajjati.</td>
+<td class="eng-col"> they’re reborn in the company of the gods of corrupted radiance.</td>
+<td class="chinese-col">他们投生到腐败光明天神的行列。</td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="127.7.3" id="127.7.3"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="127.7.3">§7.3</abbr> – (simile of oil lamp, purity of oil and wick ↔ jhāna meditator purity free of 5niv)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, āvuso kaccāna, telappadīpassa jhāyato telampi parisuddhaṁ vaṭṭipi parisuddhā. So telassapi parisuddhattā vaṭṭiyāpi parisuddhattā na andhandhaṁ viya jhāyati;</td>
+<td class="eng-col">Suppose an oil lamp was burning with pure oil and pure wick. Because of the purity of the oil and the wick it doesn’t burn dimly, as it were.</td>
+<td class="chinese-col">假设一盏油灯用纯净的油和纯净的灯芯燃烧。由于油和灯芯的纯净，它燃烧得似乎不昏暗。</td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, āvuso kaccāna, idhekacco bhikkhu ‘parisuddhābhā’ti pharitvā adhimuccitvā viharati. Tassa kāyaduṭṭhullampi suppaṭippassaddhaṁ hoti, thinamiddhampi susamūhataṁ hoti, uddhaccakukkuccampi suppaṭivinītaṁ hoti. So kāyaduṭṭhullassapi suppaṭippassaddhattā thinamiddhassapi susamūhatattā uddhaccakukkuccassapi suppaṭivinītattā na andhandhaṁ viya jhāyati. So kāyassa bhedā paraṁ maraṇā parisuddhābhānaṁ devānaṁ sahabyataṁ upapajjati.</td>
+<td class="eng-col">In the same way, take some monk who meditates determined on pervading ‘pure radiance’. Their physical discomfort is completely settled, their dullness and drowsiness is completely eradicated, and their restlessness and remorse is completely eliminated. Because of this they don’t practice jhāna dimly, as it were. When their body breaks up, after death, they’re reborn in the company of the gods of pure radiance.</td>
+<td class="chinese-col">同样地，有些比丘禅修时，决意遍布“纯粹光明”。他们的身体不适完全平息，他们的昏沉和瞌睡完全根除，他们的躁动和悔恨完全消除。因此，他们禅修时似乎不昏暗。当他们的身体分解，死后，他们投生到纯粹光明天神的行列。</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ayaṁ kho, āvuso kaccāna, hetu ayaṁ paccayo yena tāsaṁ devatānaṁ ekaṁ devanikāyaṁ upapannānaṁ santettha ekaccā devatā saṅkiliṭṭhābhā, santi panettha ekaccā devatā parisuddhābhā”ti.</td>
+<td class="eng-col">“This is the cause, Reverend Kaccāna, this is the reason why, when those deities have been reborn in a single order of gods, some deities there have corrupted radiance, while some have pure radiance.”</td>
+<td class="chinese-col">“这就是原因，迦旃延尊者，这就是那些天神投生到同一个天界时，有些天神光明腐败，有些天神光明纯粹的原因。”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="127.8" id="127.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">127.8 – (conclusion: Kaccana correctly guesses anuruddha is speaking from personal experience from conversation with devas)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṁ vutte, āyasmā sabhiyo kaccāno āyasmantaṁ anuruddhaṁ etadavoca: “sādhu, bhante anuruddha.</td>
+<td class="eng-col">When he had spoken, Venerable Abhiya Kaccāna said to Venerable Anuruddha, “Good, Venerable Anuruddha!</td>
+<td class="chinese-col">他说完后，尊者阿毗耶·迦旃延对匠师般遮根伽说：“很好，尊者阿那律！</td>
+</tr>
+<tr>
+<td class="pali-col">Na, bhante, āyasmā anuruddho evamāha: ‘evaṁ me sutan’ti vā ‘evaṁ arahati bhavitun’ti vā; atha ca pana, bhante, āyasmā anuruddho ‘evampi tā devatā, itipi tā devatā’tveva bhāsati. Tassa mayhaṁ, bhante, evaṁ hoti: ‘addhā āyasmatā anuruddhena tāhi devatāhi saddhiṁ sannivutthapubbañceva sallapitapubbañca sākacchā ca samāpajjitapubbā’”ti.</td>
+<td class="eng-col">Venerable Anuruddha, you don’t say, ‘So I have heard’ or ‘It ought to be like this.’ Rather, you say: ‘These deities are like this, those deities are like that.’ Sir, it occurs to me, ‘Clearly, Venerable Anuruddha has previously lived together with those deities, conversed, and engaged in discussion.’”</td>
+<td class="chinese-col">尊者阿那律，您没有说‘我曾听说’或‘应该如此’。而是说：‘这些天神如此，那些天神那样。’尊者，我想，‘显然，尊者阿那律以前曾与那些天神共同生活、交谈、讨论过。’”</td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho ayaṁ, āvuso kaccāna, āsajja upanīya vācā bhāsitā, api ca te ahaṁ byākarissāmi: ‘dīgharattaṁ kho me, āvuso kaccāna, tāhi devatāhi saddhiṁ sannivutthapubbañceva sallapitapubbañca sākacchā ca samāpajjitapubbā’”ti.</td>
+<td class="eng-col">“Your words are clearly invasive and intrusive, Reverend Kaccāna. Nevertheless, I will answer you. For a long time I have previously lived together with those deities, conversed, and engaged in discussion.”</td>
+<td class="chinese-col">“你的话显然具有侵略性和侵扰性，迦旃延尊者。然而，我将回答你。我曾长期与那些天神共同生活、交谈、讨论过。”</td>
+</tr>
+<tr>
+<td class="pali-col">Evaṁ vutte, āyasmā sabhiyo kaccāno pañcakaṅgaṁ thapatiṁ etadavoca: “lābhā te, gahapati, suladdhaṁ te, gahapati, yaṁ tvañceva taṁ kaṅkhādhammaṁ pahāsi, mayañcimaṁ dhammapariyāyaṁ alatthamhā savanāyā”ti. Variant: mayañcimaṁ → yampimaṁ (sya-all, km, pts1ed) | pahāsi → pajahasi (mr)</td>
+<td class="eng-col">When he had spoken, Venerable Abhiya Kaccāna said to Pañcakaṅga the master builder, “You’re fortunate, householder, so very fortunate, to have given up your state of uncertainty, and to have got the chance to listen to this exposition of The Dharma.”</td>
+<td class="chinese-col">他说完后，尊者阿毗耶·迦旃延对匠师般遮根伽说：“居士，你很幸运，非常幸运，能够放弃你的不确定状态，并有机会聆听这部《法》的阐述。”</td>
+</tr>
+<tr>
+<td class="pali-col">Anuruddhasuttaṁ niṭṭhitaṁ sattamaṁ.</td>
+<td class="eng-col">(end of sutta⏹️)</td>
+<td class="chinese-col">（经文完结⏹️）</td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [127 – MN 127 Anuruddha: (Chief disciple famous for divine eye)]"><small><i>end of section [127 – MN 127 Anuruddha: (Chief disciple famous for divine eye)]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

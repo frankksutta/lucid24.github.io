@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EZ-Reader Text Formatter</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 0;
+            min-height: 600px;
+        }
+
+        .sidebar {
+            background: #f8f9fa;
+            padding: 30px;
+            border-right: 1px solid #e0e0e0;
+            overflow-y: auto;
+            max-height: calc(100vh - 200px);
+        }
+
+        .config-section {
+            margin-bottom: 25px;
+        }
+
+        .config-section h3 {
+            font-size: 0.9em;
+            text-transform: uppercase;
+            color: #667eea;
+            margin-bottom: 15px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .config-item {
+            margin-bottom: 15px;
+        }
+
+        .config-item label {
+            display: block;
+            font-size: 0.85em;
+            color: #555;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .config-item input[type="number"] {
+            width: 100%;
+            padding: 8px 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        .config-item input[type="number"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .checkbox-item label {
+            font-size: 0.85em;
+            color: #555;
+            cursor: pointer;
+            margin: 0;
+        }
+
+        .text-area-container {
+            padding: 30px;
+        }
+
+        .text-areas {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .text-group h3 {
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .text-group textarea {
+            width: 100%;
+            height: 400px;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.95em;
+            resize: vertical;
+            transition: border-color 0.3s;
+            line-height: 1.6;
+        }
+
+        .text-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .btn-secondary:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .status-bar {
+            padding: 15px 30px;
+            background: #f8f9fa;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.9em;
+            color: #666;
+            text-align: center;
+        }
+
+        .status-bar.success {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-bar.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        @media (max-width: 1024px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                border-right: none;
+                border-bottom: 1px solid #e0e0e0;
+                max-height: none;
+            }
+
+            .text-areas {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>EZ-Reader Text Formatter</h1>
+            <p>Intelligent text formatting with configurable line wrapping rules</p>
+        </div>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <div class="config-section">
+                    <h3>Line Wrapping Rules</h3>
+                    <div class="config-item">
+                        <label>Quote wrap length</label>
+                        <input type="number" id="quoteMaxLength" value="35" min="5" max="50">
+                    </div>
+                    <div class="config-item">
+                        <label>Comma wrap length</label>
+                        <input type="number" id="commaMaxLength" value="40" min="20" max="100">
+                    </div>
+                    <div class="config-item">
+                        <label>Hard wrap length</label>
+                        <input type="number" id="hardWrapLength" value="120" min="80" max="200">
+                    </div>
+                </div>
+
+                <div class="config-section">
+                    <h3>Post-Processing</h3>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="deleteMetadata">
+                        <label for="deleteMetadata">Delete metadata (text in curly braces)</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="fixPeNewline" checked>
+                        <label for="fixPeNewline">Fix blank lines before pe</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="fixStrandedQuotes" checked>
+                        <label for="fixStrandedQuotes">Fix stranded end quotes</label>
+                    </div>
+                    <div class="config-item">
+                        <label>Max consecutive blank lines</label>
+                        <input type="number" id="maxBlankLines" value="2" min="-1" max="10">
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-area-container">
+                <div class="text-areas">
+                    <div class="text-group">
+                        <h3>Input Text</h3>
+                        <textarea id="inputText" placeholder="Paste your text here..."></textarea>
+                    </div>
+                    <div class="text-group">
+                        <h3>Formatted Output</h3>
+                        <textarea id="outputText" readonly placeholder="Formatted text will appear here..."></textarea>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-primary" id="processBtn">
+                        <span>Process Text</span>
+                    </button>
+                    <button class="btn btn-secondary" id="clearBtn">
+                        <span>Clear All</span>
+                    </button>
+                    <button class="btn btn-secondary" id="copyBtn">
+                        <span>Copy Output</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="status-bar" id="statusBar">
+            Ready to process text
+        </div>
+    </div>
+
+    <script>
+        class EzReaderConfig {
+            constructor() {
+                this.quoteMaxLength = 35;
+                this.commaMaxLength = 40;
+                this.hardWrapLength = 120;
+                this.deleteMetadata = false;
+                this.fixPeExtraNewline = true;
+                this.fixStrandedEndQuotes = true;
+                this.maxBlankLines = 2;
+                
+                this.commonAbbreviations = new Set([
+                    "mr.", "mrs.", "dr.", "st.", "jr.", "sr.", "ave.", "blvd.", "rd.", "ln.",
+                    "etc.", "e.g.", "i.e.", "vs.", "approx.", "fig.", "vol.", "co.", "corp.",
+                    "inc.", "ltd.", "p.s.", "a.m.", "p.m.", "u.s.", "u.k.", "dept.", "prof.",
+                    "gen.", "col.", "lt.", "rev.", "ft.", "sq.", "no.", "jan.", "feb.", "mar.",
+                    "apr.", "jun.", "jul.", "aug.", "sep.", "oct.", "nov.", "dec.", "esq."
+                ]);
+            }
+        }
+
+        class EzReader {
+            constructor(config) {
+                this.config = config || new EzReaderConfig();
+            }
+
+            processText(inputText) {
+                if (!inputText.trim()) {
+                    return { text: "", message: "Input text is empty" };
+                }
+
+                try {
+                    var textContent = inputText;
+
+                    if (this.config.deleteMetadata) {
+                        textContent = textContent.replace(/\{.+?\}/gs, '');
+                    }
+
+                    var paragraphs = textContent.split(/\n\s*\n/);
+                    var processedParagraphs = [];
+
+                    for (var p = 0; p < paragraphs.length; p++) {
+                        var paragraph = paragraphs[p];
+                        if (!paragraph.trim()) continue;
+
+                        var sentences = this.splitParagraphIntoSentences(paragraph);
+
+                        var wrappedSentences = [];
+                        for (var s = 0; s < sentences.length; s++) {
+                            var sentence = sentences[s];
+                            if (sentence.trim()) {
+                                var wrapped = this.intelligentLineWrapping(sentence);
+                                wrappedSentences.push(wrapped);
+                            }
+                        }
+
+                        if (wrappedSentences.length > 0) {
+                            processedParagraphs.push(wrappedSentences.join('\n'));
+                        }
+                    }
+
+                    var finalText = processedParagraphs.join('\n\n');
+                    finalText = this.applyPostProcessing(finalText);
+
+                    return { text: finalText, message: "Text processed successfully" };
+
+                } catch (e) {
+                    return { text: "", message: "Error: " + e.message };
+                }
+            }
+
+            splitParagraphIntoSentences(paragraph) {
+                var sentences = [];
+                var currentSentence = "";
+                var i = 0;
+
+                while (i < paragraph.length) {
+                    var char = paragraph[i];
+                    currentSentence += char;
+
+                    if (char === '.' || char === '!' || char === '?') {
+                        var closingQuotes = ['"'];
+                        var hasClosingQuote = false;
+                        if (i + 1 < paragraph.length) {
+                            for (var q = 0; q < closingQuotes.length; q++) {
+                                if (paragraph[i + 1] === closingQuotes[q]) {
+                                    hasClosingQuote = true;
+                                    break;
+                                }
+                            }
+                        }
+                        
+                        if (hasClosingQuote) {
+                            if (i > 0 && !/\d/.test(paragraph[i - 1])) {
+                                if (!this.isAbbreviation(paragraph, i)) {
+                                    if (i + 2 >= paragraph.length || paragraph[i + 2] === ' ' || paragraph[i + 2] === '\n') {
+                                        currentSentence += paragraph[i + 1];
+                                        sentences.push(currentSentence.trim());
+                                        currentSentence = "";
+                                        i += 2;
+                                        continue;
+                                    }
+                                }
+                            }
+                        }
+
+                        if (char === '.') {
+                            if (i > 0 && !/\d/.test(paragraph[i - 1])) {
+                                var isAbbrev = this.isAbbreviation(paragraph, i);
+                                if (!isAbbrev) {
+                                    if (i + 1 < paragraph.length) {
+                                        var nextChar = paragraph[i + 1];
+                                        if (nextChar === ' ' || nextChar === '\n' || i + 1 === paragraph.length) {
+                                            if (!(i + 2 < paragraph.length && paragraph.substring(i + 1, i + 4) === ' pe')) {
+                                                sentences.push(currentSentence.trim());
+                                                currentSentence = "";
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        } else if (char === '!' || char === '?') {
+                            if (i + 1 < paragraph.length) {
+                                var nextChar = paragraph[i + 1];
+                                if (nextChar === ' ' || nextChar === '\n' || i + 1 === paragraph.length) {
+                                    sentences.push(currentSentence.trim());
+                                    currentSentence = "";
+                                }
+                            }
+                        }
+                    }
+                    i++;
+                }
+
+                if (currentSentence.trim()) {
+                    sentences.push(currentSentence.trim());
+                }
+
+                return sentences.filter(function(s) { return s.trim(); });
+            }
+
+            isAbbreviation(text, periodPos) {
+                var wordStart = periodPos;
+                while (wordStart > 0 && text[wordStart - 1] !== ' ' && text[wordStart - 1] !== '\n' && text[wordStart - 1] !== '\t') {
+                    wordStart--;
+                }
+
+                var word = text.substring(wordStart, periodPos + 1);
+                var normalized = word.trim().toLowerCase();
+
+                if (this.config.commonAbbreviations.has(normalized)) {
+                    return true;
+                }
+
+                if (/^[A-Z](\.[A-Z])*\.$/.test(word)) {
+                    return true;
+                }
+
+                if (/^\d+(\.\d+)+\.$/.test(word)) {
+                    return true;
+                }
+
+                return false;
+            }
+
+            intelligentLineWrapping(chunk) {
+                var result = this.handleQuoteWrapping(chunk);
+                result = this.handleCommaWrapping(result);
+                result = this.hardWrapLines(result);
+                return result;
+            }
+
+            handleQuoteWrapping(chunk) {
+                var quoteChars = ['"'];
+                var result = chunk;
+
+                for (var q = 0; q < quoteChars.length; q++) {
+                    var quoteChar = quoteChars[q];
+                    if (result.indexOf(quoteChar) !== -1) {
+                        var parts = result.split(quoteChar);
+                        if (parts.length > 1) {
+                            var rebuilt = parts[0];
+                            for (var i = 1; i < parts.length; i++) {
+                                var lastNewlinePos = Math.max(0, rebuilt.lastIndexOf('\n') + 1);
+                                var currentLine = rebuilt.substring(lastNewlinePos);
+
+                                if (currentLine.length > this.config.quoteMaxLength) {
+                                    rebuilt += '\n' + quoteChar + parts[i];
+                                } else {
+                                    rebuilt += quoteChar + parts[i];
+                                }
+                            }
+                            result = rebuilt;
+                        }
+                    }
+                }
+
+                return result;
+            }
+
+            handleCommaWrapping(chunk) {
+                if (chunk.indexOf(',') === -1 && chunk.indexOf(';') === -1) {
+                    return chunk;
+                }
+
+                var result = chunk;
+                result = result.replace(/,\s*\n/g, ',\n');
+                result = result.replace(/;\s*\n/g, ';\n');
+                result = result.replace(/\n\s*,/g, ',\n');
+                result = result.replace(/\n\s*;/g, ';\n');
+
+                var lines = result.split('\n');
+                var fixedLines = [];
+
+                for (var i = 0; i < lines.length; i++) {
+                    var stripped = lines[i].trim();
+
+                    if (stripped.length > 0 && (stripped[0] === ',' || stripped[0] === ';') && i > 0 && fixedLines.length > 0) {
+                        var punct = stripped[0];
+                        var restOfLine = stripped.substring(1).trim();
+                        fixedLines[fixedLines.length - 1] = fixedLines[fixedLines.length - 1].trimEnd() + punct;
+                        if (restOfLine) {
+                            fixedLines.push(restOfLine);
+                        }
+                    } else {
+                        fixedLines.push(lines[i]);
+                    }
+                }
+
+                return fixedLines.join('\n');
+            }
+
+            hardWrapLines(chunk) {
+                var linesToWrap = chunk.split('\n');
+                var wrappedLines = [];
+
+                for (var l = 0; l < linesToWrap.length; l++) {
+                    var line = linesToWrap[l];
+                    while (line.length > this.config.hardWrapLength) {
+                        var idealBreak = Math.floor(this.config.hardWrapLength / 2);
+                        var searchStart = Math.floor(this.config.hardWrapLength * 0.4);
+                        var searchEnd = Math.min(Math.floor(this.config.hardWrapLength * 0.7), line.length);
+
+                        var bestBreakPos = -1;
+
+                        for (var pos = idealBreak; pos < searchEnd; pos++) {
+                            if (pos < line.length && line[pos] === ' ') {
+                                bestBreakPos = pos;
+                                break;
+                            }
+                        }
+
+                        if (bestBreakPos === -1) {
+                            for (var pos = idealBreak; pos >= searchStart; pos--) {
+                                if (pos < line.length && line[pos] === ' ') {
+                                    bestBreakPos = pos;
+                                    break;
+                                }
+                            }
+                        }
+
+                        if (bestBreakPos === -1) {
+                            bestBreakPos = line.lastIndexOf(' ', this.config.hardWrapLength);
+                            if (bestBreakPos === -1) {
+                                bestBreakPos = this.config.hardWrapLength;
+                            }
+                        }
+
+                        if (bestBreakPos !== -1 && bestBreakPos < line.length) {
+                            wrappedLines.push(line.substring(0, bestBreakPos));
+                            line = line[bestBreakPos] === ' ' ? line.substring(bestBreakPos + 1) : line.substring(bestBreakPos);
+                        } else {
+                            wrappedLines.push(line.substring(0, this.config.hardWrapLength));
+                            line = line.substring(this.config.hardWrapLength);
+                        }
+                    }
+                    wrappedLines.push(line);
+                }
+
+                return wrappedLines.join('\n');
+            }
+
+            applyPostProcessing(text) {
+                var finalText = text;
+
+                if (this.config.fixPeExtraNewline) {
+                    finalText = finalText.replace(/\n\n(pe\b)/g, '\n$1');
+                }
+
+                if (this.config.fixStrandedEndQuotes) {
+                    var quoteChars = ['"'];
+                    for (var q = 0; q < quoteChars.length; q++) {
+                        var quote = quoteChars[q];
+                        var escapedQuote = quote.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                        var pattern = new RegExp('([,;])\\n\\s*(' + escapedQuote + ')', 'g');
+                        finalText = finalText.replace(pattern, '$1$2\n');
+                    }
+                }
+
+                if (this.config.maxBlankLines >= 0) {
+                    var numToFind = this.config.maxBlankLines + 2;
+                    var replacementString = '\n'.repeat(this.config.maxBlankLines + 1);
+                    var pattern = new RegExp('\\n{' + numToFind + ',}', 'g');
+                    finalText = finalText.replace(pattern, replacementString);
+                }
+
+                return finalText;
+            }
+        }
+
+        function getConfig() {
+            var config = new EzReaderConfig();
+            config.quoteMaxLength = parseInt(document.getElementById('quoteMaxLength').value);
+            config.commaMaxLength = parseInt(document.getElementById('commaMaxLength').value);
+            config.hardWrapLength = parseInt(document.getElementById('hardWrapLength').value);
+            config.deleteMetadata = document.getElementById('deleteMetadata').checked;
+            config.fixPeExtraNewline = document.getElementById('fixPeNewline').checked;
+            config.fixStrandedEndQuotes = document.getElementById('fixStrandedQuotes').checked;
+            config.maxBlankLines = parseInt(document.getElementById('maxBlankLines').value);
+            return config;
+        }
+
+        function setStatus(message, type) {
+            var statusBar = document.getElementById('statusBar');
+            statusBar.textContent = message;
+            statusBar.className = 'status-bar';
+            if (type === 'success') statusBar.classList.add('success');
+            if (type === 'error') statusBar.classList.add('error');
+        }
+
+        function processText() {
+            var inputText = document.getElementById('inputText').value;
+            
+            if (!inputText.trim()) {
+                setStatus('Please enter some text to process', 'error');
+                return;
+            }
+
+            var config = getConfig();
+            var ezReader = new EzReader(config);
+            var result = ezReader.processText(inputText);
+
+            if (result.text) {
+                document.getElementById('outputText').value = result.text;
+                
+                var inputLines = inputText.split('\n').length;
+                var outputLines = result.text.split('\n').length;
+                var inputWords = inputText.split(/\s+/).filter(function(w) { return w; }).length;
+                
+                setStatus('Processed: ' + inputWords + ' words, ' + inputLines + ' to ' + outputLines + ' lines', 'success');
+            } else {
+                setStatus('Error: ' + result.message, 'error');
+            }
+        }
+
+        function clearAll() {
+            document.getElementById('inputText').value = '';
+            document.getElementById('outputText').value = '';
+            setStatus('All fields cleared', 'info');
+        }
+
+        function copyOutput() {
+            var outputText = document.getElementById('outputText');
+            if (!outputText.value) {
+                setStatus('No output to copy', 'error');
+                return;
+            }
+            
+            outputText.select();
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(outputText.value).then(function() {
+                    setStatus('Output copied to clipboard!', 'success');
+                }).catch(function() {
+                    document.execCommand('copy');
+                    setStatus('Output copied to clipboard!', 'success');
+                });
+            } else {
+                document.execCommand('copy');
+                setStatus('Output copied to clipboard!', 'success');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            var sampleText = "This is a test sentence. This is another sentence! Here's a question?\n\nThis is after a blank line. Here's text with \"quotes\" that might need wrapping.\n\nThis line has commas, semicolons, and other punctuation; it should wrap appropriately when it gets long enough to exceed the comma wrap length limit.\n\nThis is an extremely long line that should definitely get hard-wrapped because it exceeds the hard wrap length limit and contains no convenient breaking points like commas or semicolons but just keeps going and going.\n\npe This line starts with 'pe' and should have special handling.\n\n{This is metadata that can be deleted.} This is regular text.";
+            
+            document.getElementById('inputText').value = sampleText;
+            
+            document.getElementById('processBtn').addEventListener('click', processText);
+            document.getElementById('clearBtn').addEventListener('click', clearAll);
+            document.getElementById('copyBtn').addEventListener('click', copyOutput);
+        });
+    </script>
+</body>
+</html>

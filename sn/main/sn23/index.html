@@ -1,0 +1,2524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#23" title="23 - SN 23 Rādhā Saṃyutta: Connected Discourses with Rādhā">SN 23 Rādhā</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#23..1.." title="23..1.. - SN 23 vagga 1 Paṭhamamāra: About Māra">v1 Paṭhamamāra</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.1" title="23.1 - SN 23.1 Māra: About Māra">23.1 Māra</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.2" title="23.2 - SN 23.2 Satta: Sentient Beings">23.2 Satta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.3" title="23.3 - SN 23.3 Bhavanetti: Attachment To Rebirth">23.3 Bhavanetti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.4" title="23.4 - SN 23.4 Pariññeyya: Should Be Completely Understood">23.4 Pariññeyya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.5" title="23.5 - SN 23.5 Samaṇa: Ascetics and Brahmins">23.5 Samaṇa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.6" title="23.6 - SN 23.6 Dutiyasamaṇa: Ascetics and Brahmins (2nd)">23.6 Dutiyasamaṇa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.7" title="23.7 - SN 23.7 Sotāpanna: A Stream-Enterer">23.7 Sotāpanna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.8" title="23.8 - SN 23.8 Arahanta: A Perfected One">23.8 Arahanta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.9" title="23.9 - SN 23.9 Chandarāga: Desire and Greed">23.9 Chandarāga</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.10" title="23.10 - SN 23.10 Dutiyachandarāga: Desire and Greed (2nd)">23.10 Dutiyachandarāga</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#23..2.." title="23..2.. - SN 23 vagga 2 Dutiyamāra: About Māra (2nd)">v2 Dutiyamāra</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.11" title="23.11 - SN 23.11 Māra: About Māra">23.11 Māra</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.12" title="23.12 - SN 23.12 Māradhamma: A Māra-like Nature">23.12 Māradhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.13" title="23.13 - SN 23.13 Anicca: Impermanence">23.13 Anicca</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.14" title="23.14 - SN 23.14 Aniccadhamma: Naturally Impermanent">23.14 Aniccadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.15" title="23.15 - SN 23.15 Dukkha: Suffering">23.15 Dukkha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.16" title="23.16 - SN 23.16 Dukkhadhamma: Entailing Suffering">23.16 Dukkhadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.17" title="23.17 - SN 23.17 Anatta: Not-Self">23.17 Anatta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.18" title="23.18 - SN 23.18 Anattadhamma: Naturally Not-Self">23.18 Anattadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.18" title="23.18 - SN 23.18 Anattadhamma: Naturally Not-Self">23.18 Anattadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.19" title="23.19 - SN 23.19 Khayadhamma: Liable To End">23.19 Khayadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.20" title="23.20 - SN 23.20 Vayadhamma: Liable To Vanish">23.20 Vayadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.21" title="23.21 - SN 23.21 Samudayadhamma: Liable To Originate">23.21 Samudayadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.22" title="23.22 - SN 23.22 Nirodhadhamma: Liable To Cease">23.22 Nirodhadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-4" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#23..3.." title="23..3.. - SN 23 vagga 3 Āyācana: Appeals">v3 Āyācana</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-4">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.34" title="23.34 - SN 23.34 Nirodhadhamma: Liable To Cease">23.34 Nirodhadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-5" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#23..4.." title="23..4.. - SN 23 vagga 4 Upanisinna: Sitting Close">v4 Upanisinna</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-5">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#23.46" title="23.46 - SN 23.46 Nirodhadhamma: Liable To Cease">23.46 Nirodhadhamma</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="23" id="23"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 23 Rādhā Saṃyutta: Connected Discourses with Rādhā</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1f6lFN7C9gZh1HRKOxKBJq0k_DGPpDAtQ&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from b.sujato)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 23</td>
+<td class="eng-col">Linked Discourses 23</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="23..1.." id="23..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="23..1.. - SN 23 vagga 1 Paṭhamamāra: About Māra">§</abbr> – SN 23 vagga 1 Paṭhamamāra: About Māra</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-a7a656d023"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.1">23.1 - SN 23.1 Māra: About Māra</a></li><li class="l24-toc-li" data-l24-node-id="n-2e2837afd9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b2ff199edc">23.2 - SN 23.2 Satta: Sentient Beings</a></li><li class="l24-toc-li" data-l24-node-id="n-cb1a7ee847"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.3">23.3 - SN 23.3 Bhavanetti: Attachment To Rebirth</a></li><li class="l24-toc-li" data-l24-node-id="n-903729f383"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.4">23.4 - SN 23.4 Pariññeyya: Should Be Completely Understood</a></li><li class="l24-toc-li" data-l24-node-id="n-2973f9ac0e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.5">23.5 - SN 23.5 Samaṇa: Ascetics and Brahmins</a></li><li class="l24-toc-li" data-l24-node-id="n-b229a47a5b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.6">23.6 - SN 23.6 Dutiyasamaṇa: Ascetics and Brahmins (2nd)</a></li><li class="l24-toc-li" data-l24-node-id="n-c2ebeb4b04"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.7">23.7 - SN 23.7 Sotāpanna: A Stream-Enterer</a></li><li class="l24-toc-li" data-l24-node-id="n-8f29c28cdc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.8">23.8 - SN 23.8 Arahanta: A Perfected One</a></li><li class="l24-toc-li" data-l24-node-id="n-99d0e445ba"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.9">23.9 - SN 23.9 Chandarāga: Desire and Greed</a></li><li class="l24-toc-li" data-l24-node-id="n-3ad358987f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.10">23.10 - SN 23.10 Dutiyachandarāga: Desire and Greed (2nd)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamamāravagga</td>
+<td class="eng-col">1. About Māra</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.1" id="23.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.1 Māra: About Māra</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Mārasutta</td>
+<td class="eng-col">1. About Māra</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā rādho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then Venerable Rādha went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Māro, māro’ti, bhante, vuccati.</td>
+<td class="eng-col"> “Sir, they speak of this thing called ‘Māra’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā nu kho, bhante, māro”ti?</td>
+<td class="eng-col">How is Māra defined?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpe kho, rādha, sati māro vā assa māretā vā yo vā pana mīyati.</td>
+<td class="eng-col">“When there is form, Rādha, there may be Māra, or the murderer, or the murdered.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha tvaṃ, rādha, rūpaṃ māroti passa, māretāti passa, mīyatīti passa, rogoti passa, gaṇḍoti passa, sallanti passa, aghanti passa, aghabhūtanti passa.</td>
+<td class="eng-col">So you should see form as Māra, the murderer, the murdered, the diseased, the abscess, the dart, the misery, the miserable.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye naṃ evaṃ passanti te sammā passanti.</td>
+<td class="eng-col">Those who see it like this see rightly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati …</td>
+<td class="eng-col">When there is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati māro vā assa māretā vā yo vā pana mīyati.</td>
+<td class="eng-col">consciousness, there may be Māra, or the murderer, or the murdered.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmātiha tvaṃ, rādha, viññāṇaṃ māroti passa, māretāti passa, mīyatīti passa, rogoti passa, gaṇḍoti passa, sallanti passa, aghanti passa, aghabhūtanti passa.</td>
+<td class="eng-col">So you should see consciousness as Māra, the murderer, the murdered, the diseased, the abscess, the dart, the misery, the miserable.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye naṃ evaṃ passanti, te sammā passantī”ti.</td>
+<td class="eng-col">Those who see it like this see rightly.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sammādassanaṃ pana, bhante, kimatthiyan”ti?</td>
+<td class="eng-col"> “But sir, what’s the purpose of seeing rightly?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sammādassanaṃ kho, rādha, nibbidatthaṃ”.</td>
+<td class="eng-col">“disenchantment is the purpose of seeing rightly.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Nibbidā pana, bhante, kimatthiyā”ti?</td>
+<td class="eng-col">“But what’s the purpose of disenchantment?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Nibbidā kho, rādha, virāgatthā”.</td>
+<td class="eng-col">“Dispassion is the purpose of disenchantment.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Virāgo pana, bhante, kimatthiyo”ti?</td>
+<td class="eng-col">“But what’s the purpose of dispassion?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Virāgo kho, rādha, vimuttattho”.</td>
+<td class="eng-col">“Freedom is the purpose of dispassion.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vimutti pana, bhante, kimatthiyā”ti?</td>
+<td class="eng-col">“But what’s the purpose of freedom?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vimutti kho, rādha, nibbānatthā”.</td>
+<td class="eng-col">“nirvana is the purpose of freedom.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Nibbānaṃ pana, bhante, kimatthiyan”ti?</td>
+<td class="eng-col">“But sir, what is the purpose of nirvana?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Accayāsi, rādha, pañhaṃ, nāsakkhi pañhassa pariyantaṃ gahetuṃ.</td>
+<td class="eng-col">“Your question goes too far, Rādha. You couldn’t figure out the limit of questions.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbānogadhañhi, rādha, brahmacariyaṃ vussati, nibbānaparāyanaṃ nibbānapariyosānan”ti.</td>
+<td class="eng-col">For nirvana is the culmination, destination, and end of the spiritual life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="23.2"></div> <div class="end-of-section" title="end of section [23.1 - SN 23.1 Māra: About Māra]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b2ff199edc" id="l24h-b2ff199edc"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.2 Satta: Sentient Beings</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Sattasutta</td>
+<td class="eng-col">2. Sentient Beings</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘satto, satto’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called a ‘sentient being’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittāvatā nu kho, bhante, sattoti vuccatī”ti?</td>
+<td class="eng-col">How is a sentient being defined?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā, tatra satto, tatra visatto, tasmā sattoti vuccati.</td>
+<td class="eng-col">“Rādha, when you cling, strongly cling, to desire, greed, relishing, and craving for form, then a being is spoken of.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya …</td>
+<td class="eng-col">When you cling, strongly cling, to desire, greed, relishing, and craving for feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe yo chando yo rāgo yā nandī yā taṇhā, tatra satto, tatra visatto, tasmā sattoti vuccati.</td>
+<td class="eng-col">consciousness, then a being is spoken of.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Seyyathāpi, rādha, kumārakā vā kumārikāyo vā paṃsvāgārakehi kīḷanti.</td>
+<td class="eng-col"> Suppose some boys or girls were playing with sandcastles.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvakīvañca tesu paṃsvāgārakesu avigatarāgā honti avigatacchandā avigatapemā avigatapipāsā avigatapariḷāhā avigatataṇhā, tāva tāni paṃsvāgārakāni allīyanti keḷāyanti dhanāyanti mamāyanti.</td>
+<td class="eng-col">As long as they’re not rid of greed, desire, fondness, thirst, passion, and craving for those sandcastles, they cherish them, fancy them, treasure them, and treat them as their own.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato ca kho, rādha, kumārakā vā kumārikāyo vā tesu paṃsvāgārakesu vigatarāgā honti vigatacchandā vigatapemā vigatapipāsā vigatapariḷāhā vigatataṇhā, atha kho tāni paṃsvāgārakāni hatthehi ca pādehi ca vikiranti vidhamanti viddhaṃsenti vikīḷaniyaṃ karonti.</td>
+<td class="eng-col">But when they are rid of greed, desire, fondness, thirst, passion, and craving for those sandcastles, they scatter, destroy, and demolish them with their hands and feet, making them unplayable.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho, rādha, tumhepi rūpaṃ vikiratha vidhamatha viddhaṃsetha vikīḷaniyaṃ karotha taṇhākkhayāya paṭipajjatha.</td>
+<td class="eng-col">In the same way, you should scatter, destroy, and demolish form, making it unplayable. And you should practice for the ending of craving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanaṃ vikiratha vidhamatha viddhaṃsetha vikīḷaniyaṃ karotha taṇhākkhayāya paṭipajjatha.</td>
+<td class="eng-col">You should scatter, destroy, and demolish feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saññaṃ …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāre vikiratha vidhamatha viddhaṃsetha vikīḷaniyaṃ karotha taṇhākkhayāya paṭipajjatha.</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇaṃ vikiratha vidhamatha viddhaṃsetha vikīḷaniyaṃ karotha taṇhākkhayāya paṭipajjatha.</td>
+<td class="eng-col">consciousness, making it unplayable. And you should practice for the ending of craving.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhākkhayo hi, rādha, nibbānan”ti.</td>
+<td class="eng-col">For the ending of craving is nirvana.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.3" id="23.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.3 Bhavanetti: Attachment To Rebirth</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Bhavanettisutta</td>
+<td class="eng-col">3. Attachment To Rebirth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘bhavanettinirodho, bhavanettinirodho’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘the cessation of attachment to rebirth’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamā nu kho, bhante, bhavanetti, katamo bhavanettinirodho”ti?</td>
+<td class="eng-col">What is the attachment to rebirth? And what is the cessation of attachment to rebirth?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā ye upayupādānā cetaso adhiṭṭhānābhinivesānusayā—</td>
+<td class="eng-col">“Rādha, any desire, greed, relishing, and craving for form; and any attraction, grasping, mental dedication, insistence, and underlying tendencies—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati bhavanetti.</td>
+<td class="eng-col">this is called the attachment to rebirth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ nirodho bhavanettinirodho.</td>
+<td class="eng-col">Their cessation is the cessation of attachment to rebirth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya …</td>
+<td class="eng-col">Any desire, greed, relishing, and craving for feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe yo chando … pe … adhiṭṭhānābhinivesānusayā—</td>
+<td class="eng-col">consciousness; and any becoming involved, grasping, mental dedication, insistence, and underlying tendencies—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati bhavanetti.</td>
+<td class="eng-col">this is called the attachment to rebirth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ nirodho bhavanettinirodho”ti.</td>
+<td class="eng-col">Their cessation is the cessation of attachment to rebirth.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.4" id="23.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.4 Pariññeyya: Should Be Completely Understood</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Pariññeyyasutta</td>
+<td class="eng-col">4. Should Be Completely Understood</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyasmā rādho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">Then Venerable Rādha went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pariññeyye ca, rādha, dhamme desessāmi pariññañca pariññātāviṃ puggalañca.</td>
+<td class="eng-col"> “Rādha, I will teach you the things that should be completely understood, complete understanding, and the person who has completely understood.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ suṇāhi, sādhukaṃ manasi karohi; bhāsissāmī”ti.</td>
+<td class="eng-col">Listen and pay close attention, I will speak.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”ti kho āyasmā rādho bhagavato paccassosi.</td>
+<td class="eng-col">“Yes, sir,” Rādha replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“katame ca, rādha, pariññeyyā dhammā?</td>
+<td class="eng-col">“And what things should be completely understood?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpaṃ kho, rādha, pariññeyyo dhammo, vedanā pariññeyyo dhammo, saññā pariññeyyo dhammo, saṅkhārā pariññeyyo dhammo, viññāṇaṃ pariññeyyo dhammo.</td>
+<td class="eng-col">Form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime vuccanti, rādha, pariññeyyā dhammā.</td>
+<td class="eng-col">These are called the things that should be completely understood.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamā ca, rādha, pariññā?</td>
+<td class="eng-col">And what is complete understanding?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho, rādha, rāgakkhayo dosakkhayo mohakkhayo—</td>
+<td class="eng-col">The ending of greed, hate, and delusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, rādha, pariññā.</td>
+<td class="eng-col">This is called complete understanding.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo ca, rādha, pariññātāvī puggalo?</td>
+<td class="eng-col">And what is the person who has completely understood?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Arahā’tissa vacanīyaṃ.</td>
+<td class="eng-col">It should be said: a perfected one,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yvāyaṃ āyasmā evaṃnāmo evaṅgotto—</td>
+<td class="eng-col">the venerable of such and such name and clan.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, rādha, pariññātāvī puggalo”ti.</td>
+<td class="eng-col">This is called the person who has completely understood.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.5" id="23.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.5 Samaṇa: Ascetics and Brahmins</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Samaṇasutta</td>
+<td class="eng-col">5. Ascetics and Brahmins</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“pañcime, rādha, upādānakkhandhā.</td>
+<td class="eng-col">“Rādha, there are these five grasping aggregates.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpupādānakkhandho, vedanupādānakkhandho, saññupādānakkhandho, saṅkhārupādānakkhandho, viññāṇupādānakkhandho.</td>
+<td class="eng-col">The grasping aggregates of form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, rādha, samaṇā vā brāhmaṇā vā imesaṃ pañcannaṃ upādānakkhandhānaṃ assādañca ādīnavañca nissaraṇañca yathābhūtaṃ nappajānanti;</td>
+<td class="eng-col">There are ascetics and brahmins who don’t truly understand these five grasping aggregates’ gratification, drawback, and escape.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na me te, rādha, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca pana te āyasmanto sāmaññatthaṃ vā brahmaññatthaṃ vā diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharanti.</td>
+<td class="eng-col">I don’t regard them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye ca kho keci, rādha, samaṇā vā brāhmaṇā vā imesaṃ pañcannaṃ upādānakkhandhānaṃ assādañca ādīnavañca nissaraṇañca yathābhūtaṃ pajānanti;</td>
+<td class="eng-col">There are ascetics and brahmins who do truly understand these five grasping aggregates’ gratification, drawback, and escape.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te kho me, rādha, samaṇā vā brāhmaṇā vā samaṇesu ceva samaṇasammatā brāhmaṇesu ca brāhmaṇasammatā, te ca panāyasmanto sāmaññatthañca brahmaññatthañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharantī”ti.</td>
+<td class="eng-col">I regard them as true ascetics and brahmins. Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.6" id="23.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.6 Dutiyasamaṇa: Ascetics and Brahmins (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Dutiyasamaṇasutta</td>
+<td class="eng-col">6. Ascetics and Brahmins (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“pañcime, rādha, upādānakkhandhā.</td>
+<td class="eng-col">“Rādha, there are these five grasping aggregates.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpupādānakkhandho … pe … viññāṇupādānakkhandho.</td>
+<td class="eng-col">The grasping aggregates of form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, rādha, samaṇā vā brāhmaṇā vā imesaṃ pañcannaṃ upādānakkhandhānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ nappajānanti … pe …</td>
+<td class="eng-col">There are ascetics and brahmins who don’t truly understand these five grasping aggregates’ origin, ending, gratification, drawback, and escape … Those venerables don’t realize the goal of life as an ascetic or brahmin …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sayaṃ abhiññā sacchikatvā upasampajja viharantī”ti.</td>
+<td class="eng-col">There are ascetics and brahmins who do truly understand … Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.7" id="23.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.7 Sotāpanna: A Stream-Enterer</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Sotāpannasutta</td>
+<td class="eng-col">7. A Stream-Enterer</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“pañcime, rādha, upādānakkhandhā.</td>
+<td class="eng-col">“Rādha, there are these five grasping aggregates.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpupādānakkhandho … pe … viññāṇupādānakkhandho.</td>
+<td class="eng-col">The grasping aggregates of form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho, rādha, ariyasāvako imesaṃ pañcannaṃ upādānakkhandhānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ pajānāti—</td>
+<td class="eng-col">When a noble disciple truly understands these five grasping aggregates’ origin, ending, gratification, drawback, and escape,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, rādha, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.8" id="23.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.8 Arahanta: A Perfected One</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Arahantasutta</td>
+<td class="eng-col">8. A Perfected One</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“pañcime, rādha, upādānakkhandhā.</td>
+<td class="eng-col">“Rādha, there are these five grasping aggregates.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame pañca?</td>
+<td class="eng-col">What five?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpupādānakkhandho … pe … viññāṇupādānakkhandho.</td>
+<td class="eng-col">The grasping aggregates of form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato kho, rādha, bhikkhu imesaṃ pañcannaṃ upādānakkhandhānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ viditvā anupādāvimutto hoti—</td>
+<td class="eng-col">A monk comes to be freed by not grasping after truly understanding these five grasping aggregates’ origin, ending, gratification, drawback, and escape.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, rādha, bhikkhu arahaṃ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṃyojano sammadaññāvimutto”ti.</td>
+<td class="eng-col">Such a monk is called a perfected one, with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their own true goal, utterly ended the fetters of rebirth, and is rightly freed through enlightenment.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.9" id="23.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.9 Chandarāga: Desire and Greed</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Chandarāgasutta</td>
+<td class="eng-col">9. Desire and Greed</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā, taṃ pajahatha.</td>
+<td class="eng-col">“Rādha, you should give up any desire, greed, relishing, and craving for form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ rūpaṃ pahīnaṃ bhavissati ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhammaṃ.</td>
+<td class="eng-col">Thus that form will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya yo chando yo rāgo yā nandī yā taṇhā, taṃ pajahatha.</td>
+<td class="eng-col">You should give up any desire, greed, relishing, and craving for feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ sā vedanā pahīnā bhavissati ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saññāya …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu yo chando yo rāgo yā nandī yā taṇhā, taṃ pajahatha.</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ te saṅkhārā pahīnā bhavissanti ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇe yo chando yo rāgo yā nandī yā taṇhā, taṃ pajahatha.</td>
+<td class="eng-col">consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ viññāṇaṃ pahīnaṃ bhavissati … pe … anuppādadhamman”ti.</td>
+<td class="eng-col">Thus that consciousness will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.10" id="23.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.10 Dutiyachandarāga: Desire and Greed (2nd)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Dutiyachandarāgasutta</td>
+<td class="eng-col">10. Desire and Greed (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā ye upayupādānā cetaso adhiṭṭhānābhinivesānusayā, te pajahatha.</td>
+<td class="eng-col">“Rādha, you should give up any desire, greed, relishing, and craving for form; and any attraction, grasping, mental dedication, insistence, and underlying tendencies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ rūpaṃ pahīnaṃ bhavissati ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhammaṃ.</td>
+<td class="eng-col">Thus that form will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya yo chando yo rāgo yā nandī yā taṇhā ye upayupādānā cetaso adhiṭṭhānābhinivesānusayā, te pajahatha.</td>
+<td class="eng-col">You should give up any desire, greed, relishing, and craving for feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ sā vedanā pahīnā bhavissati ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saññāya …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu yo chando yo rāgo yā nandī yā taṇhā ye upayupādānā cetaso adhiṭṭhānābhinivesānusayā, te pajahatha.</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ te saṅkhārā pahīnā bhavissanti ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Viññāṇe yo chando yo rāgo yā nandī yā taṇhā ye upayupādānā cetaso adhiṭṭhānābhinivesānusayā, te pajahatha.</td>
+<td class="eng-col">consciousness; and any attraction, grasping, mental dedication, insistence, and underlying tendencies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ taṃ viññāṇaṃ pahīnaṃ bhavissati ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhamman”ti.</td>
+<td class="eng-col">Thus that consciousness will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="23..2.."></div> <div class="end-of-section" title="end of section [23..1.. - SN 23 vagga 1 Paṭhamamāra: About Māra]"><small><i>end of section [23..1.. - SN 23 vagga 1 Paṭhamamāra: About Māra]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-5e6942e9ef" id="l24h-5e6942e9ef"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="23..2.. - SN 23 vagga 2 Dutiyamāra: About Māra (2nd)">§</abbr> – SN 23 vagga 2 Dutiyamāra: About Māra (2nd)</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-9f41fd11bd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.11">23.11 - SN 23.11 Māra: About Māra</a></li><li class="l24-toc-li" data-l24-node-id="n-dda978b515"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.12">23.12 - SN 23.12 Māradhamma: A Māra-like Nature</a></li><li class="l24-toc-li" data-l24-node-id="n-95aa1f3339"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.13">23.13 - SN 23.13 Anicca: Impermanence</a></li><li class="l24-toc-li" data-l24-node-id="n-0bbc9d2e71"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.14">23.14 - SN 23.14 Aniccadhamma: Naturally Impermanent</a></li><li class="l24-toc-li" data-l24-node-id="n-b998d36eab"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.15">23.15 - SN 23.15 Dukkha: Suffering</a></li><li class="l24-toc-li" data-l24-node-id="n-3fa21714d1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.16">23.16 - SN 23.16 Dukkhadhamma: Entailing Suffering</a></li><li class="l24-toc-li" data-l24-node-id="n-f8140c1327"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.17">23.17 - SN 23.17 Anatta: Not-Self</a></li><li class="l24-toc-li" data-l24-node-id="n-16062c0017"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.18">23.18 - SN 23.18 Anattadhamma: Naturally Not-Self</a></li><li class="l24-toc-li" data-l24-node-id="n-6dbbdcffc7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.18-2">23.18 - SN 23.18 Anattadhamma: Naturally Not-Self</a></li><li class="l24-toc-li" data-l24-node-id="n-d14940b568"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.19">23.19 - SN 23.19 Khayadhamma: Liable To End</a></li><li class="l24-toc-li" data-l24-node-id="n-d24baa36cf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.20">23.20 - SN 23.20 Vayadhamma: Liable To Vanish</a></li><li class="l24-toc-li" data-l24-node-id="n-c877769267"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.21">23.21 - SN 23.21 Samudayadhamma: Liable To Originate</a></li><li class="l24-toc-li" data-l24-node-id="n-9a9f9f9c98"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.22">23.22 - SN 23.22 Nirodhadhamma: Liable To Cease</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyamāravagga</td>
+<td class="eng-col">2. About Māra (2nd)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.11" id="23.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.11 Māra: About Māra</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Mārasutta</td>
+<td class="eng-col">11. About Māra</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘māro, māro’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘Māra’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, māro”ti?</td>
+<td class="eng-col">How is Māra defined?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, māro, vedanā māro, saññā māro, saṅkhārā māro, viññāṇaṃ māro.</td>
+<td class="eng-col">“Rādha, form is Māra, feeling is Māra, perception is Māra, co-doings are Māra, consciousness is Māra.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ, rādha, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati.</td>
+<td class="eng-col">Seeing this, a learned noble disciple grows disenchanted with form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbindaṃ virajjati; virāgā vimuccati. Vimuttasmiṃ vimuttamiti ñāṇaṃ hoti.</td>
+<td class="eng-col">Being disenchanted, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.12" id="23.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.12 Māradhamma: A Māra-like Nature</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Māradhammasutta</td>
+<td class="eng-col">12. A Māra-like Nature</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘māradhammo, māradhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘Māra-like nature’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, māradhammo”ti?</td>
+<td class="eng-col">What is a Māra-like nature?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, māradhammo, vedanā māradhammo, saññā māradhammo, saṅkhārā māradhammo, viññāṇaṃ māradhammo.</td>
+<td class="eng-col">“Rādha, form has a Māra-like nature. Feeling, perception, co-doings, and consciousness have a Māra-like nature.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.13" id="23.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.13 Anicca: Impermanence</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Aniccasutta</td>
+<td class="eng-col">13. Impermanence</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘aniccaṃ, aniccan’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘impermanence’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho, bhante, aniccan”ti?</td>
+<td class="eng-col">What is impermanence?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, aniccaṃ, vedanā aniccā, saññā aniccā, saṅkhārā aniccā, viññāṇaṃ aniccaṃ.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are impermanent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.14" id="23.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.14 Aniccadhamma: Naturally Impermanent</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Aniccadhammasutta</td>
+<td class="eng-col">14. Naturally Impermanent</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘aniccadhammo, aniccadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘naturally impermanent’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, aniccadhammo”ti?</td>
+<td class="eng-col">What is naturally impermanent?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, aniccadhammo, vedanā aniccadhammo, saññā aniccadhammo, saṅkhārā aniccadhammo, viññāṇaṃ aniccadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are naturally impermanent.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.15" id="23.15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.15 Dukkha: Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Dukkhasutta</td>
+<td class="eng-col">15. Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘dukkhaṃ, dukkhan’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘suffering’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho, bhante, dukkhan”ti?</td>
+<td class="eng-col">What is suffering?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, dukkhaṃ, vedanā dukkhā, saññā dukkhā, saṅkhārā dukkhā, viññāṇaṃ dukkhaṃ.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.16" id="23.16"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.16 Dukkhadhamma: Entailing Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">16. Dukkhadhammasutta</td>
+<td class="eng-col">16. Entailing Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘dukkhadhammo, dukkhadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of ‘things that entail suffering’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, dukkhadhammo”ti?</td>
+<td class="eng-col">What are the things that entail suffering?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, dukkhadhammo, vedanā dukkhadhammo, saññā dukkhadhammo, saṅkhārā dukkhadhammo, viññāṇaṃ dukkhadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are things that entail suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.17" id="23.17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.17 Anatta: Not-Self</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">17. Anattasutta</td>
+<td class="eng-col">17. Not-Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘anattā, anattā’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘not-self’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, anattā”ti?</td>
+<td class="eng-col">What is not-self?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, anattā, vedanā anattā, saññā anattā, saṅkhārā anattā, viññāṇaṃ anattā.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are not-self.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.18" id="23.18"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.18 Anattadhamma: Naturally Not-Self</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">18. Anattadhammasutta</td>
+<td class="eng-col">18. Naturally Not-Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘anattadhammo, anattadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘naturally not-self’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, anattadhammo”ti?</td>
+<td class="eng-col">What is naturally not-self?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, anattadhammo, vedanā anattadhammo, saññā anattadhammo, saṅkhārā anattadhammo, viññāṇaṃ anattadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are naturally not-self.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.18-2" id="23.18-2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.18 Anattadhamma: Naturally Not-Self</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">18. Anattadhammasutta</td>
+<td class="eng-col">18. Naturally Not-Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘anattadhammo, anattadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of this thing called ‘naturally not-self’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, anattadhammo”ti?</td>
+<td class="eng-col">What is naturally not-self?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, anattadhammo, vedanā anattadhammo, saññā anattadhammo, saṅkhārā anattadhammo, viññāṇaṃ anattadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are naturally not-self.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.19" id="23.19"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.19 Khayadhamma: Liable To End</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">19. Khayadhammasutta</td>
+<td class="eng-col">19. Liable To End</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘khayadhammo, khayadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of things being ‘liable to end’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, khayadhammo”ti?</td>
+<td class="eng-col">What is liable to end?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, khayadhammo, vedanā khayadhammo, saññā khayadhammo, saṅkhārā khayadhammo, viññāṇaṃ khayadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are liable to end.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.20" id="23.20"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.20 Vayadhamma: Liable To Vanish</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">20. Vayadhammasutta</td>
+<td class="eng-col">20. Liable To Vanish</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘vayadhammo, vayadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of things being ‘liable to vanish’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, vayadhammo”ti?</td>
+<td class="eng-col">What is liable to vanish?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, vayadhammo, vedanā vayadhammo, saññā vayadhammo, saṅkhārā vayadhammo, viññāṇaṃ vayadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are liable to vanish.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.21" id="23.21"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.21 Samudayadhamma: Liable To Originate</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">21. Samudayadhammasutta</td>
+<td class="eng-col">21. Liable To Originate</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘samudayadhammo, samudayadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of things being ‘liable to originate’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, samudayadhammo”ti?</td>
+<td class="eng-col">What is liable to originate?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, samudayadhammo, vedanā samudayadhammo, saññā samudayadhammo, saṅkhārā samudayadhammo, viññāṇaṃ samudayadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are liable to originate.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.22" id="23.22"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.22 Nirodhadhamma: Liable To Cease</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">22. Nirodhadhammasutta</td>
+<td class="eng-col">22. Liable To Cease</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘nirodhadhammo, nirodhadhammo’ti, bhante, vuccati.</td>
+<td class="eng-col">“Sir, they speak of things being ‘liable to cease’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamo nu kho, bhante, nirodhadhammo”ti?</td>
+<td class="eng-col">What is liable to cease?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpaṃ kho, rādha, nirodhadhammo, vedanā nirodhadhammo, saññā nirodhadhammo, saṅkhārā nirodhadhammo, viññāṇaṃ nirodhadhammo.</td>
+<td class="eng-col">“Rādha, form, feeling, perception, co-doings, and consciousness are liable to cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col">Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="23..3.."></div> <div class="end-of-section" title="end of section [23..2.. - SN 23 vagga 2 Dutiyamāra: About Māra (2nd)]"><small><i>end of section [23..2.. - SN 23 vagga 2 Dutiyamāra: About Māra (2nd)]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-098b080cf5" id="l24h-098b080cf5"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="23..3.. - SN 23 vagga 3 Āyācana: Appeals">§</abbr> – SN 23 vagga 3 Āyācana: Appeals</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-8938b7e588"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.34">23.34 - SN 23.34 Nirodhadhamma: Liable To Cease</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">3. Āyācanavagga</td>
+<td class="eng-col">3. Appeals</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">23–​33. Mārādisuttaekādasaka</td>
+<td class="eng-col">23–33. Eleven Discourses on Māra, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Seated to one side, Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu me, bhante, bhagavā saṅkhittena dhammaṃ desetu, yamahaṃ bhagavato dhammaṃ sutvā eko vūpakaṭṭho appamatto ātāpī pahitatto vihareyyan”ti.</td>
+<td class="eng-col">“Sir, may the Buddha please teach me Dhamma in brief. When I’ve heard it, I’ll live alone, withdrawn, assiduous, ardent, and resolute.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, māro; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo.</td>
+<td class="eng-col"> “Rādha, you should give up any desire, any greed, any desire and greed for whatever is Māra.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko ca, rādha, māro?</td>
+<td class="eng-col">And what is Māra?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpaṃ kho, rādha, māro; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo.</td>
+<td class="eng-col">Form is Māra. You should give up any desire, any greed, any desire and greed for it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanā māro; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā māro; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā māro; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ māro; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Consciousness is Māra. You should give up any desire, any greed, any desire and greed for it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo kho, rādha, māro; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo”ti.</td>
+<td class="eng-col">You should give up any desire, any greed, any desire and greed for whatever is Māra.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, māradhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo … pe …. (2)</td>
+<td class="eng-col"> “You should give up any desire, any greed, any desire and greed for whatever is of Māra-like nature …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ kho, rādha, aniccaṃ … pe …. (3)</td>
+<td class="eng-col">  “… impermanent …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, aniccadhammo … pe …. (4)</td>
+<td class="eng-col"> “… naturally impermanent …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ kho, rādha, dukkhaṃ … pe …. (5)</td>
+<td class="eng-col"> “… suffering …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, dukkhadhammo … pe …. (6)</td>
+<td class="eng-col"> “… things that entail suffering …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, anattā … pe …. (7)</td>
+<td class="eng-col"> “… not-self …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, anattadhammo … pe …. (8)</td>
+<td class="eng-col"> “… naturally not-self …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, khayadhammo … pe …. (9)</td>
+<td class="eng-col"> “… liable to end …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, vayadhammo … pe …. (10)</td>
+<td class="eng-col"> “… liable to vanish …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, samudayadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo … pe …. (11)</td>
+<td class="eng-col"> “… liable to originate …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.34" id="23.34"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.34 Nirodhadhamma: Liable To Cease</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">34. Nirodhadhammasutta</td>
+<td class="eng-col">34. Liable To Cease</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyasmā rādho bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Venerable Rādha said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sādhu me, bhante, bhagavā saṅkhittena dhammaṃ desetu, yamahaṃ bhagavato dhammaṃ sutvā eko vūpakaṭṭho appamatto ātāpī pahitatto vihareyyan”ti.</td>
+<td class="eng-col">“Sir, may the Buddha please teach me Dhamma in brief. When I’ve heard it, I’ll live alone, withdrawn, assiduous, ardent, and resolute.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, nirodhadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo.</td>
+<td class="eng-col"> “Rādha, you should give up any desire, any greed, any desire and greed for whatever is liable to cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko ca, rādha, nirodhadhammo?</td>
+<td class="eng-col">And what is liable to cease?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpaṃ kho, rādha, nirodhadhammo; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Form is liable to cease. You should give up any desire, any greed, any desire and greed for it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanā nirodhadhammo; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā nirodhadhammo; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā nirodhadhammo; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ nirodhadhammo; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Consciousness is liable to cease. You should give up any desire, any greed, any desire and greed for it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo kho, rādha, nirodhadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo”ti.</td>
+<td class="eng-col">You should give up any desire, any greed, any desire and greed for whatever is liable to cease.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="23..4.."></div> <div class="end-of-section" title="end of section [23..3.. - SN 23 vagga 3 Āyācana: Appeals]"><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-710d0936bf" id="l24h-710d0936bf"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="23..4.. - SN 23 vagga 4 Upanisinna: Sitting Close">§</abbr> – SN 23 vagga 4 Upanisinna: Sitting Close</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-9c2dbcabd2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#23.46">23.46 - SN 23.46 Nirodhadhamma: Liable To Cease</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">4. Upanisinnavagga</td>
+<td class="eng-col">4. Sitting Close</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">35–​45. Mārādisuttaekādasaka</td>
+<td class="eng-col">35–45. Eleven Discourses on Māra, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yo kho, rādha, māro; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo.</td>
+<td class="eng-col">“Rādha, you should give up any desire, any greed, any desire and greed for whatever is Māra.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko ca, rādha, māro?</td>
+<td class="eng-col">And what is Māra?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpaṃ kho, rādha, māro; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Form is Māra. You should give up any desire, any greed, any desire and greed for it. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ māro; tatra te chando pahātabbo … pe …</td>
+<td class="eng-col">Consciousness is Māra. You should give up any desire, any greed, any desire and greed for it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yo kho, rādha, māro; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo”ti.</td>
+<td class="eng-col">You should give up any desire, any greed, any desire and greed for whatever is Māra.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, māradhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo … pe …. (2)</td>
+<td class="eng-col"> “You should give up any desire, any greed, any desire and greed for whatever is of Māra-like nature …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ kho, rādha, aniccaṃ … pe …. (3)</td>
+<td class="eng-col"> “… impermanent …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, aniccadhammo … pe …. (4)</td>
+<td class="eng-col"> “… naturally impermanent …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ kho, rādha, dukkhaṃ … pe …. (5)</td>
+<td class="eng-col">  “… suffering …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, dukkhadhammo … pe …. (6)</td>
+<td class="eng-col"> “… things that entail suffering …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, anattā … pe …. (7)</td>
+<td class="eng-col"> “… not-self …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, anattadhammo … pe …. (8)</td>
+<td class="eng-col"> “… naturally not-self …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, khayadhammo … pe …. (9)</td>
+<td class="eng-col"> “… liable to end …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, vayadhammo … pe …. (10)</td>
+<td class="eng-col"> “… liable to vanish …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yo kho, rādha, samudayadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo … pe …. (11)</td>
+<td class="eng-col"> “… liable to originate …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="23.46" id="23.46"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 23.46 Nirodhadhamma: Liable To Cease</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">46. Nirodhadhammasutta</td>
+<td class="eng-col">46. Liable To Cease</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho āyasmantaṃ rādhaṃ bhagavā etadavoca:</td>
+<td class="eng-col">When Venerable Rādha was seated to one side, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yo kho, rādha, nirodhadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo.</td>
+<td class="eng-col">“Rādha, you should give up any desire, any greed, any desire and greed for whatever is liable to cease.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko ca, rādha, nirodhadhammo?</td>
+<td class="eng-col">And what is liable to cease?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpaṃ kho, rādha, nirodhadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo.</td>
+<td class="eng-col">Form is liable to cease. You should give up any desire, any greed, any desire and greed for it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanā … pe …</td>
+<td class="eng-col">Feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā … pe …</td>
+<td class="eng-col">Perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā … pe …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ nirodhadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo.</td>
+<td class="eng-col">Consciousness is liable to cease. You should give up any desire, any greed, any desire and greed for it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho, rādha, nirodhadhammo; tatra te chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo”ti.</td>
+<td class="eng-col">You should give up any desire, any greed, any desire and greed for whatever is liable to cease.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Rādhasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses with Rādha are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [23..4.. - SN 23 vagga 4 Upanisinna: Sitting Close]"><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

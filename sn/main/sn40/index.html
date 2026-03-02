@@ -1,0 +1,2233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#40" title="40 - SN 40 Moggallāna Saṃyutta: Connected Discourses with Moggallāna">SN 40 Moggallāna</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#40..1.." title="40..1.. - SN 40 vagga 1 Moggallāna: By Moggallāna">v1 Moggallāna</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.1" title="40.1 - SN 40.1 Paṭhamajhānapañhā: A Question About the First jhāna">40.1 Paṭhamajhānapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.2" title="40.2 - SN 40.2 Dutiyajhānapañhā: A Question About the Second jhāna">40.2 Dutiyajhānapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.3" title="40.3 - SN 40.3 Tatiyajhānapañhā: A Question About the Third jhāna">40.3 Tatiyajhānapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.4" title="40.4 - SN 40.4 Catutthajhānapañhā: A Question About the Fourth jhāna">40.4 Catutthajhānapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.5" title="40.5 - SN 40.5 Ākāsānañcāyatanapañhā: A Question About the Dimension of Infinite Space">40.5 Ākāsānañcāyatanapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.6" title="40.6 - SN 40.6 Viññāṇañcāyatanapañhā: A Question About the Dimension of Infinite Consciousness">40.6 Viññāṇañcāyatanapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.7" title="40.7 - SN 40.7 Ākiñcaññāyatanapañhā: A Question About the Dimension of Nothingness">40.7 Ākiñcaññāyatanapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.8" title="40.8 - SN 40.8 Nevasaññānāsaññāyatanapañhā: A Question About the Dimension of Neither Perception Nor Non-Perception">40.8 Nevasaññānāsaññāyatanapañhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.9" title="40.9 - SN 40.9 a-nimitta-pañhā-suttaṃ">40.9 - SN 40.9 a-nimitta-pañhā-suttaṃ</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.10" title="40.10 - SN 40.10 Sakka: With Sakka">40.10 Sakka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#40.11" title="40.11 - SN 40.11 Candana: With Candana, Etc.">40.11 Candana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="40" id="40"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 40 Moggallāna Saṃyutta: Connected Discourses with Moggallāna</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1co_pQzIfoT2H8ixMdYM830M0bblgO_7B&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4 via suttacentral)</td>
+<td class="eng-col">(derived from B.Sujato trans.)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 40</td>
+<td class="eng-col">Linked Discourses 40</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="40..1.." id="40..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="40..1.. - SN 40 vagga 1 Moggallāna: By Moggallāna">§</abbr> – SN 40 vagga 1 Moggallāna: By Moggallāna</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-6298e29546"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#40.1">40.1 - SN 40.1 Paṭhamajhānapañhā: A Question About the First jhāna</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-7b5695598f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c63e6a1632">(STED 1st Jhāna)</a></li><li class="l24-toc-li" data-l24-node-id="n-8df258013b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-e26f6ee56e">(V&amp;V💭 is remembering what he is supposed to do, now he does it)</a></li><li class="l24-toc-li" data-l24-node-id="n-8d5801b8eb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1c79d1c7c9">(impure jhāna: interrupted by impure perceptions)</a></li><li class="l24-toc-li" data-l24-node-id="n-3292191ae9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f9462676a5">(Buddha comes over via psychic power to give advice)</a></li><li class="l24-toc-li" data-l24-node-id="n-3d0aaf95fb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-3eb52cc852">(code phrase that means “do four jhānas”: saṇṭhapehi, ekodiṃ, samādhi)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-e3a0cd069b"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#l24h-6f01f6a65f">40.2 - SN 40.2 Dutiyajhānapañhā: A Question About the Second jhāna</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-2506fae508"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2e493b2ee5">(STED 2nd Jhāna)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-444a474712"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#40.3">40.3 - SN 40.3 Tatiyajhānapañhā: A Question About the Third jhāna</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-ec4929534f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1fce4bc41d">(STED 3rd Jhāna)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-c70231f86d"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#40.4">40.4 - SN 40.4 Catutthajhānapañhā: A Question About the Fourth jhāna</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-eaffb1990e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2fcd30a470">(STED 4th Jhāna)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-70d4aa496b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#40.5">40.5 - SN 40.5 Ākāsānañcāyatanapañhā: A Question About the Dimension of Infinite Space</a></li><li class="l24-toc-li" data-l24-node-id="n-7ae72767db"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#40.6">40.6 - SN 40.6 Viññāṇañcāyatanapañhā: A Question About the Dimension of Infinite Consciousness</a></li><li class="l24-toc-li" data-l24-node-id="n-98e493990b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#40.7">40.7 - SN 40.7 Ākiñcaññāyatanapañhā: A Question About the Dimension of Nothingness</a></li><li class="l24-toc-li" data-l24-node-id="n-361c2b86cf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#40.8">40.8 - SN 40.8 Nevasaññānāsaññāyatanapañhā: A Question About the Dimension of Neither Perception Nor Non-Perception</a></li><li class="l24-toc-li" data-l24-node-id="n-571c8b53a3"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#40.9">40.9 - SN 40.9 a-nimitta-pañhā-suttaṃ</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-112d565f93"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-42a93f5a27">(STED a-nimitta ceto-samādhi)</a></li><li class="l24-toc-li" data-l24-node-id="n-a10a6ab4fe"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1ecc475bc9">(impure version of animitta)</a></li><li class="l24-toc-li" data-l24-node-id="n-9671f6ba85"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-cf05c1bbef">(Buddha tells him to improve)</a></li><li class="l24-toc-li" data-l24-node-id="n-c8da318ce7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-4d5e16e0be">(Moggallāna declares victory)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-adad005121"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-d8b2c27f7e">40.10 - SN 40.10 Sakka: With Sakka</a></li><li class="l24-toc-li" data-l24-node-id="n-8bd59e6ee3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b1956fc61b">40.11 - SN 40.11 Candana: With Candana, Etc.</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Moggallānavagga</td>
+<td class="eng-col">1. By Moggallāna</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="40.1" id="40.1"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 40.1 Paṭhamajhānapañhā: A Question About the First jhāna</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-6a8a2e01d4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c63e6a1632">(STED 1st Jhāna)</a></li><li class="l24-toc-li" data-l24-node-id="n-c88dc1c934"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-e26f6ee56e">(V&amp;V💭 is remembering what he is supposed to do, now he does it)</a></li><li class="l24-toc-li" data-l24-node-id="n-15b36f7f4b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1c79d1c7c9">(impure jhāna: interrupted by impure perceptions)</a></li><li class="l24-toc-li" data-l24-node-id="n-b3a837f821"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f9462676a5">(Buddha comes over via psychic power to give advice)</a></li><li class="l24-toc-li" data-l24-node-id="n-5176554a98"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-3eb52cc852">(code phrase that means “do four jhānas”: saṇṭhapehi, ekodiṃ, samādhi)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Paṭhamajhānapañhāsutta</td>
+<td class="eng-col">1. A Question About the First jhāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā mahāmoggallāno sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">  At one time Venerable Mahāmoggallāna was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho āyasmā mahāmoggallāno bhikkhū āmantesi:</td>
+<td class="eng-col">There Venerable Mahāmoggallāna addressed the mendicants:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“āvuso bhikkhave”ti.</td>
+<td class="eng-col">“Reverends, mendicants!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Āvuso”ti kho te bhikkhū āyasmato mahāmoggallānassa paccassosuṃ.</td>
+<td class="eng-col">“Reverend,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">Venerable Mahāmoggallāna said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha mayhaṃ, āvuso, rahogatassa paṭisallīnassa evaṃ cetaso parivitakko udapādi:</td>
+<td class="eng-col"> “Just now, reverends, as I was in private retreat this thought came to mind:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘paṭhamaṃ jhānaṃ, paṭhamaṃ jhānan’ti vuccati.</td>
+<td class="eng-col">‘They speak of this thing called the “first jhāna”.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho paṭhamaṃ jhānanti?</td>
+<td class="eng-col">What is the first jhāna?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu </td>
+<td class="eng-col">here, monks, </td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-c63e6a1632" id="l24h-c63e6a1632"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(STED 1st Jhāna)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">🚫💑 vivicc’eva kāmehi</td>
+<td class="eng-col">🚫💑 Quite-withdrawn (from) sensuality,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🚫😠 vivicca a-kusalehi dhammehi</td>
+<td class="eng-col">🚫😠 withdrawn (from) un-skillful Dhamma [teachings &amp; qualities],</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(V&amp;V💭) sa-vitakkaṃ sa-vicāraṃ </td>
+<td class="eng-col">(V&amp;V💭) With-directed-thought, with-evaluation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">😁🙂 viveka-jaṃ pīti-sukhaṃ </td>
+<td class="eng-col">😁🙂 withdrawal-born  rapture-&amp;pleasure,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🌘 paṭhamaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">🌘 first Jhāna (he) enters, dwells.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-e26f6ee56e" id="l24h-e26f6ee56e"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(V&amp;V💭 is remembering what he is supposed to do, now he does it)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Idaṃ vuccati paṭhamaṃ jhānan’ti.</td>
+<td class="eng-col">This is called the first jhāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, </td>
+<td class="eng-col">And so, </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🚫💑 vivicc’eva kāmehi</td>
+<td class="eng-col">🚫💑 Quite-withdrawn (from) sensuality,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🚫😠 vivicca a-kusalehi dhammehi</td>
+<td class="eng-col">🚫😠 withdrawn (from) un-skillful Dhamma [teachings &amp; qualities],</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(V&amp;V💭) sa-vitakkaṃ sa-vicāraṃ </td>
+<td class="eng-col">(V&amp;V💭) With-directed-thought, with-evaluation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">😁🙂 viveka-jaṃ pīti-sukhaṃ </td>
+<td class="eng-col">😁🙂 withdrawal-born  rapture-&amp;pleasure,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🌘 paṭhamaṃ jhānaṃ </td>
+<td class="eng-col">🌘 first Jhāna </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upasampajja viharāmi.</td>
+<td class="eng-col">I was entering and dwelling in. </td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-1c79d1c7c9" id="l24h-1c79d1c7c9"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(impure jhāna: interrupted by impure perceptions)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato </td>
+<td class="eng-col">Friends, while I dwelt in the dwelling [of jhāna samādhi]</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāma-sahagatā saññā-mana-sikārā samudācaranti.</td>
+<td class="eng-col">Sensual-pleasure-*** perceptions-and-attention [to those impure perceptions] assailed me. </td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-f9462676a5" id="l24h-f9462676a5"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(Buddha comes over via psychic power to give advice)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col"> Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, paṭhamaṃ jhānaṃ pamādo, </td>
+<td class="eng-col">Brahmin, do not neglect the first jhāna! </td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-3eb52cc852" id="l24h-3eb52cc852"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(code phrase that means “do four jhānas”: saṇṭhapehi, ekodiṃ, samādhi)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">paṭhame jhāne cittaṃ saṇṭhapehi, </td>
+<td class="eng-col">(in) first jhāna, (the) mind (you should) settle, </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṭhame jhāne cittaṃ ekodiṃ karohi, </td>
+<td class="eng-col">(in) first jhāna, (the) mind (you should) make-it-singular, </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṭhame jhāne cittaṃ samādahā’ti.</td>
+<td class="eng-col">(in) first jhāna, (the) mind (you should) undistractify-&amp;-lucidify, </td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the first jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, sammā vadamāno vadeyya:</td>
+<td class="eng-col">So if anyone should be rightly called</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘satthārānuggahito sāvako mahābhiññataṃ patto’ti, mamaṃ taṃ sammā vadamāno vadeyya:</td>
+<td class="eng-col">a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘satthārānuggahito sāvako mahābhiññataṃ patto’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="40.2"></div> <div class="end-of-section" title="end of section [40.1 - SN 40.1 Paṭhamajhānapañhā: A Question About the First jhāna]"><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h2" data-l24-acc-id="l24h-6f01f6a65f" id="l24h-6f01f6a65f"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 40.2 Dutiyajhānapañhā: A Question About the Second jhāna</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-457823a83c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2e493b2ee5">(STED 2nd Jhāna)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyajhānapañhāsutta</td>
+<td class="eng-col">2. A Question About the Second jhāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Dutiyaṃ jhānaṃ, dutiyaṃ jhānan’ti vuccati.</td>
+<td class="eng-col">  “They speak of this thing called the 'second jhāna'.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho dutiyaṃ jhānanti?</td>
+<td class="eng-col">What is the second jhāna?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"><div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-2e493b2ee5" id="l24h-2e493b2ee5"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(STED 2nd Jhāna)</h3></div></div></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu</td>
+<td class="eng-col">here, monks, </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col"> Vitakka-vicārānaṃ vūpasamā</td>
+<td class="eng-col">(with) directed-thoughts-(and)-evaluation subsiding,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ajjhattaṃ sampasādanaṃ</td>
+<td class="eng-col">internal assurance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🌄 cetaso ekodi-bhāvaṃ</td>
+<td class="eng-col">🌄 mind has-become-singular,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🚫(V&amp;V💭) a-vitakkaṃ a-vicāraṃ</td>
+<td class="eng-col">🚫(V&amp;V💭) No-directed-Thought, no-evaluation, </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🌄😁🙂 samādhi-jaṃ pīti-sukhaṃ</td>
+<td class="eng-col">🌄😁🙂 undistractable-lucidity—born  rapture-&amp;-pleasure,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">🌗 dutiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">🌗 second Jhāna (he) enters, dwells.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati dutiyaṃ jhānan’ti.</td>
+<td class="eng-col">This is called the second jhāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And so … I was entering and remaining in the second jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato vitakkasahagatā saññāmanasikārā samudācaranti.</td>
+<td class="eng-col">While I was in that meditation, perceptions and attentions accompanied by directing-thought beset me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col"> Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, dutiyaṃ jhānaṃ pamādo, dutiye jhāne cittaṃ saṇṭhapehi, dutiye jhāne cittaṃ ekodiṃ karohi, dutiye jhāne cittaṃ samādahā’ti.</td>
+<td class="eng-col">Don’t neglect the second jhāna, brahmin! Settle your mind in the second jhāna; unify your mind and undistractify-&amp;-lucidify it in the second jhāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the second jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, sammā vadamāno vadeyya:</td>
+<td class="eng-col">So if anyone should be rightly called</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘satthārānuggahito sāvako mahābhiññataṃ patto’ti, mamaṃ taṃ sammā vadamāno vadeyya:</td>
+<td class="eng-col">a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘satthārānuggahito sāvako mahābhiññataṃ patto’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="40.3" id="40.3"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 40.3 Tatiyajhānapañhā: A Question About the Third jhāna</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-0d8aeee363"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1fce4bc41d">(STED 3rd Jhāna)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">3. Tatiyajhānapañhāsutta</td>
+<td class="eng-col">3. A Question About the Third jhāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Tatiyaṃ jhānaṃ, tatiyaṃ jhānan’ti vuccati.</td>
+<td class="eng-col"> “They speak of this thing called the ‘third jhāna’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho tatiyaṃ jhānanti?</td>
+<td class="eng-col">What is the third jhāna?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi—</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"><div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-1fce4bc41d" id="l24h-1fce4bc41d"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(STED 3rd  Jhāna)</h3></div></div></td>
+</tr>
+<tr>
+<td class="pali-col">idha bhikkhu pītiyā ca virāgā upekkhako ca viharati sato ca sampajāno sukhañca kāyena paṭisaṃvedeti, yaṃ taṃ ariyā ācikkhanti: ‘upekkhako satimā sukhavihārī’ti tatiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">‘With the fading away of rapture, a mendicant enters and remains in the third jhāna, where they meditate with equanimity, rememberful and aware, personally experiencing pleasure with the flesh and blood physical body of which the noble ones declare, “Equanimous and rememberful, one meditates in pleasure.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati tatiyaṃ jhānanti.</td>
+<td class="eng-col">This is called the third jhāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, pītiyā ca virāgā upekkhako ca viharāmi sato ca sampajāno sukhañca kāyena paṭisaṃvedemi. Yaṃ taṃ ariyā ācikkhanti: ‘upekkhako satimā sukhavihārī’ti tatiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And so … I was entering and remaining in the third jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato pītisahagatā saññāmanasikārā samudācaranti.</td>
+<td class="eng-col">While I was in that meditation, perceptions and attentions accompanied by rapture beset me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col">  Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, tatiyaṃ jhānaṃ pamādo, tatiye jhāne cittaṃ saṇṭhapehi, tatiye jhāne cittaṃ ekodiṃ karohi, tatiye jhāne cittaṃ samādahā’ti.</td>
+<td class="eng-col">Don’t neglect the third jhāna, brahmin! Settle your mind in the third jhāna; unify your mind and undistractify-&amp;-lucidify it in the third jhāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena pītiyā ca virāgā upekkhako ca viharāmi sato ca sampajāno sukhañca kāyena paṭisaṃvedemi, yaṃ taṃ ariyā ācikkhanti: ‘upekkhako satimā sukhavihārī’ti tatiyaṃ jhānaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the third jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ āvuso sammā vadamāno vadeyya … pe … mahābhiññataṃ patto”ti.</td>
+<td class="eng-col">So if anyone should be rightly called a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="40.4" id="40.4"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 40.4 Catutthajhānapañhā: A Question About the Fourth jhāna</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-a00ae8d642"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2fcd30a470">(STED 4th Jhāna)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">4. Catutthajhānapañhāsutta</td>
+<td class="eng-col">4. A Question About the Fourth jhāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Catutthaṃ jhānaṃ, catutthaṃ jhānan’ti vuccati.</td>
+<td class="eng-col"> “They speak of this thing called the ‘fourth jhāna’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho catutthaṃ jhānanti?</td>
+<td class="eng-col">What is the fourth jhāna?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"><div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-2fcd30a470" id="l24h-2fcd30a470"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(STED 4th  Jhāna)</h3></div></div></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">‘It’s when, giving up pleasure and pain, and ending former happiness and sadness, a mendicant enters and remains in the fourth jhāna, without pleasure or pain, with pure equanimity and remembering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati catutthaṃ jhānan’ti.</td>
+<td class="eng-col">This is called the fourth jhāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And so … I was entering and remaining in the fourth jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato sukhasahagatā saññāmanasikārā samudācaranti.</td>
+<td class="eng-col">While I was in that meditation, perceptions and attentions accompanied by pleasure beset me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col">  Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, catutthaṃ jhānaṃ pamādo, catutthe jhāne cittaṃ saṇṭhapehi, catutthe jhāne cittaṃ ekodiṃ karohi, catutthe jhāne cittaṃ samādahā’ti.</td>
+<td class="eng-col">Don’t neglect the fourth jhāna, brahmin! Settle your mind in the fourth jhāna; unify your mind and undistractify-&amp;-lucidify it in the fourth jhāna.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the fourth jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, sammā vadamāno vadeyya … pe … mahābhiññataṃ patto”ti.</td>
+<td class="eng-col">So if anyone should be rightly called a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="40.5" id="40.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 40.5 Ākāsānañcāyatanapañhā: A Question About the Dimension of Infinite Space</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Ākāsānañcāyatanapañhāsutta</td>
+<td class="eng-col">5. A Question About the Dimension of Infinite Space</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Ākāsānañcāyatanaṃ, ākāsānañcāyatanan’ti vuccati.</td>
+<td class="eng-col"> “They speak of this thing called the ‘dimension of infinite space’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho ākāsānañcāyatananti?</td>
+<td class="eng-col">What is the dimension of infinite space?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ananto ākāsoti ākāsānañcāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">‘It’s when a mendicant—going totally beyond perceptions of form, with the ending of perceptions of impingement, not focusing on perceptions of diversity—aware that “space is infinite”, enters and remains in the dimension of infinite space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati ākāsānañcāyatanan’ti.</td>
+<td class="eng-col">This is called the dimension of infinite space.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ananto ākāsoti ākāsānañcāyatanaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And so … I was entering and remaining in the dimension of infinite space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato rūpasahagatā saññāmanasikārā samudācaranti.</td>
+<td class="eng-col">While I was in that meditation, perceptions and attentions accompanied by forms beset me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col"> Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, ākāsānañcāyatanaṃ pamādo, ākāsānañcāyatane cittaṃ saṇṭhapehi, ākāsānañcāyatane cittaṃ ekodiṃ karohi, ākāsānañcāyatane cittaṃ samādahā’ti.</td>
+<td class="eng-col">Don’t neglect the dimension of infinite space, brahmin! Settle your mind in the dimension of infinite space; unify your mind and undistractify-&amp;-lucidify it in the dimension of infinite space.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ananto ākāsoti ākāsānañcāyatanaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the dimension of infinite space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, sammā vadamāno vadeyya … pe … mahābhiññataṃ patto”ti.</td>
+<td class="eng-col">So if anyone should be rightly called a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="40.6" id="40.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 40.6 Viññāṇañcāyatanapañhā: A Question About the Dimension of Infinite Consciousness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Viññāṇañcāyatanapañhāsutta</td>
+<td class="eng-col">6. A Question About the Dimension of Infinite Consciousness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Viññāṇañcāyatanaṃ, viññāṇañcāyatanan’ti vuccati.</td>
+<td class="eng-col">  “They speak of this thing called the ‘dimension of infinite consciousness’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho viññāṇañcāyatananti?</td>
+<td class="eng-col">What is the dimension of infinite consciousness?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu sabbaso ākāsānañcāyatanaṃ samatikkamma anantaṃ viññāṇanti viññāṇañcāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">‘It’s when a mendicant, going totally beyond the dimension of infinite space, aware that “consciousness is infinite”, enters and remains in the dimension of infinite consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati viññāṇañcāyatanan’ti.</td>
+<td class="eng-col">This is called the dimension of infinite consciousness.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, sabbaso ākāsānañcāyatanaṃ samatikkamma anantaṃ viññāṇanti viññāṇañcāyatanaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And so … I was entering and remaining in the dimension of infinite consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato ākāsānañcāyatanasahagatā saññāmanasikārā samudācaranti.</td>
+<td class="eng-col">While I was in that meditation, perceptions and attentions accompanied by the dimension of infinite space beset me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col"> Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, viññāṇañcāyatanaṃ pamādo, viññāṇañcāyatane cittaṃ saṇṭhapehi, viññāṇañcāyatane cittaṃ ekodiṃ karohi, viññāṇañcāyatane cittaṃ samādahā’ti.</td>
+<td class="eng-col">Don’t neglect the dimension of infinite consciousness, brahmin! Settle your mind in the dimension of infinite consciousness; unify your mind and undistractify-&amp;-lucidify it in the dimension of infinite consciousness.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena sabbaso ākāsānañcāyatanaṃ samatikkamma anantaṃ viññāṇanti viññāṇañcāyatanaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the dimension of infinite consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, sammā vadamāno vadeyya … pe … mahābhiññataṃ patto”ti.</td>
+<td class="eng-col">So if anyone should be rightly called a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="40.7" id="40.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 40.7 Ākiñcaññāyatanapañhā: A Question About the Dimension of Nothingness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Ākiñcaññāyatanapañhāsutta</td>
+<td class="eng-col">7. A Question About the Dimension of Nothingness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Ākiñcaññāyatanaṃ, ākiñcaññāyatanan’ti vuccati.</td>
+<td class="eng-col"> “They speak of this thing called the ‘dimension of nothingness’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho ākiñcaññāyatananti?</td>
+<td class="eng-col">What is the dimension of nothingness?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu sabbaso viññāṇañcāyatanaṃ samatikkamma natthi kiñcīti ākiñcaññāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">‘It’s when a mendicant, going totally beyond the dimension of infinite consciousness, aware that “there is nothing at all”, enters and remains in the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati ākiñcaññāyatanan’ti.</td>
+<td class="eng-col">This is called the dimension of nothingness.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, sabbaso viññāṇañcāyatanaṃ samatikkamma natthi kiñcīti ākiñcaññāyatanaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And so … I was entering and remaining in the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato viññāṇañcāyatanasahagatā saññāmanasikārā samudācaranti.</td>
+<td class="eng-col">While I was in that meditation, perceptions and attentions accompanied by the dimension of infinite consciousness beset me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col">  Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, ākiñcaññāyatanaṃ pamādo, ākiñcaññāyatane cittaṃ saṇṭhapehi, ākiñcaññāyatane cittaṃ ekodiṃ karohi, ākiñcaññāyatane cittaṃ samādahā’ti.</td>
+<td class="eng-col">Don’t neglect the dimension of nothingness, brahmin! Settle your mind in the dimension of nothingness; unify your mind and undistractify-&amp;-lucidify it in the dimension of nothingness.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena sabbaso viññāṇañcāyatanaṃ samatikkamma natthi kiñcīti ākiñcaññāyatanaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the dimension of nothingness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, sammā vadamāno vadeyya … pe … mahābhiññataṃ patto”ti.</td>
+<td class="eng-col">So if anyone should be rightly called a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="40.8" id="40.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 40.8 Nevasaññānāsaññāyatanapañhā: A Question About the Dimension of Neither Perception Nor Non-Perception</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Nevasaññānāsaññāyatanapañhāsutta</td>
+<td class="eng-col">8. A Question About the Dimension of Neither Perception Nor Non-Perception</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Nevasaññānāsaññāyatanaṃ, nevasaññānāsaññāyatanan’ti vuccati.</td>
+<td class="eng-col"> “They speak of this thing called the ‘dimension of neither perception nor non-perception’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamaṃ nu kho nevasaññānāsaññāyatananti?</td>
+<td class="eng-col">What is the dimension of neither perception nor non-perception?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">‘It’s when a mendicant, going totally beyond the dimension of nothingness, enters and remains in the dimension of neither perception nor non-perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vuccati nevasaññānāsaññāyatanan’ti.</td>
+<td class="eng-col">This is called the dimension of neither perception nor non-perception.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanaṃ upasampajja viharāmi.</td>
+<td class="eng-col">And so … I was entering and remaining in the dimension of neither perception nor non-perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, iminā vihārena viharato ākiñcaññāyatanasahagatā saññāmanasikārā samudācaranti.</td>
+<td class="eng-col">While I was in that meditation, perceptions and attentions accompanied by the dimension of nothingness beset me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho maṃ, āvuso, bhagavā iddhiyā upasaṅkamitvā etadavoca:</td>
+<td class="eng-col"> Then the Buddha came up to me with his psychic power and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna.</td>
+<td class="eng-col">‘Moggallāna, Moggallāna!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā, brāhmaṇa, nevasaññānāsaññāyatanaṃ pamādo, nevasaññānāsaññāyatane cittaṃ saṇṭhapehi, nevasaññānāsaññāyatane cittaṃ ekodiṃ karohi, nevasaññānāsaññāyatane cittaṃ samādahā’ti.</td>
+<td class="eng-col">Don’t neglect the dimension of neither perception nor non-perception, brahmin! Settle your mind in the dimension of neither perception nor non-perception; unify your mind and undistractify-&amp;-lucidify it in the dimension of neither perception nor non-perception.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So khvāhaṃ, āvuso, aparena samayena sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanaṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">And so, after some time … I entered and remained in the dimension of neither perception nor non-perception.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, āvuso, sammā vadamāno vadeyya … pe … mahābhiññataṃ patto”ti.</td>
+<td class="eng-col">So if anyone should be rightly called a disciple who attained to great direct knowledge with help from the Teacher, it’s me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="40.9" id="40.9"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">SN 40.9 a-nimitta-pañhā-suttaṃ</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-216910b830"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-42a93f5a27">(STED a-nimitta ceto-samādhi)</a></li><li class="l24-toc-li" data-l24-node-id="n-9c8bee31d6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-1ecc475bc9">(impure version of animitta)</a></li><li class="l24-toc-li" data-l24-node-id="n-cd2d84c364"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-cf05c1bbef">(Buddha tells him to improve)</a></li><li class="l24-toc-li" data-l24-node-id="n-a434fe2bf5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-4d5e16e0be">(Moggallāna declares victory)</a></li></ul></div></details>
+||  <a href="../../../sa/main/sa502/index.html">SA <sup>502</sup></a><br/>
+<table>
+<tr>
+<td class="pali-col">SN 40.9 a-nimitta-pañhā-suttaṃ</td>
+<td class="eng-col">SN 40.9 sign-less-question-discourse</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">♦ 340. “‘a-nimitto ceto-samādhi, </td>
+<td class="eng-col">"'Sign-less concentration-of-mind,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimitto ceto-samādhī’ti vuccati.</td>
+<td class="eng-col">Sign-less concentration-of-mind,' (it is) said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">katamo nu kho a-nimitto ceto-samādhīti?</td>
+<td class="eng-col">what the heck (is) Sign-less concentration-of-mind?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassa mayhaṃ, āvuso, etad-ahosi —</td>
+<td class="eng-col">Then I, *****, (had) this-[thought]-occur (to me):</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"><div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-42a93f5a27" id="l24h-42a93f5a27"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(STED a-nimitta ceto-samādhi)</h3></div></div></td>
+</tr>
+<tr>
+<td class="pali-col">‘idha bhikkhu</td>
+<td class="eng-col">'Here (a) monk,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabba-nimittānaṃ a-manasi-kārā</td>
+<td class="eng-col">(regarding) all-signs, no-attention-(is)-given (to them).</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimittaṃ ceto-samādhiṃ upasampajja viharati.</td>
+<td class="eng-col">Sign-less concentration-of-mind (he) enters (and) dwells.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati a-nimitto ceto-samādhī’ti.</td>
+<td class="eng-col">This (is) called Sign-less concentration-of-mind.'"</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-1ecc475bc9" id="l24h-1ecc475bc9"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(impure version of animitta) </h3></div></div>
+<table>
+<tr>
+<td class="pali-col">so khvāhaṃ, āvuso,</td>
+<td class="eng-col">"** Then-****, friends,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabba-nimittānaṃ a-manasi-kārā</td>
+<td class="eng-col">(regarding) all-signs (having) non-attention-given (to them),</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimittaṃ ceto-samādhiṃ upasampajja viharāmi.</td>
+<td class="eng-col">(the) sign-less concentration-of-mind (I) entered (and) dwelled (in).</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassa mayhaṃ, āvuso,</td>
+<td class="eng-col">While I, *****,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iminā vihārena viharato</td>
+<td class="eng-col">***** dwelt (in that) dwelling,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nimitt-ānusāri viññāṇaṃ hoti.</td>
+<td class="eng-col">signs-(were)-followed (by my) consciousness ****.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-cf05c1bbef" id="l24h-cf05c1bbef"><div class="l24-acc-summary"><h3 class="l24-acc-heading"> (Buddha tells him to improve)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">♦ “atha kho maṃ, āvuso,</td>
+<td class="eng-col">"Then *** ***, friends,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhagavā iddhiyā upasaṅkamitvā etad-avoca —</td>
+<td class="eng-col">the-blessed-one (with) spiritual-power approached (me, and) said-this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘moggallāna, moggallāna! mā, brāhmaṇa,</td>
+<td class="eng-col">‘Moggallāna, Moggallāna, ** *******,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimittaṃ ceto-samādhiṃ pamādo,</td>
+<td class="eng-col">(in) Sign-less concentration-of-mind, {do not be} heedless, {brahmin}</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimitte ceto-samādhismiṃ cittaṃ saṇṭhapehi,</td>
+<td class="eng-col">(in) Sign-less concentration-of-mind, (the) mind (you) should-steady.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimitte ceto-samādhismiṃ cittaṃ ekodiṃ karohi,</td>
+<td class="eng-col">(in) Sign-less concentration-of-mind, (the) mind (you) should unify.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimitte ceto-samādhismiṃ cittaṃ samādahā’ti.</td>
+<td class="eng-col">(in) Sign-less concentration-of-mind, (the) mind (you) should-concentrate.'</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-4d5e16e0be" id="l24h-4d5e16e0be"><div class="l24-acc-summary"><h3 class="l24-acc-heading">(Moggallāna declares victory)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">so khvāhaṃ, āvuso,</td>
+<td class="eng-col">** Then-****, friends,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aparena samayena</td>
+<td class="eng-col">(on a) later occasion,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabba-nimittānaṃ a-manasi-kārā</td>
+<td class="eng-col">(by) all-signs (having) non-attention-given (to them),</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">a-nimittaṃ ceto-samādhiṃ upasampajja vihāsiṃ.</td>
+<td class="eng-col">sign-less concentration-of-mind (I) entered, dwelled.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">yañhi taṃ, āvuso,</td>
+<td class="eng-col">"If ***, friends,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammā vadamāno vadeyya —</td>
+<td class="eng-col">rightly speaking (one) should-speak {of anyone}:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘satth-ār-ānuggahito sāvako</td>
+<td class="eng-col">'(with the) Teacher's ** assistance (to the) disciple,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mah-ābhiññataṃ patto’ti,</td>
+<td class="eng-col">greatness (of) direct-knowledge (he) attained'</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mamaṃ taṃ sammā vadamāno vadeyya —</td>
+<td class="eng-col">(it is of) me, that rightly speaking (one) could-say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘satth-ār-ānuggahito sāvako</td>
+<td class="eng-col">'(with the) Teacher's ** assistance (to the) disciple,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mah-ābhiññataṃ patto’”</td>
+<td class="eng-col">greatness (of) direct-knowledge (he) attained'</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="40.10"></div> <div class="end-of-section" title="end of section [40.9 - SN 40.9 a-nimitta-pañhā-suttaṃ]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-d8b2c27f7e" id="l24h-d8b2c27f7e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 40.10 Sakka: With Sakka</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Sakkasutta</td>
+<td class="eng-col">10. With Sakka</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā mahāmoggallāno—seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ samiñjeyya; evameva—jetavane antarahito devesu tāvatiṃsesu pāturahosi.</td>
+<td class="eng-col">  And then Venerable Mahāmoggallāna, as easily as a strong person would extend or contract their arm, vanished from Jeta’s Grove and reappeared among the gods of the Thirty-Three.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo pañcahi devatāsatehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahāmoggallānaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">Then Sakka, lord of gods, with five hundred deities came up to Mahāmoggallāna, bowed, and stood to one side. Mahāmoggallāna said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, devānaminda, buddhasaraṇagamanaṃ hoti.</td>
+<td class="eng-col"> “Lord of gods, it’s good to go for refuge to the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhasaraṇagamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, dhammasaraṇagamanaṃ hoti.</td>
+<td class="eng-col">It’s good to go for refuge to the teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammasaraṇagamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, saṃghasaraṇagamanaṃ hoti.</td>
+<td class="eng-col">It’s good to go for refuge to the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃghasaraṇagamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjantī”ti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, mārisa moggallāna, buddhasaraṇagamanaṃ hoti.</td>
+<td class="eng-col"> “My good Moggallāna, it’s good to go for refuge to the Buddha …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhasaraṇagamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu kho, mārisa moggallāna, dhammasaraṇagamanaṃ hoti.</td>
+<td class="eng-col">the teaching …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammasaraṇagamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu kho, mārisa moggallāna, saṅgha … pe …</td>
+<td class="eng-col">the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sugatiṃ saggaṃ lokaṃ upapajjantī”ti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo chahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">  Then Sakka, lord of gods, with six hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo sattahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">Then Sakka, lord of gods, with seven hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo aṭṭhahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">Then Sakka, lord of gods, with eight hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo asītiyā devatāsahassehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahāmoggallānaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">Then Sakka, lord of gods, with eighty thousand deities …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo pañcahi devatāsatehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahāmoggallānaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col"> Then Sakka, lord of gods, with five hundred deities came up to Mahāmoggallāna, bowed, and stood to one side. Mahāmoggallāna said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, devānaminda, buddhe aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> “Lord of gods, it’s good to have experiential confidence in the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti.</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhe aveccappasādena samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, dhamme aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col">  It’s good to have experiential confidence in the teaching.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhī’ti.</td>
+<td class="eng-col">‘The teaching is well explained by the Buddha—realizable in this very life, immediately effective, inviting inspection, relevant, so that sensible people can know it for themselves.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhamme aveccappasādena samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, saṅghe aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> It’s good to have experiential confidence in the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘suppaṭipanno bhagavato sāvakasaṅgho, ujuppaṭipanno bhagavato sāvakasaṅgho, ñāyappaṭipanno bhagavato sāvakasaṅgho, sāmīcippaṭipanno bhagavato sāvakasaṅgho, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvakasaṅgho āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassā’ti.</td>
+<td class="eng-col">‘The Saṅgha of the Buddha’s disciples is practicing the way that’s good, straightforward, methodical, and proper. It consists of the four pairs, the eight individuals. This is the Saṅgha of the Buddha’s disciples that is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a teacher’s offering, worthy of greeting with joined palms, and is the supreme field of merit for the world.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅghe aveccappasādena samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, ariyakantehi sīlehi samannāgamanaṃ hoti akhaṇḍehi acchiddehi asabalehi akammāsehi bhujissehi viññuppasatthehi aparāmaṭṭhehi samādhisaṃvattanikehi.</td>
+<td class="eng-col"> It’s good to have the ethical conduct that’s loved by the noble ones, unbroken, unflawed, unblemished, untainted, liberating, praised by sensible people, not mistaken, and leading to undistractible-lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ariyakantehi sīlehi samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjantī”ti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, mārisa moggallāna, buddhe aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> “My good Moggallāna, it’s good to have experiential confidence in the Buddha …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so … pe … satthā devamanussānaṃ buddho bhagavā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhe aveccappasādena samannāgamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, mārisa moggallāna, dhamme aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> the teaching …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘svākkhāto bhagavatā dhammo … pe … paccattaṃ veditabbo viññūhī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhamme aveccappasādena samannāgamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, mārisa moggallāna, saṅghe aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col">  the Saṅgha …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘suppaṭipanno bhagavato sāvakasaṅgho … pe … anuttaraṃ puññakkhettaṃ lokassā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅghe aveccappasādena samannāgamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, mārisa moggallāna, ariyakantehi sīlehi samannāgamanaṃ hoti akhaṇḍehi … pe … samādhisaṃvattanikehi.</td>
+<td class="eng-col"> and to have the ethical conduct that’s loved by the noble ones …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ariyakantehi sīlehi samannāgamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjantī”ti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo chahi devatāsatehi saddhiṃ … pe ….</td>
+<td class="eng-col"> Then Sakka, lord of gods, with six hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo sattahi devatāsatehi saddhiṃ … pe ….</td>
+<td class="eng-col">Then Sakka, lord of gods, with seven hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo aṭṭhahi devatāsatehi saddhiṃ … pe ….</td>
+<td class="eng-col">Then Sakka, lord of gods, with eight hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo asītiyā devatāsahassehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahāmoggallānaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">Then Sakka, lord of gods, with eighty thousand deities …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo pañcahi devatāsatehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami … pe …</td>
+<td class="eng-col"> Then Sakka, lord of gods, with five hundred deities came up to Mahāmoggallāna,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">bowed, and stood to one side. Mahāmoggallāna said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, devānaminda, buddhasaraṇagamanaṃ hoti.</td>
+<td class="eng-col">  “Lord of gods, it’s good to go for refuge to the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhasaraṇagamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññe deve dasahi ṭhānehi adhigaṇhanti—</td>
+<td class="eng-col">They surpass other gods in ten respects:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbena āyunā, dibbena vaṇṇena, dibbena sukhena, dibbena yasena, dibbena ādhipateyyena, dibbehi rūpehi, dibbehi saddehi, dibbehi gandhehi, dibbehi rasehi, dibbehi phoṭṭhabbehi.</td>
+<td class="eng-col">divine life span, beauty, happiness, glory, sovereignty, sights, sounds, smells, tastes, and touches.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, dhammasaraṇagamanaṃ hoti.</td>
+<td class="eng-col"> It’s good to go for refuge to the teaching …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammasaraṇagamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññe deve dasahi ṭhānehi adhigaṇhanti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbena āyunā, dibbena vaṇṇena, dibbena sukhena, dibbena yasena, dibbena ādhipateyyena, dibbehi rūpehi, dibbehi saddehi, dibbehi gandhehi, dibbehi rasehi, dibbehi phoṭṭhabbehi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, saṅghasaraṇagamanaṃ hoti.</td>
+<td class="eng-col"> the Saṅgha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅghasaraṇagamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññe deve dasahi ṭhānehi adhigaṇhanti—</td>
+<td class="eng-col">They surpass other gods in ten respects:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbena āyunā, dibbena vaṇṇena, dibbena sukhena, dibbena yasena, dibbena ādhipateyyena, dibbehi rūpehi, dibbehi saddehi, dibbehi gandhehi, dibbehi rasehi, dibbehi phoṭṭhabbehī”ti.</td>
+<td class="eng-col">divine life span, beauty, happiness, glory, sovereignty, sights, sounds, smells, tastes, and touches.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, mārisa moggallāna, buddhasaraṇagamanaṃ hoti.</td>
+<td class="eng-col"> “My good Moggallāna, it’s good to go for refuge to the Buddha …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhasaraṇagamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññe deve dasahi ṭhānehi adhigaṇhanti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbena āyunā … pe … dibbehi phoṭṭhabbehi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo chahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">  Then Sakka, lord of gods, with six hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo sattahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">Then Sakka, lord of gods, with seven hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo aṭṭhahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">Then Sakka, lord of gods, with eight hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo asītiyā devatāsahassehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahāmoggallānaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">Then Sakka, lord of gods, with eighty thousand deities …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo pañcahi devatāsatehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahāmoggallānaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">  Then Sakka, lord of gods, with five hundred deities came up to Mahāmoggallāna, bowed, and stood to one side. Mahāmoggallāna said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, devānaminda, buddhe aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> “Lord of gods, it’s good to have experiential confidence in the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā … pe … satthā devamanussānaṃ buddho bhagavā’ti.</td>
+<td class="eng-col">‘That Blessed One is perfected, a fully awakened Buddha … teacher of gods and humans, awakened, blessed.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhe aveccappasādena samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col">It’s the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññe deve dasahi ṭhānehi adhigaṇhanti—</td>
+<td class="eng-col">They surpass other gods in ten respects:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbena āyunā … pe … dibbehi phoṭṭhabbehi.</td>
+<td class="eng-col">divine life span, beauty, happiness, glory, sovereignty, sights, sounds, smells, tastes, and touches.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, dhamme aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> It’s good to have experiential confidence in the teaching …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘svākkhāto bhagavatā dhammo … pe … paccattaṃ veditabbo viññūhī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhamme aveccappasādena samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti … pe ….</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, saṅghe aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> the Saṅgha …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘suppaṭipanno bhagavato sāvakasaṅgho … pe … lokassā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅghe aveccappasādena samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti … pe ….</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sādhu kho, devānaminda, ariyakantehi sīlehi samannāgamanaṃ hoti akhaṇḍehi … pe … samādhisaṃvattanikehi.</td>
+<td class="eng-col"> and to have the ethical conduct that’s loved by the noble ones …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ariyakantehi sīlehi samannāgamanahetu kho, devānaminda, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññe deve dasahi ṭhānehi adhigaṇhanti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbena āyunā … pe … dibbehi phoṭṭhabbehī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sādhu kho, mārisa moggallāna, buddhe aveccappasādena samannāgamanaṃ hoti:</td>
+<td class="eng-col"> “My good Moggallāna, it’s good to have experiential confidence in the Buddha …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itipi so bhagavā … pe … satthā devamanussānaṃ buddho bhagavā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Buddhe aveccappasādena samannāgamanahetu kho, mārisa moggallāna, evam’idhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññe deve dasahi ṭhānehi adhigaṇhanti—</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbena āyunā … pe … dibbehi phoṭṭhabbehi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sakko devānamindo chahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col"> Then Sakka, lord of gods, with six hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo sattahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">Then Sakka, lord of gods, with seven hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo aṭṭhahi devatāsatehi saddhiṃ … pe …</td>
+<td class="eng-col">Then Sakka, lord of gods, with eight hundred deities …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho sakko devānamindo asītiyā devatāsahassehi saddhiṃ yenāyasmā mahāmoggallāno tenupasaṅkami; upasaṅkamitvā āyasmantaṃ mahāmoggallānaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho sakkaṃ devānamindaṃ āyasmā mahāmoggallāno etadavoca:</td>
+<td class="eng-col">Then Sakka, lord of gods, with eighty thousand deities …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="40.11"></div> <div class="end-of-section" title="end of section [40.10 - SN 40.10 Sakka: With Sakka]"><small><i>end of section [40.10 - SN 40.10 Sakka: With Sakka]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b1956fc61b" id="l24h-b1956fc61b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 40.11 Candana: With Candana, Etc.</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Candanasutta</td>
+<td class="eng-col">11. With Candana, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho candano devaputto … pe ….</td>
+<td class="eng-col"> Then the god Candana …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho suyāmo devaputto … pe ….</td>
+<td class="eng-col"> the god Suyāma …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho santusito devaputto … pe ….</td>
+<td class="eng-col"> the god Santusita …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sunimmito devaputto … pe ….</td>
+<td class="eng-col"> the god Sunimmita …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vasavatti devaputto … pe ….</td>
+<td class="eng-col"> the god Vasavatti …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">(Yathā sakkasuttaṃ tathā ime pañca peyyālā vitthāretabbā.)</td>
+<td class="eng-col"> (These abbreviated texts should be expanded as in the Discourse With Sakka.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Moggallānasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on Moggallāna are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [40..1.. - SN 40 vagga 1 Moggallāna: By Moggallāna]"><small><i>end of section [40..1.. - SN 40 vagga 1 Moggallāna: By Moggallāna]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

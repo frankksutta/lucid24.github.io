@@ -1,0 +1,2171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#9" title="9 - SN 9 Vana Saṃyutta: Connected Discourses on the Forest">SN 9 Vana</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#9..1.." title="9..1.. - SN 9 vagga 1 Vana: In the Woods">v1 Vana</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.1" title="9.1 - SN 9.1 Viveka: Seclusion">9.1 Viveka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.2" title="9.2 - SN 9.2 Upaṭṭhāna: Getting Up">9.2 Upaṭṭhāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.3" title="9.3 - SN 9.3 Kassapagotta: With Kassapagotta">9.3 Kassapagotta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.4" title="9.4 - SN 9.4 Sambahula: Several monks Set Out Wandering">9.4 Sambahula</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.5" title="9.5 - SN 9.5 Ānanda: With Ānanda">9.5 Ānanda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.6" title="9.6 - SN 9.6 Anuruddha: With Anuruddha">9.6 Anuruddha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.7" title="9.7 - SN 9.7 Nāgadatta: With Nāgadatta">9.7 Nāgadatta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.8" title="9.8 - SN 9.8 Kulagharaṇī: The Mistress of the House">9.8 Kulagharaṇī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.9" title="9.9 - SN 9.9 Vajjiputta: A Vajji">9.9 Vajjiputta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.10" title="9.10 - SN 9.10 Sajjhāya: Recitation">9.10 Sajjhāya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.11" title="9.11 - SN 9.11 Akusalavitakka: Unskillful Thoughts">9.11 Akusalavitakka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.12" title="9.12 - SN 9.12 Majjhanhika: Midday">9.12 Majjhanhika</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.13" title="9.13 - SN 9.13 Pākatindriya: Undisciplined Faculties">9.13 Pākatindriya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#9.14" title="9.14 - SN 9.14 Gandhatthena: The Thief of Scent">9.14 Gandhatthena</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="9" id="9"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 9 Vana Saṃyutta: Connected Discourses on the Forest</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=19HlQlYXS8tNwAoYcFbsO_xU0SHkDG0CW&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst6)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 9</td>
+<td class="eng-col">Linked Discourses 9</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="9..1.." id="9..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="9..1.. - SN 9 vagga 1 Vana: In the Woods">§</abbr> – SN 9 vagga 1 Vana: In the Woods</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-27fcd41a40"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.1">9.1 - SN 9.1 Viveka: Seclusion</a></li><li class="l24-toc-li" data-l24-node-id="n-e23516175d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.2">9.2 - SN 9.2 Upaṭṭhāna: Getting Up</a></li><li class="l24-toc-li" data-l24-node-id="n-8e164edebf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c9e5595ae1">9.3 - SN 9.3 Kassapagotta: With Kassapagotta</a></li><li class="l24-toc-li" data-l24-node-id="n-ab1442e353"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.4">9.4 - SN 9.4 Sambahula: Several monks Set Out Wandering</a></li><li class="l24-toc-li" data-l24-node-id="n-cfbc35c209"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.5">9.5 - SN 9.5 Ānanda: With Ānanda</a></li><li class="l24-toc-li" data-l24-node-id="n-430c8d1583"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.6">9.6 - SN 9.6 Anuruddha: With Anuruddha</a></li><li class="l24-toc-li" data-l24-node-id="n-3539cd5bb4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c223ea776a">9.7 - SN 9.7 Nāgadatta: With Nāgadatta</a></li><li class="l24-toc-li" data-l24-node-id="n-ede73f43e4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.8">9.8 - SN 9.8 Kulagharaṇī: The Mistress of the House</a></li><li class="l24-toc-li" data-l24-node-id="n-3cf287698c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.9">9.9 - SN 9.9 Vajjiputta: A Vajji</a></li><li class="l24-toc-li" data-l24-node-id="n-96379e5d90"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.10">9.10 - SN 9.10 Sajjhāya: Recitation</a></li><li class="l24-toc-li" data-l24-node-id="n-f8d4a4537f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.11">9.11 - SN 9.11 Akusalavitakka: Unskillful Thoughts</a></li><li class="l24-toc-li" data-l24-node-id="n-a01406bf5f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.12">9.12 - SN 9.12 Majjhanhika: Midday</a></li><li class="l24-toc-li" data-l24-node-id="n-c19b480b7e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.13">9.13 - SN 9.13 Pākatindriya: Undisciplined Faculties</a></li><li class="l24-toc-li" data-l24-node-id="n-473ea6a1f0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#9.14">9.14 - SN 9.14 Gandhatthena: The Thief of Scent</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Vanavagga</td>
+<td class="eng-col">1. In the Woods</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.1" id="9.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.1 Viveka: Seclusion</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Vivekasutta</td>
+<td class="eng-col">1. Seclusion</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ aññataro bhikkhu kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">At one time one of the monks was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena so bhikkhu divāvihāragato pāpake akusale vitakke vitakketi gehanissite.</td>
+<td class="eng-col">Now at that time that monk, during their day’s meditation, was thinking bad, unskillful thoughts to do with the lay life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṃ bhikkhuṃ saṃvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ gāthāhi ajjhabhāsi:</td>
+<td class="eng-col">The deity haunting that forest had compassion for that monk, and wanted what’s best for them. So they approached that monk wanting to stir them up, and addressed them in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vivekakāmosi vanaṃ paviṭṭho,</td>
+<td class="eng-col"> “You entered the woods desiring seclusion,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha te mano niccharatī bahiddhā;</td>
+<td class="eng-col">yet your mind wanders off to outward things.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jano janasmiṃ vinayassu chandaṃ,</td>
+<td class="eng-col">As a person, you should dispel the desire for people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato sukhī hohisi vītarāgo.</td>
+<td class="eng-col">Then you’ll be happy, free of greed.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aratiṃ pajahāsi sato,</td>
+<td class="eng-col">  rememberful, give up discontent;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavāsi sataṃ taṃ sārayāmase;</td>
+<td class="eng-col">let us remind you of the way of the good.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pātālarajo hi duttaro,</td>
+<td class="eng-col">The dusty abyss is so hard to cross;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā taṃ kāmarajo avāhari.</td>
+<td class="eng-col">don’t let sensual dust drag you down.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sakuṇo yathā paṃsukunthito,</td>
+<td class="eng-col"> Just as a bird strewn with dirt</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vidhunaṃ pātayati sitaṃ rajaṃ;</td>
+<td class="eng-col">sheds that clingy dust with a shake;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ bhikkhu padhānavā satimā,</td>
+<td class="eng-col">so too, an energetic, rememberful monk</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vidhunaṃ pātayati sitaṃ rajan”ti.</td>
+<td class="eng-col">sheds that clingy dust with a shake.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho so bhikkhu tāya devatāya saṃvejito saṃvegamāpādīti.</td>
+<td class="eng-col"> Stirred up by that deity, that monk came to their senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.2" id="9.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.2 Upaṭṭhāna: Getting Up</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Upaṭṭhānasutta</td>
+<td class="eng-col">2. Getting Up</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ aññataro bhikkhu kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time one of the monks was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena so bhikkhu divāvihāragato supati.</td>
+<td class="eng-col">Now at that time that monk fell asleep during the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṃ bhikkhuṃ saṃvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ gāthāhi ajjhabhāsi:</td>
+<td class="eng-col">The deity haunting that forest had compassion for that monk, and wanted what’s best for them. So they approached that monk wanting to stir them up, and addressed them in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Uṭṭhehi bhikkhu kiṃ sesi,</td>
+<td class="eng-col">  “Get up, monk! Why lie down?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ko attho supitena te;</td>
+<td class="eng-col">What’s the point in your sleeping?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āturassa hi kā niddā,</td>
+<td class="eng-col">What slumber can there be for those afflicted,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sallaviddhassa ruppato.</td>
+<td class="eng-col">injured, pierced by an arrow?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yāya saddhāya pabbajito,</td>
+<td class="eng-col"> You should amplify the faith</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">agārasmānagāriyaṃ;</td>
+<td class="eng-col">that led you to go forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tameva saddhaṃ brūhehi,</td>
+<td class="eng-col">from the home life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mā niddāya vasaṃ gamī”ti.</td>
+<td class="eng-col">Don’t fall under the sway of slumber.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aniccā addhuvā kāmā,</td>
+<td class="eng-col"> “Sensual pleasures are impermanent and unstable,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yesu mandova mucchito;</td>
+<td class="eng-col">but idiots still fall for them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Baddhesu muttaṃ asitaṃ,</td>
+<td class="eng-col">Among those who are bound, they’re free and unattached:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kasmā pabbajitaṃ tape.</td>
+<td class="eng-col">why bother a renunciate?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Chandarāgassa vinayā,</td>
+<td class="eng-col"> By removing desire and greed,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">avijjāsamatikkamā;</td>
+<td class="eng-col">by going beyond ignorance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ ñāṇaṃ paramodānaṃ,</td>
+<td class="eng-col">that knowledge has been perfectly cleansed:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kasmā pabbajitaṃ tape.</td>
+<td class="eng-col">why bother a renunciate?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Chetvā avijjaṃ vijjāya,</td>
+<td class="eng-col">  By breaking ignorance with knowledge,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āsavānaṃ parikkhayā;</td>
+<td class="eng-col">by the ending of defilements,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asokaṃ anupāyāsaṃ,</td>
+<td class="eng-col">they’re sorrowless, unstressed:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kasmā pabbajitaṃ tape.</td>
+<td class="eng-col">why bother a renunciate?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Āraddhavīriyaṃ pahitattaṃ,</td>
+<td class="eng-col"> Energetic, resolute,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Niccaṃ daḷhaparakkamaṃ;</td>
+<td class="eng-col">always staunchly vigorous,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbānaṃ abhikaṅkhantaṃ,</td>
+<td class="eng-col">aspiring to nirvana:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kasmā pabbajitaṃ tape”ti.</td>
+<td class="eng-col">why bother a renunciate?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="9.3"></div> <div class="end-of-section" title="end of section [9.2 - SN 9.2 Upaṭṭhāna: Getting Up]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c9e5595ae1" id="l24h-c9e5595ae1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.3 Kassapagotta: With Kassapagotta</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Kassapagottasutta</td>
+<td class="eng-col">3. With Kassapagotta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā kassapagotto kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col"> At one time Venerable Kassapagotta was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā kassapagotto divāvihāragato aññataraṃ chetaṃ ovadati.</td>
+<td class="eng-col">Now at that time Venerable Kassapagotta, having withdrawn for his day’s meditation, tried to advise a tribal hunter.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā āyasmantaṃ kassapagottaṃ saṃvejetukāmā yenāyasmā kassapagotto tenupasaṅkami; upasaṅkamitvā āyasmantaṃ kassapagottaṃ gāthāhi ajjhabhāsi:</td>
+<td class="eng-col">Then the deity haunting that forest approached Kassapagotta wanting to stir him up, and recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Giriduggacaraṃ chetaṃ,</td>
+<td class="eng-col">  “A tribal hunter wandering the rugged hills</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appapaññaṃ acetasaṃ;</td>
+<td class="eng-col">is unintelligent, unthinking.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akāle ovadaṃ bhikkhu,</td>
+<td class="eng-col">It’s a waste of time to advise him;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mandova paṭibhāti maṃ.</td>
+<td class="eng-col">this monk seems to me like an idiot.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Suṇāti na vijānāti,</td>
+<td class="eng-col"> The tribal hunter listens without understanding,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āloketi na passati;</td>
+<td class="eng-col">he looks without seeing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammasmiṃ bhaññamānasmiṃ,</td>
+<td class="eng-col">Though The Dharma is spoken,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthaṃ bālo na bujjhati.</td>
+<td class="eng-col">the fool doesn’t get it.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sacepi dasa pajjote,</td>
+<td class="eng-col">  Even if you lit ten lamps</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhārayissasi kassapa;</td>
+<td class="eng-col">and brought them to him, Kassapa,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neva dakkhati rūpāni,</td>
+<td class="eng-col">he wouldn’t see anything,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkhu hissa na vijjatī”ti.</td>
+<td class="eng-col">for he has no eyes to see.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā kassapagotto tāya devatāya saṃvejito saṃvegamāpādīti.</td>
+<td class="eng-col"> Stirred up by that deity, Venerable Kassapagotta came to his senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.4" id="9.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.4 Sambahula: Several monks Set Out Wandering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Sambahulasutta</td>
+<td class="eng-col">4. Several monks Set Out Wandering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ sambahulā bhikkhū kosalesu viharanti aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time several monks were staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho te bhikkhū vassaṃvuṭṭhā temāsaccayena cārikaṃ pakkamiṃsu.</td>
+<td class="eng-col">Then after completing the three months of the rainy season residence, those monks set out wandering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā te bhikkhū apassantī paridevamānā tāyaṃ velāyaṃ imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">Not seeing those monks, the deity haunting that forest cried. And on that occasion they recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Arati viya mejja khāyati,</td>
+<td class="eng-col"> “Seeing so many vacated seats today,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bahuke disvāna vivitte āsane;</td>
+<td class="eng-col">it seems to me that they must have become dissatisfied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te cittakathā bahussutā,</td>
+<td class="eng-col">They were so learned, such brilliant speakers!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kome gotamasāvakā gatā”ti.</td>
+<td class="eng-col">Where have these disciples of Gotama gone?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, aññatarā devatā taṃ devataṃ gāthāya paccabhāsi:</td>
+<td class="eng-col"> When they had spoken, another deity replied with this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Māgadhaṃ gatā kosalaṃ gatā,</td>
+<td class="eng-col"> “They’ve gone to Magadha, they’ve gone to Kosala,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekacciyā pana vajjibhūmiyā;</td>
+<td class="eng-col">and some are in the Vajjian lands.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Magā viya asaṅgacārino,</td>
+<td class="eng-col">Like deer that wander free of ties,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aniketā viharanti bhikkhavo”ti.</td>
+<td class="eng-col">the monks live with no abode.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.5" id="9.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.5 Ānanda: With Ānanda</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Ānandasutta</td>
+<td class="eng-col">5. With Ānanda</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā ānando kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time Venerable Ānanda was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā ānando ativelaṃ gihisaññattibahulo viharati.</td>
+<td class="eng-col">Now at that time Ānanda was spending too much time informing the lay people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā āyasmato ānandassa anukampikā atthakāmā āyasmantaṃ ānandaṃ saṃvejetukāmā yenāyasmā ānando tenupasaṅkami; upasaṅkamitvā āyasmantaṃ ānandaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then the deity haunting that forest had compassion for Ānanda, wanting what’s best for him. So they approached him wanting to stir him up, and recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rukkhamūlagahanaṃ pasakkiya,</td>
+<td class="eng-col">  “You’ve left for the jungle, the root of a tree,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbānaṃ hadayasmiṃ opiya;</td>
+<td class="eng-col">with nirvanaing in your heart.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jhāya gotama mā pamādo,</td>
+<td class="eng-col">Practice jhāna, Gotama, don’t be negligent!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiṃ te biḷibiḷikā karissatī”ti.</td>
+<td class="eng-col">What is this hullabaloo to you?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā ānando tāya devatāya saṃvejito saṃvegamāpādīti.</td>
+<td class="eng-col"> Stirred up by that deity, Venerable Ānanda came to his senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.6" id="9.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.6 Anuruddha: With Anuruddha</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Anuruddhasutta</td>
+<td class="eng-col">6. With Anuruddha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā anuruddho kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col"> At one time Venerable Anuruddha was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho aññatarā tāvatiṃsakāyikā devatā jālinī nāma āyasmato anuruddhassa purāṇadutiyikā yenāyasmā anuruddho tenupasaṅkami; upasaṅkamitvā āyasmantaṃ anuruddhaṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then a certain deity of the company of the Thirty-Three named Penelope had been Anuruddha’s partner in a former life. She went up to Anuruddha, and recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tattha cittaṃ paṇidhehi,</td>
+<td class="eng-col">  “Set your heart there,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yattha te vusitaṃ pure;</td>
+<td class="eng-col">where you used to live;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tāvatiṃsesu devesu,</td>
+<td class="eng-col">among the gods of the Thirty-Three,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbakāmasamiddhisu;</td>
+<td class="eng-col">whose every desire is granted!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Purakkhato parivuto,</td>
+<td class="eng-col">At the forefront of a retinue</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devakaññāhi sobhasī”ti.</td>
+<td class="eng-col">of divine maidens, you’ll shine!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Duggatā devakaññāyo,</td>
+<td class="eng-col"> “Divine maidens are in a sorry state,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakkāyasmiṃ patiṭṭhitā;</td>
+<td class="eng-col">stuck in self-identity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te cāpi duggatā sattā,</td>
+<td class="eng-col">And those beings too are in a sorry state,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devakaññāhi patthitā”ti.</td>
+<td class="eng-col">who are attached to divine maidens.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na te sukhaṃ pajānanti,</td>
+<td class="eng-col"> “They don’t know pleasure</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye na passanti nandanaṃ;</td>
+<td class="eng-col">who don’t see the Garden of Delight!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āvāsaṃ naradevānaṃ,</td>
+<td class="eng-col">It’s the abode of lordly gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tidasānaṃ yasassinan”ti.</td>
+<td class="eng-col">the glorious host of Thirty!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na tvaṃ bāle vijānāsi,</td>
+<td class="eng-col"> “Fool, don’t you understand</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yathā arahataṃ vaco;</td>
+<td class="eng-col">the saying of the perfected ones:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aniccā sabbasaṅkhārā,</td>
+<td class="eng-col">all conditions are impermanent,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uppādavayadhammino;</td>
+<td class="eng-col">their nature is to rise and fall;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uppajjitvā nirujjhanti,</td>
+<td class="eng-col">having arisen, they cease;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tesaṃ vūpasamo sukho.</td>
+<td class="eng-col">their stilling is true pleasure.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Natthi dāni punāvāso,</td>
+<td class="eng-col">  Penelope, weaver of the web,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">devakāyasmi jālini;</td>
+<td class="eng-col">now there are no future lives in the company of gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vikkhīṇo jātisaṃsāro,</td>
+<td class="eng-col">Transmigration through births is finished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">natthi dāni punabbhavo”ti.</td>
+<td class="eng-col">now there is no further existence.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="9.7"></div> <div class="end-of-section" title="end of section [9.6 - SN 9.6 Anuruddha: With Anuruddha]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c223ea776a" id="l24h-c223ea776a"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.7 Nāgadatta: With Nāgadatta</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Nāgadattasutta</td>
+<td class="eng-col">7. With Nāgadatta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā nāgadatto kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time Venerable Nāgadatta was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā nāgadatto atikālena gāmaṃ pavisati, atidivā paṭikkamati.</td>
+<td class="eng-col">Now at that time Venerable Nāgadatta had been entering the village too early and returning late in the day.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā āyasmato nāgadattassa anukampikā atthakāmā āyasmantaṃ nāgadattaṃ saṃvejetukāmā yenāyasmā nāgadatto tenupasaṅkami; upasaṅkamitvā āyasmantaṃ nāgadattaṃ gāthāhi ajjhabhāsi:</td>
+<td class="eng-col">Then the deity haunting that forest had compassion for Nāgadatta, wanting what’s best for him. So they approached him wanting to stir him up, and recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kāle pavisa nāgadatta,</td>
+<td class="eng-col"> “Entering too early,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Divā ca āgantvā ativelacārī;</td>
+<td class="eng-col">and returning after spending too much of the day,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃsaṭṭho gahaṭṭhehi,</td>
+<td class="eng-col">Nāgadatta socializes with lay people,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samānasukhadukkho.</td>
+<td class="eng-col">sharing their joys and sorrows.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhāyāmi nāgadattaṃ suppagabbhaṃ,</td>
+<td class="eng-col">  I’m afraid for Nāgadatta; he’s so reckless</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kulesu vinibaddhaṃ;</td>
+<td class="eng-col">in his attachment to families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā heva maccurañño balavato,</td>
+<td class="eng-col">May he not come under the King of Death’s power,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Antakassa vasaṃ upesī”ti.</td>
+<td class="eng-col">under the sway of the Terminator!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā nāgadatto tāya devatāya saṃvejito saṃvegamāpādīti.</td>
+<td class="eng-col">Stirred up by that deity, Venerable Nāgadatta came to his senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.8" id="9.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.8 Kulagharaṇī: The Mistress of the House</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Kulagharaṇīsutta</td>
+<td class="eng-col">8. The Mistress of the House</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ aññataro bhikkhu kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col"> At one time one of the monks was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena so bhikkhu aññatarasmiṃ kule ativelaṃ ajjhogāḷhappatto viharati.</td>
+<td class="eng-col">Now at that time that monk had become too closely involved in the affairs of a certain family.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṃ bhikkhuṃ saṃvejetukāmā yā tasmiṃ kule kulagharaṇī, tassā vaṇṇaṃ abhinimminitvā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">The deity haunting that forest had compassion for that monk, wanting what’s best for him. So, wanting to stir him up, they manifested in the appearance of the mistress of that family, approached the monk, and addressed him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Nadītīresu saṇṭhāne,</td>
+<td class="eng-col"> “On the banks of the rivers and in the guest houses,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabhāsu rathiyāsu ca;</td>
+<td class="eng-col">in meeting halls and highways,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Janā saṅgamma mantenti,</td>
+<td class="eng-col">people come together and gossip:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mañca tañca kimantaran”ti.</td>
+<td class="eng-col">what’s going on between you and me?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Bahūhi saddā paccūhā,</td>
+<td class="eng-col">  “There are lots of annoying sounds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khamitabbā tapassinā;</td>
+<td class="eng-col">that an austere ascetic must endure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na tena maṅku hotabbaṃ,</td>
+<td class="eng-col">But they mustn’t be dismayed by that,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na hi tena kilissati.</td>
+<td class="eng-col">for that’s not what defiles you.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yo ca saddaparittāsī,</td>
+<td class="eng-col"> If you’re startled by every little sound,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vane vātamigo yathā;</td>
+<td class="eng-col">like a wind-deer in the wood,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lahucittoti taṃ āhu,</td>
+<td class="eng-col">they’ll call you ‘flighty minded’;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāssa sampajjate vatan”ti.</td>
+<td class="eng-col">and your practice won’t succeed.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.9" id="9.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.9 Vajjiputta: A Vajji</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Vajjiputtasutta</td>
+<td class="eng-col">9. A Vajji</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ aññataro vajjiputtako bhikkhu vesāliyaṃ viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time a certain Vajjian monk was staying near Vesālī in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena vesāliyaṃ vajjiputtako sabbaratticāro hoti.</td>
+<td class="eng-col">Now at that time the Vajjis were holding an all-night event in Vesālī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho so bhikkhu vesāliyā tūriyatāḷitavāditanigghosasaddaṃ sutvā paridevamāno tāyaṃ velāyaṃ imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">Then that monk, groaning at the noise of musical instruments being beaten and played, on that occasion recited this verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ekakā mayaṃ araññe viharāma,</td>
+<td class="eng-col">  “We dwell alone in the wilderness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apaviddhaṃva vanasmiṃ dārukaṃ;</td>
+<td class="eng-col">like a cast-off log in the forest.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etādisikāya rattiyā,</td>
+<td class="eng-col">On a night like this,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko su nāmamhehi pāpiyo”ti.</td>
+<td class="eng-col">who’s worse off than me?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṃ bhikkhuṃ saṃvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col"> The deity haunting that forest had compassion for that monk, and wanted what’s best for them. So they approached that monk wanting to stir them up, and addressed them in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ekakova tvaṃ araññe viharasi,</td>
+<td class="eng-col"> “You dwell alone in the wilderness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apaviddhaṃva vanasmiṃ dārukaṃ;</td>
+<td class="eng-col">like a cast-off log in the forest.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te bahukā pihayanti,</td>
+<td class="eng-col">Lots of people are jealous of you,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nerayikā viya saggagāminan”ti.</td>
+<td class="eng-col">like beings in hell of those going to heaven.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho so bhikkhu tāya devatāya saṃvejito saṃvegamāpādīti.</td>
+<td class="eng-col"> Stirred up by that deity, that monk came to their senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.10" id="9.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.10 Sajjhāya: Recitation</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Sajjhāyasutta</td>
+<td class="eng-col">10. Recitation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ aññataro bhikkhu kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time one of the monks was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena so bhikkhu yaṃ sudaṃ pubbe ativelaṃ sajjhāyabahulo viharati so aparena samayena appossukko tuṇhībhūto saṅkasāyati.</td>
+<td class="eng-col">Now at that time that monk had previously been spending too much time in recitation. But some time later they adhered to passivity and silence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tassa bhikkhuno dhammaṃ asuṇantī yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Not hearing The Dharma, the deity haunting that forest approached that monk, and addressed them in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kasmā tuvaṃ dhammapadāni bhikkhu,</td>
+<td class="eng-col"> “monk, why don’t you recite passages of The Dharma,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nādhīyasi bhikkhuhi saṃvasanto;</td>
+<td class="eng-col">living together with other monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutvāna dhammaṃ labhatippasādaṃ,</td>
+<td class="eng-col">When you hear The Dharma confidence grows;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Diṭṭheva dhamme labhatippasaṃsan”ti.</td>
+<td class="eng-col">and the reciter is praised in the present life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ahu pure dhammapadesu chando,</td>
+<td class="eng-col">  “I used to be enthusiastic about passages of The Dharma,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāva virāgena samāgamimha;</td>
+<td class="eng-col">so long as I’d not realized dispassion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato virāgena samāgamimha,</td>
+<td class="eng-col">But then I realized dispassion, which the good call</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kiñci diṭṭhaṃva sutaṃ mutaṃ vā;</td>
+<td class="eng-col">the laying to rest by completely understanding</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññāya nikkhepanamāhu santo”ti.</td>
+<td class="eng-col">whatever is seen, heard, and thought.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.11" id="9.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.11 Akusalavitakka: Unskillful Thoughts</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Akusalavitakkasutta</td>
+<td class="eng-col">11. Unskillful Thoughts</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ aññataro bhikkhu kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time one of the monks was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena so bhikkhu divāvihāragato pāpake akusale vitakke vitakketi, seyyathidaṃ—</td>
+<td class="eng-col">Now at that time that monk, during their day’s meditation, was thinking bad, unskillful thoughts, that is:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāmavitakkaṃ, byāpādavitakkaṃ, vihiṃsāvitakkaṃ.</td>
+<td class="eng-col">sensual, malicious, and cruel thoughts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṃ bhikkhuṃ saṃvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ gāthāhi ajjhabhāsi:</td>
+<td class="eng-col">The deity haunting that forest had compassion for that monk, and wanted what’s best for them. So they approached that monk wanting to stir them up, and addressed them in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ayoniso manasikārā,</td>
+<td class="eng-col"> “Because of improper attention,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so vitakkehi khajjasi;</td>
+<td class="eng-col">you’re consumed by your thoughts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayoniso paṭinissajja,</td>
+<td class="eng-col">When you’ve given up irrationality,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yoniso anucintaya.</td>
+<td class="eng-col">make sure your thoughts are rational.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Satthāraṃ dhammamārabbha,</td>
+<td class="eng-col"> Thinking about the Teacher, The Dharma,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅghaṃ sīlāni attano;</td>
+<td class="eng-col">the Saṅgha, and your own ethics,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhigacchasi pāmojjaṃ,</td>
+<td class="eng-col">you’ll find gladness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pītisukhamasaṃsayaṃ;</td>
+<td class="eng-col">and rapture and pleasure as well, no doubt.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tato pāmojjabahulo,</td>
+<td class="eng-col">And when you’re full of joy,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dukkhassantaṃ karissasī”ti.</td>
+<td class="eng-col">you’ll make an end to suffering.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho so bhikkhu tāya devatāya saṃvejito saṃvegamāpādīti.</td>
+<td class="eng-col"> Stirred up by that deity, that monk came to their senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.12" id="9.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.12 Majjhanhika: Midday</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Majjhanhikasutta</td>
+<td class="eng-col">12. Midday</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ aññataro bhikkhu kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time one of the monks was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho tasmiṃ vanasaṇḍe adhivatthā devatā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā tassa bhikkhuno santike imaṃ gāthaṃ abhāsi:</td>
+<td class="eng-col">The deity haunting that forest approached that monk and recited this verse in their presence:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ṭhite majjhanhike kāle,</td>
+<td class="eng-col"> “In the still of high noon,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sannisīvesu pakkhisu;</td>
+<td class="eng-col">when the birds have settled down,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṇateva brahāraññaṃ,</td>
+<td class="eng-col">the formidable jungle whispers to itself:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ bhayaṃ paṭibhāti maṃ.</td>
+<td class="eng-col">that seems so scary to me!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ṭhite majjhanhike kāle,</td>
+<td class="eng-col"> “In the still of high noon,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sannisīvesu pakkhisu;</td>
+<td class="eng-col">when the birds have settled down,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṇateva brahāraññaṃ,</td>
+<td class="eng-col">the formidable jungle whispers to itself:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sā rati paṭibhāti man”ti.</td>
+<td class="eng-col">that seems so delightful to me!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.13" id="9.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.13 Pākatindriya: Undisciplined Faculties</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Pākatindriyasutta</td>
+<td class="eng-col">13. Undisciplined Faculties</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ sambahulā bhikkhū kosalesu viharanti aññatarasmiṃ vanasaṇḍe uddhatā unnaḷā capalā mukharā vikiṇṇavācā muṭṭhassatino asampajānā asamāhitā vibbhantacittā pākatindriyā.</td>
+<td class="eng-col">   Now at that time several monks were staying in the Kosalan lands in a certain forest grove. They were restless, insolent, fickle, gossipy, loose-tongued, unrememberful, lacking lucid-discerning and undistractible-lucidity, with straying minds and undisciplined faculties.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tesaṃ bhikkhūnaṃ anukampikā atthakāmā te bhikkhū saṃvejetukāmā yena te bhikkhū tenupasaṅkami; upasaṅkamitvā te bhikkhū gāthāhi ajjhabhāsi:</td>
+<td class="eng-col">The deity haunting that forest had compassion for those monks, and wanted what’s best for them. So they approached those monks wanting to stir them up, and addressed them in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sukhajīvino pure āsuṃ,</td>
+<td class="eng-col"> “The monks used to live happily,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhū gotamasāvakā;</td>
+<td class="eng-col">as disciples of Gotama.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anicchā piṇḍamesanā,</td>
+<td class="eng-col">Desireless they sought alms;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anicchā sayanāsanaṃ;</td>
+<td class="eng-col">desireless they used their lodgings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Loke aniccataṃ ñatvā,</td>
+<td class="eng-col">Knowing that the world was impermanent</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dukkhassantaṃ akaṃsu te.</td>
+<td class="eng-col">they made an end of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dupposaṃ katvā attānaṃ,</td>
+<td class="eng-col"> But now they’ve made themselves hard to look after,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gāme gāmaṇikā viya;</td>
+<td class="eng-col">like chiefs in a village.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhutvā bhutvā nipajjanti,</td>
+<td class="eng-col">They eat and eat and then lie down,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">parāgāresu mucchitā.</td>
+<td class="eng-col">unconscious in the homes of others.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃghassa añjaliṃ katvā,</td>
+<td class="eng-col"> Having raised my joined palms to the Saṅgha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">idhekacce vadāmahaṃ;</td>
+<td class="eng-col">I speak here only about certain people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apaviddhā anāthā te,</td>
+<td class="eng-col">They’re rejects, with no protector,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yathā petā tatheva te.</td>
+<td class="eng-col">just like those who have passed away.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye kho pamattā viharanti,</td>
+<td class="eng-col"> I’m speaking about</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te me sandhāya bhāsitaṃ;</td>
+<td class="eng-col">those who live negligently.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye appamattā viharanti,</td>
+<td class="eng-col">To those who live assiduously</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">namo tesaṃ karomahan”ti.</td>
+<td class="eng-col">I pay homage.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho te bhikkhū tāya devatāya saṃvejitā saṃvegamāpādunti.</td>
+<td class="eng-col"> Stirred up by that deity, those monks came to their senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="9.14" id="9.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 9.14 Gandhatthena: The Thief of Scent</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Gandhatthenasutta</td>
+<td class="eng-col">14. The Thief of Scent</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ aññataro bhikkhu kosalesu viharati aññatarasmiṃ vanasaṇḍe.</td>
+<td class="eng-col">  At one time one of the monks was staying in the land of the Kosalans in a certain forest grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena so bhikkhu pacchābhattaṃ piṇḍapātapaṭikkanto pokkharaṇiṃ ogāhetvā padumaṃ upasiṅghati.</td>
+<td class="eng-col">Now at that time, after the meal, on their return from alms-round, that monk plunged into a lotus pond and sniffed a pink lotus.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho yā tasmiṃ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṃ bhikkhuṃ saṃvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">The deity haunting that forest had compassion for that monk, and wanted what’s best for them. So they approached that monk wanting to stir them up, and addressed them in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yametaṃ vārijaṃ pupphaṃ,</td>
+<td class="eng-col"> “This water flower has not been given.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">adinnaṃ upasiṅghasi;</td>
+<td class="eng-col">When you sniff it,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṅgametaṃ theyyānaṃ,</td>
+<td class="eng-col">this is one factor of theft.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhatthenosi mārisā”ti.</td>
+<td class="eng-col">Good sir, you are a thief of scent!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na harāmi na bhañjāmi,</td>
+<td class="eng-col"> “I do not take, nor do I break;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ārā siṅghāmi vārijaṃ;</td>
+<td class="eng-col">I sniff the water flower from afar.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kena nu vaṇṇena,</td>
+<td class="eng-col">So based on what evidence</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gandhatthenoti vuccati.</td>
+<td class="eng-col">do you call me a thief of scent?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yvāyaṃ bhisāni khanati,</td>
+<td class="eng-col">  Why don’t you accuse someone</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puṇḍarīkāni bhañjati;</td>
+<td class="eng-col">who does such vandalizing</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ ākiṇṇakammanto,</td>
+<td class="eng-col">as digging up the roots,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kasmā eso na vuccatī”ti.</td>
+<td class="eng-col">or breaking off the flowers?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ākiṇṇaluddo puriso,</td>
+<td class="eng-col">  “I have nothing to say</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhāticelaṃva makkhito;</td>
+<td class="eng-col">to a person who is a crude vandal,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiṃ me vacanaṃ natthi,</td>
+<td class="eng-col">soiled like a used nappy.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tvañcārahāmi vattave.</td>
+<td class="eng-col">You’re the one who deserves to be spoken to.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Anaṅgaṇassa posassa,</td>
+<td class="eng-col"> To the man with a spotless record</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niccaṃ sucigavesino;</td>
+<td class="eng-col">who is always seeking purity,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vālaggamattaṃ pāpassa,</td>
+<td class="eng-col">even a hair-tip of evil</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">abbhāmattaṃva khāyatī”ti.</td>
+<td class="eng-col">seems as big as a cloud.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Addhā maṃ yakkha jānāsi,</td>
+<td class="eng-col"> “Indeed, O spirit, you understand me,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atho me anukampasi;</td>
+<td class="eng-col">and you empathize with me.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Punapi yakkha vajjāsi,</td>
+<td class="eng-col">Please speak to me again,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yadā passasi edisan”ti.</td>
+<td class="eng-col">whenever you see something like this.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Neva taṃ upajīvāma,</td>
+<td class="eng-col">  “I’m no dependent of yours,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">napi te bhatakāmhase;</td>
+<td class="eng-col">nor am I your servant.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tvameva bhikkhu jāneyya,</td>
+<td class="eng-col">You yourself should know, monk,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yena gaccheyya suggatin”ti.</td>
+<td class="eng-col">the way that leads to a good place.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho so bhikkhu tāya devatāya saṃvejito saṃvegamāpādīti.</td>
+<td class="eng-col"> Stirred up by that deity, that monk came to their senses.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Vanasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses in the Forest are completed.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [9..1.. - SN 9 vagga 1 Vana: In the Woods]
+end of section [9.14 - SN 9.14 Gandhatthena: The Thief of Scent]"><small><i>end of section [9..1.. - SN 9 vagga 1 Vana: In the Woods]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

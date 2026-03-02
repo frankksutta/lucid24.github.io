@@ -1,0 +1,2711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8" title="8 - SN 8 Vaṅgīsa Saṃyutta: Connected Discourses with Vaṅgīsa">SN 8 Vaṅgīsa</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#8..1.." title="8..1.. - SN 8 vagga 1 Vaṅgīsa: With Vaṅgīsa">v1 Vaṅgīsa</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.1" title="8.1 - SN 8.1 Nikkhanta: Renounced">8.1 Nikkhanta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.2" title="8.2 - SN 8.2 Aratī: Dissatisfaction">8.2 Aratī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.3" title="8.3 - SN 8.3 Pesala: Good-Hearted">8.3 Pesala</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.4" title="8.4 - SN 8.4 Ānanda: Ānanda [Teaches Vaṅgīsa How to Destroy Lust]">8.4 Ānanda</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.5" title="8.5 - SN 8.5 Subhāsita: Well-Spoken Words">8.5 Subhāsita</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.6" title="8.6 - SN 8.6 Sāriputta: With Sāriputta">8.6 Sāriputta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.7" title="8.7 - SN 8.7 Pavāraṇā: The Invitation to Admonish">8.7 Pavāraṇā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.8" title="8.8 - SN 8.8 Parosahassa: Over a Thousand">8.8 Parosahassa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.9" title="8.9 - SN 8.9 Koṇḍañña: With Koṇḍañña">8.9 Koṇḍañña</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.10" title="8.10 - SN 8.10 Moggallāna: With Moggallāna">8.10 Moggallāna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.11" title="8.11 - SN 8.11 Gaggarā: At Gaggarā">8.11 Gaggarā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#8.12" title="8.12 - SN 8.12 Vaṅgīsa: With Vaṅgīsa">8.12 Vaṅgīsa</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="8" id="8"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 8 Vaṅgīsa Saṃyutta: Connected Discourses with Vaṅgīsa</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1tMeRIm-FtjzUEKPoTbXTNeaf4t_ZKwqR&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst6)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 8</td>
+<td class="eng-col">Linked Discourses 8</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h1" data-l24-acc-id="8..1.." id="8..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="8..1.. - SN 8 vagga 1 Vaṅgīsa: With Vaṅgīsa">§</abbr> – SN 8 vagga 1 Vaṅgīsa: With Vaṅgīsa</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-782d77a188"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#8.1">8.1 - SN 8.1 Nikkhanta: Renounced</a></li><li class="l24-toc-li" data-l24-node-id="n-ec2d281bc1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-bcd89cd70f">8.2 - SN 8.2 Aratī: Dissatisfaction</a></li><li class="l24-toc-li" data-l24-node-id="n-00873ddbf4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-8d6d8291b3">8.3 - SN 8.3 Pesala: Good-Hearted</a></li><li class="l24-toc-li" data-l24-node-id="n-4320a66cd0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#8.4">8.4 - SN 8.4 Ānanda: Ānanda [Teaches Vaṅgīsa How to Destroy Lust]</a></li><li class="l24-toc-li" data-l24-node-id="n-18a9cb4429"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-5e3a787be5">8.5 - SN 8.5 Subhāsita: Well-Spoken Words</a></li><li class="l24-toc-li" data-l24-node-id="n-9b7e422532"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-fe213a7053">8.6 - SN 8.6 Sāriputta: With Sāriputta</a></li><li class="l24-toc-li" data-l24-node-id="n-a6de09afe7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c03f1b217f">8.7 - SN 8.7 Pavāraṇā: The Invitation to Admonish</a></li><li class="l24-toc-li" data-l24-node-id="n-f009ef9b21"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b71355cfbf">8.8 - SN 8.8 Parosahassa: Over a Thousand</a></li><li class="l24-toc-li" data-l24-node-id="n-3b36c1283f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0ba51f08ac">8.9 - SN 8.9 Koṇḍañña: With Koṇḍañña</a></li><li class="l24-toc-li" data-l24-node-id="n-a2f6f13b0d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#8.10">8.10 - SN 8.10 Moggallāna: With Moggallāna</a></li><li class="l24-toc-li" data-l24-node-id="n-1266125bd3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#8.11">8.11 - SN 8.11 Gaggarā: At Gaggarā</a></li><li class="l24-toc-li" data-l24-node-id="n-75e3eb6225"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#8.12">8.12 - SN 8.12 Vaṅgīsa: With Vaṅgīsa</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Vaṅgīsavagga</td>
+<td class="eng-col">1. With Vaṅgīsa</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="8.1" id="8.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.1 Nikkhanta: Renounced</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Nikkhantasutta</td>
+<td class="eng-col">1. Renounced</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ āyasmā vaṅgīso āḷaviyaṃ viharati aggāḷave cetiye āyasmatā nigrodhakappena upajjhāyena saddhiṃ.</td>
+<td class="eng-col">At one time Venerable Vaṅgīsa was staying near Āḷavī, at the Aggāḷava Tree-shrine, together with his mentor, Venerable Nigrodhakappa.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā vaṅgīso navako hoti acirapabbajito ohiyyako vihārapālo.</td>
+<td class="eng-col">Now at that time Vaṅgīsa was junior, recently gone forth. He had been left behind to look after the dwelling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sambahulā itthiyo samalaṅkaritvā yena aggāḷavako ārāmo tenupasaṅkamiṃsu vihārapekkhikāyo.</td>
+<td class="eng-col">Then several women dressed in all their finery went to the monastery at Aggāḷava in order to inspect the dwelling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa tā itthiyo disvā anabhirati uppajjati, rāgo cittaṃ anuddhaṃseti.</td>
+<td class="eng-col">When Vaṅgīsa saw them he became dissatisfied, with lust infecting his mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then he thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“alābhā vata me, na vata me lābhā; dulladdhaṃ vata me, na vata me suladdhaṃ;</td>
+<td class="eng-col">“It’s my loss, my misfortune,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yassa me anabhirati uppannā, rāgo cittaṃ anuddhaṃseti, taṃ kutettha labbhā, yaṃ me paro anabhiratiṃ vinodetvā abhiratiṃ uppādeyya.</td>
+<td class="eng-col">that I’ve become dissatisfied, with lust infecting my mind. How is it possible for someone else to dispel my discontent and give rise to satisfaction?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ attanāva attano anabhiratiṃ vinodetvā abhiratiṃ uppādeyyan”ti.</td>
+<td class="eng-col">Why don’t I do it myself?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso attanāva attano anabhiratiṃ vinodetvā abhiratiṃ uppādetvā tāyaṃ velāyaṃ imā gāthāyo abhāsi:</td>
+<td class="eng-col">Then, on the occasion of dispelling his own discontent and giving rise to satisfaction, he recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Nikkhantaṃ vata maṃ santaṃ,</td>
+<td class="eng-col"> “Now that I’ve renounced</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">agārasmānagāriyaṃ;</td>
+<td class="eng-col">the home life for homelessness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vitakkā upadhāvanti,</td>
+<td class="eng-col">I’m assailed</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pagabbhā kaṇhato ime.</td>
+<td class="eng-col">by the reckless thoughts of the Dark One.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"> </td>
+</tr>
+<tr>
+<td class="pali-col">Uggaputtā mahissāsā,</td>
+<td class="eng-col"> Even if a thousand mighty princes and great archers,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sikkhitā daḷhadhammino;</td>
+<td class="eng-col">well trained, with strong bows,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samantā parikireyyuṃ,</td>
+<td class="eng-col">were to completely surround me;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sahassaṃ apalāyinaṃ.</td>
+<td class="eng-col">I would never flee.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"> </td>
+</tr>
+<tr>
+<td class="pali-col">Sacepi etato bhiyyo,</td>
+<td class="eng-col"> And even if women come,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āgamissanti itthiyo;</td>
+<td class="eng-col">many more than that,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Neva maṃ byādhayissanti,</td>
+<td class="eng-col">they won’t scare me,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhamme samhi patiṭṭhitaṃ.</td>
+<td class="eng-col">for I stand firm in the <a href="../../../tped/d/dhamma/index.html">☸Dharma</a>.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"> </td>
+</tr>
+<tr>
+<td class="pali-col">Sakkhī hi me sutaṃ etaṃ,</td>
+<td class="eng-col">   I heard this with my own ears</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddhassādiccabandhuno;</td>
+<td class="eng-col">from the Buddha, Kinsman of the Sun,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbānagamanaṃ maggaṃ,</td>
+<td class="eng-col">about the path going to nirvana;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tattha me nirato mano.</td>
+<td class="eng-col">that’s what delights my mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td colspan="3"> </td>
+</tr>
+<tr>
+<td class="pali-col">Evañce maṃ viharantaṃ,</td>
+<td class="eng-col"> Wicked One, if you come near me</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpima upagacchasi;</td>
+<td class="eng-col">as I live like this,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathā maccu karissāmi,</td>
+<td class="eng-col">I’ll make sure that you, Death,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na me maggampi dakkhasī”ti.</td>
+<td class="eng-col">won’t even see the path I travel.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="8.2"></div> <div class="end-of-section" title="end of section [8.1 - SN 8.1 Nikkhanta: Renounced]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-bcd89cd70f" id="l24h-bcd89cd70f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.2 Aratī: Dissatisfaction</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Aratīsutta</td>
+<td class="eng-col">2. Dissatisfaction</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ … pe … āyasmā vaṅgīso āḷaviyaṃ viharati aggāḷave cetiye āyasmatā nigrodhakappena upajjhāyena saddhiṃ.</td>
+<td class="eng-col">  At one time Venerable Vaṅgīsa was staying near Āḷavī, at the Aggāḷava Tree-shrine, together with his mentor, Venerable Nigrodhakappa.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā nigrodhakappo pacchābhattaṃ piṇḍapātapaṭikkanto vihāraṃ pavisati, sāyaṃ vā nikkhamati aparajju vā kāle.</td>
+<td class="eng-col">Now at that time after Venerable Nigrodhakappa had finished his meal, on his return from alms-round, he would enter his dwelling and not emerge for the rest of that day, or the next.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmato vaṅgīsassa anabhirati uppannā hoti, rāgo cittaṃ anuddhaṃseti.</td>
+<td class="eng-col">And at that time Venerable Vaṅgīsa became dissatisfied, as lust infected his mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then he thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“alābhā vata me, na vata me lābhā; dulladdhaṃ vata me, na vata me suladdhaṃ;</td>
+<td class="eng-col">“It’s my loss, my misfortune,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yassa me anabhirati uppannā, rāgo cittaṃ anuddhaṃseti; taṃ kutettha labbhā, yaṃ me paro anabhiratiṃ vinodetvā abhiratiṃ uppādeyya.</td>
+<td class="eng-col">that I’ve become dissatisfied, with lust infecting my mind. How is it possible for someone else to dispel my discontent and give rise to satisfaction?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ attanāva attano anabhiratiṃ vinodetvā abhiratiṃ uppādeyyan”ti.</td>
+<td class="eng-col">Why don’t I do it myself?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso attanāva attano anabhiratiṃ vinodetvā abhiratiṃ uppādetvā tāyaṃ velāyaṃ imā gāthāyo abhāsi:</td>
+<td class="eng-col">Then, on the occasion of dispelling his own discontent and giving rise to satisfaction, he recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Aratiñca ratiñca pahāya,</td>
+<td class="eng-col"> “Giving up discontent and desire,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaso gehasitañca vitakkaṃ;</td>
+<td class="eng-col">along with all thoughts of the lay life,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vanathaṃ na kareyya kuhiñci,</td>
+<td class="eng-col">they wouldn’t get entangled in anything;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbanatho arato sa hi bhikkhu.</td>
+<td class="eng-col">unentangled, undesiring: that’s a real monk.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yamidha pathaviñca vehāsaṃ,</td>
+<td class="eng-col"> Whether on this earth or in the sky,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rūpagatañca jagatogadhaṃ;</td>
+<td class="eng-col">whatever in the world is included in form</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiñci parijīyati sabbamaniccaṃ,</td>
+<td class="eng-col">wears out, it is all impermanent;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ samecca caranti mutattā.</td>
+<td class="eng-col">the wise live having comprehended this truth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Upadhīsu janā gadhitāse,</td>
+<td class="eng-col">  People are bound to their attachments,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Diṭṭhasute paṭighe ca mute ca;</td>
+<td class="eng-col">to what is seen, heard, felt, and thought.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ettha vinodaya chandamanejo,</td>
+<td class="eng-col">Unstirred, dispel desire for these things;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo ettha na limpati taṃ munimāhu.</td>
+<td class="eng-col">for one called ‘a sage’ does not cling to them.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha saṭṭhinissitā savitakkā,</td>
+<td class="eng-col">  Attached to the sixty wrong views, and full of their own opinions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puthū janatāya a-dhammā niviṭṭhā;</td>
+<td class="eng-col">ordinary people are fixed in wrong Dharmas.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca vaggagatassa kuhiñci,</td>
+<td class="eng-col">But that monk wouldn’t join a sectarian group,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">No pana duṭṭhullabhāṇī sa bhikkhu.</td>
+<td class="eng-col">still less would they utter lewd speech.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dabbo cirarattasamāhito,</td>
+<td class="eng-col">Clever, long trained in undistractible-lucidity,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akuhako nipako apihālu;</td>
+<td class="eng-col">free of deceit, disciplined, without longing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santaṃ padaṃ ajjhagamā muni paṭicca,</td>
+<td class="eng-col">the sage has reached the state of peace;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parinibbuto kaṅkhati kālan”ti.</td>
+<td class="eng-col">and because he’s nirvana'd, he awaits his time.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="8.3"></div> <div class="end-of-section" title="end of section [8.2 - SN 8.2 Aratī: Dissatisfaction]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-8d6d8291b3" id="l24h-8d6d8291b3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.3 Pesala: Good-Hearted</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Pesalasutta</td>
+<td class="eng-col">3. Good-Hearted</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā vaṅgīso āḷaviyaṃ viharati aggāḷave cetiye āyasmatā nigrodhakappena upajjhāyena saddhiṃ.</td>
+<td class="eng-col">  At one time Venerable Vaṅgīsa was staying near Āḷavī, at the Aggāḷava Tree-shrine, together with his mentor, Venerable Nigrodhakappa.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā vaṅgīso attano paṭibhānena aññe pesale bhikkhū atimaññati.</td>
+<td class="eng-col">Now at that time Venerable Vaṅgīsa looked down on other good-hearted monks because of his own poetic virtuosity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then he thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“alābhā vata me, na vata me lābhā; dulladdhaṃ vata me, na vata me suladdhaṃ;</td>
+<td class="eng-col">“It’s my loss, my misfortune,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yvāhaṃ attano paṭibhānena aññe pesale bhikkhū atimaññāmī”ti.</td>
+<td class="eng-col">that I look down on other good-hearted monks because of my own poetic virtuosity.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso attanāva attano vippaṭisāraṃ uppādetvā tāyaṃ velāyaṃ imā gāthāyo abhāsi:</td>
+<td class="eng-col">Then, on the occasion of arousing remorse in himself, he recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Mānaṃ pajahassu gotama,</td>
+<td class="eng-col"> “Give up conceit, Gotama!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mānapathañca pajahassu;</td>
+<td class="eng-col">Completely abandon the different kinds of conceit!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asesaṃ mānapathasmiṃ,</td>
+<td class="eng-col">Infatuated with the different kinds of conceit,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samucchito vippaṭisārīhuvā cirarattaṃ.</td>
+<td class="eng-col">you’ve had regrets for a long time.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Makkhena makkhitā pajā,</td>
+<td class="eng-col"> Smeared by smears and slain by conceit,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mānahatā nirayaṃ papatanti;</td>
+<td class="eng-col">people fall into hell.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Socanti janā cirarattaṃ,</td>
+<td class="eng-col">When people slain by conceit are reborn in hell,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mānahatā nirayaṃ upapannā.</td>
+<td class="eng-col">they grieve for a long time.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Na hi socati bhikkhu kadāci,</td>
+<td class="eng-col"> But a monk who practices rightly,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Maggajino sammāpaṭipanno;</td>
+<td class="eng-col">owning the path, never grieves.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kittiñca sukhañca anubhoti,</td>
+<td class="eng-col">They enjoy happiness and a good reputation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhamma-dasoti tamāhu pahitattaṃ.</td>
+<td class="eng-col">and they rightly call him a ‘Seer of Dharma-Truth’.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tasmā akhilodha padhānavā,</td>
+<td class="eng-col">  So don’t be hard-hearted, be energetic,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nīvaraṇāni pahāya visuddho;</td>
+<td class="eng-col">with hindrances given up, be pure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mānañca pahāya asesaṃ,</td>
+<td class="eng-col">Then with conceit given up completely,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vijjāyantakaro samitāvī”ti.</td>
+<td class="eng-col">use knowledge to make an end, and be at peace.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="8.4" id="8.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.4 Ānanda: Ānanda [Teaches Vaṅgīsa How to Destroy Lust]</h2></div></div>
+<i><small>(2023 <a href="../../../tped/f/flipt/index.html#sp-fluent">SP-FLUENT</a> translation by <a href="../../../tped/w/whos-who/index.html#bfrn">frankk‍</a>)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ āyasmā ānando</td>
+<td class="eng-col">One time, Venerable Ānanda,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvatthiyaṃ viharati</td>
+<td class="eng-col">dwelled at Sāvatthī</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jeta-vane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">in Jeta’s-Grove, Anāthapiṇḍika’s Park.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho āyasmā ānando</td>
+<td class="eng-col">Then Venerable Ānanda,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pubbaṇha-samayaṃ nivāsetvā</td>
+<td class="eng-col">Put on his robe before noon. </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">patta-cīvaram-ādāya</td>
+<td class="eng-col">with bowl and robe taken,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvatthiṃ piṇḍāya pāvisi</td>
+<td class="eng-col">he entered Sāvatthī for alms,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āyasmatā vaṅgīsena pacchāsamaṇena.</td>
+<td class="eng-col">with Venerable Vaṅgīsa walking behind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tena kho pana samayena āyasmato vaṅgīsassa</td>
+<td class="eng-col">Now at that time Venerable Vaṅgīsa</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anabhirati uppannā hoti,</td>
+<td class="eng-col">had dis-satisfaction arise. </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rāgo cittaṃ anuddhaṃseti.</td>
+<td class="eng-col">Lust degraded his mind.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha kho āyasmā vaṅgīso</td>
+<td class="eng-col">Then the Venerable Vaṅgīsa,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āyasmantaṃ ānandaṃ</td>
+<td class="eng-col">said to Venerable Ānanda</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gāthāya ajjhabhāsi —</td>
+<td class="eng-col">through verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<i><small>(verse️)</small></i><br/>
+<br/>
+<div class="clearfix"> <img alt="pic for POJ" class="”img1”" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2cEeiWLyz15kvP4Jn4qvf8uPxg2UHabY0rd3fjFrWKIsaPDl9KVw_kxl-vHOELwk4o_m-qdI644meCipN0Y97_Lg1oS9cfingzZuRbXPu37KGroRltznwWCfqtL4XnZHOpX6hRYm1nOXfg7dpMDeKhFwnwhtA8bBhckz57KGBA61BTlWHys9L7QKhiYw/s320/_e851fe19-8b41-45a4-8ac7-2b73935688ce.jpg" style="float:left;width:320px;height:320px;margin:5px 5px;" width="320"/><br/>
+<table>
+<tr>
+<td class="pali-col">♦ “kāma-rāgena ḍayhāmi,</td>
+<td class="eng-col">I burn with sensuality and lust.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cittaṃ me pari-ḍayhati.</td>
+<td class="eng-col">My mind is completely on fire.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">♦ sādhu nibbāpanaṃ brūhi,</td>
+<td class="eng-col">Please explain how to Nirvana the fire, </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anu-kampāya gotamā”ti.</td>
+<td class="eng-col">Out of compassion for me, [Ānanda of clan] Gotama. </td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+</div> <i><small>(Ānanda replies)</small></i><br/>
+<div class="clearfix"> <img alt="pic for POJ" class="”img1”" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNPXiXB56gjuUn2Yrzw_5w9CZAsacD-B57-RvxQY7Z2EiwmWqt65V79WmMvmVF1XfMC4Nn9cUwjmjTff1ZWAfL4ZBsZuGQBIcrFdptOQ6Yb5yNnh3DUsvnYoZfyfG68nRqj1vTcRMM0X55xw6-0y4nEJp4vE3WqXTixgF3JqdFZPCATX9ZnTIwyM4hdf8/s320/_05aa507a-d7c3-4a81-9a7d-ee9964132426.jpg" style="float:left;width:320px;height:320px;margin:5px 5px;" width="320"/><br/>
+<table>
+<tr>
+<td class="pali-col">♦ “saññāya vipariyesā,</td>
+<td class="eng-col">your perceptions are inverted,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cittaṃ te pari-ḍayhati.</td>
+<td class="eng-col">so your mind is on fire,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">♦ nimittaṃ pari-vajjehi,</td>
+<td class="eng-col">You must completely avoid the [nimitta]-sign </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">subhaṃ rāg-ūpasaṃhitaṃ.</td>
+<td class="eng-col">Of beauty connected with lust</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+</div><br/>
+<div class="clearfix"> <img alt="pic for POJ" class="”img1”" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiS-D99VQflQrRXFAdUcPhv1BD_uSJ4podSvQfwRkixcj7Rzi-6LuUdNhMX2020B5gL5JTbva27bEjDqp45CnkOsjelRza3ycrajCVsspqDOhk8PmfUSuB4UUj6u80tBnsctj3WA2mKle5nWoCn2tn59MRXU6MqrZqvLSopWu6-BVNfjBGemxVD6OtjY6A/w640-h640/g1.jpg" style="float:left;width:320px;height:320px;margin:5px 5px;" width="320"/><br/>
+<table>
+<tr>
+<td class="pali-col">♦ “saṅkhāre parato passa,</td>
+<td class="eng-col">Fabricated-activities should be seen as alien, </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dukkhato mā ca attato.</td>
+<td class="eng-col">pain-&amp;-suffering, not as the self. </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">♦ nibbāpehi mahā-rāgaṃ,</td>
+<td class="eng-col">Nirvana is the extinguishing of this massive lust.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mā ḍayhittho punap-punaṃ.</td>
+<td class="eng-col">don’t burn again and again.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">♦ “a-subhāya cittaṃ bhāvehi,</td>
+<td class="eng-col">Focus the mind on un-attractive perceptions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ek’-aggaṃ su-samāhitaṃ.</td>
+<td class="eng-col">With Singular focus and superb undistractible lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">♦ sati kāya-gatā ty-atthu,</td>
+<td class="eng-col">Always Remember and apply Dharma instructions on body immersion. </td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbidā-bahulo bhava.</td>
+<td class="eng-col">Develop disenchantment in abundance.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">♦ “a-nimittañca bhāvehi,</td>
+<td class="eng-col">Develop Sign-less meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mān-ānusaya-mujjaha.</td>
+<td class="eng-col">Discard the underlying tendency to conceit. </td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">♦ tato mān-ābhisamayā,</td>
+<td class="eng-col">With conceit-penetrated,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upasanto carissasī”ti.</td>
+<td class="eng-col">you will abide in the peace [of Nirvana].</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="8.5"></div> <div class="end-of-section" title="end of section [8.4 - SN 8.4 Ānanda: Ānanda [Teaches Vaṅgīsa How to Destroy Lust]]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-5e3a787be5" id="l24h-5e3a787be5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.5 Subhāsita: Well-Spoken Words</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Subhāsitasutta</td>
+<td class="eng-col">5. Well-Spoken Words</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Catūhi, bhikkhave, aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā; anavajjā ca ananuvajjā ca viññūnaṃ.</td>
+<td class="eng-col">   “monks, speech that has four factors is well spoken, not poorly spoken. It’s blameless and is not criticized by sensible people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamehi catūhi?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu subhāsitaṃyeva bhāsati no dubbhāsitaṃ, dhammaṃyeva bhāsati no adhammaṃ, piyaṃyeva bhāsati no appiyaṃ, saccaṃyeva bhāsati no alikaṃ.</td>
+<td class="eng-col">It’s when a monk speaks well, not poorly; they speak on the <a href="../../../tped/d/dhamma/index.html">☸Dharma</a>, not against the <a href="../../../tped/d/dhamma/index.html">☸Dharma</a>; they speak pleasantly, not unpleasantly; and they speak truthfully, not falsely.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imehi kho, bhikkhave, catūhi aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan”ti.</td>
+<td class="eng-col">Speech with these four factors is well spoken, not poorly spoken. It’s blameless and is not criticized by sensible people.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col">That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ vatvāna sugato athāparaṃ etadavoca satthā:</td>
+<td class="eng-col">Then the Holy One, the Teacher, went on to say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Subhāsitaṃ uttamamāhu santo,</td>
+<td class="eng-col"> “Good people say that well-spoken words are foremost;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammaṃ bhaṇe nādhammaṃ taṃ dutiyaṃ;</td>
+<td class="eng-col">second, speak on the <a href="../../../tped/d/dhamma/index.html">☸Dharma</a>, not against it;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Piyaṃ bhaṇe nāppiyaṃ taṃ tatiyaṃ,</td>
+<td class="eng-col">third, speak pleasantly, not unpleasantly;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saccaṃ bhaṇe nālikaṃ taṃ catutthan”ti.</td>
+<td class="eng-col">and fourth, speak truthfully, not falsely.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col"> Then Venerable Vaṅgīsa got up from his seat, arranged his robe over one shoulder, raised his joined palms toward the Buddha, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṭibhāti maṃ, bhagavā, paṭibhāti maṃ, sugatā”ti.</td>
+<td class="eng-col">“I feel inspired to speak, Blessed One! I feel inspired to speak, Holy One!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Paṭibhātu taṃ, vaṅgīsā”ti bhagavā avoca.</td>
+<td class="eng-col">“Then speak as you feel inspired,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso bhagavantaṃ sammukhā sāruppāhi gāthāhi abhitthavi:</td>
+<td class="eng-col">Then Vaṅgīsa extolled the Buddha in his presence with appropriate verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Tameva vācaṃ bhāseyya,</td>
+<td class="eng-col"> “Speak only such words</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yāyattānaṃ na tāpaye;</td>
+<td class="eng-col">as do not hurt yourself</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pare ca na vihiṃseyya,</td>
+<td class="eng-col">nor harm others;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sā ve vācā subhāsitā.</td>
+<td class="eng-col">such speech is truly well spoken.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Piyavācaṃva bhāseyya,</td>
+<td class="eng-col">  Speak only pleasing words,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā vācā paṭinanditā;</td>
+<td class="eng-col">words gladly welcomed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ anādāya pāpāni,</td>
+<td class="eng-col">Pleasing words are those</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paresaṃ bhāsate piyaṃ.</td>
+<td class="eng-col">that bring nothing bad on others.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saccaṃ ve amatā vācā,</td>
+<td class="eng-col"> Truth itself is the undying word:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">esa dhammo sanantano;</td>
+<td class="eng-col">this is an ancient Dharma.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sacce atthe ca dhamme ca,</td>
+<td class="eng-col">Good people say that the <a href="../../../tped/d/dhamma/index.html">☸Dharma</a> and its meaning</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āhu santo patiṭṭhitā.</td>
+<td class="eng-col">are grounded in the truth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yaṃ buddho bhāsate vācaṃ,</td>
+<td class="eng-col"> The words spoken by the Buddha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khemaṃ nibbānapattiyā;</td>
+<td class="eng-col">for realizing the sanctuary, nirvana,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dukkhassantakiriyāya,</td>
+<td class="eng-col">for making an end of suffering:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sā ve vācānamuttamā”ti.</td>
+<td class="eng-col">this really is the best kind of speech.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="8.6"></div> <div class="end-of-section" title="end of section [8.5 - SN 8.5 Subhāsita: Well-Spoken Words]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-fe213a7053" id="l24h-fe213a7053"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.6 Sāriputta: With Sāriputta</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Sāriputtasutta</td>
+<td class="eng-col">6. With Sāriputta</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā sāriputto sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">   At one time Venerable Sāriputta was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā sāriputto bhikkhū dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti poriyā vācāya vissaṭṭhāya anelagalāya atthassa viññāpaniyā.</td>
+<td class="eng-col">Now at that time Venerable Sāriputta was educating, encouraging, firing up, and inspiring the monks in the assembly hall with a Dhamma talk. His words were polished, clear, articulate, and expressed the meaning.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca bhikkhū aṭṭhiṃ katvā manasi katvā sabbacetasā samannāharitvā ohitasotā dhammaṃ suṇanti.</td>
+<td class="eng-col">And those monks were paying heed, paying attention, engaging wholeheartedly, and lending an ear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then Venerable Vaṅgīsa thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ kho āyasmā sāriputto bhikkhū dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti poriyā vācāya vissaṭṭhāya anelagalāya atthassa viññāpaniyā.</td>
+<td class="eng-col">“This Venerable Sāriputta is educating the monks. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca bhikkhū aṭṭhiṃ katvā manasi katvā sabbacetasā samannāharitvā ohitasotā dhammaṃ suṇanti.</td>
+<td class="eng-col">And those monks are paying heed, paying attention, engaging wholeheartedly, and lending an ear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ āyasmantaṃ sāriputtaṃ sammukhā sāruppāhi gāthāhi abhitthaveyyan”ti.</td>
+<td class="eng-col">Why don’t I extoll him in his presence with appropriate verses?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yenāyasmā sāriputto tenañjaliṃ paṇāmetvā āyasmantaṃ sāriputtaṃ etadavoca:</td>
+<td class="eng-col"> Then Venerable Vaṅgīsa got up from his seat, arranged his robe over one shoulder, raised his joined palms toward Sāriputta, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṭibhāti maṃ, āvuso sāriputta, paṭibhāti maṃ, āvuso sāriputtā”ti.</td>
+<td class="eng-col">“I feel inspired to speak, Reverend Sāriputta! I feel inspired to speak, Reverend Sāriputta!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Paṭibhātu taṃ, āvuso vaṅgīsā”ti.</td>
+<td class="eng-col">“Then speak as you feel inspired,” said Sāriputta.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso āyasmantaṃ sāriputtaṃ sammukhā sāruppāhi gāthāhi abhitthavi:</td>
+<td class="eng-col">Then Vaṅgīsa extolled Sāriputta in his presence with appropriate verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Gambhīrapañño medhāvī,</td>
+<td class="eng-col"> “Deep in wisdom, intelligent,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">maggāmaggassa kovido;</td>
+<td class="eng-col">expert in the variety of paths;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāriputto mahāpañño,</td>
+<td class="eng-col">Sāriputta, so greatly wise,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammaṃ deseti bhikkhunaṃ.</td>
+<td class="eng-col">teaches Dhamma to the monks.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃkhittenapi deseti,</td>
+<td class="eng-col">  He teaches in brief,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vitthārenapi bhāsati;</td>
+<td class="eng-col">or he speaks at length.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāḷikāyiva nigghoso,</td>
+<td class="eng-col">His call, like a myna bird,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṭibhānaṃ udīrayi.</td>
+<td class="eng-col">overflows with inspiration.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tassa taṃ desayantassa,</td>
+<td class="eng-col"> While he teaches</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suṇanti madhuraṃ giraṃ;</td>
+<td class="eng-col">the monks listen to his sweet voice,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sarena rajanīyena,</td>
+<td class="eng-col">sounding attractive,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">savanīyena vaggunā;</td>
+<td class="eng-col">clear and graceful.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Udaggacittā muditā,</td>
+<td class="eng-col">They listen joyfully,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sotaṃ odhenti bhikkhavo”ti.</td>
+<td class="eng-col">their hearts uplifted.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="8.7"></div> <div class="end-of-section" title="end of section [8.6 - SN 8.6 Sāriputta: With Sāriputta]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c03f1b217f" id="l24h-c03f1b217f"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.7 Pavāraṇā: The Invitation to Admonish</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Pavāraṇāsutta</td>
+<td class="eng-col">7. The Invitation to Admonish</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati pubbārāme migāramātupāsāde mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi sabbeheva arahantehi.</td>
+<td class="eng-col">  At one time the Buddha was staying near Sāvatthī in the Eastern Monastery, the stilt longhouse of Migāra’s mother, together with a large Saṅgha of around five hundred monks, all of whom were perfected ones.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena bhagavā tadahuposathe pannarase pavāraṇāya bhikkhusaṅghaparivuto abbhokāse nisinno hoti.</td>
+<td class="eng-col">Now, at that time it was the sabbath—the full moon on the fifteenth day—and the Buddha was sitting in the open surrounded by the Saṅgha of monks for the invitation to admonish.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā tuṇhībhūtaṃ bhikkhusaṅghaṃ anuviloketvā bhikkhū āmantesi:</td>
+<td class="eng-col">Then the Buddha looked around the Saṅgha of monks, who were so very silent. He addressed them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“handa dāni, bhikkhave, pavāremi vo.</td>
+<td class="eng-col">“Come now, monks, I invite you all:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca me kiñci garahatha kāyikaṃ vā vācasikaṃ vā”ti.</td>
+<td class="eng-col">Is there anything I’ve done by way of body or speech that you would criticize?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, āyasmā sāriputto uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  When he had spoken, Venerable Sāriputta got up from his seat, arranged his robe over one shoulder, raised his joined palms toward the Buddha, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“na kho mayaṃ, bhante, bhagavato kiñci garahāma kāyikaṃ vā vācasikaṃ vā.</td>
+<td class="eng-col">“There is nothing, sir, that you’ve done by way of body or speech that we would criticize.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā hi, bhante, anuppannassa maggassa uppādetā, asañjātassa maggassa sañjanetā, anakkhātassa maggassa akkhātā, maggaññū maggavidū maggakovido.</td>
+<td class="eng-col">For the Blessed One is the one who gave rise to the unarisen path, who gave birth to the unborn path, who explained the unexplained path. He is the knower of the path, the discoverer of the path, the expert on the path.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Maggānugā ca, bhante, etarahi sāvakā viharanti pacchā samannāgatā;</td>
+<td class="eng-col">And now the disciples live following the path; they acquire it later.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ahañca kho, bhante, bhagavantaṃ pavāremi.</td>
+<td class="eng-col">And sir, I invite the Blessed One.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca me bhagavā kiñci garahati kāyikaṃ vā vācasikaṃ vā”ti.</td>
+<td class="eng-col">Is there anything I’ve done by way of body or speech that you would criticize?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na khvāhaṃ te, sāriputta, kiñci garahāmi kāyikaṃ vā vācasikaṃ vā.</td>
+<td class="eng-col">  “There is nothing, Sāriputta, that you’ve done by way of body or speech that I would criticize.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṇḍito tvaṃ, sāriputta, mahāpañño tvaṃ, sāriputta, puthupañño tvaṃ, sāriputta, hāsapañño tvaṃ, sāriputta, javanapañño tvaṃ, sāriputta, tikkhapañño tvaṃ, sāriputta, nibbedhikapañño tvaṃ, sāriputta.</td>
+<td class="eng-col">Sāriputta, you are astute. You have great wisdom, widespread wisdom, laughing wisdom, swift wisdom, sharp wisdom, penetrating wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, sāriputta, rañño cakkavattissa jeṭṭhaputto pitarā pavattitaṃ cakkaṃ sammadeva anuppavatteti;</td>
+<td class="eng-col">A wheel-turning monarch’s oldest son rightly keeps wielding the power set in motion by his father.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho tvaṃ, sāriputta, mayā anuttaraṃ dhammacakkaṃ pavattitaṃ sammadeva anuppavattesī”ti.</td>
+<td class="eng-col">In the same way, Sāriputta rightly keeps rolling the supreme Wheel of Dhamma that was rolled forth by me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“No ce kira me, bhante, bhagavā kiñci garahati kāyikaṃ vā vācasikaṃ vā.</td>
+<td class="eng-col"> “Since it seems I have done nothing worthy of the Blessed One’s criticism,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesaṃ pana, bhante, bhagavā pañcannaṃ bhikkhusatānaṃ na kiñci garahati kāyikaṃ vā vācasikaṃ vā”ti.</td>
+<td class="eng-col">is there anything these five hundred monks have done by way of body or speech that you would criticize?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Imesampi khvāhaṃ, sāriputta, pañcannaṃ bhikkhusatānaṃ na kiñci garahāmi kāyikaṃ vā vācasikaṃ vā.</td>
+<td class="eng-col">“There is nothing, Sāriputta, that these five hundred monks have done by way of body or speech that I would criticize.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesañhi, sāriputta, pañcannaṃ bhikkhusatānaṃ saṭṭhi bhikkhū tevijjā, saṭṭhi bhikkhū chaḷabhiññā, saṭṭhi bhikkhū ubhatobhāgavimuttā, atha itare paññāvimuttā”ti.</td>
+<td class="eng-col">For of these five hundred monks, sixty have the three knowledges, sixty have the six direct knowledges, sixty are freed both ways, and the rest are freed by wisdom.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  Then Venerable Vaṅgīsa got up from his seat, arranged his robe over one shoulder, raised his joined palms toward the Buddha, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṭibhāti maṃ, bhagavā, paṭibhāti maṃ, sugatā”ti.</td>
+<td class="eng-col">“I feel inspired to speak, Blessed One! I feel inspired to speak, Holy One!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Paṭibhātu taṃ, vaṅgīsā”ti bhagavā avoca.</td>
+<td class="eng-col">“Then speak as you feel inspired,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso bhagavantaṃ sammukhā sāruppāhi gāthāhi abhitthavi:</td>
+<td class="eng-col">Then Vaṅgīsa extolled the Buddha in his presence with appropriate verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Ajja pannarase visuddhiyā,</td>
+<td class="eng-col"> “Today, on the fifteenth day uposatha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhikkhū pañcasatā samāgatā;</td>
+<td class="eng-col">five hundred monks have gathered together to purify their precepts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyojanabandhanacchidā,</td>
+<td class="eng-col">These untroubled sages have cut off their fetters and bonds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anīghā khīṇapunabbhavā isī.</td>
+<td class="eng-col">they will not be reborn again into any state of existence.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cakkavattī yathā rājā,</td>
+<td class="eng-col">  Just as a wheel-turning monarch</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">amaccaparivārito;</td>
+<td class="eng-col">surrounded by ministers</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samantā anupariyeti,</td>
+<td class="eng-col">travels all around this</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāgarantaṃ mahiṃ imaṃ.</td>
+<td class="eng-col">land that’s girt by sea.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vijitasaṅgāmaṃ,</td>
+<td class="eng-col"> So disciples with the three knowledges,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">satthavāhaṃ anuttaraṃ;</td>
+<td class="eng-col">destroyers of death,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvakā payirupāsanti,</td>
+<td class="eng-col">revere the winner of the battle,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tevijjā maccuhāyino.</td>
+<td class="eng-col">the unsurpassed caravan leader.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sabbe bhagavato puttā,</td>
+<td class="eng-col">  All are sons of the Blessed One—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">palāpettha na vijjati;</td>
+<td class="eng-col">there is no rubbish here.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṇhāsallassa hantāraṃ,</td>
+<td class="eng-col">I bow to the Kinsman of the Sun,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vande ādiccabandhunan”ti.</td>
+<td class="eng-col">destroyer of the dart of craving.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="8.8"></div> <div class="end-of-section" title="end of section [8.7 - SN 8.7 Pavāraṇā: The Invitation to Admonish]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b71355cfbf" id="l24h-b71355cfbf"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.8 Parosahassa: Over a Thousand</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Parosahassasutta</td>
+<td class="eng-col">8. Over a Thousand</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme mahatā bhikkhusaṅghena saddhiṃ aḍḍhatelasehi bhikkhusatehi.</td>
+<td class="eng-col"> At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery, together with a large Saṅgha of 1,250 monks.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti.</td>
+<td class="eng-col">Now at that time the Buddha was educating, encouraging, firing up, and inspiring the monks with a Dhamma talk about nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca bhikkhū aṭṭhiṃ katvā manasi katvā sabbacetasā samannāharitvā ohitasotā dhammaṃ suṇanti.</td>
+<td class="eng-col">And those monks were paying heed, paying attention, engaging wholeheartedly, and lending an ear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then Venerable Vaṅgīsa thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ kho bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti.</td>
+<td class="eng-col">“The Buddha is educating, encouraging, firing up, and inspiring the monks with a Dhamma talk about nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te ca bhikkhū aṭṭhiṃ katvā manasi katvā sabbacetasā samannāharitvā ohitasotā dhammaṃ suṇanti.</td>
+<td class="eng-col">And those monks are paying heed, paying attention, engaging wholeheartedly, and lending an ear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ bhagavantaṃ sammukhā sāruppāhi gāthāhi abhitthaveyyan”ti.</td>
+<td class="eng-col">Why don’t I extoll him in his presence with appropriate verses?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col"> Then Venerable Vaṅgīsa got up from his seat, arranged his robe over one shoulder, raised his joined palms toward the Buddha, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṭibhāti maṃ, bhagavā, paṭibhāti maṃ, sugatā”ti.</td>
+<td class="eng-col">“I feel inspired to speak, Blessed One! I feel inspired to speak, Holy One!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Paṭibhātu taṃ, vaṅgīsā”ti bhagavā avoca.</td>
+<td class="eng-col">“Then speak as you feel inspired,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso bhagavantaṃ sammukhā sāruppāhi gāthāhi abhitthavi:</td>
+<td class="eng-col">Then Vaṅgīsa extolled the Buddha in his presence with appropriate verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Parosahassaṃ bhikkhūnaṃ,</td>
+<td class="eng-col">  “Over a thousand monks</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sugataṃ payirupāsati;</td>
+<td class="eng-col">revere the Holy One</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Desentaṃ virajaṃ dhammaṃ,</td>
+<td class="eng-col">as he teaches the immaculate Dhamma,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbānaṃ akutobhayaṃ.</td>
+<td class="eng-col">nirvana, fearing nothing from any quarter.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Suṇanti dhammaṃ vimalaṃ,</td>
+<td class="eng-col"> They listen to the stainless Dhamma</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammāsambuddhadesitaṃ;</td>
+<td class="eng-col">taught by the fully awakened Buddha;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sobhati vata sambuddho,</td>
+<td class="eng-col">the Buddha is so brilliant,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhikkhusaṅghapurakkhato.</td>
+<td class="eng-col">at the forefront of the monk Saṅgha,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nāganāmosi bhagavā,</td>
+<td class="eng-col"> Blessed One, your name is ‘Giant’,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">isīnaṃ isisattamo;</td>
+<td class="eng-col">seventh of the sages.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahāmeghova hutvāna,</td>
+<td class="eng-col">You are like a great cloud</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāvake abhivassati.</td>
+<td class="eng-col">that rains on your disciples.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Divāvihārā nikkhamma,</td>
+<td class="eng-col">  I’ve emerged from my day’s meditation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">satthudassanakamyatā;</td>
+<td class="eng-col">out of desire to see the teacher.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvako te mahāvīra,</td>
+<td class="eng-col">Great hero, your disciple Vaṅgīsa</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāde vandati vaṅgiso”ti.</td>
+<td class="eng-col">bows at your feet.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<i><small>(verse️ end)</small></i><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu te, vaṅgīsa, imā gāthāyo pubbe parivitakkitā, udāhu ṭhānasova taṃ paṭibhantī”ti?</td>
+<td class="eng-col">  “Vaṅgīsa, had you previously composed these verses, or did they spontaneously occur to you in the moment?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho me, bhante, imā gāthāyo pubbe parivitakkitā, atha kho ṭhānasova maṃ paṭibhantī”ti.</td>
+<td class="eng-col">“They spontaneously occurred to me in the moment, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi taṃ, vaṅgīsa, bhiyyoso mattāya pubbe aparivitakkitā gāthāyo paṭibhantū”ti.</td>
+<td class="eng-col">“Well then, Vaṅgīsa, speak some more spontaneously inspired verses.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”ti kho āyasmā vaṅgīso bhagavato paṭissutvā bhiyyoso mattāya bhagavantaṃ pubbe aparivitakkitāhi gāthāhi abhitthavi:</td>
+<td class="eng-col">“Yes, sir,” replied Vaṅgīsa. Then he extolled the Buddha with some more spontaneously inspired verses, not previously composed:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Ummaggapathaṃ mārassa abhibhuyya,</td>
+<td class="eng-col"> “Having overcome Māra’s devious path,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Carasi pabhijja khilāni;</td>
+<td class="eng-col">you wander with hard-heartedness dissolved.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ passatha bandhapamuñcakaraṃ,</td>
+<td class="eng-col">See him, the liberator from bonds, unattached,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asitaṃ bhāgaso pavibhajaṃ.</td>
+<td class="eng-col">analyzing the <a href="../../../tped/d/dhamma/index.html">☸Dharma</a>.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Oghassa nittharaṇatthaṃ,</td>
+<td class="eng-col"> He has explained in many ways</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anekavihitaṃ maggaṃ akkhāsi;</td>
+<td class="eng-col">the path to cross the flood.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiñce amate akkhāte,</td>
+<td class="eng-col">The seers of Dhamma stand unfaltering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammaddasā ṭhitā asaṃhīrā.</td>
+<td class="eng-col">in the deathless you’ve explained.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pajjotakaro ativijjha,</td>
+<td class="eng-col">  The bringer of light who has pierced the truth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbaṭṭhitīnaṃ atikkamamaddasa;</td>
+<td class="eng-col">you’ve seen what lies beyond all states of rebirth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ñatvā ca sacchikatvā ca,</td>
+<td class="eng-col">When you saw and realized this for yourself,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aggaṃ so desayi dasaddhānaṃ.</td>
+<td class="eng-col">you taught it first to the group of five.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ sudesite dhamme,</td>
+<td class="eng-col"> When the Dhamma has been so well taught,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko pamādo vijānataṃ dhammaṃ;</td>
+<td class="eng-col">how could those who know it be negligent?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā hi tassa bhagavato sāsane,</td>
+<td class="eng-col">So being assiduous, we should always respectfully train</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appamatto sadā namassamanusikkhe”ti.</td>
+<td class="eng-col">in the Buddha’s <a href="../../../tped/d/dhamma/index.html">☸Dharma</a>.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="8.9"></div> <div class="end-of-section" title="end of section [8.8 - SN 8.8 Parosahassa: Over a Thousand]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-0ba51f08ac" id="l24h-0ba51f08ac"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.9 Koṇḍañña: With Koṇḍañña</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Koṇḍaññasutta</td>
+<td class="eng-col">9. With Koṇḍañña</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.</td>
+<td class="eng-col">   At one time the Buddha was staying near Rājagaha, in the Bamboo Grove, the squirrels’ feeding ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā aññāsikoṇḍañño sucirasseva yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato pādesu sirasā nipatitvā bhagavato pādāni mukhena ca paricumbati, pāṇīhi ca parisambāhati, nāmañca sāveti:</td>
+<td class="eng-col">Then Venerable Koṇḍañña Who Understood approached the Buddha after a very long absence. He bowed with his head to the Buddha’s feet, caressing them and covering them with kisses, and pronounced his name:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“koṇḍaññohaṃ, bhagavā, koṇḍaññohaṃ, sugatā”ti.</td>
+<td class="eng-col">“I am Koṇḍañña, Blessed One! I am Koṇḍañña, Holy One!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then Venerable Vaṅgīsa thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ kho āyasmā aññāsikoṇḍañño sucirasseva yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato pādesu sirasā nipatitvā bhagavato pādāni mukhena ca paricumbati, pāṇīhi ca parisambāhati, nāmañca sāveti:</td>
+<td class="eng-col">“This Venerable Koṇḍañña Who Understood has approached the Buddha after a very long absence. He bowed with his head to the Buddha’s feet, caressing them and covering them with kisses, and pronounced his name:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘koṇḍaññohaṃ, bhagavā, koṇḍaññohaṃ, sugatā’ti.</td>
+<td class="eng-col">‘I am Koṇḍañña, Blessed One! I am Koṇḍañña, Holy One!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ āyasmantaṃ aññāsikoṇḍaññaṃ bhagavato sammukhā sāruppāhi gāthāhi abhitthaveyyan”ti.</td>
+<td class="eng-col">Why don’t I extoll him in the Buddha’s presence with appropriate verses?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col"> Then Venerable Vaṅgīsa got up from his seat, arranged his robe over one shoulder, raised his joined palms toward the Buddha, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṭibhāti maṃ, bhagavā, paṭibhāti maṃ, sugatā”ti.</td>
+<td class="eng-col">“I feel inspired to speak, Blessed One! I feel inspired to speak, Holy One!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Paṭibhātu taṃ, vaṅgīsā”ti bhagavā avoca.</td>
+<td class="eng-col">“Then speak as you feel inspired,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso āyasmantaṃ aññāsikoṇḍaññaṃ bhagavato sammukhā sāruppāhi gāthāhi abhitthavi:</td>
+<td class="eng-col">Then Vaṅgīsa extolled Koṇḍañña in the Buddha’s presence with appropriate verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Buddhānubuddho so thero,</td>
+<td class="eng-col"> “The senior monk who was awakened after the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">koṇḍañño tibbanikkamo;</td>
+<td class="eng-col">Koṇḍañña, is ardently energetic.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lābhī sukhavihārānaṃ,</td>
+<td class="eng-col">He regularly gains pleasureful meditative states,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vivekānaṃ abhiṇhaso.</td>
+<td class="eng-col">and the three kinds of seclusion.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yaṃ sāvakena pattabbaṃ,</td>
+<td class="eng-col">  Whatever can be attained by a disciple</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">satthusāsanakārinā;</td>
+<td class="eng-col">who does the Teacher’s bidding,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbassa taṃ anuppattaṃ,</td>
+<td class="eng-col">he has attained it all,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appamattassa sikkhato.</td>
+<td class="eng-col">through assiduously training himself.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mahānubhāvo tevijjo,</td>
+<td class="eng-col"> With great power and the three knowledges,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cetopariyāyakovido;</td>
+<td class="eng-col">expert in comprehending the minds of others,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Koṇḍañño buddhadāyādo,</td>
+<td class="eng-col">Koṇḍañña, the heir to the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāde vandati satthuno”ti.</td>
+<td class="eng-col">bows at the teacher’s feet.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="8.10" id="8.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.10 Moggallāna: With Moggallāna</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Moggallānasutta</td>
+<td class="eng-col">10. With Moggallāna</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā rājagahe viharati isigilipasse kāḷasilāyaṃ mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi sabbeheva arahantehi.</td>
+<td class="eng-col"> At one time the Buddha was staying on the slopes of Isigili at the Black Rock, together with a large Saṅgha of around five hundred monks, all of whom were perfected ones.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ sudaṃ āyasmā mahāmoggallāno cetasā cittaṃ samannesati vippamuttaṃ nirupadhiṃ.</td>
+<td class="eng-col">Thereupon, with his mind, Venerable Mahāmoggallāna checked to see whose mind was liberated and free of attachments.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then Venerable Vaṅgīsa thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ kho bhagavā rājagahe viharati isigilipasse kāḷasilāyaṃ mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi sabbeheva arahantehi.</td>
+<td class="eng-col">“The Buddha is staying on the slopes of Isigili … with five hundred perfected ones.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ sudaṃ āyasmā mahāmoggallāno cetasā cittaṃ samannesati vippamuttaṃ nirupadhiṃ.</td>
+<td class="eng-col">Mahāmoggallāna is checking to see whose mind is liberated and free of attachments.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ āyasmantaṃ mahāmoggallānaṃ bhagavato sammukhā sāruppāhi gāthāhi abhitthaveyyan”ti.</td>
+<td class="eng-col">Why don’t I extoll him in the Buddha’s presence with appropriate verses?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col">   Then Venerable Vaṅgīsa got up from his seat, arranged his robe over one shoulder, raised his joined palms toward the Buddha, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṭibhāti maṃ, bhagavā, paṭibhāti maṃ, sugatā”ti.</td>
+<td class="eng-col">“I feel inspired to speak, Blessed One! I feel inspired to speak, Holy One!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Paṭibhātu taṃ, vaṅgīsā”ti bhagavā avoca.</td>
+<td class="eng-col">“Then speak as you feel inspired,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso āyasmantaṃ mahāmoggallānaṃ bhagavato sammukhā sāruppāhi gāthāhi abhitthavi:</td>
+<td class="eng-col">Then Vaṅgīsa extolled Mahāmoggallāna in his presence with appropriate verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Nagassa passe āsīnaṃ,</td>
+<td class="eng-col"> “As the sage, who has gone beyond suffering,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">muniṃ dukkhassa pāraguṃ;</td>
+<td class="eng-col">sits upon the mountain slope,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvakā payirupāsanti,</td>
+<td class="eng-col">he is revered by disciples with the three knowledges,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tevijjā maccuhāyino.</td>
+<td class="eng-col">destroyers of death.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te cetasā anupariyeti,</td>
+<td class="eng-col"> Moggallāna, of great psychic power,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Moggallāno mahiddhiko;</td>
+<td class="eng-col">comprehends with his mind,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cittaṃ nesaṃ samannesaṃ,</td>
+<td class="eng-col">scrutinizing their minds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vippamuttaṃ nirūpadhiṃ.</td>
+<td class="eng-col">liberated, without attachments.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ sabbaṅgasampannaṃ,</td>
+<td class="eng-col"> So they revere Gotama,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Muniṃ dukkhassa pāraguṃ;</td>
+<td class="eng-col">the sage gone beyond suffering,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anekākārasampannaṃ,</td>
+<td class="eng-col">who is endowed with all path factors,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Payirupāsanti gotaman”ti.</td>
+<td class="eng-col">and with a multitude of attributes.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="8.11" id="8.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.11 Gaggarā: At Gaggarā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Gaggarāsutta</td>
+<td class="eng-col">11. At Gaggarā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā campāyaṃ viharati gaggarāya pokkharaṇiyā tīre mahatā bhikkhusaṃghena saddhiṃ pañcamattehi bhikkhusatehi sattahi ca upāsakasatehi sattahi ca upāsikāsatehi anekehi ca devatāsahassehi.</td>
+<td class="eng-col">  At one time the Buddha was staying near Campā on the banks of the Gaggarā Lotus Pond, together with a large Saṅgha of around five hundred monks, seven hundred male and seven hundred female lay followers, and many thousands of deities.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāssudaṃ bhagavā atirocati vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col">But the Buddha outshone them all in beauty and glory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato vaṅgīsassa etadahosi:</td>
+<td class="eng-col">Then Venerable Vaṅgīsa thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ayaṃ kho bhagavā campāyaṃ viharati gaggarāya pokkharaṇiyā tīre mahatā bhikkhusaṃghena saddhiṃ pañcamattehi bhikkhusatehi sattahi ca upāsakasatehi sattahi ca upāsikāsatehi anekehi ca devatāsahassehi.</td>
+<td class="eng-col">“The Buddha is staying near Campā on the banks of the Gaggarā Lotus Pond, together with a large Saṅgha of around five hundred monks, seven hundred male and seven hundred female lay followers, and many thousands of deities.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tyāssudaṃ bhagavā atirocati vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col">And he outshines them all in beauty and glory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ bhagavantaṃ sammukhā sāruppāya gāthāya abhitthaveyyan”ti.</td>
+<td class="eng-col">Why don’t I extoll him in his presence with appropriate verses?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col"> Then Venerable Vaṅgīsa got up from his seat, arranged his robe over one shoulder, raised his joined palms toward the Buddha, and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“paṭibhāti maṃ, bhagavā, paṭibhāti maṃ, sugatā”ti.</td>
+<td class="eng-col">“I feel inspired to speak, Blessed One! I feel inspired to speak, Holy One!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Paṭibhātu taṃ, vaṅgīsā”ti bhagavā avoca.</td>
+<td class="eng-col">“Then speak as you feel inspired,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā vaṅgīso bhagavantaṃ sammukhā sāruppāya gāthāya abhitthavi:</td>
+<td class="eng-col">Then Vaṅgīsa extolled the Buddha in his presence with appropriate verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Cando yathā vigatavalāhake nabhe,</td>
+<td class="eng-col">  “Like the moon on a cloudless night,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Virocati vigatamalova bhāṇumā;</td>
+<td class="eng-col">like the shining stainless sun,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evampi aṅgīrasa tvaṃ mahāmuni,</td>
+<td class="eng-col">so too Aṅgīrasa, O great sage,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atirocasi yasasā sabbalokan”ti.</td>
+<td class="eng-col">your glory outshines the entire world.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="8.12" id="8.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 8.12 Vaṅgīsa: With Vaṅgīsa</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Vaṅgīsasutta</td>
+<td class="eng-col">12. With Vaṅgīsa</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā vaṅgīso sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">  At one time Venerable Vaṅgīsa was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena āyasmā vaṅgīso aciraarahattappatto hutvā vimuttisukhaṃ paṭisaṃvedī tāyaṃ velāyaṃ imā gāthāyo abhāsi:</td>
+<td class="eng-col">Now at that time Vaṅgīsa had recently attained perfection. While experiencing the pleasure of freedom, on that occasion he recited these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<i><small>(verse️)</small></i><br/>
+<table>
+<tr>
+<td class="pali-col">“Kāveyyamattā vicarimha pubbe,</td>
+<td class="eng-col"> “We used to wander, drunk on poetry,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gāmā gāmaṃ purā puraṃ;</td>
+<td class="eng-col">village to village, town to town.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Athaddasāma sambuddhaṃ,</td>
+<td class="eng-col">Then we saw the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saddhā no upapajjatha.</td>
+<td class="eng-col">and faith arose in us.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So me dhammamadesesi,</td>
+<td class="eng-col"> He taught me Dhamma:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khandhāyatanadhātuyo;</td>
+<td class="eng-col">the aggregates, sense fields, and elements.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassāhaṃ dhammaṃ sutvāna,</td>
+<td class="eng-col">When I heard his <a href="../../../tped/d/dhamma/index.html">☸Dharma</a></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbajiṃ anagāriyaṃ.</td>
+<td class="eng-col">I went forth to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bahunnaṃ vata atthāya,</td>
+<td class="eng-col">  It has truly been for the benefit of many</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bodhiṃ ajjhagamā muni;</td>
+<td class="eng-col">that the sage achieved awakening—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhikkhūnaṃ bhikkhunīnañca,</td>
+<td class="eng-col">for the monks and for the nuns</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye niyāmagataddasā.</td>
+<td class="eng-col">who see that they’ve reached certainty.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Svāgataṃ vata me āsi,</td>
+<td class="eng-col"> It was so welcome for me</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mama buddhassa santike;</td>
+<td class="eng-col">to be in the presence of the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tisso vijjā anuppattā,</td>
+<td class="eng-col">I’ve attained the three knowledges,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kataṃ buddhassa sāsanaṃ.</td>
+<td class="eng-col">I’ve done what the Buddha taught.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pubbenivāsaṃ jānāmi,</td>
+<td class="eng-col"> I know my past lives,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dibbacakkhuṃ visodhitaṃ;</td>
+<td class="eng-col">my clairvoyance is purified,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tevijjo iddhipattomhi,</td>
+<td class="eng-col">I am master of three knowledges and attained in psychic power,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cetopariyāyakovido”ti.</td>
+<td class="eng-col">and I’m expert in comprehending the minds of others.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Vaṅgīsasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses with Vaṅgīsa are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [8..1.. - SN 8 vagga 1 Vaṅgīsa: With Vaṅgīsa]"><small><i>end of section [8..1.. - SN 8 vagga 1 Vaṅgīsa: With Vaṅgīsa]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

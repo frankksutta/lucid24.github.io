@@ -1,0 +1,3876 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+   <title>Raft</title>
+
+   <meta charset="UTF-8">
+
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!-- CSS and theme system will be automatically added by Python script -->
+
+   <style>
+
+    body { 
+
+        font-family: "Lato", sans-serif; margin: 0; 
+
+        background-color: var(--main-bg); color: var(--main-text);
+
+    }
+
+    
+
+	/* ADD THIS - Offset for sticky navbar when jumping to anchors */
+
+	html {
+
+		scroll-padding-top: 60px; /* Adjust this value to match your sticky navbar height + spacing */
+
+	}
+
+	
+
+    /* Language-specific text styling */
+
+    .pali-text { color: var(--pali-text); }
+
+    .english-text { color: var(--english-text); }
+
+    .chinese-text { color: var(--chinese-text); }
+
+
+
+    /* Table column styling for 4 columns */
+
+    .pali-col { 
+
+        color: var(--pali-text, #8B4513); 
+
+        font-style: italic;
+
+    }
+
+    .eng-col { 
+
+        color: var(--english-text, #000080); 
+
+    }
+
+    .markup-col {
+
+        color: var(--markup-text, #666);
+
+        font-family: monospace;
+
+        font-size: 0.9em;
+
+    }
+
+    .chinese-col { 
+
+        color: var(--chinese-text, #8B0000); 
+
+        font-family: "Microsoft YaHei", "SimSun", serif;
+
+    }
+
+
+
+    /* Language visibility controls for 4 columns */
+
+    body.hide-english .english-text, body.hide-english .eng-col { display: none; }
+
+    body.hide-pali .pali-text, body.hide-pali .pali-col { display: none; }
+
+    body.hide-markup .markup-col { display: none; }
+
+    body.hide-chinese .chinese-text, body.hide-chinese .chinese-col { display: none; }
+
+
+
+    /* Table styling - clean borderless design */
+
+    table { 
+
+        border-collapse: collapse; 
+
+        width: 100%; 
+
+        margin: 20px 0;
+
+    }
+
+    
+
+    td, th { 
+
+        border: none; /* Remove ugly borders */
+
+        text-align: left; 
+
+        padding: 4px 8px; /* Reduced padding - 4px vertical, 8px horizontal */
+
+        vertical-align: top;
+
+    }
+
+    
+
+    th {
+
+        background-color: var(--header-bg, #e8e8e8);
+
+        font-weight: bold;
+
+        position: sticky;
+
+        top: 0;
+
+        z-index: 10;
+
+    }
+
+    
+
+    /* Row styling - 4px spacing between rows */
+
+    tr {
+
+        margin-bottom: 4px; /* Space between rows */
+
+    }
+
+    
+
+    tr:hover {
+
+        background-color: var(--hover-bg, rgba(0,0,0,0.05));
+
+    }
+
+    
+
+    /* Remove alternating row colors since no borders - cleaner look */
+
+    /* tr:nth-child(even) {
+
+        background-color: var(--alt-row-bg, rgba(0,0,0,0.02));
+
+    } */
+
+
+
+    div.sticky { 
+
+        position: -webkit-sticky; position: sticky; top: 0; 
+
+        background-color: var(--header-bg); color: var(--header-text);
+
+        padding: 2px 8px; font-size: 18px; z-index: 999; 
+
+        transition: margin-left .3s; /* Add transition for smooth movement */
+
+        backdrop-filter: blur(8px); /* Modern blur effect behind the bar */
+
+        background: rgba(255, 255, 255, 0.85); /* 85% opacity white background */
+
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1); /* Subtle border */
+
+    }
+
+    
+
+    /* Dark theme support for sticky nav */
+
+    [data-theme*="dark"] div.sticky,
+
+    [data-theme="tokyo-storm"] div.sticky,
+
+    [data-theme="catppuccin-mocha"] div.sticky {
+
+        background: rgba(30, 30, 30, 0.85); /* 85% opacity dark background */
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    }
+
+    .sidebar { 
+
+        height: 100%; width: 0; position: fixed; z-index: 1001; top: 0; left: 0; 
+
+        background-color: var(--sidebar-bg); color: var(--sidebar-text);
+
+        overflow-y: auto; transition: 0.3s; padding-top: 0; 
+
+    }
+
+    .sidebar-nav { 
+
+        position: -webkit-sticky; position: sticky; top: 0; 
+
+        background-color: #333; 
+
+        padding: 8px 10px; box-sizing: border-box; text-align: right; z-index: 10; 
+
+    }
+
+    .sidebar-nav-btn, .settings-btn { 
+
+        background: var(--button-bg); border: 1px solid var(--button-border); color: var(--button-text); 
+
+        font-size: 1.1em; cursor: pointer; margin-left: 8px; vertical-align: middle;
+
+    }
+
+    .openbtn { font-size: 20px; cursor: pointer; background-color: var(--sidebar-bg); color: var(--sidebar-text); padding: 10px 15px; border: none; }
+
+    .openbtn:hover { background-color: var(--button-bg); }
+
+    a { color: var(--link-color); text-decoration: none; }
+
+    a:hover { color: var(--link-hover); text-decoration: underline; }
+
+    a:visited { color: var(--link-visited); }
+
+    #main { transition: margin-left .3s; padding: 16px; }
+
+    
+
+    /* FIXED COLLAPSIBLE HEADER STYLING */
+
+    .collapsible-header, .samyutta-header, .sutta-group-header { 
+
+        padding-top: 2.0px; padding-bottom: 2.0px; padding-right: 8px;
+
+        text-decoration: none; display: block; cursor: pointer; text-align: left; 
+
+        background-color: var(--sidebar-bg); color: var(--sidebar-text);
+
+        border: none; width: 100%; 
+
+        position: relative; /* ADDED for arrow positioning */
+
+        transition: background-color 0.3s; /* ADDED for smooth hover */
+
+    }
+
+    .collapsible-header { font-size: 20px; font-weight: bold; color: #f1f1f1; padding-left: 32px; }
+
+    .samyutta-header { font-size: 18px; color: #ccc; padding-left: 40px; }
+
+    .sutta-group-header { font-size: 16px; color: #a0a0a0; padding-left: 48px; }
+
+    
+
+    /* FIXED HOVER AND ACTIVE STATES */
+
+    .collapsible-header:hover,
+
+    .collapsible-header.active {
+
+        background-color: #555; /* Darker on hover/active */
+
+    }
+
+    
+
+    /* FIXED ARROW INDICATORS */
+
+    .collapsible-header::after {
+
+        content: "▶"; /* Right arrow */
+
+        position: absolute;
+
+        right: 16px;
+
+        transition: transform 0.3s;
+
+        font-size: 14px;
+
+        font-weight: bold;
+
+    }
+
+    
+
+    .collapsible-header.active::after {
+
+        transform: rotate(90deg); /* Down arrow when active */
+
+    }
+
+    
+
+    .sutta-list a { 
+
+        display: block; padding-top: 2.0px; padding-bottom: 2.0px;
+
+        padding-right: 8px; padding-left: 56px;
+
+        color: #ddd; text-decoration: none; font-size: 15px; 
+
+    }
+
+    .sutta-list a:hover { background-color: #333; }
+
+    
+
+    /* FIXED COLLAPSIBLE CONTENT */
+
+    .collapsible-content, .samyutta-content { 
+
+        display: none; 
+
+        background-color: var(--sidebar-bg); 
+
+        overflow: visible; 
+
+    }
+
+    
+
+    /* ACTIVE STATE FOR CONTENT */
+
+    .collapsible-content.active {
+
+        display: block;
+
+    }
+
+    
+
+    /* SUTTA LIST SHOULD ALWAYS BE VISIBLE WHEN PARENT IS ACTIVE */
+
+    .sutta-list {
+
+        display: block; /* Always visible when parent .collapsible-content is shown */
+
+        background-color: var(--sidebar-bg); 
+
+        overflow: visible;
+
+        padding: 0;
+
+    }
+
+    
+
+    .menu-container { position: relative; display: inline-block; vertical-align: middle; }
+
+    .menu-button { font-size: 1em; cursor: pointer; background-color: transparent; border: none; padding: 0 10px; vertical-align: middle; }
+
+    .menu-button:hover { background-color: #ddd; }
+
+    .menu-content { 
+
+        display: none; position: absolute; right: 0; 
+
+        background-color: #f9f9f9; min-width: 180px; 
+
+        max-height: 70vh; overflow-y: auto;
+
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); 
+
+        z-index: 1002; border-radius: 4px;
+
+        scrollbar-width: thin;
+
+    }
+
+    .menu-content.show { display: block; }
+
+    .menu-content a, .menu-content .theme-item { color: black; padding: 12px 16px; text-decoration: none; display: block; cursor: pointer; }
+
+    .menu-content a:hover, .menu-content .theme-item:hover { background-color: #f1f1f1; }
+
+
+
+
+
+/* Submenu styling */
+
+.submenu-content {
+
+    background-color: var(--sidebar-bg, #f9f9f9);
+
+    border: 1px solid #ddd;
+
+    border-radius: 4px;
+
+    margin: 4px 0;
+
+    max-height: 300px;
+
+    overflow-y: auto;
+
+}
+
+
+
+.submenu-content .theme-item {
+
+    padding: 8px 16px;
+
+    cursor: pointer;
+
+    display: block;
+
+}
+
+
+
+.submenu-content .theme-item:hover {
+
+    background-color: #f1f1f1;
+
+}
+
+
+
+
+
+
+
+/* ==========   CLICKABLE THUMBNAIL LINK STYLES  ============================================ */
+
+
+
+
+
+/* Base link item container */
+
+.link-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    transition: background 0.2s ease;
+
+}
+
+
+
+
+
+
+
+.link-item:hover {
+
+    background: rgba(0, 0, 0, 0.03);
+
+}
+
+/* Title is NEVER a link */
+
+.link-title {
+
+    cursor: default;
+
+    text-decoration: none;
+
+    color: var(--main-text);
+
+}
+
+
+
+/* Kill ALL hover/link inheritance */
+
+.link-item:hover .link-title,
+
+.link-title:hover {
+
+    text-decoration: none !important;
+
+    color: var(--main-text) !important;
+
+}
+
+
+
+.thumb-wrapper {
+
+    cursor: pointer;
+
+}
+
+
+
+
+
+
+
+
+
+/* Dark theme hover */
+
+[data-theme*="dark"] .link-item:hover,
+
+[data-theme="tokyo-storm"] .link-item:hover,
+
+[data-theme="catppuccin-mocha"] .link-item:hover {
+
+    background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+
+/* Thumbnail wrapper - Style 1: Corner Arrow (DEFAULT) */
+
+.thumb-wrapper {
+
+    position: relative;
+
+    flex-shrink: 0;
+
+    cursor: pointer;
+
+}
+
+
+
+.thumb-wrapper img {
+
+    width: 80px;
+
+    height: 80px;
+
+    object-fit: cover;
+
+    border-radius: 4px;
+
+    display: block;
+
+    transition: opacity 0.2s ease;
+
+}
+
+
+
+.thumb-wrapper:hover img {
+
+    opacity: 0.8;
+
+}
+
+
+
+
+
+
+
+.thumb-wrapper::after {
+
+    content: '↗';
+
+    position: absolute;
+
+    bottom: 4%;
+
+    right: 4%;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    color: white;
+
+    width: 25%;
+
+    height: 25%;
+
+    max-width: 24px;
+
+    max-height: 24px;
+
+    min-width: 14px;
+
+    min-height: 14px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: clamp(9px, 2.5vw, 14px);
+
+    font-weight: bold;
+
+}
+
+
+
+/* Link content area */
+
+.link-content {
+
+    flex: 1;
+
+    min-width: 0; /* Prevents text overflow issues */
+
+}
+
+
+
+.link-title {
+
+    font-weight: 600;
+
+    color: var(--link-color); /* Uses your existing link color */
+
+    margin-bottom: 5px;
+
+    font-size: 16px;
+
+}
+
+
+
+.link-item:hover .link-title {
+
+    text-decoration: underline;
+
+    color: var(--link-hover); /* Uses your existing hover color */
+
+}
+
+
+
+.link-desc {
+
+    color: var(--main-text); /* Uses theme text color */
+
+    opacity: 0.7; /* Makes it slightly dimmer */
+
+    font-size: 14px;
+
+    line-height: 1.4;
+
+}
+
+
+
+.code-label {
+
+    display: inline-block;
+
+    background: rgba(0, 0, 0, 0.08);
+
+    padding: 2px 8px;
+
+    border-radius: 3px;
+
+    font-size: 12px;
+
+    font-family: monospace;
+
+    color: var(--main-text);
+
+    margin-bottom: 5px;
+
+}
+
+
+
+/* Dark theme adjustments */
+
+[data-theme*="dark"] .code-label,
+
+[data-theme="tokyo-storm"] .code-label,
+
+[data-theme="catppuccin-mocha"] .code-label {
+
+    background: rgba(255, 255, 255, 0.1);
+
+}
+
+
+
+/* Alternative Style 2: Border hover (add .style-2 class to use) */
+
+.link-item.style-2 .thumb-wrapper img {
+
+    border: 2px solid var(--button-border, #ddd);
+
+    transition: border-color 0.2s ease;
+
+}
+
+
+
+.link-item.style-2:hover {
+
+    background: rgba(0, 123, 255, 0.05);
+
+    transform: translateX(5px);
+
+}
+
+
+
+.link-item.style-2:hover .thumb-wrapper img {
+
+    border-color: var(--link-color);
+
+}
+
+
+
+/* Alternative Style 3: Badge (add .style-3 class to use) */
+
+.link-item.style-3 .thumb-wrapper::before {
+
+    content: 'VIEW';
+
+    position: absolute;
+
+    top: 3px;
+
+    right: 3px;
+
+    background: var(--link-color);
+
+    color: white;
+
+    padding: 2px 6px;
+
+    border-radius: 3px;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+
+.link-item.style-3 .thumb-wrapper::after {
+
+    display: none; /* Hide arrow when using badge */
+
+}
+
+
+
+/* =====  NEW: Arrow Corner Card Style (from clickable2.html) ===== */
+
+/* This is a CARD-BASED layout, different from the horizontal .link-item style */
+
+
+
+.arrow-card {
+
+    background: var(--main-bg, white);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.arrow-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+.arrow-card h3 {
+
+    padding: 12px 15px;
+
+    background: var(--header-bg, #333);
+
+    color: var(--header-text, white);
+
+    font-size: 14px;
+
+    text-align: center;
+
+    margin: 0;
+
+}
+
+
+
+.arrow-image-wrapper {
+
+    position: relative;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    aspect-ratio: 4 / 3;
+
+}
+
+
+
+.arrow-image-wrapper img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+
+.arrow-image-wrapper:hover img {
+
+    transform: scale(1.05);
+
+}
+
+
+
+
+
+/* Arrow indicator for card style - scales with card size */
+
+.arrow-image-wrapper::after {
+
+    content: '↗';
+
+    position: absolute;
+
+    bottom: 6%;
+
+    right: 6%;
+
+    background: rgba(0,0,0,0.7);
+
+    color: white;
+
+    width: 18%;
+
+    height: 18%;
+
+    max-width: 36px;
+
+    max-height: 36px;
+
+    min-width: 16px;
+
+    min-height: 16px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: clamp(10px, 3vw, 18px);
+
+    font-weight: bold;
+
+}
+
+
+
+
+
+/* Dark theme for arrow cards */
+
+[data-theme*="dark"] .arrow-card,
+
+[data-theme="tokyo-storm"] .arrow-card,
+
+[data-theme="catppuccin-mocha"] .arrow-card {
+
+    background: var(--sidebar-bg, #2a2a2a);
+
+}
+
+
+
+[data-theme*="dark"] .arrow-image-wrapper::after,
+
+[data-theme="tokyo-storm"] .arrow-image-wrapper::after,
+
+[data-theme="catppuccin-mocha"] .arrow-image-wrapper::after {
+
+    background: rgba(255,255,255,0.85);
+
+    color: #333;
+
+}
+
+
+
+.arrow-card-description {
+
+    padding: 15px;
+
+    font-size: 13px;
+
+    color: var(--main-text);
+
+    opacity: 0.8;
+
+    line-height: 1.5;
+
+}
+
+
+
+/* Optional: Grid layout for arrow cards */
+
+.arrow-card-grid {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 4px;
+
+    margin: 20px 0;
+
+}
+
+
+
+/* ==========   END CLICKABLE THUMBNAIL LINK STYLES  ============================================ */
+
+
+
+
+
+</style>
+
+
+    <link rel="stylesheet" href="..\..\style.css">
+    <script>
+/* === INLINED themes.js === */
+﻿// Balanced Themes: Pleasant light themes + High contrast dark themes + Pali column differentiation
+
+// Utility functions for color manipulation
+function hexToRgb(hex) {
+    const result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+    return result ? {
+        r: parseInt(result[1], 16),
+        g: parseInt(result[2], 16),
+        b: parseInt(result[3], 16)
+    } : null;
+}
+
+function rgbToHex(r, g, b) {
+    return "#" + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
+}
+
+function adjustBrightness(hex, percent) {
+    const rgb = hexToRgb(hex);
+    if (!rgb) return hex;
+    
+    // Adjust brightness: negative percent = darker, positive = lighter
+    const factor = 1 + (percent / 100);
+    
+    const newR = Math.max(0, Math.min(255, Math.round(rgb.r * factor)));
+    const newG = Math.max(0, Math.min(255, Math.round(rgb.g * factor)));
+    const newB = Math.max(0, Math.min(255, Math.round(rgb.b * factor)));
+    
+    return rgbToHex(newR, newG, newB);
+}
+
+function createPaliBackground(mainBg, shadePercent = -3) {
+    // Create a slightly darker/different shade for Pali column
+    return adjustBrightness(mainBg, shadePercent);
+}
+
+window.themes = {
+    'sepia': {
+        "--main-bg": "#fbf0d9",
+        "--main-text": "#5b4636",
+        "--pali-text": "#4a3a2a",
+        "--pali-bg": "#f5e8cd", // 3% darker sepia for Pali column
+        "--english-text": "#5b4636",
+        "--chinese-text": "#8B0000",
+        // Pleasant original sepia sidebar colors restored
+        "--sidebar-bg": "#efe8d3",
+        "--sidebar-text": "#5b4636",
+        "--header-bg": "#efe8d3",
+        "--header-text": "#5b4636",
+        "--link-color": "#856637",
+        "--link-visited": "#7d5c2a",
+        "--link-hover": "#000000",
+        "--button-bg": "#d8c8a9",
+        "--button-text": "#5b4636",
+        "--button-border": "#b8a889",
+        "--hover-bg": "rgba(0,0,0,0.1)",
+    },
+    'light': {
+        "--main-bg": "#ffffff",
+        "--main-text": "#000000",
+        "--pali-text": "#000000",
+        "--pali-bg": "#f7f7f7", // Very subtle gray for Pali column
+        "--english-text": "#000000",
+        "--chinese-text": "#8B0000",
+        // Pleasant original light sidebar colors restored
+        "--sidebar-bg": "#f8f8f8",
+        "--sidebar-text": "#000000",
+        "--header-bg": "#f0f0f0",
+        "--header-text": "#000000",
+        "--link-color": "#0066cc",
+        "--link-visited": "#6600cc",
+        "--link-hover": "#004499",
+        "--button-bg": "#e0e0e0",
+        "--button-text": "#000000",
+        "--button-border": "#cccccc",
+        "--hover-bg": "rgba(0,0,0,0.05)",
+    },
+    'cream': {
+        "--main-bg": "#fefdf7",
+        "--main-text": "#2c2c2c",
+        "--pali-text": "#2c2c2c",
+        "--pali-bg": "#f8f6f0", // Slightly warmer cream for Pali
+        "--english-text": "#2c2c2c",
+        "--chinese-text": "#8B0000",
+        // Pleasant original cream sidebar colors restored
+        "--sidebar-bg": "#f7f6f0",
+        "--sidebar-text": "#2c2c2c",
+        "--header-bg": "#f7f6f0",
+        "--header-text": "#2c2c2c",
+        "--link-color": "#8b6914",
+        "--link-visited": "#6b4e10",
+        "--link-hover": "#2c2c2c",
+        "--button-bg": "#ede9d5",
+        "--button-text": "#2c2c2c",
+        "--button-border": "#d4c5a0",
+        "--hover-bg": "rgba(0,0,0,0.08)",
+    },
+    'tokyo-storm': {
+        "--main-bg": "#24283b",
+        "--main-text": "#a9b1d6",
+        "--pali-text": "#a9b1d6",
+        "--pali-bg": "#1f2335", // Darker blue for Pali column
+        "--english-text": "#a9b1d6",
+        "--chinese-text": "#f7768e",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#1f2335",
+        "--sidebar-text": "#c0caf5",
+        "--header-bg": "#1f2335",
+        "--header-text": "#c0caf5",
+        "--link-color": "#7aa2f7",
+        "--link-visited": "#bb9af7",
+        "--link-hover": "#2ac3de",
+        "--button-bg": "#292e42",
+        "--button-text": "#c0caf5",
+        "--button-border": "#414868",
+        "--hover-bg": "rgba(192,202,245,0.15)",
+        "--sidebar-header-text": "#ffffff",
+        "--sidebar-link-text": "#c0caf5",
+        "--sidebar-link-hover": "#ffffff",
+        "--sidebar-active-bg": "#414868",
+    },
+    'dracula': {
+        "--main-bg": "#282a36",
+        "--main-text": "#f8f8f2",
+        "--pali-text": "#f8f8f2",
+        "--pali-bg": "#21222C", // Darker purple for Pali column
+        "--english-text": "#f8f8f2",
+        "--chinese-text": "#ff5555",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#21222C",
+        "--sidebar-text": "#f8f8f2",
+        "--header-bg": "#21222C",
+        "--header-text": "#f8f8f2",
+        "--link-color": "#8be9fd",
+        "--link-visited": "#ff79c6",
+        "--link-hover": "#50fa7b",
+        "--button-bg": "#44475a",
+        "--button-text": "#f8f8f2",
+        "--button-border": "#6272a4",
+        "--hover-bg": "rgba(248,248,242,0.1)",
+        "--sidebar-header-text": "#ffffff",
+        "--sidebar-link-text": "#f8f8f2",
+        "--sidebar-link-hover": "#ffffff",
+        "--sidebar-active-bg": "#44475a",
+    },
+    'catppuccin-mocha': {
+        "--main-bg": "#1e1e2e",
+        "--main-text": "#cdd6f4",
+        "--pali-text": "#cdd6f4",
+        "--pali-bg": "#181825", // Darker base for Pali column
+        "--english-text": "#cdd6f4",
+        "--chinese-text": "#f38ba8",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#181825",
+        "--sidebar-text": "#cdd6f4",
+        "--header-bg": "#181825",
+        "--header-text": "#cdd6f4",
+        "--link-color": "#89b4fa",
+        "--link-visited": "#cba6f7",
+        "--link-hover": "#74c7ec",
+        "--button-bg": "#313244",
+        "--button-text": "#cdd6f4",
+        "--button-border": "#6c7086",
+        "--hover-bg": "rgba(205,214,244,0.1)",
+        "--sidebar-header-text": "#f5e0dc",
+        "--sidebar-link-text": "#cdd6f4",
+        "--sidebar-link-hover": "#f5e0dc",
+        "--sidebar-active-bg": "#313244",
+    },
+    'material-dark': {
+        "--main-bg": "#121212",
+        "--main-text": "#ffffff",
+        "--pali-text": "#ffffff",
+        "--pali-bg": "#0a0a0a", // Darker gray for Pali column
+        "--english-text": "#ffffff",
+        "--chinese-text": "#f48fb1",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#1e1e1e",
+        "--sidebar-text": "#ffffff",
+        "--header-bg": "#1e1e1e",
+        "--header-text": "#ffffff",
+        "--link-color": "#90caf9",
+        "--link-visited": "#ce93d8",
+        "--link-hover": "#64b5f6",
+        "--button-bg": "#2c2c2c",
+        "--button-text": "#ffffff",
+        "--button-border": "#424242",
+        "--hover-bg": "rgba(255,255,255,0.08)",
+        "--sidebar-header-text": "#ffffff",
+        "--sidebar-link-text": "#ffffff",
+        "--sidebar-link-hover": "#ffffff",
+        "--sidebar-active-bg": "#424242",
+    },
+    'github-dark': {
+        "--main-bg": "#0d1117",
+        "--main-text": "#e6edf3",
+        "--pali-text": "#e6edf3",
+        "--pali-bg": "#010409", // Darker GitHub bg for Pali column
+        "--english-text": "#e6edf3",
+        "--chinese-text": "#ff7b72",
+        // High contrast dark theme sidebar
+        "--sidebar-bg": "#161b22",
+        "--sidebar-text": "#e6edf3",
+        "--header-bg": "#161b22",
+        "--header-text": "#e6edf3",
+        "--link-color": "#2f81f7",
+        "--link-visited": "#bc8cff",
+        "--link-hover": "#58a6ff",
+        "--button-bg": "#21262d",
+        "--button-text": "#e6edf3",
+        "--button-border": "#30363d",
+        "--hover-bg": "rgba(230,237,243,0.08)",
+        "--sidebar-header-text": "#f0f6fc",
+        "--sidebar-link-text": "#e6edf3",
+        "--sidebar-link-hover": "#f0f6fc",
+        "--sidebar-active-bg": "#21262d",
+    }
+};
+
+// Enhanced setTheme function
+function setTheme(themeName) {
+    const theme = window.themes[themeName];
+    if (!theme) return false;
+    
+    const root = document.documentElement;
+    
+    // Apply all CSS variables
+    Object.entries(theme).forEach(([key, value]) => {
+        root.style.setProperty(key, value);
+    });
+    
+    // Set data-theme attribute
+    root.setAttribute('data-theme', themeName);
+    
+    // Apply sidebar-specific contrast fixes for dark themes only
+    if (['tokyo-storm', 'dracula', 'catppuccin-mocha', 'material-dark', 'github-dark'].includes(themeName)) {
+        applySidebarContrastFixes(theme);
+    }
+    
+    // Save to localStorage
+    try {
+        localStorage.setItem('theme', themeName);
+    } catch (e) {
+        // Silently handle localStorage errors
+    }
+    
+    return true;
+}
+
+function applySidebarContrastFixes(theme) {
+    // Apply enhanced contrast for sidebar elements in dark themes only
+    const headerElements = document.querySelectorAll('.collapsible-header');
+    const linkElements = document.querySelectorAll('.sutta-list a, .samyutta-header, .sutta-group-header');
+    
+    // Force high contrast colors for headers in dark themes
+    headerElements.forEach(el => {
+        el.style.color = theme['--sidebar-header-text'] || '#ffffff';
+    });
+    
+    // Force high contrast colors for links in dark themes
+    linkElements.forEach(el => {
+        el.style.color = theme['--sidebar-link-text'] || theme['--sidebar-text'];
+        
+        // Remove existing event listeners to prevent duplication
+        el.removeEventListener('mouseenter', el._hoverIn);
+        el.removeEventListener('mouseleave', el._hoverOut);
+        
+        // Add hover effect
+        el._hoverIn = function() {
+            this.style.color = theme['--sidebar-link-hover'] || '#ffffff';
+            this.style.backgroundColor = theme['--sidebar-active-bg'] || 'rgba(255,255,255,0.1)';
+        };
+        
+        el._hoverOut = function() {
+            this.style.color = theme['--sidebar-link-text'] || theme['--sidebar-text'];
+            this.style.backgroundColor = '';
+        };
+        
+        el.addEventListener('mouseenter', el._hoverIn);
+        el.addEventListener('mouseleave', el._hoverOut);
+    });
+}
+
+// Fast getCurrentTheme function
+function getCurrentTheme() {
+    const attr = document.documentElement.getAttribute('data-theme');
+    if (attr && attr !== 'null') return attr;
+    
+    try {
+        const saved = localStorage.getItem('theme');
+        if (saved && saved !== 'null') return saved;
+    } catch (e) {
+        // Silently handle localStorage errors
+    }
+    
+    return 'sepia';
+}
+
+// Immediate initialization
+function initTheme() {
+    const theme = getCurrentTheme();
+    setTheme(theme);
+}
+
+// Export functions globally
+window.setTheme = setTheme;
+window.getCurrentTheme = getCurrentTheme;
+
+// Initialize immediately
+initTheme();
+/* === END themes.js === */
+    </script>
+</head>
+
+<body>
+
+
+
+<div id="mySidebar" class="sidebar">
+
+    <div class="sidebar-nav">
+
+        <button class="sidebar-nav-btn" onclick="expandAll()">⊞</button>
+
+        <button class="sidebar-nav-btn" onclick="collapseAll()">⊟</button>
+
+        <button class="sidebar-nav-btn" onclick="closeNav()">×</button>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#1" title="introduction">1 introduction</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#2" title="Memorize 📜, word for word">2 Memorize 📜, word for word</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#3" title="Indispensable key 🗝️ ideas 📜">3 Indispensable key 🗝️ idea…</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#4" title="Extremely helpful key 🗝️ ideas 📜">4 Extremely helpful key 🗝️…</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#5" title="Customize your raft ☸🚣">5 Customize your raft ☸🚣</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vagga-group">
+
+        <button class="collapsible-header" onclick="toggleVagga(this)">
+
+            <a href="#7" title="Example Chanting program for every day of the week">7 Example Chanting program…</a>
+
+        </button>
+
+        <div class="collapsible-content">
+
+            <div class="sutta-list">
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.0" title="opening, closing, lunch">7.0 opening, closing, lunch</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                <a href="#7.0.1" class="indent-level-2" title="opening section before each chant session">7.0.1 opening section before each chant session</a>
+
+                <a href="#7.0.2" class="indent-level-2" title="closing section after each chant session">7.0.2 closing section after each chant session</a>
+
+                <a href="#7.0.3" class="indent-level-2" title="before eating each meal">7.0.3 before eating each meal</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.1" title="monday">7.1 monday</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.2" title="tuesday">7.2 tuesday</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.3" title="wednesday">7.3 wednesday</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.4" title="thursday">7.4 thursday</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.5" title="friday">7.5 friday</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.6" title="saturday">7.6 saturday</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="sub-vagga-group indent-level-1">
+
+                <button class="collapsible-header" onclick="toggleVagga(this)">
+
+                    <a href="#7.7" title="sunday">7.7 sunday</a>
+
+                </button>
+
+                <div class="collapsible-content">
+
+                    <div class="sutta-list">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="sticky">
+
+        <button class="openbtn" onclick="toggleNav()" title="toggle on/off SN Table of contents">☰</button>&emsp; 
+
+<span class="monochrome-emoji">
+
+   <a href="../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> > <a href="../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> > <b> <abbr title=Essential suttas and passages to memorize> <span id="sutta-nav-hijack-target">The Raft</span>  </abbr>  </b> 
+
+
+
+&emsp;&emsp; 
+
+        <form  style="display: inline;" onsubmit="load_sutta(document.getElementById('fname').value); return false;">
+
+            <label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+
+            <input type="text" id="fname" value="1" style="max-width:50px;">
+
+        </form>
+
+		<a href="#top"><abbr title="Jump to top of page, table of contents">🔝</abbr></a> &emsp;
+
+</span> 
+
+        <div class="menu-container">
+
+            <button onclick="toggleLangMenu()" class="menu-button" title="Toggle languages">🌐</button>
+
+            <div id="langMenu" class="menu-content">
+
+                <a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+
+                <a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+
+                <a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+
+                <a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+
+                <div style="border-top: 1px solid #ddd; margin: 4px 0;"></div>
+
+                <a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+
+                <a href="#" onclick="showEnglish(); return false;">English only</a>
+
+                <a href="#" onclick="showChinese(); return false;">Chinese only</a>
+
+            </div>
+
+        </div>
+
+
+
+<!-- Enhanced Settings Menu with Font Preferences -->
+
+<div class="menu-container">
+
+     <button onclick="toggleSettingsMenu()" class="settings-btn" title="Settings">⚙️</button>
+
+     <div id="settingsMenu" class="menu-content">
+
+        <a href="#" id="themes-menu-link">🎨 Themes</a>
+
+        <a href="#" id="font-size-menu-link">📝 Font Size</a>
+
+        <a href="#" id="font-family-menu-link">🔤 Font Families</a>
+
+        <a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+
+        <a href="#" id="margins-menu-link">📏 Margins</a>
+
+        <div style="border-top: 1px solid #ddd; margin: 4px 0;"></div>
+
+        <a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+
+     </div>
+
+     
+
+     <!-- Themes Submenu -->
+
+     <div id="themesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; background: #f0f0f0; font-weight: bold; font-size: 12px;">Light Themes</div>
+
+        <div class="theme-item" data-theme="sepia">📜 Sepia</div>
+
+        <div class="theme-item" data-theme="light">☀️ Light</div>
+
+        <div class="theme-item" data-theme="cream">🥛 Cream</div>
+
+        
+
+        <div style="padding: 8px 16px; background: #333; color: white; font-weight: bold; font-size: 12px;">Dark Themes</div>
+
+        <div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+
+        <div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+
+        <div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+
+        <div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+
+        <div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+
+     </div>
+
+     
+
+     <!-- Font Size Submenu -->
+
+     <div id="fontSizeSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+
+            <button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+
+            <span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+
+            <button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+
+            <button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+
+        </div>
+
+     </div>
+
+
+
+     <!-- Font Family Submenu -->
+
+      <div id="fontFamilySubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+
+        <div style="padding: 12px 16px; background: #f0f0f0; font-weight: bold; font-size: 12px; text-align: center;">
+
+            🔤 Font Family Preferences
+
+        </div>
+
+        
+
+        <!-- Pali Font Selection -->
+
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+
+            <select id="pali-font-select" onchange="updatePaliFont(this.value)" 
+
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+
+                <option value="default">Default (System)</option>
+
+                <option value="times">Times New Roman</option>
+
+                <option value="georgia">Georgia (Serif)</option>
+
+                <option value="garamond">Garamond</option>
+
+                <option value="palatino">Palatino</option>
+
+                <option value="bookantiqua">Book Antiqua</option>
+
+                <option value="liberation">Liberation Serif</option>
+
+            </select>
+
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+
+            </div>
+
+        </div>
+
+        
+
+        <!-- English Font Selection -->
+
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+
+            <select id="english-font-select" onchange="updateEnglishFont(this.value)"
+
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+
+                <option value="default">Default (System)</option>
+
+                <option value="arial">Arial</option>
+
+                <option value="helvetica">Helvetica</option>
+
+                <option value="verdana">Verdana</option>
+
+                <option value="tahoma">Tahoma</option>
+
+                <option value="trebuchet">Trebuchet MS</option>
+
+                <option value="opensans">Open Sans</option>
+
+                <option value="lato">Lato</option>
+
+                <option value="roboto">Roboto</option>
+
+                <option value="times">Times New Roman</option>
+
+                <option value="georgia">Georgia</option>
+
+                <option value="cambria">Cambria</option>
+
+            </select>
+
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+
+            </div>
+
+        </div>
+
+        
+
+        <!-- Chinese Font Selection -->
+
+        <div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+
+            
+
+            <!-- Chinese Script Type -->
+
+            <div style="margin-bottom: 6px;">
+
+                <label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+
+                <div style="margin-top: 2px;">
+
+                    <label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+
+                        <input type="radio" name="chinese-script" value="traditional" checked onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+
+                        繁體 Traditional
+
+                    </label>
+
+                    <label style="display: inline-block; font-size: 10px; cursor: pointer;">
+
+                        <input type="radio" name="chinese-script" value="simplified" onchange="updateChineseScript(this.value)" style="margin-right: 2px;">
+
+                        简体 Simplified  
+
+                    </label>
+
+                </div>
+
+            </div>
+
+            
+
+            <!-- Font Family Selection -->
+
+            <select id="chinese-font-select" onchange="updateChineseFont(this.value)"
+
+                    style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+
+                <option value="default-traditional">Default Traditional</option>
+
+                <option value="default-simplified">Default Simplified</option>
+
+                <option value="mingti">明體 Ming Ti (Traditional)</option>
+
+                <option value="kaiti">楷體 Kai Ti (Traditional)</option>
+
+                <option value="yahei">微軟雅黑 Microsoft YaHei</option>
+
+                <option value="simhei">SimHei 黑體</option>
+
+                <option value="simsun">SimSun 宋體</option>
+
+                <option value="pingfang">蘋方 PingFang</option>
+
+                <option value="noto">Noto CJK</option>
+
+            </select>
+
+            <div style="font-size: 10px; color: #666; margin-top: 2px;">
+
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+
+            </div>
+
+        </div>
+
+        
+
+        <!-- Reset and Close -->
+
+        <div style="padding: 8px 16px; text-align: center;">
+
+            <button onclick="resetAllFontFamilies()" 
+
+                    style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+
+                Reset All Fonts
+
+            </button>
+
+            <button onclick="hideAllSubmenus()" 
+
+                    style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+     
+
+     <!-- Line Spacing Submenu -->
+
+     <div id="lineSpacingSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+
+            <button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+
+            <span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+
+            <button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+
+            <button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+
+        </div>
+
+     </div>
+
+     
+
+     <!-- Margins Submenu -->
+
+     <div id="marginsSubmenu" class="menu-content" style="display: none; top: 40px; right: 0;">
+
+        <div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+
+            <button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+
+            <span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+
+            <button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+
+            <button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+
+        </div>
+
+     </div>
+
+
+
+     <!-- Reset Preferences Submenu -->
+
+     <div id="resetPreferencesSubmenu" class="menu-content" style="display: none; top: 40px; right: 0; min-width: 280px;">
+
+        <div style="padding: 12px 16px; background: #f0f0f0; font-weight: bold; font-size: 12px; text-align: center;">
+
+            🔄 Reset Visual Preferences
+
+        </div>
+
+        
+
+        <div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+
+            <button onclick="resetAllPreferences()" 
+
+                    style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+
+                🚨 Reset Everything to Defaults
+
+            </button>
+
+            <div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+
+                Theme, fonts, size, spacing, margins
+
+            </div>
+
+        </div>
+
+        
+
+        <div style="padding: 8px 16px;">
+
+            <div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetThemeOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    🎨 Reset Theme (to Sepia)
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetFontFamiliesOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    🔤 Reset Font Families
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetFontOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    📝 Reset Font Size (to 16px)
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetSpacingOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    📐 Reset Line Spacing (to 1.2)
+
+                </button>
+
+            </div>
+
+            
+
+            <div style="margin-bottom: 6px;">
+
+                <button onclick="resetMarginsOnly()" 
+
+                        style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+
+                    📏 Reset Margins (to 20px)
+
+                </button>
+
+            </div>
+
+        </div>
+
+        
+
+        <div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+
+            <div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+
+            
+
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+
+                <input type="radio" name="prefScope" value="page" checked style="margin-right: 4px;">
+
+                📄 This page only
+
+            </label>
+
+            
+
+            <label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+
+                <input type="radio" name="prefScope" value="global" style="margin-right: 4px;">
+
+                🌐 All Lucid24 pages
+
+            </label>
+
+            
+
+            <div style="font-size: 10px; color: #666; margin-top: 4px;">
+
+                Global preferences sync across all pages
+
+            </div>
+
+        </div>
+
+        
+
+        <div style="text-align: center; padding: 8px;">
+
+            <button onclick="hideAllSubmenus()" 
+
+                    style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+
+                Close
+
+            </button>
+
+        </div>
+
+     </div>
+
+</div>
+
+
+
+<!-- end of menu container -->
+
+
+
+    </div>
+
+
+
+<script>
+
+console.log('🚀 Loading FIXED working navigation system...');
+
+
+
+// Immediate theme fallback
+
+(function() {
+
+    const fallbackTheme = {
+
+        "--main-bg": "#fbf0d9", "--main-text": "#5b4636", "--pali-text": "#4a3a2a",
+
+        "--english-text": "#5b4636", "--chinese-text": "#8B0000", "--header-bg": "#efe8d3",
+
+        "--header-text": "#5b4636", "--button-bg": "#d8c8a9", "--button-text": "#5b4636",
+
+        "--button-border": "#b8a889"
+
+    };
+
+    
+
+    Object.entries(fallbackTheme).forEach(([key, value]) => {
+
+        document.documentElement.style.setProperty(key, value);
+
+    });
+
+    
+
+    try {
+
+        const savedTheme = localStorage.getItem('theme') || 'sepia';
+
+        document.documentElement.setAttribute('data-theme', savedTheme);
+
+    } catch (e) {}
+
+})();
+
+
+
+// =============================================================================
+
+// FIXED SIDEBAR COLLAPSE/EXPAND FUNCTIONALITY - NO JQUERY
+
+// =============================================================================
+
+
+
+function toggleVagga(header) {
+
+    console.log('🔄 Toggling vagga:', header.textContent);
+
+    
+
+    const content = header.nextElementSibling;
+
+    const isActive = header.classList.contains('active');
+
+    
+
+    console.log('Content element:', content);
+
+    console.log('Current display:', window.getComputedStyle(content).display);
+
+    console.log('Is active:', isActive);
+
+    
+
+    if (isActive) {
+
+        // Close this vagga
+
+        header.classList.remove('active');
+
+        content.classList.remove('active');
+
+        content.style.display = 'none';
+
+        console.log('✅ Vagga closed');
+
+    } else {
+
+        // Open this vagga
+
+        header.classList.add('active');
+
+        content.classList.add('active');
+
+        content.style.display = 'block';
+
+        
+
+        // FORCE the sutta-list to be visible
+
+        const suttaList = content.querySelector('.sutta-list');
+
+        if (suttaList) {
+
+            suttaList.style.display = 'block';
+
+            console.log('🔧 Forced sutta-list to display: block');
+
+        }
+
+        
+
+        console.log('✅ Vagga opened');
+
+        console.log('New display:', window.getComputedStyle(content).display);
+
+    }
+
+}
+
+
+
+function expandAll() {
+
+    console.log('📖 Expanding all vaggas');
+
+    const headers = document.querySelectorAll('.collapsible-header');
+
+    const contents = document.querySelectorAll('.collapsible-content');
+
+    
+
+    headers.forEach(header => header.classList.add('active'));
+
+    contents.forEach(content => {
+
+        content.classList.add('active');
+
+        content.style.display = 'block';
+
+        
+
+        // FORCE all sutta-lists to be visible
+
+        const suttaList = content.querySelector('.sutta-list');
+
+        if (suttaList) {
+
+            suttaList.style.display = 'block';
+
+        }
+
+    });
+
+    console.log('✅ All vaggas expanded');
+
+}
+
+
+
+function collapseAll() {
+
+    console.log('📕 Collapsing all vaggas');
+
+    const headers = document.querySelectorAll('.collapsible-header');
+
+    const contents = document.querySelectorAll('.collapsible-content');
+
+    
+
+    headers.forEach(header => header.classList.remove('active'));
+
+    contents.forEach(content => {
+
+        content.classList.remove('active');
+
+        content.style.display = 'none';
+
+    });
+
+    console.log('✅ All vaggas collapsed');
+
+}
+
+
+
+// =============================================================================
+
+// COMPLETE FUNCTION DEFINITIONS - All functions needed for the HTML to work
+
+// =============================================================================
+
+
+
+// Global variables
+
+let currentFontSize = 16;
+
+let currentLineSpacing = 1.2;
+
+let currentMargins = 20;
+
+
+
+// Navigation functions
+
+function toggleNav() {
+
+    console.log('🍔 Hamburger clicked');
+
+    const sb = document.getElementById("mySidebar");
+
+    const main = document.getElementById("main");
+
+    const sticky = document.querySelector("div.sticky");
+
+    
+
+    if (sb && main) {
+
+        const isOpen = sb.style.width === "300px";
+
+        const newWidth = isOpen ? "0px" : "300px";
+
+        
+
+        sb.style.width = newWidth;
+
+        main.style.marginLeft = newWidth;
+
+        if (sticky) sticky.style.marginLeft = newWidth;
+
+        
+
+        console.log(`Sidebar ${isOpen ? 'closed' : 'opened'}`);
+
+    }
+
+}
+
+
+
+function closeNav() { 
+
+    const sb = document.getElementById("mySidebar");
+
+    const main = document.getElementById("main");
+
+    const sticky = document.querySelector("div.sticky");
+
+    
+
+    if (sb && main) {
+
+        sb.style.width = "0"; 
+
+        main.style.marginLeft = "0"; 
+
+        if (sticky) sticky.style.marginLeft = "0";
+
+    }
+
+}
+
+
+
+function load_sutta(sutta) { 
+
+    window.location.hash = sutta; 
+
+}
+
+
+
+// Menu control functions
+
+function closeAllMenus(except) {
+
+    const menus = ['langMenu', 'settingsMenu'];
+
+    const submenus = ['themesSubmenu', 'fontSizeSubmenu', 'fontFamilySubmenu', 'lineSpacingSubmenu', 'marginsSubmenu', 'resetPreferencesSubmenu'];
+
+    
+
+    menus.forEach(menuId => {
+
+        if (menuId !== except) {
+
+            const menu = document.getElementById(menuId);
+
+            if (menu) {
+
+                menu.classList.remove('show');
+
+                menu.style.display = 'none';
+
+            }
+
+        }
+
+    });
+
+    
+
+    submenus.forEach(submenuId => {
+
+        const submenu = document.getElementById(submenuId);
+
+        if (submenu) submenu.style.display = 'none';
+
+    });
+
+}
+
+
+
+function toggleLangMenu() {
+
+    console.log('🌐 Language menu clicked');
+
+    closeAllMenus('langMenu');
+
+    const menu = document.getElementById("langMenu");
+
+    if (menu) {
+
+        const isVisible = menu.classList.contains('show') || menu.style.display === 'block';
+
+        if (isVisible) {
+
+            menu.classList.remove('show');
+
+            menu.style.display = 'none';
+
+        } else {
+
+            menu.classList.add('show');
+
+            menu.style.display = 'block';
+
+        }
+
+        console.log('Language menu toggled:', !isVisible);
+
+    }
+
+}
+
+
+
+function toggleSettingsMenu() {
+
+    console.log('⚙️ Settings menu clicked');
+
+    closeAllMenus('settingsMenu');
+
+    const menu = document.getElementById("settingsMenu");
+
+    if (menu) {
+
+        const isVisible = menu.classList.contains('show') || menu.style.display === 'block';
+
+        if (isVisible) {
+
+            menu.classList.remove('show');
+
+            menu.style.display = 'none';
+
+        } else {
+
+            menu.classList.add('show');
+
+            menu.style.display = 'block';
+
+        }
+
+        console.log('Settings menu toggled:', !isVisible);
+
+    }
+
+}
+
+
+
+// Language control functions
+
+function showAllLangs() {
+
+    document.body.classList.remove('hide-pali', 'hide-english', 'hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing all languages');
+
+}
+
+
+
+function showPaliEng() {
+
+    document.body.classList.add('hide-chinese');
+
+    document.body.classList.remove('hide-pali', 'hide-english');
+
+    closeAllMenus();
+
+    console.log('Showing Pali + English');
+
+}
+
+
+
+function showPaliChi() {
+
+    document.body.classList.add('hide-english');
+
+    document.body.classList.remove('hide-pali', 'hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing Pali + Chinese');
+
+}
+
+
+
+function showEngChi() {
+
+    document.body.classList.add('hide-pali');
+
+    document.body.classList.remove('hide-english', 'hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing English + Chinese');
+
+}
+
+
+
+function showPali() {
+
+    document.body.classList.add('hide-english', 'hide-chinese');
+
+    document.body.classList.remove('hide-pali');
+
+    closeAllMenus();
+
+    console.log('Showing Pali only');
+
+}
+
+
+
+function showEnglish() {
+
+    document.body.classList.add('hide-pali', 'hide-chinese');
+
+    document.body.classList.remove('hide-english');
+
+    closeAllMenus();
+
+    console.log('Showing English only');
+
+}
+
+
+
+function showChinese() {
+
+    document.body.classList.add('hide-pali', 'hide-english');
+
+    document.body.classList.remove('hide-chinese');
+
+    closeAllMenus();
+
+    console.log('Showing Chinese only');
+
+}
+
+
+
+// Submenu functions
+
+function hideAllSubmenus() {
+
+    closeAllMenus();
+
+}
+
+
+
+function showSubmenu(submenuId) {
+
+    console.log('📋 Opening submenu:', submenuId);
+
+    
+
+    // Close settings menu
+
+    const settingsMenu = document.getElementById('settingsMenu');
+
+    if (settingsMenu) {
+
+        settingsMenu.classList.remove('show');
+
+        settingsMenu.style.display = 'none';
+
+    }
+
+    
+
+    // Close all submenus first
+
+    closeAllMenus();
+
+    
+
+    // Show requested submenu
+
+    const submenu = document.getElementById(submenuId);
+
+    if (submenu) {
+
+        submenu.style.display = 'block';
+
+        console.log('Submenu opened:', submenuId);
+
+    }
+
+}
+
+
+
+// Font/spacing controls
+
+function adjustFontSize(delta) {
+
+    currentFontSize = Math.max(10, Math.min(24, currentFontSize + delta));
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.fontSize = currentFontSize + 'px';
+
+    
+
+    const display = document.getElementById('font-size-display');
+
+    if (display) display.textContent = currentFontSize + 'px';
+
+    
+
+    try { localStorage.setItem('fontSize', currentFontSize); } catch (e) {}
+
+    console.log('Font size:', currentFontSize + 'px');
+
+}
+
+
+
+function resetFontSize() {
+
+    currentFontSize = 16;
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.fontSize = '16px';
+
+    
+
+    const display = document.getElementById('font-size-display');
+
+    if (display) display.textContent = '16px';
+
+    
+
+    try { localStorage.removeItem('fontSize'); } catch (e) {}
+
+}
+
+
+
+function adjustLineSpacing(delta) {
+
+    currentLineSpacing = Math.max(0.8, Math.min(2.0, currentLineSpacing + (delta * 0.1)));
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.lineHeight = currentLineSpacing;
+
+    
+
+    const display = document.getElementById('line-spacing-display');
+
+    if (display) display.textContent = currentLineSpacing.toFixed(1);
+
+    
+
+    try { localStorage.setItem('lineSpacing', currentLineSpacing); } catch (e) {}
+
+}
+
+
+
+function resetLineSpacing() {
+
+    currentLineSpacing = 1.2;
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) mainEl.style.lineHeight = '1.2';
+
+    
+
+    const display = document.getElementById('line-spacing-display');
+
+    if (display) display.textContent = '1.2';
+
+    
+
+    try { localStorage.removeItem('lineSpacing'); } catch (e) {}
+
+}
+
+
+
+function adjustMargins(delta) {
+
+    currentMargins = Math.max(5, Math.min(50, currentMargins + delta));
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) {
+
+        mainEl.style.paddingLeft = currentMargins + 'px';
+
+        mainEl.style.paddingRight = currentMargins + 'px';
+
+    }
+
+    
+
+    const display = document.getElementById('margin-display');
+
+    if (display) display.textContent = currentMargins + 'px';
+
+    
+
+    try { localStorage.setItem('margins', currentMargins); } catch (e) {}
+
+}
+
+
+
+function resetMargins() {
+
+    currentMargins = 20;
+
+    const mainEl = document.getElementById('main');
+
+    if (mainEl) {
+
+        mainEl.style.paddingLeft = '20px';
+
+        mainEl.style.paddingRight = '20px';
+
+    }
+
+    
+
+    const display = document.getElementById('margin-display');
+
+    if (display) display.textContent = '20px';
+
+    
+
+    try { localStorage.removeItem('margins'); } catch (e) {}
+
+}
+
+
+
+// Font family functions - ACTUALLY IMPLEMENTED
+
+function updatePaliFont(fontKey) { 
+
+    console.log('updatePaliFont:', fontKey);
+
+    const paliElements = document.querySelectorAll('.pali-col, .pali-text');
+
+    let fontFamily = '';
+
+    
+
+    switch(fontKey) {
+
+        case 'times': fontFamily = '"Times New Roman", serif'; break;
+
+        case 'georgia': fontFamily = 'Georgia, serif'; break;
+
+        case 'garamond': fontFamily = 'Garamond, serif'; break;
+
+        case 'palatino': fontFamily = '"Palatino Linotype", Palatino, serif'; break;
+
+        case 'bookantiqua': fontFamily = '"Book Antiqua", serif'; break;
+
+        case 'liberation': fontFamily = '"Liberation Serif", serif'; break;
+
+        default: fontFamily = ''; break;
+
+    }
+
+    
+
+    paliElements.forEach(el => {
+
+        if (fontFamily) {
+
+            el.style.fontFamily = fontFamily;
+
+        } else {
+
+            el.style.fontFamily = '';
+
+        }
+
+    });
+
+    
+
+    try { localStorage.setItem('paliFont', fontKey); } catch(e) {}
+
+}
+
+
+
+function updateEnglishFont(fontKey) { 
+
+    console.log('updateEnglishFont:', fontKey);
+
+    const englishElements = document.querySelectorAll('.eng-col, .english-text');
+
+    let fontFamily = '';
+
+    
+
+    switch(fontKey) {
+
+        case 'arial': fontFamily = 'Arial, sans-serif'; break;
+
+        case 'helvetica': fontFamily = 'Helvetica, sans-serif'; break;
+
+        case 'verdana': fontFamily = 'Verdana, sans-serif'; break;
+
+        case 'tahoma': fontFamily = 'Tahoma, sans-serif'; break;
+
+        case 'trebuchet': fontFamily = '"Trebuchet MS", sans-serif'; break;
+
+        case 'opensans': fontFamily = '"Open Sans", sans-serif'; break;
+
+        case 'lato': fontFamily = 'Lato, sans-serif'; break;
+
+        case 'roboto': fontFamily = 'Roboto, sans-serif'; break;
+
+        case 'times': fontFamily = '"Times New Roman", serif'; break;
+
+        case 'georgia': fontFamily = 'Georgia, serif'; break;
+
+        case 'cambria': fontFamily = 'Cambria, serif'; break;
+
+        default: fontFamily = ''; break;
+
+    }
+
+    
+
+    englishElements.forEach(el => {
+
+        if (fontFamily) {
+
+            el.style.fontFamily = fontFamily;
+
+        } else {
+
+            el.style.fontFamily = '';
+
+        }
+
+    });
+
+    
+
+    try { localStorage.setItem('englishFont', fontKey); } catch(e) {}
+
+}
+
+
+
+function updateChineseFont(fontKey) { 
+
+    console.log('updateChineseFont:', fontKey);
+
+    const chineseElements = document.querySelectorAll('.chinese-col, .chinese-text');
+
+    let fontFamily = '';
+
+    
+
+    switch(fontKey) {
+
+        case 'default-traditional': fontFamily = '"Microsoft YaHei", "SimSun", serif'; break;
+
+        case 'default-simplified': fontFamily = '"SimHei", "Microsoft YaHei", sans-serif'; break;
+
+        case 'mingti': fontFamily = '"MingLiU", "PMingLiU", serif'; break;
+
+        case 'kaiti': fontFamily = '"KaiTi", "DFKai-SB", serif'; break;
+
+        case 'yahei': fontFamily = '"Microsoft YaHei", sans-serif'; break;
+
+        case 'simhei': fontFamily = 'SimHei, sans-serif'; break;
+
+        case 'simsun': fontFamily = 'SimSun, serif'; break;
+
+        case 'pingfang': fontFamily = '"PingFang SC", "PingFang TC", sans-serif'; break;
+
+        case 'noto': fontFamily = '"Noto Sans CJK SC", "Noto Sans CJK TC", sans-serif'; break;
+
+        default: fontFamily = '"Microsoft YaHei", "SimSun", serif'; break;
+
+    }
+
+    
+
+    chineseElements.forEach(el => {
+
+        el.style.fontFamily = fontFamily;
+
+    });
+
+    
+
+    try { localStorage.setItem('chineseFont', fontKey); } catch(e) {}
+
+}
+
+
+
+function updateChineseScript(scriptType) { 
+
+    console.log('updateChineseScript:', scriptType);
+
+    // This would typically change the content, but for now just log it
+
+    try { localStorage.setItem('chineseScript', scriptType); } catch(e) {}
+
+}
+
+
+
+function resetAllFontFamilies() { 
+
+    console.log('resetAllFontFamilies called');
+
+    
+
+    // Reset all font selects to default
+
+    const paliSelect = document.getElementById('pali-font-select');
+
+    const englishSelect = document.getElementById('english-font-select');
+
+    const chineseSelect = document.getElementById('chinese-font-select');
+
+    
+
+    if (paliSelect) {
+
+        paliSelect.value = 'default';
+
+        updatePaliFont('default');
+
+    }
+
+    if (englishSelect) {
+
+        englishSelect.value = 'default';
+
+        updateEnglishFont('default');
+
+    }
+
+    if (chineseSelect) {
+
+        chineseSelect.value = 'default-traditional';
+
+        updateChineseFont('default-traditional');
+
+    }
+
+    
+
+    // Clear localStorage
+
+    try { 
+
+        localStorage.removeItem('paliFont');
+
+        localStorage.removeItem('englishFont');
+
+        localStorage.removeItem('chineseFont');
+
+        localStorage.removeItem('chineseScript');
+
+    } catch(e) {}
+
+    
+
+    console.log('All font families reset to defaults');
+
+}
+
+
+
+// Reset functions
+
+function resetAllPreferences() {
+
+    if (confirm('Reset all preferences to defaults?')) {
+
+        document.documentElement.setAttribute('data-theme', 'sepia');
+
+        try { localStorage.setItem('theme', 'sepia'); } catch(e) {}
+
+        resetFontSize();
+
+        resetLineSpacing();
+
+        resetMargins();
+
+        console.log('All preferences reset');
+
+    }
+
+}
+
+
+
+function resetThemeOnly() {
+
+    if (confirm('Reset theme to Sepia?')) {
+
+        document.documentElement.setAttribute('data-theme', 'sepia');
+
+        try { localStorage.setItem('theme', 'sepia'); } catch(e) {}
+
+    }
+
+}
+
+
+
+function resetFontOnly() { if (confirm('Reset font size to 16px?')) resetFontSize(); }
+
+function resetSpacingOnly() { if (confirm('Reset line spacing to 1.2?')) resetLineSpacing(); }
+
+function resetMarginsOnly() { if (confirm('Reset margins to 20px?')) resetMargins(); }
+
+function resetFontFamiliesOnly() { if (confirm('Reset font families to defaults?')) resetAllFontFamilies(); }
+
+
+
+// Theme fallback
+
+window.setTheme = window.setTheme || function(themeName) {
+
+    document.documentElement.setAttribute('data-theme', themeName);
+
+    try { localStorage.setItem('theme', themeName); } catch(e) {}
+
+    console.log('Theme set to:', themeName);
+
+};
+
+
+
+// =============================================================================
+
+// INITIALIZATION AND EVENT HANDLERS
+
+// =============================================================================
+
+
+
+function loadSavedPreferences() {
+
+    try {
+
+        // Load font size
+
+        const savedFontSize = localStorage.getItem('fontSize');
+
+        if (savedFontSize) {
+
+            currentFontSize = parseInt(savedFontSize);
+
+            const mainEl = document.getElementById('main');
+
+            if (mainEl) mainEl.style.fontSize = currentFontSize + 'px';
+
+            const fontDisplay = document.getElementById('font-size-display');
+
+            if (fontDisplay) fontDisplay.textContent = currentFontSize + 'px';
+
+        }
+
+        
+
+        // Load line spacing
+
+        const savedLineSpacing = localStorage.getItem('lineSpacing');
+
+        if (savedLineSpacing) {
+
+            currentLineSpacing = parseFloat(savedLineSpacing);
+
+            const mainEl = document.getElementById('main');
+
+            if (mainEl) mainEl.style.lineHeight = currentLineSpacing;
+
+            const spacingDisplay = document.getElementById('line-spacing-display');
+
+            if (spacingDisplay) spacingDisplay.textContent = currentLineSpacing.toFixed(1);
+
+        }
+
+        
+
+        // Load margins
+
+        const savedMargins = localStorage.getItem('margins');
+
+        if (savedMargins) {
+
+            currentMargins = parseInt(savedMargins);
+
+            const mainEl = document.getElementById('main');
+
+            if (mainEl) {
+
+                mainEl.style.paddingLeft = currentMargins + 'px';
+
+                mainEl.style.paddingRight = currentMargins + 'px';
+
+            }
+
+            const marginDisplay = document.getElementById('margin-display');
+
+            if (marginDisplay) marginDisplay.textContent = currentMargins + 'px';
+
+        }
+
+        
+
+        // Load font families
+
+        const savedPaliFont = localStorage.getItem('paliFont');
+
+        if (savedPaliFont) {
+
+            const paliSelect = document.getElementById('pali-font-select');
+
+            if (paliSelect) paliSelect.value = savedPaliFont;
+
+            updatePaliFont(savedPaliFont);
+
+        }
+
+        
+
+        const savedEnglishFont = localStorage.getItem('englishFont');
+
+        if (savedEnglishFont) {
+
+            const englishSelect = document.getElementById('english-font-select');
+
+            if (englishSelect) englishSelect.value = savedEnglishFont;
+
+            updateEnglishFont(savedEnglishFont);
+
+        }
+
+        
+
+        const savedChineseFont = localStorage.getItem('chineseFont');
+
+        if (savedChineseFont) {
+
+            const chineseSelect = document.getElementById('chinese-font-select');
+
+            if (chineseSelect) chineseSelect.value = savedChineseFont;
+
+            updateChineseFont(savedChineseFont);
+
+        }
+
+        
+
+        const savedChineseScript = localStorage.getItem('chineseScript');
+
+        if (savedChineseScript) {
+
+            const scriptRadios = document.querySelectorAll('input[name="chinese-script"]');
+
+            scriptRadios.forEach(radio => {
+
+                if (radio.value === savedChineseScript) {
+
+                    radio.checked = true;
+
+                }
+
+            });
+
+        }
+
+        
+
+        // Load theme
+
+        const savedTheme = localStorage.getItem('theme');
+
+        if (savedTheme && window.setTheme) {
+
+            window.setTheme(savedTheme);
+
+        }
+
+    } catch (e) {
+
+        console.warn('Could not load some preferences:', e);
+
+    }
+
+}
+
+
+
+function initializeNavigation() {
+
+    console.log('🔧 Initializing FIXED navigation system...');
+
+    
+
+    // Initialize submenu links using event delegation
+
+    document.addEventListener('click', function(e) {
+
+        const target = e.target;
+
+        
+
+        // Handle submenu links
+
+        if (target.id === 'themes-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('themesSubmenu');
+
+        } else if (target.id === 'font-size-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('fontSizeSubmenu');
+
+        } else if (target.id === 'font-family-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('fontFamilySubmenu');
+
+        } else if (target.id === 'line-spacing-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('lineSpacingSubmenu');
+
+        } else if (target.id === 'margins-menu-link') {
+
+            e.preventDefault();
+
+            showSubmenu('marginsSubmenu');
+
+        } else if (target.id === 'reset-preferences-link') {
+
+            e.preventDefault();
+
+            showSubmenu('resetPreferencesSubmenu');
+
+        }
+
+        
+
+        // Handle theme selection
+
+        if (target.classList.contains('theme-item')) {
+
+            const themeName = target.getAttribute('data-theme');
+
+            if (themeName && window.setTheme) {
+
+                window.setTheme(themeName);
+
+                closeAllMenus();
+
+                console.log('Theme changed to:', themeName);
+
+            }
+
+        }
+
+        
+
+        // Close menus when clicking outside
+
+        if (!target.matches('.menu-button, .settings-btn, .openbtn') &&
+
+            !target.closest('.menu-content') &&
+
+            !target.closest('#settingsMenu') &&
+
+            !target.closest('#langMenu') &&
+
+            !target.closest('[id$="Submenu"]')) {
+
+            closeAllMenus();
+
+        }
+
+    });
+
+    
+
+    // Load saved preferences
+
+    loadSavedPreferences();
+
+    
+
+    // Initialize all vaggas as closed
+
+    setTimeout(function() {
+
+        collapseAll();
+
+    }, 100);
+
+    
+
+    console.log('✅ FIXED navigation system initialized');
+
+}
+
+
+
+// Initialize immediately if DOM is ready, otherwise wait
+
+if (document.readyState === 'loading') {
+
+    document.addEventListener('DOMContentLoaded', initializeNavigation);
+
+} else {
+
+    initializeNavigation();
+
+}
+
+
+
+// Backup initialization on window load
+
+window.addEventListener('load', function() {
+
+    setTimeout(initializeNavigation, 100);
+
+});
+
+
+
+console.log('✅ FIXED working navigation system loaded!');
+
+console.log('🧪 Test: Click hamburger (☰), language (🌐), or settings (⚙️)');
+
+console.log('🧪 Test: Click any Vagga header to expand/collapse individual sections');
+
+</script>
+
+
+
+</div>
+
+
+<div style="display: flex; gap: 20px; align-items: start;">
+  <img class="img1" alt="pic for POJ" 
+      src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgM3TKmr-Cd0GAe1-lCnUIXrv4d8HReJ5W4tlbLjgRAL0dphyYXZPsR0tiBnwdD5gh9C-8LDpW9dzRge9HRLTgzkQflXXoAK_oLxCWzwHCrai5jxd9SgIFoRh9q7KVAuminsz30WIsAz78mtDlWiXKxt-OKCuvaUa8U0GccfJkLeVluhp_t27yxRiNXO0U/w640-h640/g1.jpg" 
+       style="width: 320px; height: 320px; flex-shrink: 0;" />
+  <div>
+    <h2>The Raft</h2>
+    <h4>Daily memorization & recitation passages </h4>
+    <p></p>
+  </div>
+</div>
+
+
+
+<div id="main">
+
+...<br>
+<table>
+<tr>
+<td class='pali-col'>...</td>
+<td class='eng-col'>...</td>
+<td class='chinese-col'></td>
+</tr>
+<br>
+</table>
+<div id="1"></div> <h1>1 – introduction</h1>
+<h4>From the ocean of suffering to the island of Nirvana</h4>
+<table>
+<tr>
+<td class='pali-col'>Habiendo te sumergido en las enseñanzas y práctica del Buddha,</td>
+<td class='eng-col'>Having immersed yourself in the Buddha’s teachings and practice,</td>
+<td class='chinese-col'>深研佛陀的教法与修行后，</td>
+</tr>
+<tr>
+<td class='pali-col'>ahora estás seguro de la eficacia del Dhamma,</td>
+<td class='eng-col'>you are now certain of the Dhamma’s efficacy,</td>
+<td class='chinese-col'>你已深信正法的实效、</td>
+</tr>
+<tr>
+<td class='pali-col'>la realidad del kamma,</td>
+<td class='eng-col'>the reality of kamma,</td>
+<td class='chinese-col'>业力的真实，</td>
+</tr>
+<tr>
+<td class='pali-col'>y el ciclo ineludible del renacimiento.</td>
+<td class='eng-col'>and the inescapable cycle of rebirth.</td>
+<td class='chinese-col'>以及那无可逃避的轮回。</td>
+</tr>
+<br>
+<tr>
+<td class='pali-col'>La llegada de la muerte es impredecible; ¿cuándo tocará?</td>
+<td class='eng-col'>Death’s arrival is unpredictable; when will it knock?</td>
+<td class='chinese-col'>死期难以预料；它何时会敲响你的大门？</td>
+</tr>
+<tr>
+<td class='pali-col'>¿Estás verdaderamente preparado?</td>
+<td class='eng-col'>Are you truly prepared?</td>
+<td class='chinese-col'>你真的准备好了吗？</td>
+</tr>
+<tr>
+<td class='pali-col'>Para el no liberado, solo quedan dos caminos racionales:</td>
+<td class='eng-col'>For the unliberated, only two rational paths remain:</td>
+<td class='chinese-col'>对于尚未解脱的人，唯有两条理性的道路：</td>
+</tr>
+<tr>
+<td class='pali-col'>La renuncia a través de la ordenación,</td>
+<td class='eng-col'>Renunciation through ordination,</td>
+<td class='chinese-col'>出家修行，</td>
+</tr>
+<tr>
+<td class='pali-col'>o la vida de un yogi dedicado.</td>
+<td class='eng-col'>or the life of a dedicated yogi.</td>
+<td class='chinese-col'>或是成为一名全职的禅修者。</td>
+</tr>
+<br>
+<tr>
+<td class='pali-col'>Impulsado por la búsqueda de la liberación,</td>
+<td class='eng-col'>Driven by the quest for liberation,</td>
+<td class='chinese-col'>在解脱之志的驱使下，</td>
+</tr>
+<tr>
+<td class='pali-col'>reduces la vida a lo esencial: una sola túnica,</td>
+<td class='eng-col'>You strip life down to the essentials: a single robe,</td>
+<td class='chinese-col'>你将生活简化至极致：一身袈裟、</td>
+</tr>
+<tr>
+<td class='pali-col'>un cuenco de limosnas,</td>
+<td class='eng-col'>an alms bowl,</td>
+<td class='chinese-col'>一个衣钵，</td>
+</tr>
+<tr>
+<td class='pali-col'>y una aguja e hilo para reparaciones.</td>
+<td class='eng-col'>and a needle and thread for repairs.</td>
+<td class='chinese-col'>以及缝补衣物的针线。</td>
+</tr>
+<tr>
+<td class='pali-col'>Sin libros, sin distracciones digitales.</td>
+<td class='eng-col'>No books, no digital distractions.</td>
+<td class='chinese-col'>没有经书，没有电子干扰。</td>
+</tr>
+<tr>
+<td class='pali-col'>Regresas al camino antiguo,</td>
+<td class='eng-col'>You return to the ancient way,</td>
+<td class='chinese-col'>你回归古老的传统，</td>
+</tr>
+<tr>
+<td class='pali-col'>reflejando a los discípulos del Buddha.</td>
+<td class='eng-col'>mirroring the disciples of the Buddha.</td>
+<td class='chinese-col'>效仿佛陀当年的弟子。</td>
+</tr>
+<tr>
+<td class='pali-col'>El Dhamma que requieres,</td>
+<td class='eng-col'>The Dhamma you require,</td>
+<td class='chinese-col'>你所需要的法，</td>
+</tr>
+<tr>
+<td class='pali-col'>queda grabado en la memoria mediante recitación constante.</td>
+<td class='eng-col'>is etched into memory through constant recitation.</td>
+<td class='chinese-col'>皆通过不断的诵读刻进记忆之中。</td>
+</tr>
+<br>
+<tr>
+<td class='pali-col'>¿Qué, entonces, permanece en tu balsa?</td>
+<td class='eng-col'>What, then, stays on your raft?</td>
+<td class='chinese-col'>那么，你的法船上还留着什么？</td>
+</tr>
+<tr>
+<td class='pali-col'>¿Cuáles suttas, y cuáles pasajes de suttas, son las semillas vitales de la Iluminación?</td>
+<td class='eng-col'>Which suttas, and which sutta passages, are the vital seeds of Enlightenment?</td>
+<td class='chinese-col'>哪些经文，哪些经文片段，才是成就正觉的关键种子？</td>
+</tr><br>
+<br>
+</table>
+<h4>The raft ☸🚣 simile comes from <a href="../../sn/main/sn35/index.html#35.238">SN <sup>35.238</sup></a></h4>
+<table>
+<tr>
+<td class='pali-col'>Kullanti kho, bhikkhave, </td>
+<td class='eng-col'>“‘(The) raft ***, *********’: </td>
+<td class='chinese-col'></td>
+</tr>
+<tr>
+<td class='pali-col'>ariyass-etaṃ aṭṭh-aṅgikassa maggassa adhi-vacanaṃ, </td>
+<td class='eng-col'>[represents] (The) Noble Eight-fold Path, (as a) figure-of-speech. </td>
+<td class='chinese-col'></td>
+</tr>
+<tr>
+<td class='pali-col'>seyyathidaṃ— ... </td>
+<td class='eng-col'>(it is) as-follows - ... </td>
+<td class='chinese-col'></td>
+</tr>
+<tr>
+<td class='pali-col'>Tassa hatthehi ca pādehi ca vāyāmoti kho, bhikkhave, </td>
+<td class='eng-col'>“‘(with)-hands and feet **, Making-effort ***, ********* ’: </td>
+<td class='chinese-col'></td>
+</tr>
+<tr>
+<td class='pali-col'>vīriy-ārambhass-etaṃ adhi-vacanaṃ. </td>
+<td class='eng-col'>[represents] vigor & vitality's-arousal, (as a) figure-of-speech. </td>
+<td class='chinese-col'></td>
+</tr><br>
+<br>
+</table>
+<div id="2"></div> <h1>2 - Memorize 📜, word for word</h1>
+sample chanting schedule<br>
+Pāli pronunciation guide: ☸🦍<br>
+<br>
+The absolute essential, non-negotiable suttas that need to be memorized in their entirety, word for word, that forms the core and heart of EBT.<br>
+<br>
+<a href="../../an/main/an03/index.html#3.16">AN <sup>3.16</sup></a> -  5.5min: 3 qualities lead to destruction of āsavā's. The Buddha gives a schedule of how you should practice throughout the day, proper way to eat and sleep.<br>
+<a href="../../an/main/an04/index.html#4.14">AN <sup>4.14</sup></a> -  5min, 2min: expand on definition of right-effort 4pd<br>
+<a href="../../an/main/an05/index.html#5.29">AN <sup>5.29</sup></a> -  0.5min: walking meditation. One of the only suttas where the Buddha talks about benefits of health exercise, and how it helps samadhi.<br>
+<a href="../../an/main/an06/index.html#6.29">AN <sup>6.29</sup></a> -  6min: six of the most important meditation subjects (no need to memorize word for word beginning where Udayi gives wrong answer).<br>
+KN Kp 2 -  0.5min: five, eight, ten precepts<br>
+<a href="../../sn/main/sn22/index.html#22.59">SN <sup>22.59</sup></a> -  7min: 🚫🏃 an-atta-lakkana<br>
+<a href="../../sn/main/sn35/index.html#35.28">SN <sup>35.28</sup></a> -  6min: Āditta Sutta<br>
+<a href="../../sn/main/sn45/index.html#45.8">SN <sup>45.8</sup></a> -  5min: 👑8☸<br>
+<a href="../../sn/main/sn48/index.html#48.9">SN <sup>48.9</sup></a> -  2.5min: 5ind🖐️️: slight overlap with 👑8☸, but here it explains the raw function and likely pre-Buddhist definition of key words like sati and viriya the Buddha inherited, not found in STED 👑8☸<br>
+<a href="../../sn/main/sn54/index.html#54.2">SN <sup>54.2</sup></a> -  2min; 16🌬️😤 combined with ﻿7sb☀️<br>
+<a href="../../sn/main/sn54/index.html#54.3">SN <sup>54.3</sup></a> -  3min; STED 16🌬️😤‍. The Buddha's favored and preeminent meditation topic.<br>
+<a href="../../sn/main/sn56/index.html#56.13">SN <sup>56.13</sup></a> -  2.5min: STED 4👑☸<br>
+<a href="../../sn/main/sn56/index.html#56.14">SN <sup>56.14</sup></a> -  2.5min: same as <a href="../../sn/main/sn56/index.html#56.13">SN <sup>56.13</sup></a> but replace 5uk with 6aya<br>
+Total avg. chanting time at fluent speed: 50min<br>
+But there are some redundant passages among these suttas, so actually more like 40 minutes.<br>
+If you don't read all the repetions that typically get elided, then we're talking 30-35 minutes.<br>
+<br>
+<div id="3"></div> <h1>3 – Indispensable key 🗝️ ideas 📜</h1>
+The suttas that contain critical ideas to the heart of EBT, with ideas and some phrases that need to be memorized to form a complete core EBT understanding.<br>
+<br>
+<a href="../../an/main/an04/index.html#4.126">AN <sup>4.126</sup></a> -  3min: memorize the STED 4bv☮️ 4 Brahma vihāras formula and the 11x5 contemplation of dukkha<br>
+<a href="../../an/main/an04/index.html#4.41">AN <sup>4.41</sup></a> -  5min: memorize the S&S🐘💭 definition here. It's what 3rd and 4th jhana are doing<br>
+<a href="../../an/main/an06/index.html#6.19">AN <sup>6.19</sup></a> -  8min: marana-sati 1: remember at minimum the key idea from this sutta.<br>
+<a href="../../an/main/an06/index.html#6.20">AN <sup>6.20</sup></a> -  7min, marana-sati 2: remember at minimum the key idea from this sutta. Also that pamojja and piti aspect of 7sb from <a href="../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a> is clarified here.<br>
+<a href="../../an/main/an07/index.html#7.61">AN <sup>7.61</sup></a> -  12min, seven ways to stop drowsiness<br>
+<a href="../../an/main/an07/index.html#7.67">AN <sup>7.67</sup></a> -  🏰 study and memorize the key ideas. This is one of the best suttas in the EBT to help you understand exactly how each of the path factors in 8aam, 7sb, 37bp, interact with each other, what duties they share and overlap. Most Buddhist teachers, even those highly experienced and learned, often have muddled views and gross misunderstandings of what sati/"mindfulness" and other path factors actually mean, because they didn't study suttas like these carefully.<br>
+<a href="../../an/main/an08/index.html#8.63">AN <sup>8.63</sup></a> -  8.5min: 4sp🐘, 4bv☮️, 4j🌕 all are part of "3 ways of samadhi" (samādhi in 3 ways), and you can do any combination of those in all four postures. Also see <a href="../../an/main/an03/index.html#3.63">AN <sup>3.63</sup></a> for explicit tie between 4j and walking. <a href="../../an/main/an08/index.html#8.63">AN <sup>8.63</sup></a> is like an expanded version of <a href="../../sn/main/sn47/index.html#47.3">SN <sup>47.3</sup></a> + <a href="../../sn/main/sn47/index.html#47.4.">SN <sup>47.4.</sup></a><br>
+<a href="../../sn/main/sn36/index.html#36.11">SN <sup>36.11</sup></a> -  speech ceasing in first jhana, and breath ceasing in 4th jhana, is key piece of information not in STED 4j.<br>
+<a href="../../sn/main/sn46/index.html#46.2">SN <sup>46.2</sup></a> -  The nutriments for the 7sb☀️: memorize at least the synopsis, but the sutta is actually very easy to memorize in entirety word for word, because of refrain repetition.<br>
+<a href="../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a> -  7sb☀️: 37 seconds to recite the synopsis, memorize word for word that part. That is the heart of EBT meditation engine for all 42 of the most popular EBT meditations.<br>
+<a href="../../sn/main/sn47/index.html#47.4">SN <sup>47.4</sup></a> -  Sālā: (name of village): all 4sp are done simultaneously with jhana samadhi. Also explains the meaning of cryptic 4sp formula<br>
+<br>
+<div id="4"></div> <h1>4 – Extremely helpful key 🗝️ ideas 📜</h1>
+But you could argue these are not absolutely essential to know. You could still cross over to the island of Nirvana without these, in contrast to previous two sections.<br>
+<br>
+<a href="../../an/main/an05/index.html#5.28">AN <sup>5.28</sup></a> -  10min, similes for 4j jhanas are extremely helpful.<br>
+<a href="../../an/main/an05/index.html#5.57">AN <sup>5.57</sup></a> -  5 Dharma vitakkas to be reflected frequently<br>
+<a href="../../an/main/an06/index.html#6.10">AN <sup>6.10</sup></a> -  13min, know at least the first 3 of 6 topics. #1 is already built in saddha-indriya of 5ind. Dhamma and Sangha anussati are closely related. All 6 topics feed into the 7sb samadhi engine of <a href="../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a><br>
+<a href="../../an/main/an09/index.html#9.1">AN <sup>9.1</sup></a> -  the part near the end on 4 core meditations<br>
+<a href="../../an/main/an10/index.html#10.48">AN <sup>10.48</sup></a> -  ten Dharma vitakkas to be reflected frequently<br>
+<a href="../../mn/main/mn062/index.html">MN <sup>62</sup></a> -  how to combine 16APS with most of the popular meditations<br>
+<a href="../../sn/main/sn12/index.html#12.2">SN <sup>12.2</sup></a> -  8.5min, 12ps explanation. Most important part of 12ps, already covered by <a href="../../sn/main/sn35/index.html#35.28.">SN <sup>35.28.</sup></a><br>
+<a href="../../sn/main/sn51/index.html#51.12">SN <sup>51.12</sup></a> -  8min: mahap-phala: 6 abhiñña. You could argue the first 2 are optional to memorize, but #4 is the same as satipatthana citta anupassana, and 4-6 are the 3 te-vijja, The Buddha redefining the Brahman's "three vedas" in a way of certifying nirvana realization. And the 4ip are essentially an expansion of developing 4th jhana. <a href="../../an/main/an06/index.html#6.29">AN <sup>6.29</sup></a> is essentially a commentary on the 4ip 🌕⚡.<br>
+<a href="../../sn/main/sn54/index.html#54.8">SN <sup>54.8</sup></a> -  9.5min: dipa - 9 meditative attainments, 5👑abi️ lemonade formula<br>
+<a href="../../sn/main/sn56/index.html#56.11">SN <sup>56.11</sup></a> -  10min (6min if you eliminate deva celebration ending): Dhamma-cakkap-pavattana-sutta: Dhamma-wheel-turning-discourse. No need to memorize word for word parts everything in this sutta, such as the devas celebrating.<br>
+<br>
+<div id="5"></div> <h1>5 - Customize your raft ☸🚣</h1>
+These suttas don't contain indispensable ideas from earlier sections, they may be redundant, or they may just be an elucidation of ideas already present in the core sutta passages above. But you just happen to really like these suttas and want to memorize part or all of it. Here are some of my favorites.<br>
+<br>
+KN <a href="../../kn/kn-snp/single/index.html#5.14">KN Snp‍ <sup>5.14</sup></a><br>
+<a href="../../sn/main/sn08/index.html#8.4">SN <sup>8.4</sup></a> -  2.5min/1min, Ananda’s instructions on destroying lust<br>
+<a href="../../sn/main/sn12/index.html#12.63">SN <sup>12.63</sup></a> -  Putta-maṃsa 👨‍👩‍👦🍴: son's-flesh: 4 sublime similes of 4 nutriments<br>
+<a href="../../sn/main/sn22/index.html#22.95">SN <sup>22.95</sup></a> -  Pheṇapiṇḍūpama, A Lump of Foam. Interesting coincidence(?), 95 is 59 transposed <a href="../../sn/main/sn22/index.html#22.59">SN <sup>22.59</sup></a> -  🚫🏃 an-atta-lakkana. Is <a href="../../sn/main/sn22/index.html#22.95">SN <sup>22.95</sup></a> a commentary with similes on <a href="../../sn/main/sn22/index.html#22.59">SN <sup>22.59</sup></a>?<br>
+<a href="../../sn/main/sn35/index.html#35.247">SN <sup>35.247</sup></a> -  Chap-pāṇak-opama: 🐍🐊🐦🐕🐺🐒 6 animals simile<br>
+<a href="../../sn/main/sn47/index.html#47.20">SN <sup>47.20</sup></a> -  janapada-kalyāṇī 💃🤷🤺<br>
+<br>
+<div id="7"></div> <h1>7 – Example Chanting program for every day of the week</h1>
+This is my personal frankk's 🚣 chanting book I’ve curated, use twice every day, and continue to modify, update, refine.<br>
+I chant every 12 hours.<br>
+5:30am Morning program averages about 25 minutes<br>
+5:30pm evening program averages between 5-10 minutes.<br>
+Chanting every 12 hours is like rebooting your computer or cel phone, when it’s getting glitchy from spam, viruses, extra background processes lingering around,<br>
+and wiping out everything and getting a pure, clean Dhamma reboot of your mind.<br>
+<br>
+<div id="7.0"></div> <h2>7.0 – opening, closing, lunch</h2>
+<div id="7.0.1"></div> <h3>7.0.1 - opening section before each chant session</h3>
+A few lines of my favorite verses and passages, my way of announcing to any Devas who like to listen in on pali chanting, "Please come listen..."<br>
+<h4>opening line: always about the raft ☸🚣</h4>
+<a href="../../kn/kn-dhp/kn-dhp-v01/index.html#273">Dhp <sup>273</sup></a> first line, "maggān-aṭṭh-aṅgiko seṭṭho, saccānaṃ caturo padā."<br>
+<a href="../../kn/kn-dhp/kn-dhp-v01/index.html#274">Dhp <sup>274</sup></a> first line, " ese-’va maggo n’atth-añño, dassanassa visuddhiyā."<br>
+<a href="../../an/main/an04/index.html#4.34">AN <sup>4.34</sup></a>: the line,  "Ye, bhikkhave, ariye aṭṭhaṅgike magge pasannā, agge te pasannā. Agge kho pana pasannānaṃ aggo vipāko hoti." But sometimes I switch it up and recite a different line or two from the same sutta.<br>
+"Namo tassa, Bhagavato, Arahatto, Sammā Sam-buddhassa." (I see no reason to repeat that line three times when my samādhi is strong and I'm lucid and clear about what I think and what I say)<br>
+<br>
+<div id="7.0.2"></div> <h3>7.0.2 - closing section after each chant session</h3>
+--ERROR SUTREF: KN Kp 2🔗🔊--: 10 precepts<br>
+<br>
+<div id="7.0.3"></div> <h3>7.0.3 - before eating each meal</h3>
+<div id="7.1"></div> <h2>7.1 - monday</h2>
+<a href="../../sn/main/sn56/index.html#56.11">SN <sup>56.11</sup></a> Dhamma-cakkap-pavattana-sutta: Dhamma-wheel-turning-discourse. No need to memorize word for word parts everything in this sutta, such as the devas celebrating.<br>
+<a href="../../an/main/an06/index.html#6.10">AN <sup>6.10</sup></a> At least the first 3 of 6. 🔗<a href="https://notesonthedhamma.blogspot.com/2020/02/an-610-6-cardinal-recollecidtons.html">mem.guide</a><br>
+<a href="../../kn/kn-dhp/kn-dhp-v01/index.html#1">Dhp <sup>1</sup></a><br>
+<a href="../../kn/kn-dhp/kn-dhp-v01/index.html#2">Dhp <sup>2</sup></a><br>
+--ERROR SUTREF: Ud 1.1--<br>
+--ERROR SUTREF: Ud 1.2--<br>
+<a href="../../sn/main/sn47/index.html#47.1">SN <sup>47.1</sup></a><br>
+<a href="../../sn/main/sn56/index.html#56.1">SN <sup>56.1</sup></a><br>
+<br>
+<div id="7.2"></div> <h2>7.2 - tuesday</h2>
+<a href="../../sn/main/sn22/index.html#22.59">SN <sup>22.59</sup></a>  Pañca-vaggiya [An-atta-lakkhaṇa]-sutta 🚫🏃<br>
+<a href="../../an/main/an04/index.html#4.14">AN <sup>4.14</sup></a> samvara<br>
+<br>
+<div id="7.3"></div> <h2>7.3 - wednesday</h2>
+<a href="../../sn/main/sn35/index.html#35.28">SN <sup>35.28</sup></a> Āditta Sutta<br>
+<a href="../../sn/main/sn54/index.html#54.8">SN <sup>54.8</sup></a> padipama<br>
+<br>
+<div id="7.4"></div> <h2>7.4 - thursday</h2>
+<a href="../../sn/main/sn51/index.html#51.12">SN <sup>51.12</sup></a> Maha -p- phala : great fruits, 6 abhinna<br>
+<a href="../../sn/main/sn45/index.html#45.8">SN <sup>45.8</sup></a> magga vibhanga: 8aam<br>
+<a href="../../sn/main/sn48/index.html#48.9">SN <sup>48.9</sup></a> indriya vibhanga: 5ind<br>
+<br>
+<div id="7.5"></div> <h2>7.5 - friday</h2>
+<a href="../../sn/main/sn22/index.html#22.29">SN <sup>22.29</sup></a> one who delights in dukkha, not freed from dukkha<br>
+<a href="../../sn/main/sn47/index.html#47.2">SN <sup>47.2</sup></a> S&S postures<br>
+<a href="../../an/main/an02/index.html#2.5">AN <sup>2.5</sup></a>  2min, Upaññāta: known: Gladly, [let only the] skin and tendons and bones remain, (the) body (having) dried-up (the) flesh-&-blood...<br>
+<a href="../../sn/main/sn36/index.html#36.11">SN <sup>36.11</sup></a> 9 gradual cessations<br>
+<br>
+<div id="7.6"></div> <h2>7.6 - saturday</h2>
+<a href="../../sn/main/sn47/index.html#47.1">SN <sup>47.1</sup></a> just the 'ekayano' + 4nt parallel phrase<br>
+<a href="../../sn/main/sn47/index.html#47.2">SN <sup>47.2</sup></a> definition of <a href="../../sted/8aam/7sati/insight/index.html">S&S🐘💭</a><br>
+<a href="../../sn/main/sn47/index.html#47.4">SN <sup>47.4</sup></a> Sālā: (name of village): all 4sp are done simultaneously with jhana samadhi. Also explains the meaning of cryptic 4sp formula<br>
+<br>
+<a href="../../an/main/an06/index.html#6.19">AN <sup>6.19</sup></a> death<br>
+<a href="../../an/main/an06/index.html#6.20">AN <sup>6.20</sup></a> death<br>
+<a href="../../mn/main/mn010/index.html">MN <sup>10</sup></a> Sati-’paṭṭhāna is overrated. Study this instead:<br>
+<h4><a href="../../sted/8aam/7sati/ask/index.html">ASK</a>: (A)n-uttara (S)ati-’paṭṭhāna (K)handha Sutta </h4>
+The un-excelled remembrance-establishing aggregate discourse.<br>
+ASK not what the Dhamma can do for you.<br>
+ASK what you can do for the Dhamma.<br>
+<br>
+<h4><a href="../../sn/main/sn12/index.html#12.63">SN <sup>12.63</sup></a> Putta-maṃsa: 👨‍👩‍👦🍴 A Child’s Flesh</h4>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> kabaḷī-kāro āhāro: solid food ↔ parents eat child jerky to cross desert<br>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> when food understood → 5kg pleasure cords understood → nonreturner<br>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> phass-āhāro: contact ↔ everywhere flayed cow goes bugs devour her<br>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> when contact understood → 3 sensations (vedana) understood → arahant<br>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> mano-sañ-cetan-āhāro: mental-intention ↔ man dragged to pit of fire against will<br>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> when intention understood → 3 cravings (taṇhā) understood → arahant<br>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> Viññāṇ-āhāro: consciousness ↔ bandit shot with 300 arrows a day<br>
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; <a href="../../sn/main/sn12/index.html#12.0">SN <sup>12.0</sup></a> when consciousness understood → name & form  understood → arahant<br>
+<br>
+<div id="7.7"></div> <h2>7.7 - sunday</h2>
+<a href="../../sn/main/sn56/index.html#56.1">SN <sup>56.1</sup></a> samadhi<br>
+<a href="../../sn/main/sn56/index.html#56.7">SN <sup>56.7</sup></a> 4nt vitakka<br>
+<br>
+<a href="../../sn/main/sn56/index.html#56.13">SN <sup>56.13</sup></a> STED 4👑☸<br>
+<br>
+<a href="../../sn/main/sn56/index.html#56.14">SN <sup>56.14</sup></a> same as <a href="../../sn/main/sn56/index.html#56.13">SN <sup>56.13</sup></a> but replace 5uk with 6aya<br>
+<a href="../../an/main/an09/index.html#9.36">AN <sup>9.36</sup></a><br>
+<a href="../../sn/main/sn36/index.html#36.11">SN <sup>36.11</sup></a><br>
+<a href="../../sn/main/sn08/index.html#8.4">SN <sup>8.4</sup></a> ananda teaches overcoming lust<br>
+<br>
+<a href="../../kn/kn-snp/single/index.html#5">KN Snp‍ <sup>5</sup></a> Way to the beyond, 16 suttas on how to get to nirvana<br>
+<br>
+Evening Chant, usually mental recitation with {{++sab}<br>
+<br>
+<h4>about 20-30 min.of chanting, omitting redundant passages among suttas here</h4>
+<a href="../../an/main/an09/index.html#9.1">AN <sup>9.1</sup></a> just the end of the sutta, <a href="../../sted/16aps/4meditations/index.html">4 core meditations</a><br>
+<a href="../../sn/main/sn54/index.html#54.3">SN <sup>54.3</sup></a> STED 16-APS 🌬️😤. The Buddha's favored and preeminent meditation topic.<br>
+<a href="../../sn/main/sn54/index.html#54.2">SN <sup>54.2</sup></a> 16🌬️😤 combined with ﻿7sb☀️<br>
+<a href="../../an/main/an06/index.html#6.29">AN <sup>6.29</sup></a> six of the most important meditation subjects (no need to memorize word for word beginning where Udayi gives wrong answer).<br>
+<a href="../../an/main/an04/index.html#4.41">AN <sup>4.41</sup></a> memorize the S&S definition. It's what 3rd and 4th jhana are doing. Also memorize the asava khaya portion. The rest of the sutta is just repeat of <a href="../../an/main/an06/index.html#6.29">AN <sup>6.29</sup></a><br>
+<br>
+<a href="../../an/main/an04/index.html#4.14">AN <sup>4.14</sup></a> expand on definition of right-effort 4pd<br>
+<br>
+<a href="../../an/main/an03/index.html#3.16">AN <sup>3.16</sup></a> 3 qualities lead to destruction of āsavā's. The Buddha gives a schedule of how you should practice throughout the day, proper way to eat and sleep. The first, guarding sense doors, already covered by AN 4.14.<br>
+<br>
+<a href="../../an/main/an06/index.html#6.19">AN <sup>6.19</sup></a> marana-sati 1: remember at minimum the key idea from this sutta.<br>
+<a href="../../an/main/an06/index.html#6.20">AN <sup>6.20</sup></a> marana-sati 2: remember at minimum the key idea from this sutta. Also that pamojja and piti aspect of 7sb from <a href="../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a> is clarified here.<br>
+<br>
+<a href="../../an/main/an07/index.html#7.61">AN <sup>7.61</sup></a> seven ways to stop drowsiness (just the key 7 ideas, not word for word entire sutta)<br>
+<a href="../../sn/main/sn46/index.html#46.2">SN <sup>46.2</sup></a> The nutriments for the 7sb☀️: memorize at least the synopsis, but the sutta is actually very easy to memorize in entirety word for word, because of refrain repetition.<br>
+<a href="../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a> 7sb☀️: 37 seconds to recite the synopsis, memorize word for word that part. That is the heart of EBT meditation engine for all 42 of the most popular EBT meditations.<br>
+<a href="../../an/main/an04/index.html#4.126">AN <sup>4.126</sup></a> memorize the STED <A HREF="../../sted/4bv/index.html">4bv ☮️= 4 Brahma vihāras</A> formula and the 11x5 contemplation of dukkha<br>
+<br>
+<a href="../../an/main/an10/index.html#10.48">AN <sup>10.48</sup></a> ten Dharma vitakkas to be reflected frequently<br>
+<a href="../../an/main/an05/index.html#5.57">AN <sup>5.57</sup></a> 5 Dharma vitakkas to be reflected frequently<br>
+<br>
+<a href="../../an/main/an04/index.html#4.126">AN <sup>4.126</sup></a> memorize the STED <A HREF="../../sted/4bv/index.html">4bv ☮️= 4 Brahma vihāras</A> formula and the 11x5 contemplation of dukkha<br>
+
+<!-- JavaScript for Custom Sidebar Collapse Functionality -->
+<script>
+// Custom collapsible functionality for vagga groups
+$(document).ready(function() {
+    console.log('Custom sidebar JavaScript initialized');
+    
+    // Add click handlers for collapsible headers
+    $('.collapsible-header').on('click', function() {
+        var content = $(this).next('.collapsible-content');
+        var isOpen = content.hasClass('active');
+        
+        if (isOpen) {
+            // Close this vagga
+            content.removeClass('active').slideUp(300);
+            $(this).removeClass('active');
+        } else {
+            // Open this vagga
+            content.addClass('active').slideDown(300);
+            $(this).addClass('active');
+        }
+        
+        console.log('Toggled vagga:', $(this).text());
+    });
+    
+    // Initialize all vaggas as closed
+    $('.collapsible-content').hide().removeClass('active');
+    $('.collapsible-header').removeClass('active');
+});
+
+// Function to expand all vaggas
+function expandAll() {
+    $('.collapsible-content').addClass('active').slideDown(300);
+    $('.collapsible-header').addClass('active');
+    console.log('Expanded all vaggas');
+}
+
+// Function to collapse all vaggas
+function collapseAll() {
+    $('.collapsible-content').removeClass('active').slideUp(300);
+    $('.collapsible-header').removeClass('active');
+    console.log('Collapsed all vaggas');
+}
+
+// Function to close sidebar
+function closeNav() {
+    $('#mySidebar').hide();
+    console.log('Sidebar closed');
+}
+
+// Function to open sidebar (if you need it)
+function openNav() {
+    $('#mySidebar').show();
+    console.log('Sidebar opened');
+}
+
+// Add CSS for active states
+$('<style>').text(`
+    .collapsible-header {
+        cursor: pointer;
+        padding: 10px;
+        background: #f1f1f1;
+        border: none;
+        width: 100%;
+        text-align: left;
+        outline: none;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+    
+    .collapsible-header:hover,
+    .collapsible-header.active {
+        background: #ddd;
+    }
+    
+    .collapsible-header.active:after {
+        content: "\25BC"; /* Down arrow */
+        float: right;
+        font-weight: bold;
+    }
+    
+    .collapsible-header:after {
+        content: "\25B6"; /* Right arrow */
+        float: right;
+        font-weight: bold;
+    }
+    
+    .collapsible-content {
+        padding: 0;
+        overflow: hidden;
+        background-color: #f9f9f9;
+        border-left: 3px solid #ddd;
+    }
+    
+    .sutta-list {
+        padding: 10px;
+    }
+    
+    .sutta-list a {
+        display: block;
+        padding: 5px 10px;
+        text-decoration: none;
+        color: #333;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .sutta-list a:hover {
+        background-color: #e1e1e1;
+        color: #000;
+    }
+    
+    .sidebar-nav {
+        padding: 10px;
+        background: #333;
+        color: white;
+    }
+    
+    .sidebar-nav-btn {
+        background: #555;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        margin: 2px;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+    
+    .sidebar-nav-btn:hover {
+        background: #777;
+    }
+`).appendTo('head');
+
+console.log('Custom sidebar system fully initialized');
+</script>
+
+</div>

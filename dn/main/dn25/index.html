@@ -1,0 +1,2788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#25" title="25 - DN 25 Udumbarika: The Lion’s Roar at Udumbarikā’s Monastery">25 Udumbarika</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.1" title="25.1 -  On the Wanderer Nigrodha">25.1 -  On the Wanderer Nigrodha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.2" title="25.2 -  Mortification in Disgust of Sin">25.2 -  Mortification in Disgust of Sin</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.2" title="25.2 - 1. Flaws">25.2 - 1. Flaws</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.2" title="25.2 - 2. On Reaching the Shoots">25.2 - 2. On Reaching the Shoots</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.2" title="25.2 - 3. On Reaching the Bark">25.2 - 3. On Reaching the Bark</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.2" title="25.2 - 4. On Reaching the Softwood">25.2 - 4. On Reaching the Softwood</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.3" title="25.3 -  On Reaching the Heartwood">25.3 -  On Reaching the Heartwood</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.4" title="25.4 -  Nigrodha Feels Depressed">25.4 -  Nigrodha Feels Depressed</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.5" title="25.5 -  The Culmination of the Spiritual Path">25.5 -  The Culmination of the Spiritual Path</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#25.6" title="25.6 -  The Wanderers Feel Depressed">25.6 -  The Wanderers Feel Depressed</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="25" id="25"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 25 Udumbarika: The Lion’s Roar at Udumbarikā’s Monastery</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-3d609688d5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#25.1">25.1 - On the Wanderer Nigrodha</a></li><li class="l24-toc-li" data-l24-node-id="n-538f8db696"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c2a2f3e73e">25.2 - Mortification in Disgust of Sin</a></li><li class="l24-toc-li" data-l24-node-id="n-a603b66971"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7126a8022c">25.2 - 1. Flaws</a></li><li class="l24-toc-li" data-l24-node-id="n-9b25448683"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-2bb7dbaa9e">25.2 - 2. On Reaching the Shoots</a></li><li class="l24-toc-li" data-l24-node-id="n-9d4a6c31e4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7b2a8ceaa9">25.2 - 3. On Reaching the Bark</a></li><li class="l24-toc-li" data-l24-node-id="n-bb80746cad"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-462b058888">25.2 - 4. On Reaching the Softwood</a></li><li class="l24-toc-li" data-l24-node-id="n-e44cbdfe79"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#25.3">25.3 - On Reaching the Heartwood</a></li><li class="l24-toc-li" data-l24-node-id="n-8127eb4cfd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#25.4">25.4 - Nigrodha Feels Depressed</a></li><li class="l24-toc-li" data-l24-node-id="n-d4709cdbd6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-104ffc13b0">25.5 - The Culmination of the Spiritual Path</a></li><li class="l24-toc-li" data-l24-node-id="n-d37862e72c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-11ee019a48">25.6 - The Wanderers Feel Depressed</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFB47AIY38VtD5-zKBL7inJSzAWrAYvn7ah-wkinSAJsg776liRNtZihSfNzvCxj3J6Noc0BbGI4vunQEnpFrbVH2wWGyN1NS_IyiyAYmmkL0pw4kpKNY32LZcUAmg9UnY-2ETLdVL3kw9ZB4JjsRmu0V_LUevk6Hl8KnRjOXuRH5I4iD7uiNt8AhwwB0/s320/_e8ea6732-5205-4741-bce0-c59fc1df306d.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 25</td>
+<td class="eng-col">Long Discourses 25</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="25.1" id="25.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.1 – On the Wanderer Nigrodha</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Udumbarikasutta</td>
+<td class="eng-col">The Lion’s Roar at Udumbarikā’s Monastery</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">1. Nigrodhaparibbājakavatthu</td>
+<td class="eng-col">1. On the Wanderer Nigrodha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe pabbate.</td>
+<td class="eng-col">At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena nigrodho paribbājako udumbarikāya paribbājakārāme paṭivasati mahatiyā paribbājakaparisāya saddhiṃ tiṃsamattehi paribbājakasatehi.</td>
+<td class="eng-col">Now at that time the wanderer Nigrodha was residing in the lady Udumbarikā’s monastery for wanderers, together with a large assembly of three thousand wanderers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sandhāno gahapati divā divassa rājagahā nikkhami bhagavantaṃ dassanāya.</td>
+<td class="eng-col">Then the householder Sandhana left Rājagaha in the middle of the day to see the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sandhānassa gahapatissa etadahosi:</td>
+<td class="eng-col">Then it occurred to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“akālo kho bhagavantaṃ dassanāya.</td>
+<td class="eng-col">“It’s the wrong time to see the Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭisallīno bhagavā.</td>
+<td class="eng-col">as he’s in retreat.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Manobhāvanīyānampi bhikkhūnaṃ asamayo dassanāya.</td>
+<td class="eng-col">And it’s the wrong time to see the esteemed mendicants,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paṭisallīnā manobhāvanīyā bhikkhū.</td>
+<td class="eng-col">as they’re in retreat.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ yena udumbarikāya paribbājakārāmo, yena nigrodho paribbājako tenupasaṅkameyyan”ti.</td>
+<td class="eng-col">Why don’t I visit the wanderer Nigrodha at the lady Udumbarikā’s monastery for wanderers?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sandhāno gahapati yena udumbarikāya paribbājakārāmo, tenupasaṅkami.</td>
+<td class="eng-col">So he went to the monastery of the wanderers.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena kho pana samayena nigrodho paribbājako mahatiyā paribbājakaparisāya saddhiṃ nisinno hoti unnādiniyā uccāsaddamahāsaddāya anekavihitaṃ tiracchānakathaṃ kathentiyā.</td>
+<td class="eng-col">   Now at that time, Nigrodha was sitting together with a large assembly of wanderers making an uproar, a dreadful racket. They engaged in all kinds of unworthy talk, such as</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—rājakathaṃ corakathaṃ mahāmattakathaṃ senākathaṃ bhayakathaṃ yuddhakathaṃ annakathaṃ pānakathaṃ vatthakathaṃ sayanakathaṃ mālākathaṃ gandhakathaṃ ñātikathaṃ yānakathaṃ gāmakathaṃ nigamakathaṃ nagarakathaṃ janapadakathaṃ itthikathaṃ sūrakathaṃ visikhākathaṃ kumbhaṭṭhānakathaṃ pubbapetakathaṃ nānattakathaṃ lokakkhāyikaṃ samuddakkhāyikaṃ itibhavābhavakathaṃ iti vā.</td>
+<td class="eng-col">talk about kings, bandits, and ministers; talk about armies, threats, and wars; talk about food, drink, clothes, and beds; talk about garlands and fragrances; talk about family, vehicles, villages, towns, cities, and countries; talk about women and heroes; street talk and well talk; talk about the departed; motley talk; tales of land and sea; and talk about being reborn in this or that state of existence.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Addasā kho nigrodho paribbājako sandhānaṃ gahapatiṃ dūratova āgacchantaṃ.</td>
+<td class="eng-col">  Nigrodha saw Sandhāna coming off in the distance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvā sakaṃ parisaṃ saṇṭhāpesi:</td>
+<td class="eng-col">and hushed his own assembly:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“appasaddā bhonto hontu, mā bhonto saddamakattha.</td>
+<td class="eng-col">“Be quiet, good sirs, don’t make a sound.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ samaṇassa gotamassa sāvako āgacchati sandhāno gahapati.</td>
+<td class="eng-col">The householder Sandhāna, a disciple of the ascetic Gotama, is coming.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvatā kho pana samaṇassa gotamassa sāvakā gihī odātavasanā rājagahe paṭivasanti, ayaṃ tesaṃ aññataro sandhāno gahapati.</td>
+<td class="eng-col">He is included among the white-clothed lay disciples of the ascetic Gotama, who is residing near Rājagaha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appasaddakāmā kho panete āyasmanto appasaddavinītā, appasaddassa vaṇṇavādino.</td>
+<td class="eng-col">Such venerables like the quiet, are educated to be quiet, and praise the quiet.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appeva nāma appasaddaṃ parisaṃ viditvā upasaṅkamitabbaṃ maññeyyā”ti.</td>
+<td class="eng-col">Hopefully if he sees that our assembly is quiet he’ll see fit to approach.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, te paribbājakā tuṇhī ahesuṃ.</td>
+<td class="eng-col">Then those wanderers fell silent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sandhāno gahapati yena nigrodho paribbājako tenupasaṅkami, upasaṅkamitvā nigrodhena paribbājakena saddhiṃ sammodi.</td>
+<td class="eng-col">   Then Sandhāna went up to the wanderer Nigrodha, and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho sandhāno gahapati nigrodhaṃ paribbājakaṃ etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side and said to Nigrodha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“aññathā kho ime bhonto aññatitthiyā paribbājakā saṅgamma samāgamma unnādino uccāsaddamahāsaddā anekavihitaṃ tiracchānakathaṃ anuyuttā viharanti.</td>
+<td class="eng-col">“The way the wanderers make an uproar as they sit together and talk about all kinds of unworthy topics is one thing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—rājakathaṃ … pe … itibhavābhavakathaṃ iti vā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aññathā kho pana so bhagavā araññavanapatthāni pantāni senāsanāni paṭisevati appasaddāni appanigghosāni vijanavātāni manussarāhasseyyakāni paṭisallānasāruppānī”ti.</td>
+<td class="eng-col">It’s quite different to the way the Buddha frequents remote lodgings in the wilderness and the forest that are quiet and still, far from the madding crowd, remote from human settlements, and appropriate for retreat.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, nigrodho paribbājako sandhānaṃ gahapatiṃ etadavoca:</td>
+<td class="eng-col">  When Sandhāna said this, Nigrodha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yagghe, gahapati, jāneyyāsi, kena samaṇo gotamo saddhiṃ sallapati, kena sākacchaṃ samāpajjati, kena paññāveyyattiyaṃ samāpajjati?</td>
+<td class="eng-col">“Surely, householder, you should know better! With whom does the ascetic Gotama converse? With whom does he engage in discussion? With whom does he achieve proficiency in wisdom?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suññāgārahatā samaṇassa gotamassa paññā aparisāvacaro samaṇo gotamo nālaṃ sallāpāya.</td>
+<td class="eng-col">Staying in empty huts has destroyed the ascetic Gotama’s wisdom. Not frequenting assemblies, he is unable to hold a discussion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So antamantāneva sevati.</td>
+<td class="eng-col">He just lurks on the periphery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma gokāṇā pariyantacārinī antamantāneva sevati.</td>
+<td class="eng-col">He’s just like the nilgai antelope, circling around and lurking on the periphery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva suññāgārahatā samaṇassa gotamassa paññā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aparisāvacaro samaṇo gotamo;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nālaṃ sallāpāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So antamantāneva sevati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iṅgha, gahapati, samaṇo gotamo imaṃ parisaṃ āgaccheyya, ekapañheneva naṃ saṃsādeyyāma, tucchakumbhīva naṃ maññe orodheyyāmā”ti.</td>
+<td class="eng-col">Please, householder, let the ascetic Gotama come to this assembly. I’ll sink him with just one question! I’ll roll him over and wrap him up like an empty pot!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Assosi kho bhagavā dibbāya sotadhātuyā visuddhāya atikkantamānusikāya sandhānassa gahapatissa nigrodhena paribbājakena saddhiṃ imaṃ kathāsallāpaṃ.</td>
+<td class="eng-col">   With clairaudience that is purified and superhuman, the Buddha heard this discussion between the householder Sandhāna and the wanderer Nigrodha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā gijjhakūṭā pabbatā orohitvā yena sumāgadhāya tīre moranivāpo tenupasaṅkami; upasaṅkamitvā sumāgadhāya tīre moranivāpe abbhokāse caṅkami.</td>
+<td class="eng-col">Then the Buddha descended Vulture’s Peak Mountain and went to the peacocks’ feeding ground on the bank of the Sumāgadhā, where he practiced walking meditation in the open air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho nigrodho paribbājako bhagavantaṃ sumāgadhāya tīre moranivāpe abbhokāse caṅkamantaṃ.</td>
+<td class="eng-col">Nigrodha saw him,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna sakaṃ parisaṃ saṇṭhāpesi:</td>
+<td class="eng-col">and hushed his own assembly:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“appasaddā bhonto hontu, mā bhonto saddamakattha, ayaṃ samaṇo gotamo sumāgadhāya tīre moranivāpe abbhokāse caṅkamati.</td>
+<td class="eng-col">“Be quiet, good sirs, don’t make a sound. The ascetic Gotama is walking meditation on the bank of the Sumāgadhā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appasaddakāmo kho pana so āyasmā, appasaddassa vaṇṇavādī.</td>
+<td class="eng-col">The venerable likes quiet and praises quiet.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Appeva nāma appasaddaṃ parisaṃ viditvā upasaṅkamitabbaṃ maññeyya.</td>
+<td class="eng-col">Hopefully if he sees that our assembly is quiet he’ll see fit to approach.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace samaṇo gotamo imaṃ parisaṃ āgaccheyya, imaṃ taṃ pañhaṃ puccheyyāma:</td>
+<td class="eng-col">If he comes, I’ll ask him this question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ko nāma so, bhante, bhagavato dhammo, yena bhagavā sāvake vineti, yena bhagavatā sāvakā vinītā assāsappattā paṭijānanti ajjhāsayaṃ ādibrahmacariyan’”ti?</td>
+<td class="eng-col">‘Sir, what teaching do you use to guide your disciples, through which they claim solace in the fundamental purpose of the spiritual life?’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, te paribbājakā tuṇhī ahesuṃ.</td>
+<td class="eng-col">Then those wanderers fell silent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="25.2"></div> <div class="end-of-section" title="end of section [25.1 -  On the Wanderer Nigrodha]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c2a2f3e73e" id="l24h-c2a2f3e73e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.2 – Mortification in Disgust of Sin</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Tapojigucchāvāda</td>
+<td class="eng-col">2. Mortification in Disgust of Sin</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā yena nigrodho paribbājako tenupasaṅkami.</td>
+<td class="eng-col">   Then the Buddha went up to the wanderer Nigrodha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho nigrodho paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">who said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“etu kho, bhante, bhagavā, svāgataṃ, bhante, bhagavato.</td>
+<td class="eng-col">“Come, Blessed One! Welcome, Blessed One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cirassaṃ kho, bhante, bhagavā imaṃ pariyāyamakāsi yadidaṃ idhāgamanāya.</td>
+<td class="eng-col">It’s been a long time since you took the opportunity to come here.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nisīdatu, bhante, bhagavā, idamāsanaṃ paññattan”ti.</td>
+<td class="eng-col">Please, sir, sit down, this seat is ready.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nisīdi bhagavā paññatte āsane.</td>
+<td class="eng-col">The Buddha sat on the seat spread out,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nigrodhopi kho paribbājako aññataraṃ nīcāsanaṃ gahetvā ekamantaṃ nisīdi.</td>
+<td class="eng-col">while Nigrodha took a low seat and sat to one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekamantaṃ nisinnaṃ kho nigrodhaṃ paribbājakaṃ bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kāya nuttha, nigrodha, etarahi kathāya sannisinnā, kā ca pana vo antarākathā vippakatā”ti?</td>
+<td class="eng-col">“Nigrodha, what were you sitting talking about just now? What conversation was unfinished?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, nigrodho paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Nigrodha said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idha mayaṃ, bhante, addasāma bhagavantaṃ sumāgadhāya tīre moranivāpe abbhokāse caṅkamantaṃ, disvāna evaṃ avocumhā:</td>
+<td class="eng-col">“Well, sir, I saw you walking meditation and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sace samaṇo gotamo imaṃ parisaṃ āgaccheyya, imaṃ taṃ pañhaṃ puccheyyāma:</td>
+<td class="eng-col">‘If the ascetic Gotama comes, I’ll ask him this question:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nāma so, bhante, bhagavato dhammo, yena bhagavā sāvake vineti, yena bhagavatā sāvakā vinītā assāsappattā paṭijānanti ajjhāsayaṃ ādibrahmacariyan”’ti?</td>
+<td class="eng-col">“Sir, what teaching do you use to guide your disciples, through which they claim solace in the fundamental purpose of the spiritual life?”’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho no, bhante, antarākathā vippakatā; atha bhagavā anuppatto”ti.</td>
+<td class="eng-col">This is the conversation that was unfinished when the Buddha arrived.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Dujjānaṃ kho etaṃ, nigrodha, tayā aññadiṭṭhikena aññakhantikena aññarucikena aññatrāyogena aññatrācariyakena, yenāhaṃ sāvake vinemi, yena mayā sāvakā vinītā assāsappattā paṭijānanti ajjhāsayaṃ ādibrahmacariyaṃ.</td>
+<td class="eng-col"> “It’s hard for you to understand this, Nigrodha, since you have a different view, creed, belief, practice, and tradition.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iṅgha tvaṃ maṃ, nigrodha, sake ācariyake adhijegucche pañhaṃ puccha:</td>
+<td class="eng-col">Please ask me a question about the higher mortification in disgust of sin in your own tradition:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kathaṃ santā nu kho, bhante, tapojigucchā paripuṇṇā hoti, kathaṃ aparipuṇṇā’”ti?</td>
+<td class="eng-col">‘How are the conditions for the mortification in disgust of sin completed, and how are they incomplete?’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, te paribbājakā unnādino uccāsaddamahāsaddā ahesuṃ:</td>
+<td class="eng-col"> When he said this, those wanderers made an uproar:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“acchariyaṃ vata bho, abbhutaṃ vata bho, samaṇassa gotamassa mahiddhikatā mahānubhāvatā, yatra hi nāma sakavādaṃ ṭhapessati, paravādena pavāressatī”ti.</td>
+<td class="eng-col">“It’s incredible, it’s amazing! The ascetic Gotama has such power and might! For he sets aside his own doctrine and invites discussion on the doctrine of others!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho nigrodho paribbājako te paribbājake appasadde katvā bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  Then Nigrodha, having quieted those wanderers, said to the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mayaṃ kho, bhante, tapojigucchāvādā tapojigucchāsārā tapojigucchāallīnā viharāma.</td>
+<td class="eng-col">“Sir, we teach mortification in disgust of sin, regarding it as essential and clinging to it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathaṃ santā nu kho, bhante, tapojigucchā paripuṇṇā hoti, kathaṃ aparipuṇṇā”ti?</td>
+<td class="eng-col">How are the conditions for the mortification in disgust of sin completed, and how are they incomplete?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha, nigrodha, tapassī acelako hoti muttācāro, hatthāpalekhano, naehibhaddantiko, natiṭṭhabhaddantiko, nābhihaṭaṃ, na uddissakataṃ, na nimantanaṃ sādiyati,</td>
+<td class="eng-col">  “It’s when a mortifier goes naked, ignoring conventions. They lick their hands, and don’t come or wait when asked. They don’t consent to food brought to them, or food prepared on purpose for them, or an invitation for a meal.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so na kumbhimukhā paṭiggaṇhāti, na kaḷopimukhā paṭiggaṇhāti, na eḷakamantaraṃ, na daṇḍamantaraṃ, na musalamantaraṃ, na dvinnaṃ bhuñjamānānaṃ, na gabbhiniyā, na pāyamānāya, na purisantaragatāya, na saṅkittīsu, na yattha sā upaṭṭhito hoti, na yattha makkhikā saṇḍasaṇḍacārinī, na macchaṃ, na maṃsaṃ, na suraṃ, na merayaṃ, na thusodakaṃ pivati,</td>
+<td class="eng-col">They don’t receive anything from a pot or bowl; or from someone who keeps sheep, or who has a weapon or a shovel in their home; or where a couple is eating; or where there is a woman who is pregnant, breast-feeding, or who has a man in her home; or where there’s a dog waiting or flies buzzing. They accept no fish or meat or liquor or wine, and drink no beer.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so ekāgāriko vā hoti ekālopiko, dvāgāriko vā hoti dvālopiko, sattāgāriko vā hoti sattālopiko, ekissāpi dattiyā yāpeti, dvīhipi dattīhi yāpeti, sattahipi dattīhi yāpeti;</td>
+<td class="eng-col">They go to just one house for alms, taking just one mouthful, or two houses and two mouthfuls, up to seven houses and seven mouthfuls. They feed on one saucer a day, two saucers a day, up to seven saucers a day.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekāhikampi āhāraṃ āhāreti, dvīhikampi āhāraṃ āhāreti, sattāhikampi āhāraṃ āhāreti, iti evarūpaṃ addhamāsikampi pariyāyabhattabhojanānuyogamanuyutto viharati.</td>
+<td class="eng-col">They eat once a day, once every second day, up to once a week, and so on, even up to once a fortnight. They live committed to the practice of eating food at set intervals.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sākabhakkho vā hoti, sāmākabhakkho vā hoti, nīvārabhakkho vā hoti, daddulabhakkho vā hoti, haṭabhakkho vā hoti, kaṇabhakkho vā hoti, ācāmabhakkho vā hoti, piññākabhakkho vā hoti, tiṇabhakkho vā hoti, gomayabhakkho vā hoti; vanamūlaphalāhāro yāpeti pavattaphalabhojī.</td>
+<td class="eng-col">They eat herbs, millet, wild rice, poor rice, water lettuce, rice bran, scum from boiling rice, sesame flour, grass, or cow dung. They survive on forest roots and fruits, or eating fallen fruit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So sāṇānipi dhāreti, masāṇānipi dhāreti, chavadussānipi dhāreti, paṃsukūlānipi dhāreti, tirīṭānipi dhāreti, ajinampi dhāreti, ajinakkhipampi dhāreti, kusacīrampi dhāreti, vākacīrampi dhāreti, phalakacīrampi dhāreti, kesakambalampi dhāreti, vāḷakambalampi dhāreti, ulūkapakkhampi dhāreti,</td>
+<td class="eng-col">They wear robes of sunn hemp, mixed hemp, corpse-wrapping cloth, rags, lodh tree bark, antelope hide (whole or in strips), kusa grass, bark, wood-chips, human hair, horse-tail hair, or owls’ wings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kesamassulocakopi hoti kesamassulocanānuyogamanuyutto,</td>
+<td class="eng-col">They tear out their hair and beard, committed to this practice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ubbhaṭṭhakopi hoti āsanapaṭikkhitto,</td>
+<td class="eng-col">They constantly stand, refusing seats.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ukkuṭikopi hoti ukkuṭikappadhānamanuyutto,</td>
+<td class="eng-col">They squat, committed to persisting in the squatting position.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kaṇṭakāpassayikopi hoti kaṇṭakāpassaye seyyaṃ kappeti,</td>
+<td class="eng-col">They lie on a mat of thorns, making a mat of thorns their bed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phalakaseyyampi kappeti, thaṇḍilaseyyampi kappeti,</td>
+<td class="eng-col">They make their bed on a plank, or the bare ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekapassayikopi hoti</td>
+<td class="eng-col">They lie only on one side.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rajojalladharo,</td>
+<td class="eng-col">They wear dust and dirt.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">abbhokāsikopi hoti</td>
+<td class="eng-col">They stay in the open air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yathāsanthatiko,</td>
+<td class="eng-col">They sleep wherever they lay their mat.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vekaṭikopi hoti vikaṭabhojanānuyogamanuyutto,</td>
+<td class="eng-col">They eat unnatural things, committed to the practice of eating unnatural foods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">apānakopi hoti apānakattamanuyutto,</td>
+<td class="eng-col">They don’t drink, committed to the practice of not drinking liquids.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sāyatatiyakampi udakorohanānuyogamanuyutto viharati.</td>
+<td class="eng-col">They’re committed to the practice of undistractible-lucidity in water three times a day, including the evening.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, nigrodha,</td>
+<td class="eng-col">What do you think, Nigrodha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yadi evaṃ sante tapojigucchā paripuṇṇā vā hoti aparipuṇṇā vā”ti?</td>
+<td class="eng-col">If this is so, is the mortification in disgust of sin complete, or incomplete?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tapojigucchā paripuṇṇā hoti, no aparipuṇṇā”ti.</td>
+<td class="eng-col">“Clearly, sir, if that is so the mortification in disgust of sin is complete, not incomplete.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ paripuṇṇāyapi kho ahaṃ, nigrodha, tapojigucchāya anekavihite upakkilese vadāmī”ti.</td>
+<td class="eng-col">“But even such a completed mortification has many flaws, I say.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="25.2"></div> <div class="end-of-section" title="end of section [25.2 -  Mortification in Disgust of Sin]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-7126a8022c" id="l24h-7126a8022c"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.2 – 1. Flaws</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2.1. Upakkilesa</td>
+<td class="eng-col">2.1. Flaws</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yathā kathaṃ pana, bhante, bhagavā evaṃ paripuṇṇāya tapojigucchāya anekavihite upakkilese vadatī”ti?</td>
+<td class="eng-col">  “But how does the Buddha say that even such a completed mortification has many flaws?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā attamano hoti paripuṇṇasaṅkappo.</td>
+<td class="eng-col"> “Firstly, a mortifier undertakes a practice of mortification. They’re happy with that, as they’ve got all they wished for.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā attamano hoti paripuṇṇasaṅkappo.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā attānukkaṃseti paraṃ vambheti.</td>
+<td class="eng-col"> Furthermore, a mortifier undertakes a practice of mortification. They glorify themselves and put others down on account of that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā attānukkaṃseti paraṃ vambheti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā majjati mucchati pamādamāpajjati.</td>
+<td class="eng-col">  Furthermore, a mortifier undertakes a practice of mortification. They become indulgent and stupefied and fall into negligence on account of that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā majjati mucchati pamādamāpajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena attamano hoti paripuṇṇasaṅkappo.</td>
+<td class="eng-col">  Furthermore, a mortifier undertakes a practice of mortification. They generate possessions, honor, and popularity through that mortification. They’re happy with that, as they’ve got all they wished for.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena attamano hoti paripuṇṇasaṅkappo.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena attānukkaṃseti paraṃ vambheti.</td>
+<td class="eng-col"> Furthermore, a mortifier undertakes a practice of mortification. They generate possessions, honor, and popularity through that mortification. They glorify themselves and put others down on account of that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena attānukkaṃseti paraṃ vambheti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena majjati mucchati pamādamāpajjati.</td>
+<td class="eng-col"> Furthermore, a mortifier undertakes a practice of mortification. They generate possessions, honor, and popularity through that mortification. They become indulgent and stupefied and fall into negligence on account of that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena majjati mucchati pamādamāpajjati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī bhojanesu vodāsaṃ āpajjati:</td>
+<td class="eng-col"> Furthermore, a mortifier becomes fussy about food, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idaṃ me khamati, idaṃ me nakkhamatī’ti.</td>
+<td class="eng-col">‘This agrees with me, this doesn’t agree with me.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So yañca khvassa nakkhamati, taṃ sāpekkho pajahati.</td>
+<td class="eng-col">What doesn’t agree with them they reluctantly give up.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ panassa khamati, taṃ gadhito mucchito ajjhāpanno anādīnavadassāvī anissaraṇapañño paribhuñjati … pe …</td>
+<td class="eng-col">But what does agree with them they eat tied, stupefied, attached, blind to the drawbacks, and not understanding the escape.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati lābhasakkārasilokanikantihetu:</td>
+<td class="eng-col">  Furthermore, a mortifier undertakes a practice of mortification out of longing for possessions, honor, and popularity, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkarissanti maṃ rājāno rājamahāmattā khattiyā brāhmaṇā gahapatikā titthiyā’ti … pe …</td>
+<td class="eng-col">‘Kings, royal ministers, aristocrats, brahmins, householders, and sectarians will honor me!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī aññataraṃ samaṇaṃ vā brāhmaṇaṃ vā apasādetā hoti:</td>
+<td class="eng-col">  Furthermore, a mortifier rebukes a certain ascetic or brahmin:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāyaṃ sambahulājīvo sabbaṃ sambhakkheti.</td>
+<td class="eng-col">‘But what is this one doing, living in abundance! According to this ascetic’s doctrine, everything—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—mūlabījaṃ khandhabījaṃ phaḷubījaṃ aggabījaṃ bījabījameva pañcamaṃ, asanivicakkaṃ dantakūṭaṃ, samaṇappavādenā’ti … pe …</td>
+<td class="eng-col">plants propagated from roots, stems, cuttings, or joints; and those from regular seeds as the fifth—is crunched together like the thunder of a tooth-hammer!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī passati aññataraṃ samaṇaṃ vā brāhmaṇaṃ vā kulesu sakkariyamānaṃ garukariyamānaṃ māniyamānaṃ pūjiyamānaṃ.</td>
+<td class="eng-col"> Furthermore, a mortifier sees a certain ascetic or brahmin being honored, respected, esteemed, and venerated among good families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvā tassa evaṃ hoti:</td>
+<td class="eng-col">They think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imañhi nāma sambahulājīvaṃ kulesu sakkaronti garuṃ karonti mānenti pūjenti.</td>
+<td class="eng-col">‘This one, who lives in abundance, is honored, respected, esteemed, and venerated among good families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Maṃ pana tapassiṃ lūkhājīviṃ kulesu na sakkaronti na garuṃ karonti na mānenti na pūjentī’ti, iti so issāmacchariyaṃ kulesu uppādetā hoti … pe …</td>
+<td class="eng-col">But I, a self-mortifier who lives rough, am not honored, respected, esteemed, and venerated among good families.’ Thus they give rise to envy and jealousy regarding families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī āpāthakanisādī hoti … pe …</td>
+<td class="eng-col"> Furthermore, a mortifier sits meditation only when people can see them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī attānaṃ adassayamāno kulesu carati:</td>
+<td class="eng-col"> Furthermore, a mortifier sneaks about among families, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idampi me tapasmiṃ idampi me tapasmin’ti … pe …</td>
+<td class="eng-col">‘This is part of my mortification; this is part of my mortification.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī kiñcideva paṭicchannaṃ sevati.</td>
+<td class="eng-col">  Furthermore, a mortifier sometimes behaves in an underhand manner.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ‘khamati te idan’ti puṭṭho samāno akkhamamānaṃ āha: ‘khamatī’ti.</td>
+<td class="eng-col">When asked whether something agrees with them, they say it does, even though it doesn’t.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khamamānaṃ āha: ‘nakkhamatī’ti.</td>
+<td class="eng-col">Or they say it doesn’t, even though it does.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti so sampajānamusā bhāsitā hoti … pe …</td>
+<td class="eng-col">Thus they tell a deliberate lie.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tathāgatassa vā tathāgatasāvakassa vā dhammaṃ desentassa santaṃyeva pariyāyaṃ anuññeyyaṃ nānujānāti … pe …</td>
+<td class="eng-col">  Furthermore, a mortifier disagrees with the way that the Realized One or their disciple teaches Dhamma, even when they make a valid point.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī kodhano hoti upanāhī.</td>
+<td class="eng-col"> Furthermore, a mortifier is angry and hostile …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī kodhano hoti upanāhī.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī makkhī hoti paḷāsī … pe …</td>
+<td class="eng-col"> offensive and contemptuous …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">issukī hoti maccharī …</td>
+<td class="eng-col">envious and stingy …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṭho hoti māyāvī …</td>
+<td class="eng-col">devious and deceitful …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">thaddho hoti atimānī …</td>
+<td class="eng-col">obstinate and vain …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pāpiccho hoti pāpikānaṃ icchānaṃ vasaṃ gato …</td>
+<td class="eng-col">they have wicked desires, falling under the sway of wicked desires …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">micchādiṭṭhiko hoti antaggāhikāya diṭṭhiyā samannāgato …</td>
+<td class="eng-col">they have wrong view, being attached to an extremist view …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sandiṭṭhiparāmāsī hoti ādhānaggāhī duppaṭinissaggī.</td>
+<td class="eng-col">they’re attached to their own views, holding them tight, and refusing to let go.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī sandiṭṭhiparāmāsī hoti ādhānaggāhī duppaṭinissaggī.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, nigrodha, tapassino upakkileso hoti.</td>
+<td class="eng-col">This too is a flaw in that mortifier.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, nigrodha,</td>
+<td class="eng-col"> What do you think, Nigrodha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yadime tapojigucchā upakkilesā vā anupakkilesā vā”ti?</td>
+<td class="eng-col">Are such mortifications flawed or not?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho ime, bhante, tapojigucchā upakkilesā, no anupakkilesā.</td>
+<td class="eng-col">“Clearly, sir, they’re flawed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ, bhante, vijjati yaṃ idhekacco tapassī sabbeheva imehi upakkilesehi samannāgato assa;</td>
+<td class="eng-col">It’s possible that a mortifier might have all of these flaws,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ko pana vādo aññataraññatarenā”ti.</td>
+<td class="eng-col">not to speak of one or other of them.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="25.2"></div> <div class="end-of-section" title="end of section [25.2 - 1. Flaws]"><small><i>end of section [25.2 - 1. Flaws]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-2bb7dbaa9e" id="l24h-2bb7dbaa9e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.2 – 2. On Reaching the Shoots</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2.2. Parisuddhapapaṭikappattakathā</td>
+<td class="eng-col">2.2. On Reaching the Shoots</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idha, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā na attamano hoti na paripuṇṇasaṅkappo.</td>
+<td class="eng-col">   “Firstly, Nigrodha, a mortifier undertakes a practice of mortification. But they’re not happy with that, as they still haven’t got all they wished for.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā na attamano hoti na paripuṇṇasaṅkappo.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā na attānukkaṃseti na paraṃ vambheti … pe …</td>
+<td class="eng-col"> Furthermore, a mortifier undertakes a practice of mortification. They don’t glorify themselves or put others down on account of that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā na majjati na mucchati na pamādamāpajjati … pe …</td>
+<td class="eng-col"> They don’t become indulgent …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena na attamano hoti na paripuṇṇasaṅkappo … pe …</td>
+<td class="eng-col"> Furthermore, a mortifier undertakes a practice of mortification. They generate possessions, honor, and popularity through that mortification. They’re not happy with that, as they still haven’t got all they wished for …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena na attānukkaṃseti na paraṃ vambheti … pe …</td>
+<td class="eng-col"> They don’t glorify themselves and put others down on account of possessions, honor, and popularity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tapaṃ samādiyati, so tena tapasā lābhasakkārasilokaṃ abhinibbatteti, so tena lābhasakkārasilokena na majjati na mucchati na pamādamāpajjati … pe …</td>
+<td class="eng-col"> They don’t become indulgent because of it …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī bhojanesu na vodāsaṃ āpajjati:</td>
+<td class="eng-col"> Furthermore, a mortifier doesn’t become fussy about food, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idaṃ me khamati, idaṃ me nakkhamatī’ti.</td>
+<td class="eng-col">‘This agrees with me, this doesn’t agree with me.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So yañca khvassa nakkhamati, taṃ anapekkho pajahati.</td>
+<td class="eng-col">What doesn’t agree with them they readily give up.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ panassa khamati, taṃ agadhito amucchito anajjhāpanno ādīnavadassāvī nissaraṇapañño paribhuñjati … pe …</td>
+<td class="eng-col">But what does agree with them they eat without being tied, stupefied, attached, blind to the drawbacks, and not understanding the escape.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī na tapaṃ samādiyati lābhasakkārasilokanikantihetu:</td>
+<td class="eng-col"> Furthermore, a mortifier doesn’t undertake a practice of mortification out of longing for possessions, honor, and popularity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkarissanti maṃ rājāno rājamahāmattā khattiyā brāhmaṇā gahapatikā titthiyā’ti … pe …</td>
+<td class="eng-col">‘Kings, royal ministers, aristocrats, brahmins, householders, and sectarians will honor me!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī aññataraṃ samaṇaṃ vā brāhmaṇaṃ vā nāpasādetā hoti:</td>
+<td class="eng-col">  Furthermore, a mortifier doesn’t rebuke a certain ascetic or brahmin:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘kiṃ panāyaṃ sambahulājīvo sabbaṃ sambhakkheti.</td>
+<td class="eng-col">‘But what is this one doing, living in abundance! According to this ascetic’s doctrine, everything—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—mūlabījaṃ khandhabījaṃ phaḷubījaṃ aggabījaṃ bījabījameva pañcamaṃ, asanivicakkaṃ dantakūṭaṃ, samaṇappavādenā’ti … pe …</td>
+<td class="eng-col">plants propagated from roots, stems, cuttings, or joints; and those from regular seeds as the fifth—is crunched together like the thunder of a tooth-hammer!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī passati aññataraṃ samaṇaṃ vā brāhmaṇaṃ vā kulesu sakkariyamānaṃ garu kariyamānaṃ māniyamānaṃ pūjiyamānaṃ.</td>
+<td class="eng-col">  Furthermore, a mortifier sees a certain ascetic or brahmin being honored, respected, esteemed, and venerated among good families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvā tassa na evaṃ hoti:</td>
+<td class="eng-col">It never occurs to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘imañhi nāma sambahulājīvaṃ kulesu sakkaronti garuṃ karonti mānenti pūjenti.</td>
+<td class="eng-col">‘This one, who lives in abundance, is honored, respected, esteemed, and venerated among good families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Maṃ pana tapassiṃ lūkhājīviṃ kulesu na sakkaronti na garuṃ karonti na mānenti na pūjentī’ti, iti so issāmacchariyaṃ kulesu nuppādetā hoti … pe …</td>
+<td class="eng-col">But I, a self-mortifier who lives rough, am not honored, respected, esteemed, and venerated among good families.’ Thus they don’t give rise to envy and jealousy regarding families.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī na āpāthakanisādī hoti … pe …</td>
+<td class="eng-col"> Furthermore, a mortifier doesn’t sit meditation only when people can see them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī na attānaṃ adassayamāno kulesu carati:</td>
+<td class="eng-col"> Furthermore, a mortifier doesn’t sneak about among families, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idampi me tapasmiṃ, idampi me tapasmin’ti … pe …</td>
+<td class="eng-col">‘This is part of my mortification; this is part of my mortification.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī na kiñcideva paṭicchannaṃ sevati, so:</td>
+<td class="eng-col"> Furthermore, a mortifier never behaves in an underhand manner.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘khamati te idan’ti puṭṭho samāno akkhamamānaṃ āha:</td>
+<td class="eng-col">When asked whether something agrees with them, they say it doesn’t when it doesn’t.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘nakkhamatī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khamamānaṃ āha:</td>
+<td class="eng-col">Or they say it does when it does.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘khamatī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti so sampajānamusā na bhāsitā hoti … pe …</td>
+<td class="eng-col">Thus they don’t tell a deliberate lie.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī tathāgatassa vā tathāgatasāvakassa vā dhammaṃ desentassa santaṃyeva pariyāyaṃ anuññeyyaṃ anujānāti … pe …</td>
+<td class="eng-col">  Furthermore, a mortifier agrees with the way that the Realized One or their disciple teaches Dhamma when they make a valid point.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī akkodhano hoti anupanāhī.</td>
+<td class="eng-col"> Furthermore, a mortifier is not angry and hostile …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī akkodhano hoti anupanāhī evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, nigrodha, tapassī amakkhī hoti apaḷāsī … pe …</td>
+<td class="eng-col">  offensive and contemptuous …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anissukī hoti amaccharī …</td>
+<td class="eng-col">envious and stingy …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asaṭho hoti amāyāvī …</td>
+<td class="eng-col">devious and deceitful …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthaddho hoti anatimānī …</td>
+<td class="eng-col">obstinate and vain …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na pāpiccho hoti na pāpikānaṃ icchānaṃ vasaṃ gato …</td>
+<td class="eng-col">they don’t have wicked desires …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na micchādiṭṭhiko hoti na antaggāhikāya diṭṭhiyā samannāgato …</td>
+<td class="eng-col">and wrong view …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na sandiṭṭhiparāmāsī hoti na ādhānaggāhī suppaṭinissaggī.</td>
+<td class="eng-col">they’re not attached to their own views, holding them tight, and refusing to let go.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yampi, nigrodha, tapassī na sandiṭṭhiparāmāsī hoti na ādhānaggāhī suppaṭinissaggī.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ so tasmiṃ ṭhāne parisuddho hoti.</td>
+<td class="eng-col">So they’re pure on that point.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, nigrodha,</td>
+<td class="eng-col"> What do you think, Nigrodha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yadi evaṃ sante tapojigucchā parisuddhā vā hoti aparisuddhā vā”ti?</td>
+<td class="eng-col">If this is so, is the mortification in disgust of sin purified or not?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tapojigucchā parisuddhā hoti no aparisuddhā, aggappattā ca sārappattā cā”ti.</td>
+<td class="eng-col">“Clearly, sir, it is purified. It has reached the peak and the pith.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho, nigrodha, ettāvatā tapojigucchā aggappattā ca hoti sārappattā ca;</td>
+<td class="eng-col">“No, Nigrodha, at this point the mortification in disgust of sin has not yet reached the peak and the pith.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api ca kho papaṭikappattā hotī”ti.</td>
+<td class="eng-col">Rather, it has only reached the shoots.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="25.2"></div> <div class="end-of-section" title="end of section [25.2 - 2. On Reaching the Shoots]"><small><i>end of section [25.2 - 2. On Reaching the Shoots]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-7b2a8ceaa9" id="l24h-7b2a8ceaa9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.2 – 3. On Reaching the Bark</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2.3. Parisuddhatacappattakathā</td>
+<td class="eng-col">2.3. On Reaching the Bark</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kittāvatā pana, bhante, tapojigucchā aggappattā ca hoti sārappattā ca?</td>
+<td class="eng-col">  “But at what point, sir, does the mortification in disgust of sin reach the peak and the pith?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu me, bhante, bhagavā tapojigucchāya aggaññeva pāpetu, sāraññeva pāpetū”ti.</td>
+<td class="eng-col">Please help me reach the peak and the pith!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti.</td>
+<td class="eng-col">  “Nigrodha, take a mortifier who is restrained in the fourfold restraint.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathañca, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti?</td>
+<td class="eng-col">And how is a mortifier restrained in the fourfold restraint?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, nigrodha, tapassī na pāṇaṃ atipāteti, na pāṇaṃ atipātayati, na pāṇamatipātayato samanuñño hoti.</td>
+<td class="eng-col">It’s when a mortifier doesn’t kill living creatures, doesn’t get others to kill, and doesn’t approve of killing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na adinnaṃ ādiyati, na adinnaṃ ādiyāpeti, na adinnaṃ ādiyato samanuñño hoti.</td>
+<td class="eng-col">They don’t steal, get others to steal, or approve of stealing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na musā bhaṇati, na musā bhaṇāpeti, na musā bhaṇato samanuñño hoti.</td>
+<td class="eng-col">They don’t lie, get others to lie, or approve of lying.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na bhāvitamāsīsati, na bhāvitamāsīsāpeti, na bhāvitamāsīsato samanuñño hoti.</td>
+<td class="eng-col">They don’t expect rewards from their practice, they don’t lead others to expect rewards, and they don’t approve of expecting rewards.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti.</td>
+<td class="eng-col">That’s how a mortifier is restrained in the fourfold restraint.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yato kho, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti, aduṃ cassa hoti tapassitāya.</td>
+<td class="eng-col"> When a mortifier has the fourfold restraint, that is their mortification.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So abhiharati no hīnāyāvattati.</td>
+<td class="eng-col">They step forward, not falling back.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ.</td>
+<td class="eng-col">They frequent a secluded lodging—a wilderness, the root of a tree, a hill, a ravine, a mountain cave, a charnel ground, a forest, the open air, a heap of straw.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā.</td>
+<td class="eng-col">After the meal, they return from alms-round, sit down cross-legged with their body straight, and establish remembering right there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So abhijjhaṃ loke pahāya vigatābhijjhena cetasā viharati, abhijjhāya cittaṃ parisodheti.</td>
+<td class="eng-col">Giving up desire for the world, they meditate with a heart rid of desire, cleansing the mind of desire.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Byāpādappadosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūtahitānukampī, byāpādappadosā cittaṃ parisodheti.</td>
+<td class="eng-col">Giving up ill will and malevolence, they meditate with a mind rid of ill will, full of compassion for all living beings, cleansing the mind of ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Thinamiddhaṃ pahāya vigatathinamiddho viharati ālokasaññī sato sampajāno, thinamiddhā cittaṃ parisodheti.</td>
+<td class="eng-col">Giving up dullness and drowsiness, they meditate with a mind rid of dullness and drowsiness, perceiving light, rememberful and aware, cleansing the mind of dullness and drowsiness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uddhaccakukkuccaṃ pahāya anuddhato viharati ajjhattaṃ vūpasantacitto, uddhaccakukkuccā cittaṃ parisodheti.</td>
+<td class="eng-col">Giving up restlessness and remorse, they meditate without restlessness, their mind peaceful inside, cleansing the mind of restlessness and remorse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vicikicchaṃ pahāya tiṇṇavicikiccho viharati akathaṃkathī kusalesu dhammesu, vicikicchāya cittaṃ parisodheti.</td>
+<td class="eng-col">Giving up doubt, they meditate having gone beyond doubt, not undecided about skillful qualities, cleansing the mind of doubt.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe</td>
+<td class="eng-col">   They give up these five hindrances, corruptions of the heart that weaken wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mettāsahagatena cetasā ekaṃ disaṃ pharitvā viharati. Tathā dutiyaṃ. Tathā tatiyaṃ. Tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">Then they meditate spreading a heart full of love to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of love to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karuṇāsahagatena cetasā … pe …</td>
+<td class="eng-col">They meditate spreading a heart full of compassion …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">muditāsahagatena cetasā … pe …</td>
+<td class="eng-col">They meditate spreading a heart full of rejoicing …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsahagatena cetasā ekaṃ disaṃ pharitvā viharati. Tathā dutiyaṃ. Tathā tatiyaṃ. Tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">They meditate spreading a heart full of equanimity to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of equanimity to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, nigrodha.</td>
+<td class="eng-col"> What do you think, Nigrodha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadi evaṃ sante tapojigucchā parisuddhā vā hoti aparisuddhā vā”ti?</td>
+<td class="eng-col">If this is so, is the mortification in disgust of sin purified or not?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tapojigucchā parisuddhā hoti no aparisuddhā, aggappattā ca sārappattā cā”ti.</td>
+<td class="eng-col">“Clearly, sir, it is purified. It has reached the peak and the pith.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho, nigrodha, ettāvatā tapojigucchā aggappattā ca hoti sārappattā ca;</td>
+<td class="eng-col">“No, Nigrodha, at this point the mortification in disgust of sin has not yet reached the peak and the pith.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api ca kho tacappattā hotī”ti.</td>
+<td class="eng-col">Rather, it has only reached the bark.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="25.2"></div> <div class="end-of-section" title="end of section [25.2 - 3. On Reaching the Bark]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-462b058888" id="l24h-462b058888"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.2 – 4. On Reaching the Softwood</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2.4. Parisuddhaphegguppattakathā</td>
+<td class="eng-col">2.4. On Reaching the Softwood</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kittāvatā pana, bhante, tapojigucchā aggappattā ca hoti sārappattā ca?</td>
+<td class="eng-col">  “But at what point, sir, does the mortification in disgust of sin reach the peak and the pith?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu me, bhante, bhagavā tapojigucchāya aggaññeva pāpetu, sāraññeva pāpetū”ti.</td>
+<td class="eng-col">Please help me reach the peak and the pith!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti.</td>
+<td class="eng-col">  “Nigrodha, take a mortifier who is restrained in the fourfold restraint.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathañca, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yato kho, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti, aduṃ cassa hoti tapassitāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So abhiharati no hīnāyāvattati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So vivittaṃ senāsanaṃ bhajati … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe</td>
+<td class="eng-col">They give up these five hindrances, corruptions of the heart that weaken wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mettāsahagatena cetasā … pe …</td>
+<td class="eng-col">Then they meditate spreading a heart full of love …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">karuṇāsahagatena cetasā … pe …</td>
+<td class="eng-col">compassion …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">muditāsahagatena cetasā … pe …</td>
+<td class="eng-col">rejoicing …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">equanimity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So anekavihitaṃ pubbenivāsaṃ anussarati seyyathidaṃ—ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsampi jātiyo tiṃsampi jātiyo cattālīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe: ‘amutrāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto, so tato cuto amutra udapādiṃ, tatrāpāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto, so tato cuto idhūpapanno’ti. Iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati.</td>
+<td class="eng-col">They recollect many kinds of past lives, that is, one, two, three, four, five, ten, twenty, thirty, forty, fifty, a hundred, a thousand, a hundred thousand rebirths; many eons of the world contracting, many eons of the world evolving, many eons of the world contracting and evolving. They remember: ‘There, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn somewhere else. There, too, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn here.’ And so they recollect their many kinds of past lives, with features and details.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, nigrodha,</td>
+<td class="eng-col"> What do you think, Nigrodha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yadi evaṃ sante tapojigucchā parisuddhā vā hoti aparisuddhā vā”ti?</td>
+<td class="eng-col">If this is so, is the mortification in disgust of sin purified or not?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tapojigucchā parisuddhā hoti, no aparisuddhā, aggappattā ca sārappattā cā”ti.</td>
+<td class="eng-col">“Clearly, sir, it is purified. It has reached the peak and the pith.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na kho, nigrodha, ettāvatā tapojigucchā aggappattā ca hoti sārappattā ca;</td>
+<td class="eng-col">“No, Nigrodha, at this point the mortification in disgust of sin has not yet reached the peak and the pith.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api ca kho phegguppattā hotī”ti.</td>
+<td class="eng-col">Rather, it has only reached the softwood.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="25.3" id="25.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.3 – On Reaching the Heartwood</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Parisuddhaaggappattasārappattakathā</td>
+<td class="eng-col">3. On Reaching the Heartwood</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kittāvatā pana, bhante, tapojigucchā aggappattā ca hoti sārappattā ca?</td>
+<td class="eng-col">  “But at what point, sir, does the mortification in disgust of sin reach the peak and the pith?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhu me, bhante, bhagavā tapojigucchāya aggaññeva pāpetu, sāraññeva pāpetū”ti.</td>
+<td class="eng-col">Please help me reach the peak and the pith!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti.</td>
+<td class="eng-col">  “Nigrodha, take a mortifier who is restrained in the fourfold restraint.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathañca, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yato kho, nigrodha, tapassī cātuyāmasaṃvarasaṃvuto hoti, aduṃ cassa hoti tapassitāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So abhiharati no hīnāyāvattati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So vivittaṃ senāsanaṃ bhajati … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe</td>
+<td class="eng-col">They give up these five hindrances, corruptions of the heart that weaken wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mettāsahagatena cetasā … pe …</td>
+<td class="eng-col">Then they meditate spreading a heart full of love …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">equanimity …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So anekavihitaṃ pubbenivāsaṃ anussarati. Seyyathidaṃ—ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo … pe … iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati.</td>
+<td class="eng-col">They recollect many kinds of past lives, with features and details.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate, yathākammūpage satte pajānāti: ‘ime vata bhonto sattā kāyaduccaritena samannāgatā vacīduccaritena samannāgatā manoduccaritena samannāgatā ariyānaṃ upavādakā micchādiṭṭhikā micchādiṭṭhikammasamādānā. Te kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapannā. Ime vā pana bhonto sattā kāyasucaritena samannāgatā vacīsucaritena samannāgatā manosucaritena samannāgatā ariyānaṃ anupavādakā sammādiṭṭhikā sammādiṭṭhikammasamādānā. Te kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapannā’ti. Iti dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe sugate duggate, yathākammūpage satte pajānāti.</td>
+<td class="eng-col">With clairvoyance that is purified and superhuman, they see sentient beings passing away and being reborn—inferior and superior, beautiful and ugly, in a good place or a bad place. They understand how sentient beings are reborn according to their deeds: ‘These dear beings did bad things by way of body, speech, and mind. They spoke ill of the noble ones; they had wrong view; and they chose to act out of that wrong view. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell. These dear beings, however, did good things by way of body, speech, and mind. They never spoke ill of the noble ones; they had right view; and they chose to act out of that right view. When their body breaks up, after death, they’re reborn in a good place, a heavenly realm.’ And so, with clairvoyance that is purified and superhuman, they see sentient beings passing away and being reborn—inferior and superior, beautiful and ugly, in a good place or a bad place. They understand how sentient beings are reborn according to their deeds.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññasi, nigrodha,</td>
+<td class="eng-col"> What do you think, Nigrodha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yadi evaṃ sante tapojigucchā parisuddhā vā hoti aparisuddhā vā”ti?</td>
+<td class="eng-col">If this is so, is the mortification in disgust of sin purified or not?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Addhā kho, bhante, evaṃ sante tapojigucchā parisuddhā hoti no aparisuddhā, aggappattā ca sārappattā cā”ti.</td>
+<td class="eng-col">“Clearly, sir, it is purified. It has reached the peak and the pith.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ettāvatā kho, nigrodha, tapojigucchā aggappattā ca hoti sārappattā ca.</td>
+<td class="eng-col"> “Nigrodha, at this point the mortification in disgust of sin has reached the peak and the pith.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, nigrodha, yaṃ maṃ tvaṃ avacāsi:</td>
+<td class="eng-col">Nigrodha, remember you said this to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ko nāma so, bhante, bhagavato dhammo, yena bhagavā sāvake vineti, yena bhagavatā sāvakā vinītā assāsappattā paṭijānanti ajjhāsayaṃ ādibrahmacariyan’ti.</td>
+<td class="eng-col">‘Sir, what teaching do you use to guide your disciples, through which they claim solace in the fundamental purpose of the spiritual life?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho taṃ, nigrodha, ṭhānaṃ uttaritarañca paṇītatarañca, yenāhaṃ sāvake vinemi, yena mayā sāvakā vinītā assāsappattā paṭijānanti ajjhāsayaṃ ādibrahmacariyan”ti.</td>
+<td class="eng-col">Well, there is something better and finer than this. That’s what I use to guide my disciples, through which they claim solace in the fundamental purpose of the spiritual life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, te paribbājakā unnādino uccāsaddamahāsaddā ahesuṃ:</td>
+<td class="eng-col"> When he said this, those wanderers made an uproar:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ettha mayaṃ anassāma sācariyakā, na mayaṃ ito bhiyyo uttaritaraṃ pajānāmā”ti.</td>
+<td class="eng-col">“In that case, we’re lost, and so is our tradition! We don’t know anything better or finer than that!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="25.4" id="25.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.4 – Nigrodha Feels Depressed</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Nigrodhassapajjhāyana</td>
+<td class="eng-col">4. Nigrodha Feels Depressed</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā aññāsi sandhāno gahapati:</td>
+<td class="eng-col">   Then the householder Sandhāna realized:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“aññadatthu kho dānime aññatitthiyā paribbājakā bhagavato bhāsitaṃ sussūsanti, sotaṃ odahanti, aññācittaṃ upaṭṭhāpentī”ti.</td>
+<td class="eng-col">“Obviously, now these wanderers want to listen to what the Buddha says. They’re paying attention and applying their minds to understand!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha nigrodhaṃ paribbājakaṃ etadavoca:</td>
+<td class="eng-col">So he said to the wanderer Nigrodha:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“iti kho, bhante nigrodha, yaṃ maṃ tvaṃ avacāsi:</td>
+<td class="eng-col">“Nigrodha, remember you said this to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yagghe, gahapati, jāneyyāsi, kena samaṇo gotamo saddhiṃ sallapati, kena sākacchaṃ samāpajjati, kena paññāveyyattiyaṃ samāpajjati,</td>
+<td class="eng-col">‘Surely, householder, you should know better! With whom does the ascetic Gotama converse? With whom does he engage in discussion? With whom does he achieve proficiency in wisdom?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">suññāgārahatā samaṇassa gotamassa paññā, aparisāvacaro samaṇo gotamo nālaṃ sallāpāya, so antamantāneva sevati;</td>
+<td class="eng-col">Staying in empty huts has destroyed the ascetic Gotama’s wisdom. Not frequenting assemblies, he is unable to hold a discussion. He just lurks on the periphery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpi nāma gokāṇā pariyantacārinī antamantāneva sevati.</td>
+<td class="eng-col">He’s just like the nilgai antelope, circling around and lurking on the periphery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva suññāgārahatā samaṇassa gotamassa paññā, aparisāvacaro samaṇo gotamo nālaṃ sallāpāya; so antamantāneva sevati;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iṅgha, gahapati, samaṇo gotamo imaṃ parisaṃ āgaccheyya, ekapañheneva naṃ saṃsādeyyāma, tucchakumbhīva naṃ maññe orodheyyāmā’ti.</td>
+<td class="eng-col">Please, householder, let the ascetic Gotama come to this assembly. I’ll sink him with just one question! I’ll roll him over and wrap him up like an empty pot!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho so, bhante, bhagavā arahaṃ sammāsambuddho idhānuppatto, aparisāvacaraṃ pana naṃ karotha, gokāṇaṃ pariyantacāriniṃ karotha, ekapañheneva naṃ saṃsādetha, tucchakumbhīva naṃ orodhethā”ti.</td>
+<td class="eng-col">Now the Blessed One, perfected and fully awakened, has arrived here. Why don’t you send him out of the assembly to the periphery like a nilgai antelope? Why don’t you sink him with just one question? Why don’t you roll him over and wrap him up like an empty pot?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, nigrodho paribbājako tuṇhībhūto maṅkubhūto pattakkhandho adhomukho pajjhāyanto appaṭibhāno nisīdi.</td>
+<td class="eng-col">When he said this, Nigrodha sat silent, embarrassed, shoulders drooping, downcast, depressed, with nothing to say.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā nigrodhaṃ paribbājakaṃ tuṇhībhūtaṃ maṅkubhūtaṃ pattakkhandhaṃ adhomukhaṃ pajjhāyantaṃ appaṭibhānaṃ viditvā nigrodhaṃ paribbājakaṃ etadavoca:</td>
+<td class="eng-col">   Knowing this, the Buddha said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saccaṃ kira, nigrodha, bhāsitā te esā vācā”ti?</td>
+<td class="eng-col">“Is it really true, Nigrodha—are those your words?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Saccaṃ, bhante, bhāsitā me esā vācā, yathābālena yathāmūḷhena yathāakusalenā”ti.</td>
+<td class="eng-col">“It’s true, sir, those are my words. It was foolish, stupid, and unskillful of me.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññasi, nigrodha.</td>
+<td class="eng-col">“What do you think, Nigrodha?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kinti te sutaṃ paribbājakānaṃ vuḍḍhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ:</td>
+<td class="eng-col">Have you heard that wanderers of the past who were elderly and senior, the teachers of teachers, said that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ye te ahesuṃ atītamaddhānaṃ arahanto sammāsambuddhā, evaṃ su te bhagavanto saṅgamma samāgamma unnādino uccāsaddamahāsaddā anekavihitaṃ tiracchānakathaṃ anuyuttā viharanti.</td>
+<td class="eng-col">when the perfected ones, the fully awakened Buddhas of the past came together, they made an uproar, a dreadful racket as they sat and talked about all kinds of unworthy topics,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—rājakathaṃ corakathaṃ … pe … itibhavābhavakathaṃ iti vā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi tvaṃ etarahi sācariyako.</td>
+<td class="eng-col">like you do in your tradition these days?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Udāhu, evaṃ su te bhagavanto araññavanapatthāni pantāni senāsanāni paṭisevanti appasaddāni appanigghosāni vijanavātāni manussarāhasseyyakāni paṭisallānasāruppāni, seyyathāpāhaṃ etarahī’”ti.</td>
+<td class="eng-col">Or did they say that the Buddhas frequented remote lodgings in the wilderness and the forest that are quiet and still, far from the madding crowd, remote from human settlements, and appropriate for retreat, like I do these days?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sutaṃ metaṃ, bhante. Paribbājakānaṃ vuḍḍhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ:</td>
+<td class="eng-col"> “I have heard that wanderers of the past who were elderly and senior, said that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ye te ahesuṃ atītamaddhānaṃ arahanto sammāsambuddhā, na evaṃ su te bhagavanto saṅgamma samāgamma unnādino uccāsaddamahāsaddā anekavihitaṃ tiracchānakathaṃ anuyuttā viharanti.</td>
+<td class="eng-col">when the perfected ones, the fully awakened Buddhas of the past came together, they didn’t make an uproar,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—rājakathaṃ corakathaṃ … pe … itibhavābhavakathaṃ iti vā,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpāhaṃ etarahi sācariyako.</td>
+<td class="eng-col">like I do in my tradition these days.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ su te bhagavanto araññavanapatthāni pantāni senāsanāni paṭisevanti appasaddāni appanigghosāni vijanavātāni manussarāhasseyyakāni paṭisallānasāruppāni, seyyathāpi bhagavā etarahī’”ti.</td>
+<td class="eng-col">They said that the Buddhas of the past frequented remote lodgings in the wilderness, like the Buddha does these days.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tassa te, nigrodha, viññussa sato mahallakassa na etadahosi:</td>
+<td class="eng-col">  “Nigrodha, you are a sensible and mature man. Did it not occur to you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘buddho so bhagavā bodhāya dhammaṃ deseti, danto so bhagavā damathāya dhammaṃ deseti, santo so bhagavā samathāya dhammaṃ deseti, tiṇṇo so bhagavā taraṇāya dhammaṃ deseti, parinibbuto so bhagavā parinibbānāya dhammaṃ desetī’”ti?</td>
+<td class="eng-col">‘The Blessed One is awakened, tamed, serene, crossed over, and nirvana'd. And he teaches Dhamma for awakening, taming, serenity, crossing over, and nirvana’?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="25.5"></div> <div class="end-of-section" title="end of section [25.4 -  Nigrodha Feels Depressed]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-104ffc13b0" id="l24h-104ffc13b0"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.5 – The Culmination of the Spiritual Path</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Brahmacariyapariyosānasacchikiriyā</td>
+<td class="eng-col">5. The Culmination of the Spiritual Path</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, nigrodho paribbājako bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  Nigrodha said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“accayo maṃ, bhante, accagamā yathābālaṃ yathāmūḷhaṃ yathāakusalaṃ, yvāhaṃ evaṃ bhagavantaṃ avacāsiṃ.</td>
+<td class="eng-col">“I have made a mistake, sir. It was foolish, stupid, and unskillful of me to speak in that way.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa me, bhante, bhagavā accayaṃ accayato paṭiggaṇhātu āyatiṃ saṃvarāyā”ti.</td>
+<td class="eng-col">Please, sir, accept my mistake for what it is, so I will restrain myself in future.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taggha tvaṃ, nigrodha, accayo accagamā yathābālaṃ yathāmūḷhaṃ yathāakusalaṃ, yo maṃ tvaṃ evaṃ avacāsi.</td>
+<td class="eng-col">“Indeed, Nigrodha, you made a mistake. It was foolish, stupid, and unskillful of you to speak in that way.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yato ca kho tvaṃ, nigrodha, accayaṃ accayato disvā yathādhammaṃ paṭikarosi, taṃ te mayaṃ paṭiggaṇhāma.</td>
+<td class="eng-col">But since you have recognized your mistake for what it is, and have dealt with it properly, I accept it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vuddhi hesā, nigrodha, ariyassa vinaye, yo accayaṃ accayato disvā yathādhammaṃ paṭikaroti āyatiṃ saṃvaraṃ āpajjati.</td>
+<td class="eng-col">For it is growth in the training of the noble one to recognize a mistake for what it is, deal with it properly, and commit to restraint in the future.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ kho pana, nigrodha, evaṃ vadāmi:</td>
+<td class="eng-col">Nigrodha, this is what I say:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Etu viññū puriso asaṭho amāyāvī ujujātiko, ahamanusāsāmi ahaṃ dhammaṃ desemi.</td>
+<td class="eng-col">  Let a sensible person come—neither devious nor deceitful, a person of integrity. I teach and instruct them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathānusiṭṭhaṃ tathā paṭipajjamāno—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti, tadanuttaraṃ—brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissati sattavassāni.</td>
+<td class="eng-col">By practicing as instructed they will realize the supreme end of the spiritual path in this very life, in seven years. They will live having achieved with their own insight the goal for which people from good families rightly go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tiṭṭhantu, nigrodha, satta vassāni.</td>
+<td class="eng-col">Let alone seven years.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etu viññū puriso asaṭho amāyāvī ujujātiko, ahamanusāsāmi ahaṃ dhammaṃ desemi.</td>
+<td class="eng-col">Let a sensible person come—neither devious nor deceitful, a person of integrity. I teach and instruct them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathānusiṭṭhaṃ tathā paṭipajjamāno—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti, tadanuttaraṃ—brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissati cha vassāni.</td>
+<td class="eng-col">By practicing as instructed they will realize the supreme end of the spiritual path in this very life, in six years …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pañca vassāni …</td>
+<td class="eng-col">five years …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattāri vassāni …</td>
+<td class="eng-col">four years …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tīṇi vassāni …</td>
+<td class="eng-col">three years …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dve vassāni …</td>
+<td class="eng-col">two years …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ vassaṃ.</td>
+<td class="eng-col">one year …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tiṭṭhatu, nigrodha, ekaṃ vassaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etu viññū puriso asaṭho amāyāvī ujujātiko ahamanusāsāmi ahaṃ dhammaṃ desemi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathānusiṭṭhaṃ tathā paṭipajjamāno—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti, tadanuttaraṃ—brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissati satta māsāni.</td>
+<td class="eng-col">seven months …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tiṭṭhantu, nigrodha, satta māsāni …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cha māsāni …</td>
+<td class="eng-col">six months …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pañca māsāni …</td>
+<td class="eng-col">five months …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattāri māsāni …</td>
+<td class="eng-col">four months …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tīṇi māsāni …</td>
+<td class="eng-col">three months …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dve māsāni …</td>
+<td class="eng-col">two months …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ māsaṃ …</td>
+<td class="eng-col">one month …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aḍḍhamāsaṃ.</td>
+<td class="eng-col">a fortnight.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tiṭṭhatu, nigrodha, aḍḍhamāso.</td>
+<td class="eng-col">Let alone a fortnight.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etu viññū puriso asaṭho amāyāvī ujujātiko, ahamanusāsāmi ahaṃ dhammaṃ desemi.</td>
+<td class="eng-col">Let a sensible person come—neither devious nor deceitful, a person of integrity. I teach and instruct them.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathānusiṭṭhaṃ tathā paṭipajjamāno—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti, tadanuttaraṃ—brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissati sattāhaṃ’.</td>
+<td class="eng-col">By practicing as instructed they will realize the supreme end of the spiritual path in this very life, in seven days.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="25.6"></div> <div class="end-of-section" title="end of section [25.5 -  The Culmination of the Spiritual Path]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-11ee019a48" id="l24h-11ee019a48"><div class="l24-acc-summary"><h2 class="l24-acc-heading">25.6 – The Wanderers Feel Depressed</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Paribbājakānaṃpajjhāyana</td>
+<td class="eng-col">6. The Wanderers Feel Depressed</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Siyā kho pana te, nigrodha, evamassa:</td>
+<td class="eng-col">  Nigrodha, you might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘antevāsikamyatā no samaṇo gotamo evamāhā’ti.</td>
+<td class="eng-col">‘The ascetic Gotama speaks like this because he wants pupils.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panetaṃ, nigrodha, evaṃ daṭṭhabbaṃ.</td>
+<td class="eng-col">But you should not see it like this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo eva vo ācariyo, so eva vo ācariyo hotu.</td>
+<td class="eng-col">Let your teacher remain your teacher.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Siyā kho pana te, nigrodha, evamassa:</td>
+<td class="eng-col"> You might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘uddesā no cāvetukāmo samaṇo gotamo evamāhā’ti.</td>
+<td class="eng-col">‘The ascetic Gotama speaks like this because he wants us to give up our recitation.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panetaṃ, nigrodha, evaṃ daṭṭhabbaṃ.</td>
+<td class="eng-col">But you should not see it like this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo eva vo uddeso so eva vo uddeso hotu.</td>
+<td class="eng-col">Let your recitation remain as it is.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Siyā kho pana te, nigrodha, evamassa:</td>
+<td class="eng-col"> You might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ājīvā no cāvetukāmo samaṇo gotamo evamāhā’ti.</td>
+<td class="eng-col">‘The ascetic Gotama speaks like this because he wants us to give up our livelihood.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panetaṃ, nigrodha, evaṃ daṭṭhabbaṃ.</td>
+<td class="eng-col">But you should not see it like this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo eva vo ājīvo, so eva vo ājīvo hotu.</td>
+<td class="eng-col">Let your livelihood remain as it is.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Siyā kho pana te, nigrodha, evamassa:</td>
+<td class="eng-col"> You might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ye no dhammā akusalā akusalasaṅkhātā sācariyakānaṃ, tesu patiṭṭhāpetukāmo samaṇo gotamo evamāhā’ti.</td>
+<td class="eng-col">‘The ascetic Gotama speaks like this because he wants us to start doing things that are unskillful and considered unskillful in our tradition.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panetaṃ, nigrodha, evaṃ daṭṭhabbaṃ.</td>
+<td class="eng-col">But you should not see it like this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Akusalā ceva vo te dhammā hontu akusalasaṅkhātā ca sācariyakānaṃ.</td>
+<td class="eng-col">Let those things that are unskillful and considered unskillful in your tradition remain as they are.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Siyā kho pana te, nigrodha, evamassa:</td>
+<td class="eng-col"> You might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ye no dhammā kusalā kusalasaṅkhātā sācariyakānaṃ, tehi vivecetukāmo samaṇo gotamo evamāhā’ti.</td>
+<td class="eng-col">‘The ascetic Gotama speaks like this because he wants us to stop doing things that are skillful and considered skillful in our tradition.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panetaṃ, nigrodha, evaṃ daṭṭhabbaṃ.</td>
+<td class="eng-col">But you should not see it like this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kusalā ceva vo te dhammā hontu kusalasaṅkhātā ca sācariyakānaṃ.</td>
+<td class="eng-col">Let those things that are skillful and considered skillful in your tradition remain as they are.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti khvāhaṃ, nigrodha, neva antevāsikamyatā evaṃ vadāmi, napi uddesā cāvetukāmo evaṃ vadāmi, napi ājīvā cāvetukāmo evaṃ vadāmi, napi ye vo dhammā akusalā akusalasaṅkhātā sācariyakānaṃ, tesu patiṭṭhāpetukāmo evaṃ vadāmi, napi ye vo dhammā kusalā kusalasaṅkhātā sācariyakānaṃ, tehi vivecetukāmo evaṃ vadāmi.</td>
+<td class="eng-col">  I do not speak for any of these reasons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santi ca kho, nigrodha, akusalā dhammā appahīnā saṃkilesikā ponobbhavikā sadarā dukkhavipākā āyatiṃ jātijarāmaraṇiyā, yesāhaṃ pahānāya dhammaṃ desemi.</td>
+<td class="eng-col">Nigrodha, there are things that are unskillful, corrupted, leading to future lives, hurtful, resulting in suffering and future rebirth, old age, and death. I teach Dhamma so that those things may be given up.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathāpaṭipannānaṃ vo saṃkilesikā dhammā pahīyissanti, vodānīyā dhammā abhivaḍḍhissanti, paññāpāripūriṃ vepullattañca diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissathā”ti.</td>
+<td class="eng-col">When you practice accordingly, corrupting qualities will be given up in you and cleansing qualities will grow. You’ll enter and remain in the fullness and abundance of wisdom, having realized it with your own insight in this very life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, te paribbājakā tuṇhībhūtā maṅkubhūtā pattakkhandhā adhomukhā pajjhāyantā appaṭibhānā nisīdiṃsu yathā taṃ mārena pariyuṭṭhitacittā.</td>
+<td class="eng-col">  When this was said, those wanderers sat silent, dismayed, shoulders drooping, downcast, depressed, with nothing to say, as if their minds were possessed by Māra.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavato etadahosi:</td>
+<td class="eng-col">Then the Buddha thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sabbepime moghapurisā phuṭṭhā pāpimatā.</td>
+<td class="eng-col">“All these foolish people have been touched by the Wicked One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yatra hi nāma ekassapi na evaṃ bhavissati:</td>
+<td class="eng-col">For not even a single one thinks:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘handa mayaṃ aññāṇatthampi samaṇe gotame brahmacariyaṃ carāma, kiṃ karissati sattāho’”ti?</td>
+<td class="eng-col">‘Come, let us lead the spiritual life under the ascetic Gotama for the sake of enlightenment—for what do seven days matter?’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā udumbarikāya paribbājakārāme sīhanādaṃ naditvā vehāsaṃ abbhuggantvā gijjhakūṭe pabbate paccupaṭṭhāsi.</td>
+<td class="eng-col"> Then the Buddha, having roared his lion’s roar in the lady Udumbarikā’s monastery for wanderers, rose into the air and landed on Vulture’s Peak.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sandhāno pana gahapati tāvadeva rājagahaṃ pāvisīti.</td>
+<td class="eng-col">Meanwhile, the householder Sandhāna just went back to Rājagaha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [25 - DN 25 Udumbarika: The Lion’s Roar at Udumbarikā’s Monastery]
+end of section [25.6 -  The Wanderers Feel Depressed]"><small><i>end of section [25 - DN 25 Udumbarika: The Lion’s Roar at Udumbarikā’s Monastery]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

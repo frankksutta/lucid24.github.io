@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>MN-q: Majjhima Nikāya</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#49" title="49 - Brahmanimantanika-sutta: The Invitation of a Brahmā">49 - Brahmanimantanika</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr edition="" nik="" power="" title="Majjhima" user=""> <span id="sutta-nav-hijack-target">MN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="49" id="49"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">MN 49 Brahma-nimantanika: On the Invitation of Brahmā</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-05a38977fc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.1">49.1 – (Brahma has wrong view that his world is permanent)</a></li><li class="l24-toc-li" data-l24-node-id="n-bfbca46534"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.2">49.2 – (Buddha uses psychic power to read Brahma’s mind, then visit Brahma realm)</a></li><li class="l24-toc-li" data-l24-node-id="n-ca0e2fee89"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.3">49.3 – (Buddha tells Brahma he’s ignorant)</a></li><li class="l24-toc-li" data-l24-node-id="n-e79ae3d2eb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.4">49.4 - (Māra possesses one of Brahma’s retinue to criticize Buddha)</a></li><li class="l24-toc-li" data-l24-node-id="n-ad26ec8562"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.5">49.5 - (Buddha recognizes and calls out Māra)</a></li><li class="l24-toc-li" data-l24-node-id="n-c3c4addf8f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.6">49.6 - (Brahma says to Buddha: other monks also thought they were beyond my power but were not)</a></li><li class="l24-toc-li" data-l24-node-id="n-21dba7f81f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.7">49.7 – (Buddha says to Brahma: Yes, I will be in your power if I attach to those things)</a></li><li class="l24-toc-li" data-l24-node-id="n-6c315a062c"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#49.8">49.8 - (Buddha’s verse describing Brahma’s power)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-f9f8ed5118"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7e867764d6">(verse)</a></li><li class="l24-toc-li" data-l24-node-id="n-5b8ee33de0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-6232257061">(end verse)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-57cf0446f2"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#49.9">49.9 - (Buddha tells Brahma he sees higher realms that Brahma can’t see)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-9847a9a065"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.9.5">49.9.5 – (Buddha knows everything as it actually is, as in MN 1)</a></li><li class="l24-toc-li" data-l24-node-id="n-f969842f18"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-fc0011e629">49.9.7 – (Viññāṇaṃ anidassanaṃ anantaṃ: consciousness that is infinite and radiant)</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-74df9a8828"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-beed26d635">49.10 – (Brahma tries to vanish from view of Buddha and fails)</a></li><li class="l24-toc-li" data-l24-node-id="n-2b14add75c"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#49.11">49.11 – (Buddha vanishes from Brahma’s view successfully)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-a98daf404b"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#49.11.1">49.11.1 – (Buddha uses psychic power to speak while invisible to Brahma and his assembly)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-bebc695c2e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7e867764d6-2">(verse)</a></li><li class="l24-toc-li" data-l24-node-id="n-f2031c9687"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-716c904845">(they are impressed)</a></li></ul></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-94c05308a2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.12">49.12 – (Māra possesses someone again to persuade Buddha to stay silent and not teach Dhamma)</a></li><li class="l24-toc-li" data-l24-node-id="n-a84e74433a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.13">49.13 - (Buddha sees through Māra’s agenda and fear of losing potential victims to nirvana)</a></li><li class="l24-toc-li" data-l24-node-id="n-8b7b6381ef"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-351e1e85b5">49.14 - (Conclusion: how sutta got named)</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDqw3wThLBUyhSyWlVCU51MTyr3filM4zrjWtZxJZJp2R-_5dij9z1M0Irf966KSaXfkKWJho_wBF3htXiPHicOsIgY5mPA3XoyXGPn8c2iqG8_e3xe5-oy69kpPbtcMmKQ_nzFwmNAADrRHpovaOvZ4yPtwbSEf4eOkR4paDK5oqe1yxj4nQpFOmo_To/s320/m1.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/> <div> <p></p> </div> </div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col">（摘自B. Sujato 2018/12）</td>
+</tr>
+<tr>
+<td class="pali-col">Brahmanimantanikasutta</td>
+<td class="eng-col">On the Invitation of Brahmā</td>
+<td class="chinese-col">梵天劝请经</td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col">如是我闻。</td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col">一时，佛陀住在舍卫城祇树给孤独园。</td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the monks:</td>
+<td class="chinese-col">在那里，佛陀对比丘们说：</td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“monks!”</td>
+<td class="chinese-col">“比丘们！”</td>
+</tr>
+<tr>
+<td class="pali-col">“Bhadante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col">“世尊，”他们回答道。</td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col">佛陀如是说：</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.1" id="49.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.1 – (Brahma has wrong view that his world is permanent)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">“Ekamidāhaṃ, bhikkhave, samayaṃ ukkaṭṭhāyaṃ viharāmi subhagavane sālarājamūle.</td>
+<td class="eng-col">  “At one time, monks, I was staying near Ukkaṭṭhā, in the Subhaga Forest at the root of a magnificent sal tree.</td>
+<td class="chinese-col">“比丘们，有一次，我住在乌卡塔附近，在殊胜林中一棵高大的娑罗树下。</td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana, bhikkhave, samayena bakassa brahmuno evarūpaṃ pāpakaṃ diṭṭhigataṃ uppannaṃ hoti:</td>
+<td class="eng-col">Now at that time Baka the Brahmā had the following harmful misconception:</td>
+<td class="chinese-col">当时，梵天巴迦生起了以下有害的邪见：</td>
+</tr>
+<tr>
+<td class="pali-col">‘idaṃ niccaṃ, idaṃ dhuvaṃ, idaṃ sassataṃ, idaṃ kevalaṃ, idaṃ acavanadhammaṃ, idañhi na jāyati na jīyati na mīyati na cavati na upapajjati, ito ca panaññaṃ uttari nissaraṇaṃ natthī’ti.</td>
+<td class="eng-col">‘This is permanent, this is everlasting, this is eternal, this is whole, this is imperishable. For this is where there’s no being born, growing old, dying, passing away, or being reborn. And there’s no other escape beyond this.’</td>
+<td class="chinese-col">“这是常恒的，这是永存的，这是永恒的，这是完整的，这是不坏的。因为这里没有生、老、病、死、轮回。除此之外，没有别的解脱。”</td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.2" id="49.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.2 – (Buddha uses psychic power to read Brahma’s mind, then visit Brahma realm)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Atha khvāhaṃ, bhikkhave, bakassa brahmuno cetasā cetoparivitakkamaññāya—</td>
+<td class="eng-col">Then I knew what Baka the Brahmā was thinking.</td>
+<td class="chinese-col">于是，我便知道了梵天巴迦的心思。</td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ samiñjeyya; evameva—ukkaṭṭhāyaṃ subhagavane sālarājamūle antarahito tasmiṃ brahmaloke pāturahosiṃ.</td>
+<td class="eng-col">As easily as a strong person would extend or contract their arm, I vanished from the Subhaga Forest and reappeared in that Brahmā realm.</td>
+<td class="chinese-col">就像一个强壮的人伸展或收缩手臂一样容易，我从殊胜林消失，出现在那个梵天界。</td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho maṃ, bhikkhave, bako brahmā dūratova āgacchantaṃ;</td>
+<td class="eng-col">Baka saw me coming off in the distance</td>
+<td class="chinese-col">巴迦远远地看到我走来</td>
+</tr>
+<tr>
+<td class="pali-col">disvāna maṃ etadavoca:</td>
+<td class="eng-col">and said:</td>
+<td class="chinese-col">便说：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi kho, mārisa, svāgataṃ, mārisa.</td>
+<td class="eng-col">‘Come, good sir! Welcome, good sir!</td>
+<td class="chinese-col">“来吧，善人！欢迎，善人！</td>
+</tr>
+<tr>
+<td class="pali-col">Cirassaṃ kho, mārisa, imaṃ pariyāyamakāsi yadidaṃ idhāgamanāya.</td>
+<td class="eng-col">It’s been a long time since you took the opportunity to come here.</td>
+<td class="chinese-col">你很久没有来这里了。</td>
+</tr>
+<tr>
+<td class="pali-col">Idañhi, mārisa, niccaṃ, idaṃ dhuvaṃ, idaṃ sassataṃ, idaṃ kevalaṃ, idaṃ acavanadhammaṃ, idañhi na jāyati na jīyati na mīyati na cavati na upapajjati. Ito ca panaññaṃ uttari nissaraṇaṃ natthī’ti.</td>
+<td class="eng-col">For this is permanent, this is everlasting, this is eternal, this is complete, this is imperishable. For this is where there’s no being born, growing old, dying, passing away, or being reborn. And there’s no other escape beyond this.’</td>
+<td class="chinese-col">因为这是常恒的，这是永存的，这是永恒的，这是完整的，这是不坏的。因为这里没有生、老、病、死、轮回。除此之外，没有别的解脱。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.3" id="49.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.3 – (Buddha tells Brahma he’s ignorant)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, ahaṃ, bhikkhave, bakaṃ brahmānaṃ etadavocaṃ:</td>
+<td class="eng-col">  When he had spoken, I said to him:</td>
+<td class="chinese-col">他讲完后，我对他说道：</td>
+</tr>
+<tr>
+<td class="pali-col">‘avijjāgato vata bho bako brahmā, avijjāgato vata bho bako brahmā;</td>
+<td class="eng-col">‘Alas, Baka the Brahmā is lost in ignorance! Alas, Baka the Brahmā is lost in ignorance!</td>
+<td class="chinese-col">“唉，梵天巴迦迷失在无明之中！唉，梵天巴迦迷失在无明之中！</td>
+</tr>
+<tr>
+<td class="pali-col">yatra hi nāma aniccaṃyeva samānaṃ niccanti vakkhati, addhuvaṃyeva samānaṃ dhuvanti vakkhati, asassataṃyeva samānaṃ sassatanti vakkhati, akevalaṃyeva samānaṃ kevalanti vakkhati, cavanadhammaṃyeva samānaṃ acavanadhammanti vakkhati;</td>
+<td class="eng-col">Because what is actually impermanent, not lasting, transient, incomplete, and perishable, he says is permanent, everlasting, eternal, complete, and imperishable.</td>
+<td class="chinese-col">因为他把实际上是无常的、不持久的、短暂的、不完整的、可坏灭的，说成是常恒的、永存的、永恒的、完整的、不坏的。</td>
+</tr>
+<tr>
+<td class="pali-col">yattha ca pana jāyati jīyati mīyati cavati upapajjati tañca vakkhati:</td>
+<td class="eng-col">And where there is being born, growing old, dying, passing away, and being reborn, he says that</td>
+<td class="chinese-col">而且他把实际上有生、老、病、死、轮回的地方，说成是</td>
+</tr>
+<tr>
+<td class="pali-col">“idañhi na jāyati na jīyati na mīyati na cavati na upapajjatī”ti;</td>
+<td class="eng-col">there’s no being born, growing old, dying, passing away, or being reborn.</td>
+<td class="chinese-col">没有生、老、病、死、轮回。</td>
+</tr>
+<tr>
+<td class="pali-col">santañca panaññaṃ uttari nissaraṇaṃ “natthaññaṃ uttari nissaraṇan”ti vakkhatī’ti.</td>
+<td class="eng-col">And although there is another escape beyond this, he says that there’s no other escape beyond this.’</td>
+<td class="chinese-col">而且尽管除此之外还有其他解脱，他却说除此之外没有其他解脱。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.4" id="49.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.4 – (Māra  possesses one of Brahma’s retinue to criticize Buddha)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, māro pāpimā aññataraṃ brahmapārisajjaṃ anvāvisitvā maṃ etadavoca:</td>
+<td class="eng-col">   Then Māra the Wicked took possession of a member of Brahmā’s retinue and said this to me:</td>
+<td class="chinese-col">“比丘，比丘！不要攻击这个！不要攻击这个！因为这是梵天，大梵天，不败者，冠军，普视者，权力执掌者，神主，创造者，作者，最胜者，生殖者，控制者，以及所有已生和未生之物的父亲。</td>
+</tr>
+<tr>
+<td class="pali-col">‘bhikkhu bhikkhu, metamāsado metamāsado, eso hi, bhikkhu, brahmā mahābrahmā abhibhū anabhibhūto aññadatthudaso vasavattī issaro kattā nimmātā seṭṭho sajitā vasī pitā bhūtabhabyānaṃ.</td>
+<td class="eng-col">‘monk, monk! Don’t attack this one! Don’t attack this one! For this is Brahmā, the Great Brahmā, the Undefeated, the Champion, the Universal Seer, the Wielder of Power, the Lord God, the Maker, the Author, the Best, the Begetter, the Controller, the Father of those who have been born and those yet to be born.</td>
+<td class="chinese-col">比丘，在你之前，曾有沙门和婆罗门批评和厌恶大地、水、空气、火、众生、神、创造者和梵天。</td>
+</tr>
+<tr>
+<td class="pali-col">Ahesuṃ kho ye, bhikkhu, tayā pubbe samaṇabrāhmaṇā lokasmiṃ pathavīgarahakā pathavījigucchakā, āpagarahakā āpajigucchakā, tejagarahakā tejajigucchakā, vāyagarahakā vāyajigucchakā, bhūtagarahakā bhūtajigucchakā, devagarahakā devajigucchakā, pajāpatigarahakā pajāpatijigucchakā, brahmagarahakā brahmajigucchakā—</td>
+<td class="eng-col">There have been ascetics and brahmins before you, monk, who criticized and loathed earth, water, air, fire, creatures, gods, the Creator, and Brahmā.</td>
+<td class="chinese-col">当他们的身体坏散，呼吸停止时，他们投生到较低的境界。</td>
+</tr>
+<tr>
+<td class="pali-col">te kāyassa bhedā pāṇupacchedā hīne kāye patiṭṭhitā ahesuṃ.</td>
+<td class="eng-col">When their bodies broke up and their breath was cut off they were reborn in a lower realm.</td>
+<td class="chinese-col">比丘，在你之前，也曾有沙门和婆罗门赞扬和认可大地、水、空气、火、众生、神、创造者和梵天。</td>
+</tr>
+<tr>
+<td class="pali-col">Ye pana, bhikkhu, tayā pubbe samaṇabrāhmaṇā lokasmiṃ pathavīpasaṃsakā pathavābhinandino, āpapasaṃsakā āpābhinandino, tejapasaṃsakā tejābhinandino, vāyapasaṃsakā vāyābhinandino, bhūtapasaṃsakā bhūtābhinandino, devapasaṃsakā devābhinandino, pajāpatipasaṃsakā pajāpatābhinandino, brahmapasaṃsakā brahmābhinandino—</td>
+<td class="eng-col">There have been ascetics and brahmins before you, monk, who praised and approved earth, water, air, fire, creatures, gods, the Creator, and Brahmā.</td>
+<td class="chinese-col">当他们的身体坏散，呼吸停止时，他们投生到较高的境界。</td>
+</tr>
+<tr>
+<td class="pali-col">te kāyassa bhedā pāṇupacchedā paṇīte kāye patiṭṭhitā.</td>
+<td class="eng-col">When their bodies broke up and their breath was cut off they were reborn in a higher realm.</td>
+<td class="chinese-col">所以，比丘，我告诉你：</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tāhaṃ, bhikkhu, evaṃ vadāmi:</td>
+<td class="eng-col">So, monk, I tell you this:</td>
+<td class="chinese-col">请，善人，完全按照梵天所说的去做。不要超越梵天的话语。</td>
+</tr>
+<tr>
+<td class="pali-col">“iṅgha tvaṃ, mārisa, yadeva te brahmā āha tadeva tvaṃ karohi, mā tvaṃ brahmuno vacanaṃ upātivattittho”.</td>
+<td class="eng-col">please, good sir, do exactly what Brahmā says. Don’t go beyond the word of Brahmā.</td>
+<td class="chinese-col">如果你那样做，那么你的后果将像一个人，当幸运女神走近时，他用棍子把她赶走，或者像一个人掉入地狱深渊时，他推开地面。</td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho tvaṃ, bhikkhu, brahmuno vacanaṃ upātivattissasi, seyyathāpi nāma puriso siriṃ āgacchantiṃ daṇḍena paṭippaṇāmeyya, seyyathāpi vā pana, bhikkhu, puriso narakappapāte papatanto hatthehi ca pādehi ca pathaviṃ virādheyya, evaṃ sampadamidaṃ, bhikkhu, tuyhaṃ bhavissati.</td>
+<td class="eng-col">If you do, then the consequence for you will be like that of a person who, when Lady Luck approaches, wards her off with a staff, or someone who shoves away the ground as they fall down the chasm into hell.</td>
+<td class="chinese-col">请，亲爱的先生，完全按照梵天所说的去做。不要超越梵天的话语。</td>
+</tr>
+<tr>
+<td class="pali-col">Iṅgha tvaṃ, mārisa, yadeva te brahmā āha tadeva tvaṃ karohi, mā tvaṃ brahmuno vacanaṃ upātivattittho.</td>
+<td class="eng-col">Please, dear sir, do exactly what Brahmā says. Don’t go beyond the word of Brahmā.</td>
+<td class="chinese-col">你难道没有看到这里聚集的梵天会众吗？”</td>
+</tr>
+<tr>
+<td class="pali-col">Nanu tvaṃ, bhikkhu, passasi brahmaparisaṃ sannipatitan’ti?</td>
+<td class="eng-col">Do you not see the assembly of Brahmā gathered here?’</td>
+<td class="chinese-col">邪恶的魔罗就是这样向我展示梵天会众作为例子。</td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho maṃ, bhikkhave, māro pāpimā brahmaparisaṃ upanesi.</td>
+<td class="eng-col">And that is how Māra the Wicked presented the assembly of Brahmā to me as an example.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.5" id="49.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.5 – (Buddha recognizes and calls out Māra)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, ahaṃ, bhikkhave, māraṃ pāpimantaṃ etadavocaṃ:</td>
+<td class="eng-col">  When he had spoken, I said to Māra:</td>
+<td class="chinese-col">他讲完后，我对比迦说道：</td>
+</tr>
+<tr>
+<td class="pali-col">‘jānāmi kho tāhaṃ, pāpima; mā tvaṃ maññittho:</td>
+<td class="eng-col">‘I know you, Wicked One. Do not think:</td>
+<td class="chinese-col">“我知道你，恶魔。不要以为：</td>
+</tr>
+<tr>
+<td class="pali-col">“na maṃ jānātī”ti.</td>
+<td class="eng-col">“He does not know me.”</td>
+<td class="chinese-col">‘他不知道我。’</td>
+</tr>
+<tr>
+<td class="pali-col">Māro tvamasi, pāpima.</td>
+<td class="eng-col">You are Māra the Wicked.</td>
+<td class="chinese-col">你是邪恶的魔罗。</td>
+</tr>
+<tr>
+<td class="pali-col">Yo ceva, pāpima, brahmā, yā ca brahmaparisā, ye ca brahmapārisajjā, sabbeva tava hatthagatā sabbeva tava vasaṅgatā.</td>
+<td class="eng-col">And Brahmā, Brahmā’s assembly, and Brahmā’s retinue have all fallen into your hands; they’re under your sway.</td>
+<td class="chinese-col">而梵天、梵天会众和梵天眷属都已落入你的手中；他们都在你的掌控之下。</td>
+</tr>
+<tr>
+<td class="pali-col">Tuyhañhi, pāpima, evaṃ hoti:</td>
+<td class="eng-col">And you think:</td>
+<td class="chinese-col">而你却以为：</td>
+</tr>
+<tr>
+<td class="pali-col">“esopi me assa hatthagato, esopi me assa vasaṅgato”ti.</td>
+<td class="eng-col">“Maybe this one, too, has fallen into my hands; maybe he’s under my sway!”</td>
+<td class="chinese-col">‘也许这个人也落入了我的手中；也许他也在我的掌控之下！’</td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ kho pana, pāpima, neva tava hatthagato neva tava vasaṅgato’ti.</td>
+<td class="eng-col">But I haven’t fallen into your hands; I’m not under your sway.’</td>
+<td class="chinese-col">但我没有落入你的手中；我不在你的掌控之下。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.6" id="49.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.6 – (Brahma says to Buddha: other monks also thought they were beyond my power but were not)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, bako brahmā maṃ etadavoca:</td>
+<td class="eng-col">   When I had spoken, Baka the Brahmā said to me:</td>
+<td class="chinese-col">我讲完后，梵天巴迦对我说：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ahañhi, mārisa, niccaṃyeva samānaṃ “niccan”ti vadāmi, dhuvaṃyeva samānaṃ “dhuvan”ti vadāmi, sassataṃyeva samānaṃ “sassatan”ti vadāmi, kevalaṃyeva samānaṃ “kevalan”ti vadāmi, acavanadhammaṃyeva samānaṃ “acavanadhamman”ti vadāmi, yattha ca pana na jāyati na jīyati na mīyati na cavati na upapajjati tadevāhaṃ vadāmi:</td>
+<td class="eng-col">‘But, good sir, what I say is permanent, everlasting, eternal, complete, and imperishable is in fact permanent, everlasting, eternal, complete, and imperishable. And where I say there’s no being born, growing old, dying, passing away, or being reborn there is in fact</td>
+<td class="chinese-col">“但是，善人，我所说的常恒的、永存的、永恒的、完整的、不坏的，事实上就是常恒的、永存的、永恒的、完整的、不坏的。而且我说没有生、老、病、死、轮回的地方，事实上就是</td>
+</tr>
+<tr>
+<td class="pali-col">“idañhi na jāyati na jīyati na mīyati na cavati na upapajjatī”ti.</td>
+<td class="eng-col">no being born, growing old, dying, passing away, or being reborn.</td>
+<td class="chinese-col">没有生、老、病、死、轮回。</td>
+</tr>
+<tr>
+<td class="pali-col">Asantañca panaññaṃ uttari nissaraṇaṃ “natthaññaṃ uttari nissaraṇan”ti vadāmi.</td>
+<td class="eng-col">And when I say there’s no other escape beyond this there is in fact no other escape beyond this.</td>
+<td class="chinese-col">而且当我说除此之外没有其他解脱时，事实上除此之外没有其他解脱。</td>
+</tr>
+<tr>
+<td class="pali-col">Ahesuṃ kho, bhikkhu, tayā pubbe samaṇabrāhmaṇā lokasmiṃ yāvatakaṃ tuyhaṃ kasiṇaṃ āyu tāvatakaṃ tesaṃ tapokammameva ahosi.</td>
+<td class="eng-col">There have been ascetics and brahmins in the world before you, monk, whose self-mortification lasted as long as your entire life.</td>
+<td class="chinese-col">比丘，在你之前，世上曾有沙门和婆罗门，他们的苦行持续了你整个生命那么长。</td>
+</tr>
+<tr>
+<td class="pali-col">Te kho evaṃ jāneyyuṃ santañca panaññaṃ uttari nissaraṇaṃ “atthaññaṃ uttari nissaraṇan”ti, asantaṃ vā aññaṃ uttari nissaraṇaṃ “natthaññaṃ uttari nissaraṇan”ti.</td>
+<td class="eng-col">When there was another escape beyond this they knew it, and when there was no other escape beyond this, they knew it.</td>
+<td class="chinese-col">当有其他解脱时，他们知道，当没有其他解脱时，他们也知道。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tāhaṃ, bhikkhu, evaṃ vadāmi:</td>
+<td class="eng-col">So, monk, I tell you this:</td>
+<td class="chinese-col">所以，比丘，我告诉你：</td>
+</tr>
+<tr>
+<td class="pali-col">“na cevaññaṃ uttari nissaraṇaṃ dakkhissasi, yāvadeva ca pana kilamathassa vighātassa bhāgī bhavissasi.</td>
+<td class="eng-col">you will never find another escape beyond this, and you will eventually get weary and frustrated.</td>
+<td class="chinese-col">你永远找不到除此之外的解脱，你最终会感到厌倦和沮丧。</td>
+</tr>
+<tr>
+<td class="pali-col">Sace kho tvaṃ, bhikkhu, pathaviṃ ajjhosissasi, opasāyiko me bhavissasi vatthusāyiko, yathākāmakaraṇīyo bāhiteyyo.</td>
+<td class="eng-col">If you attach to earth, you will lie close to me, in my domain, vulnerable and expendable.</td>
+<td class="chinese-col">如果你执着于地，你将靠近我，在我的领域中，脆弱且可牺牲。</td>
+</tr>
+<tr>
+<td class="pali-col">Sace āpaṃ …</td>
+<td class="eng-col">If you attach to water …</td>
+<td class="chinese-col">如果你执着于水……</td>
+</tr>
+<tr>
+<td class="pali-col">tejaṃ …</td>
+<td class="eng-col">fire …</td>
+<td class="chinese-col">火……</td>
+</tr>
+<tr>
+<td class="pali-col">vāyaṃ …</td>
+<td class="eng-col">air …</td>
+<td class="chinese-col">空气……</td>
+</tr>
+<tr>
+<td class="pali-col">bhūte …</td>
+<td class="eng-col">creatures …</td>
+<td class="chinese-col">众生……</td>
+</tr>
+<tr>
+<td class="pali-col">deve …</td>
+<td class="eng-col">gods …</td>
+<td class="chinese-col">神……</td>
+</tr>
+<tr>
+<td class="pali-col">pajāpatiṃ …</td>
+<td class="eng-col">[if you attach to] the Creator …</td>
+<td class="chinese-col">[如果你执着于]造物主……</td>
+</tr>
+<tr>
+<td class="pali-col">brahmaṃ ajjhosissasi, opasāyiko me bhavissasi vatthusāyiko, yathākāmakaraṇīyo bāhiteyyo”’ti.</td>
+<td class="eng-col">if you attach to Brahmā, you will lie close to me, in my domain, vulnerable and expendable.’</td>
+<td class="chinese-col">如果你执着于梵天，你将靠近我，在我的领域中，脆弱且可牺牲。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.7" id="49.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.7 – (Buddha says to Brahma: Yes, I will be in your power if I attach to those things)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">‘Ahampi kho evaṃ, brahme, jānāmi:</td>
+<td class="eng-col">  ‘Brahmā, I too know that</td>
+<td class="chinese-col">“梵天，我也知道</td>
+</tr>
+<tr>
+<td class="pali-col">“sace pathaviṃ ajjhosissāmi, opasāyiko te bhavissāmi vatthusāyiko, yathākāmakaraṇīyo bāhiteyyo.</td>
+<td class="eng-col">if I attach to earth, I will lie close to you, in your domain, vulnerable and expendable.</td>
+<td class="chinese-col">如果我执着于地，我将靠近你，在你的领域中，脆弱且可牺牲。</td>
+</tr>
+<tr>
+<td class="pali-col">Sace āpaṃ …</td>
+<td class="eng-col">If I attach to water …</td>
+<td class="chinese-col">如果我执着于水……</td>
+</tr>
+<tr>
+<td class="pali-col">tejaṃ …</td>
+<td class="eng-col">fire …</td>
+<td class="chinese-col">火……</td>
+</tr>
+<tr>
+<td class="pali-col">vāyaṃ …</td>
+<td class="eng-col">air …</td>
+<td class="chinese-col">空气……</td>
+</tr>
+<tr>
+<td class="pali-col">bhūte …</td>
+<td class="eng-col">creatures …</td>
+<td class="chinese-col">众生……</td>
+</tr>
+<tr>
+<td class="pali-col">deve …</td>
+<td class="eng-col">gods …</td>
+<td class="chinese-col">神……</td>
+</tr>
+<tr>
+<td class="pali-col">pajāpatiṃ …</td>
+<td class="eng-col">the Creator …</td>
+<td class="chinese-col">造物主……</td>
+</tr>
+<tr>
+<td class="pali-col">brahmaṃ ajjhosissāmi, opasāyiko te bhavissāmi vatthusāyiko, yathākāmakaraṇīyo bāhiteyyo”ti api ca te ahaṃ, brahme, gatiñca pajānāmi, jutiñca pajānāmi:</td>
+<td class="eng-col">If I attach to Brahmā, I will lie close to you, in your domain, vulnerable and expendable. And in addition, Brahmā, I understand your range and your light:</td>
+<td class="chinese-col">如果我执着于梵天，我将靠近你，在你的领域中，脆弱且可牺牲。此外，梵天，我理解你的范围和你的光明：</td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ mahiddhiko bako brahmā, evaṃ mahānubhāvo bako brahmā, evaṃ mahesakkho bako brahmā”ti.</td>
+<td class="eng-col">“That’s how powerful is Baka the Brahmā, how illustrious and mighty.”’</td>
+<td class="chinese-col">‘梵天巴迦就是如此强大，如此显赫和伟大。’”</td>
+</tr>
+</table>
+<details class="l24-acc l24-h2" data-l24-acc-id="49.8" id="49.8"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">49.8 – (Buddha’s verse describing Brahma’s power)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-e2b7104090"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7e867764d6">(verse)</a></li><li class="l24-toc-li" data-l24-node-id="n-b7cb8c0310"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-6232257061">(end verse)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Yathākathaṃ pana me tvaṃ, mārisa, gatiñca pajānāsi, jutiñca pajānāsi:</td>
+<td class="eng-col"> ‘But in what way do you understand my range and my light?’</td>
+<td class="chinese-col">“但你以何种方式理解我的范围和我的光明？”</td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ mahiddhiko bako brahmā, evaṃ mahānubhāvo bako brahmā, evaṃ mahesakkho bako brahmā”’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-7e867764d6" id="l24h-7e867764d6"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(verse)</h4></div></div>
+<table>
+<tr>
+<td class="pali-col">‘Yāvatā candimasūriyā,</td>
+<td class="eng-col">  ‘A galaxy extends a thousand times as far</td>
+<td class="chinese-col">“一个星系延伸的距离是月亮和太阳旋转的一千倍，</td>
+</tr>
+<tr>
+<td class="pali-col">Pariharanti disā bhanti virocanā;</td>
+<td class="eng-col">as the moon and sun revolve</td>
+<td class="chinese-col">发光者照亮四方。</td>
+</tr>
+<tr>
+<td class="pali-col">Tāva sahassadhā loko,</td>
+<td class="eng-col">and the shining ones light up the quarters.</td>
+<td class="chinese-col">在那里你掌握着你的力量。</td>
+</tr>
+<tr>
+<td class="pali-col">Ettha te vattate vaso.</td>
+<td class="eng-col">And there you wield your power.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Paroparañca jānāsi,</td>
+<td class="eng-col"> You know the high and low,</td>
+<td class="chinese-col">你知晓高低，</td>
+</tr>
+<tr>
+<td class="pali-col">atho rāgavirāginaṃ;</td>
+<td class="eng-col">the passionate and dispassionate,</td>
+<td class="chinese-col">有情和无情，</td>
+</tr>
+<tr>
+<td class="pali-col">Itthabhāvaññathābhāvaṃ,</td>
+<td class="eng-col">and the coming and going of sentient beings</td>
+<td class="chinese-col">以及有情众生从一个领域到另一个领域的来去。</td>
+</tr>
+<tr>
+<td class="pali-col">sattānaṃ āgatiṃ gatinti.</td>
+<td class="eng-col">from this realm to another.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-6232257061" id="l24h-6232257061"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(end verse)</h4></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṃ kho te ahaṃ, brahme, gatiñca pajānāmi jutiñca pajānāmi:</td>
+<td class="eng-col">  That’s how I understand your range and your light.</td>
+<td class="chinese-col">这就是我理解你的范围和你的光明的方式。</td>
+</tr>
+<tr>
+<td class="pali-col">“evaṃ mahiddhiko bako brahmā, evaṃ mahānubhāvo bako brahmā, evaṃ mahesakkho bako brahmā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h2" data-l24-acc-id="49.9" id="49.9"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">49.9 – (Buddha tells Brahma he sees higher realms that Brahma can’t see)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-d0d7d6345d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#49.9.5">49.9.5 – (Buddha knows everything as it actually is, as in MN 1)</a></li><li class="l24-toc-li" data-l24-node-id="n-84eb5510b7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-fc0011e629">49.9.7 – (Viññāṇaṃ anidassanaṃ anantaṃ: consciousness that is infinite and radiant)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Atthi kho, brahme, añño kāyo, taṃ tvaṃ na jānāsi na passasi;</td>
+<td class="eng-col">  But there is another realm that you don’t know or see.</td>
+<td class="chinese-col">但是，有一个你不知道或看不见的领域。</td>
+</tr>
+<tr>
+<td class="pali-col">tamahaṃ jānāmi passāmi.</td>
+<td class="eng-col">But I know it and see it.</td>
+<td class="chinese-col">但我知道它并看见它。</td>
+</tr>
+<tr>
+<td class="pali-col">Atthi kho, brahme, ābhassarā nāma kāyo yato tvaṃ cuto idhūpapanno.</td>
+<td class="eng-col">There is the realm named after the gods of streaming radiance. You passed away from there and were reborn here.</td>
+<td class="chinese-col">有一个领域以流光天神命名。你从那里死后转生到这里。</td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te aticiranivāsena sā sati pamuṭṭhā, tena taṃ tvaṃ na jānāsi na passasi;</td>
+<td class="eng-col">You’ve dwelt here so long that you’ve forgotten about that, so you don’t know it or see it.</td>
+<td class="chinese-col">你在这里住了这么久，以至于你已经忘记了那个，所以你不知道它或看不见它。</td>
+</tr>
+<tr>
+<td class="pali-col">tamahaṃ jānāmi passāmi.</td>
+<td class="eng-col">But I know it and see it.</td>
+<td class="chinese-col">但我知道它并看见它。</td>
+</tr>
+<tr>
+<td class="pali-col">Evampi kho ahaṃ, brahme, neva te samasamo abhiññāya, kuto nīceyyaṃ?</td>
+<td class="eng-col">So Brahmā, I am not your equal in knowledge, still less your inferior.</td>
+<td class="chinese-col">所以梵天，我在知识上不与你相等，更不用说比你差了。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tayā bhiyyo.</td>
+<td class="eng-col">Rather, I know more than you.</td>
+<td class="chinese-col">相反，我比你懂得更多。</td>
+</tr>
+<tr>
+<td class="pali-col">Atthi kho, brahme, subhakiṇho nāma kāyo, vehapphalo nāma kāyo, abhibhū nāma kāyo, taṃ tvaṃ na jānāsi na passasi;</td>
+<td class="eng-col"> There is the realm named after the gods replete with glory … the realm named after the gods of abundant fruit … the realm named after the Overlord, which you don’t know or see.</td>
+<td class="chinese-col">有一个领域以遍净天命名……有一个领域以广果天命名……有一个领域以自在天命名，你不知道或看不见。</td>
+</tr>
+<tr>
+<td class="pali-col">tamahaṃ jānāmi passāmi.</td>
+<td class="eng-col">But I know it and see it.</td>
+<td class="chinese-col">但我知道它并看见它。</td>
+</tr>
+<tr>
+<td class="pali-col">Evampi kho ahaṃ, brahme, neva te samasamo abhiññāya, kuto nīceyyaṃ?</td>
+<td class="eng-col">So Brahmā, I am not your equal in knowledge, still less your inferior.</td>
+<td class="chinese-col">所以梵天，我在知识上不与你相等，更不用说比你差了。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tayā bhiyyo.</td>
+<td class="eng-col">Rather, I know more than you.</td>
+<td class="chinese-col">相反，我比你懂得更多。</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="49.9.5" id="49.9.5"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="49.9.5">§9.5</abbr> – (Buddha knows everything as it actually is, as in MN 1)</h3></div></div>
+(compare with <a href="../../../mn/main/mn001/index.html">MN <sup>1</sup></a>)<br/>
+<table>
+<tr>
+<td class="pali-col">Pathaviṃ kho ahaṃ, brahme, pathavito abhiññāya yāvatā pathaviyā pathavattena ananubhūtaṃ tadabhiññāya pathaviṃ nāpahosiṃ, pathaviyā nāpahosiṃ, pathavito nāpahosiṃ, pathaviṃ meti nāpahosiṃ, pathaviṃ nābhivadiṃ.</td>
+<td class="eng-col">Having directly known earth as earth, and having directly known that which does not fall within the scope of experience based on earth, I did not identify with earth, I did not identify regarding earth, I did not identify as earth, I did not identify ‘earth is mine’, I did not enjoy earth.</td>
+<td class="chinese-col">直接了知地为地，直接了知不属于基于地之经验范围的事物，我没有执着于地，没有执着于关于地，没有执着于我是地，没有执着于“地是我的”，我没有享用地。</td>
+</tr>
+<tr>
+<td class="pali-col">Evampi kho ahaṃ, brahme, neva te samasamo abhiññāya, kuto nīceyyaṃ?</td>
+<td class="eng-col">So Brahmā, I am not your equal in knowledge, still less your inferior.</td>
+<td class="chinese-col">所以梵天，我在知识上不与你相等，更不用说比你差了。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tayā bhiyyo.</td>
+<td class="eng-col">Rather, I know more than you.</td>
+<td class="chinese-col">相反，我比你懂得更多。</td>
+</tr>
+<tr>
+<td class="pali-col">Āpaṃ kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">Having directly known water …</td>
+<td class="chinese-col">直接了知水……</td>
+</tr>
+<tr>
+<td class="pali-col">tejaṃ kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">fire …</td>
+<td class="chinese-col">火……</td>
+</tr>
+<tr>
+<td class="pali-col">vāyaṃ kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">air …</td>
+<td class="chinese-col">空气……</td>
+</tr>
+<tr>
+<td class="pali-col">bhūte kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">creatures …</td>
+<td class="chinese-col">众生……</td>
+</tr>
+<tr>
+<td class="pali-col">deve kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">gods …</td>
+<td class="chinese-col">神……</td>
+</tr>
+<tr>
+<td class="pali-col">pajāpatiṃ kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">the Creator …</td>
+<td class="chinese-col">造物主……</td>
+</tr>
+<tr>
+<td class="pali-col">brahmaṃ kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">Brahmā …</td>
+<td class="chinese-col">梵天……</td>
+</tr>
+<tr>
+<td class="pali-col">ābhassare kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">the gods of streaming radiance …</td>
+<td class="chinese-col">流光天神……</td>
+</tr>
+<tr>
+<td class="pali-col">subhakiṇhe kho ahaṃ, brahme …</td>
+<td class="eng-col">the gods replete with glory …</td>
+<td class="chinese-col">遍净天神……</td>
+</tr>
+<tr>
+<td class="pali-col">… pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vehapphale kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">the gods of abundant fruit …</td>
+<td class="chinese-col">广果天神……</td>
+</tr>
+<tr>
+<td class="pali-col">abhibhuṃ kho ahaṃ, brahme … pe …</td>
+<td class="eng-col">the Overlord …</td>
+<td class="chinese-col">自在天……</td>
+</tr>
+<tr>
+<td class="pali-col">sabbaṃ kho ahaṃ, brahme, sabbato abhiññāya yāvatā sabbassa sabbattena ananubhūtaṃ tadabhiññāya sabbaṃ nāpahosiṃ sabbasmiṃ nāpahosiṃ sabbato nāpahosiṃ sabbaṃ meti nāpahosiṃ, sabbaṃ nābhivadiṃ.</td>
+<td class="eng-col">Having directly known all as all, and having directly known that which does not fall within the scope of experience based on all, I did not identify with all, I did not identify regarding all, I did not identify as all, I did not identify ‘all is mine’, I did not enjoy all.</td>
+<td class="chinese-col">直接了知一切为一切，直接了知不属于基于一切之经验范围的事物，我没有执着于一切，没有执着于关于一切，没有执着于我是一切，没有执着于“一切是我的”，我没有享受一切。</td>
+</tr>
+<tr>
+<td class="pali-col">Evampi kho ahaṃ, brahme, neva te samasamo abhiññāya, kuto nīceyyaṃ?</td>
+<td class="eng-col">So Brahmā, I am not your equal in knowledge, still less your inferior.</td>
+<td class="chinese-col">所以梵天，我在知识上不与你相等，更不用说比你差了。</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho ahameva tayā bhiyyo’ti.</td>
+<td class="eng-col">Rather, I know more than you.’</td>
+<td class="chinese-col">相反，我比你懂得更多。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Sace kho, mārisa, sabbassa sabbattena ananubhūtaṃ, tadabhiññāya mā heva te rittakameva ahosi, tucchakameva ahosīti.</td>
+<td class="eng-col">  ‘Well, good sir, if you have directly known that which is not within the scope of experience based on all, may your words not turn out to be void and hollow!</td>
+<td class="chinese-col">“那么，善人，如果你直接了知不属于基于一切之经验范围的事物，愿你的言语不至于空洞无物！”</td>
+</tr>
+</table>
+<div id="49.9.7"></div> <div class="end-of-section" title="end of section [49.9.5 – (Buddha knows everything as it actually is, as in MN 1)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-fc0011e629" id="l24h-fc0011e629"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="49.9.7">§9.7</abbr> – (Viññāṇaṃ anidassanaṃ anantaṃ: consciousness that is infinite and radiant)</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Viññāṇaṃ anidassanaṃ anantaṃ sabbato pabhaṃ, taṃ pathaviyā pathavattena ananubhūtaṃ, āpassa āpattena ananubhūtaṃ, tejassa tejattena ananubhūtaṃ, vāyassa vāyattena ananubhūtaṃ, bhūtānaṃ bhūtattena ananubhūtaṃ, devānaṃ devattena ananubhūtaṃ, pajāpatissa pajāpatittena ananubhūtaṃ, brahmānaṃ brahmattena ananubhūtaṃ, ābhassarānaṃ ābhassarattena ananubhūtaṃ, subhakiṇhānaṃ subhakiṇhattena ananubhūtaṃ, vehapphalānaṃ vehapphalattena ananubhūtaṃ, abhibhussa abhibhuttena ananubhūtaṃ, sabbassa sabbattena ananubhūtaṃ.</td>
+<td class="eng-col">   Consciousness that is invisible, infinite, radiant all round—that’s what is not within the scope of experience based on earth, water, fire, air, creatures, gods, the Creator, Brahmā, the gods of streaming radiance, the gods replete with glory, the gods of abundant fruit, the Overlord, and the all.</td>
+<td class="chinese-col">无形的、无限的、遍布光芒的识——这不属于基于地、水、火、风、众生、神、造物主、梵天、流光天、遍净天、广果天、自在天和一切的经验范围。</td>
+</tr>
+</table>
+<div id="49.10"></div> <div class="end-of-section" title="end of section [49.9 - (Buddha tells Brahma he sees higher realms that Brahma can’t see)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-beed26d635" id="l24h-beed26d635"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.10 – (Brahma tries to vanish from view of Buddha and fails)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Handa carahi te, mārisa, passa antaradhāyāmī’ti.</td>
+<td class="eng-col">  Well look now, good sir, I will vanish from you!’</td>
+<td class="chinese-col">“那么现在看，善人，我将从你面前消失！”</td>
+</tr>
+<tr>
+<td class="pali-col">‘Handa carahi me tvaṃ, brahme, antaradhāyassu, sace visahasī’ti.</td>
+<td class="eng-col">‘All right, then, Brahmā, vanish from me—if you can.’</td>
+<td class="chinese-col">“好的，那么梵天，从我面前消失吧——如果你能。”</td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, bako brahmā:</td>
+<td class="eng-col">Then Baka the Brahmā said:</td>
+<td class="chinese-col">于是梵天巴迦说：</td>
+</tr>
+<tr>
+<td class="pali-col">‘antaradhāyissāmi samaṇassa gotamassa, antaradhāyissāmi samaṇassa gotamassā’ti nevassu me sakkoti antaradhāyituṃ.</td>
+<td class="eng-col">‘I will vanish from the ascetic Gotama! I will vanish from the ascetic Gotama!’ But he was unable to vanish from me.</td>
+<td class="chinese-col">“我将从沙门乔达摩面前消失！我将从沙门乔达摩面前消失！”但他无法从我面前消失。</td>
+</tr>
+</table>
+<details class="l24-acc l24-h2" data-l24-acc-id="49.11" id="49.11"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">49.11 – (Buddha vanishes from Brahma’s view successfully)</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-abc2ef4903"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#49.11.1">49.11.1 – (Buddha uses psychic power to speak while invisible to Brahma and his assembly)</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-481d7295bf"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7e867764d6-2">(verse)</a></li><li class="l24-toc-li" data-l24-node-id="n-06869d380a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-716c904845">(they are impressed)</a></li></ul></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, ahaṃ, bhikkhave, bakaṃ brahmānaṃ etadavocaṃ:</td>
+<td class="eng-col"> So I said to him:</td>
+<td class="chinese-col">于是我对他说：</td>
+</tr>
+<tr>
+<td class="pali-col">‘handa carahi te brahme antaradhāyāmī’ti.</td>
+<td class="eng-col">‘Well look now, Brahmā, I will vanish from you!’</td>
+<td class="chinese-col">“那么现在看，梵天，我将从你面前消失！”</td>
+</tr>
+<tr>
+<td class="pali-col">‘Handa carahi me tvaṃ, mārisa, antaradhāyassu sace visahasī’ti.</td>
+<td class="eng-col">‘All right, then, good sir, vanish from me—if you can.’</td>
+<td class="chinese-col">“好的，那么，善人，从我面前消失吧——如果你能。”</td>
+</tr>
+</table>
+<details class="l24-acc l24-h3" data-l24-acc-id="49.11.1" id="49.11.1"><summary><span class="l24-acc-twisty">+</span><h3 class="l24-acc-heading"><abbr title="49.11.1">§11.1</abbr> – (Buddha uses psychic power to speak while invisible to Brahma and his assembly)</h3></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-df60427c17"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7e867764d6-2">(verse)</a></li><li class="l24-toc-li" data-l24-node-id="n-c07caa2c0e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-716c904845">(they are impressed)</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">Atha kho ahaṃ, bhikkhave, tathārūpaṃ iddhābhisaṅkhāraṃ abhisaṅkhāsiṃ:</td>
+<td class="eng-col">Then I used my psychic power to will that</td>
+<td class="chinese-col">然后我运用我的神通力，使</td>
+</tr>
+<tr>
+<td class="pali-col">‘ettāvatā brahmā ca brahmaparisā ca brahmapārisajjā ca saddañca me sossanti, na ca maṃ dakkhantī’ti.</td>
+<td class="eng-col">my voice would extend so that Brahmā, his assembly, and his retinue would hear me, but they would not see me.</td>
+<td class="chinese-col">我的声音能让梵天、他的会众和他的眷属听到，但他们却看不到我。</td>
+</tr>
+<tr>
+<td class="pali-col">Antarahito imaṃ gāthaṃ abhāsiṃ:</td>
+<td class="eng-col">And while invisible I recited this verse:</td>
+<td class="chinese-col">我在隐身时念诵了这偈：</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-7e867764d6-2" id="l24h-7e867764d6-2"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(verse)</h4></div></div>
+<table>
+<tr>
+<td class="pali-col">‘Bhavevāhaṃ bhayaṃ disvā,</td>
+<td class="eng-col">  ‘Seeing the danger in continued existence—</td>
+<td class="chinese-col">“了知存在之危险——</td>
+</tr>
+<tr>
+<td class="pali-col">bhavañca vibhavesinaṃ;</td>
+<td class="eng-col">that life in any existence will cease to be—</td>
+<td class="chinese-col">任何存在中的生命都将终止——</td>
+</tr>
+<tr>
+<td class="pali-col">Bhavaṃ nābhivadiṃ kiñci,</td>
+<td class="eng-col">I didn’t welcome any kind of existence,</td>
+<td class="chinese-col">我不欢迎任何形式的存在，</td>
+</tr>
+<tr>
+<td class="pali-col">nandiñca na upādiyin’ti.</td>
+<td class="eng-col">and didn’t grasp at relishing.’</td>
+<td class="chinese-col">也不执着于享受。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-716c904845" id="l24h-716c904845"><div class="l24-acc-summary"><h4 class="l24-acc-heading">(they are impressed)</h4></div></div>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, brahmā ca brahmaparisā ca brahmapārisajjā ca acchariyabbhutacittajātā ahesuṃ:</td>
+<td class="eng-col">  Then Brahmā, his assembly, and his retinue, their minds full of wonder and amazement, thought:</td>
+<td class="chinese-col">然后，梵天、他的会众和他的眷属，心中充满惊奇和赞叹，想道：</td>
+</tr>
+<tr>
+<td class="pali-col">‘acchariyaṃ vata bho, abbhutaṃ vata bho.</td>
+<td class="eng-col">‘It’s incredible, it’s amazing!</td>
+<td class="chinese-col">“真是不可思议，真是令人惊叹！</td>
+</tr>
+<tr>
+<td class="pali-col">Samaṇassa gotamassa mahiddhikatā mahānubhāvatā, na ca vata no ito pubbe diṭṭho vā, suto vā, añño samaṇo vā brāhmaṇo vā evaṃ mahiddhiko evaṃ mahānubhāvo yathāyaṃ samaṇo gotamo sakyaputto sakyakulā pabbajito.</td>
+<td class="eng-col">The ascetic Gotama has such psychic power and might! We’ve never before seen or heard of any other ascetic or brahmin with psychic power and might like the ascetic Gotama, who has gone forth from the Sakyan clan.</td>
+<td class="chinese-col">沙门乔达摩拥有如此神通和力量！我们从未见过或听说过任何其他沙门或婆罗门拥有像沙门乔达摩这样来自释迦族的神通和力量。</td>
+</tr>
+<tr>
+<td class="pali-col">Bhavarāmāya vata, bho, pajāya bhavaratāya bhavasammuditāya samūlaṃ bhavaṃ udabbahī’ti.</td>
+<td class="eng-col">Though people enjoy continued existence, loving it so much, he has extracted it down to its root.’</td>
+<td class="chinese-col">尽管人们享受着持续的存在，如此热爱它，但他却已将其连根拔除。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.12" id="49.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.12 – (Māra possesses someone again to persuade Buddha to stay silent and not teach Dhamma)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, māro pāpimā aññataraṃ brahmapārisajjaṃ anvāvisitvā maṃ etadavoca:</td>
+<td class="eng-col">   Then Māra the Wicked took possession of a member of Brahmā’s retinue and said this to me:</td>
+<td class="chinese-col">然后，邪恶的魔罗附身于梵天眷属中的一位成员，对我说道：</td>
+</tr>
+<tr>
+<td class="pali-col">‘sace kho tvaṃ, mārisa, evaṃ pajānāsi, sace tvaṃ evaṃ anubuddho, mā sāvake upanesi, mā pabbajite;</td>
+<td class="eng-col">‘If such is your understanding, good sir, do not present it to your disciples or those gone forth!</td>
+<td class="chinese-col">“如果你的理解是这样，善人，就不要将其呈现给你的弟子或出家者！</td>
+</tr>
+<tr>
+<td class="pali-col">mā sāvakānaṃ dhammaṃ desesi, mā pabbajitānaṃ;</td>
+<td class="eng-col">Do not teach this Dhamma to your disciples or those gone forth!</td>
+<td class="chinese-col">不要将此佛法教导给你的弟子或出家者！</td>
+</tr>
+<tr>
+<td class="pali-col">mā sāvakesu gedhimakāsi, mā pabbajitesu.</td>
+<td class="eng-col">Do not wish this for your disciples or those gone forth!</td>
+<td class="chinese-col">不要将此希望给予你的弟子或出家者！</td>
+</tr>
+<tr>
+<td class="pali-col">Ahesuṃ kho, bhikkhu, tayā pubbe samaṇabrāhmaṇā lokasmiṃ arahanto sammāsambuddhā paṭijānamānā.</td>
+<td class="eng-col">There have been ascetics and brahmins before you, monk, who claimed to be perfected ones, fully awakened Buddhas.</td>
+<td class="chinese-col">比丘，在你之前，曾有沙门和婆罗门自称是圆满者、完全觉悟的佛陀。</td>
+</tr>
+<tr>
+<td class="pali-col">Te sāvake upanesuṃ pabbajite, sāvakānaṃ dhammaṃ desesuṃ pabbajitānaṃ, sāvakesu gedhimakaṃsu pabbajitesu, te sāvake upanetvā pabbajite, sāvakānaṃ dhammaṃ desetvā pabbajitānaṃ, sāvakesu gedhitacittā pabbajitesu,</td>
+<td class="eng-col">They presented, taught, and wished this for their disciples and those gone forth.</td>
+<td class="chinese-col">他们将此呈现、教导并希望给予他们的弟子和出家者。</td>
+</tr>
+<tr>
+<td class="pali-col">kāyassa bhedā pāṇupacchedā hīne kāye patiṭṭhitā.</td>
+<td class="eng-col">When their bodies broke up and their breath was cut off they were reborn in a lower realm.</td>
+<td class="chinese-col">当他们的身体坏散，呼吸停止时，他们投生到较低的境界。</td>
+</tr>
+<tr>
+<td class="pali-col">Ahesuṃ ye pana, bhikkhu, tayā pubbe samaṇabrāhmaṇā lokasmiṃ arahanto sammāsambuddhā paṭijānamānā.</td>
+<td class="eng-col">But there have also been other ascetics and brahmins before you, monk, who claimed to be perfected ones, fully awakened Buddhas.</td>
+<td class="chinese-col">但比丘，在你之前，也有其他沙门和婆罗门自称是圆满者、完全觉悟的佛陀。</td>
+</tr>
+<tr>
+<td class="pali-col">Te na sāvake upanesuṃ na pabbajite, na sāvakānaṃ dhammaṃ desesuṃ na pabbajitānaṃ, na sāvakesu gedhimakaṃsu na pabbajitesu, te na sāvake upanetvā na pabbajite, na sāvakānaṃ dhammaṃ desetvā na pabbajitānaṃ, na sāvakesu gedhitacittā na pabbajitesu,</td>
+<td class="eng-col">They did not present, teach, or wish this for their disciples and those gone forth.</td>
+<td class="chinese-col">他们没有将此呈现、教导或希望给予他们的弟子和出家者。</td>
+</tr>
+<tr>
+<td class="pali-col">kāyassa bhedā pāṇupacchedā paṇīte kāye patiṭṭhitā.</td>
+<td class="eng-col">When their bodies broke up and their breath was cut off they were reborn in a higher realm.</td>
+<td class="chinese-col">当他们的身体坏散，呼吸停止时，他们投生到较高的境界。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ tāhaṃ, bhikkhu, evaṃ vadāmi—</td>
+<td class="eng-col">So, monk, I tell you this:</td>
+<td class="chinese-col">所以，比丘，我告诉你：</td>
+</tr>
+<tr>
+<td class="pali-col">iṅgha tvaṃ, mārisa, appossukko diṭṭhadhammasukhavihāramanuyutto viharassu, anakkhātaṃ kusalañhi, mārisa, mā paraṃ ovadāhī’ti.</td>
+<td class="eng-col">please, good sir, remain passive, dwelling in pleasureful meditation in the present life, for this is better left unsaid. Good sir, do not instruct others.’</td>
+<td class="chinese-col">请，善人，保持被动，在今生安住于快乐的禅修中，因为这些最好不要说。善人，不要教导他人。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="49.13" id="49.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.13 – (Buddha sees through Māra’s agenda and fear of losing potential victims to nirvana)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, ahaṃ, bhikkhave, māraṃ pāpimantaṃ etadavocaṃ:</td>
+<td class="eng-col">  When he had spoken, I said to Māra:</td>
+<td class="chinese-col">他讲完后，我对比迦说道：</td>
+</tr>
+<tr>
+<td class="pali-col">‘jānāmi kho tāhaṃ, pāpima, mā tvaṃ maññittho:</td>
+<td class="eng-col">‘I know you, Wicked One. Do not think:</td>
+<td class="chinese-col">“我知道你，恶魔。不要以为：</td>
+</tr>
+<tr>
+<td class="pali-col">“na maṃ jānātī”ti.</td>
+<td class="eng-col">“He doesn’t know me.”</td>
+<td class="chinese-col">‘他不知道我。’</td>
+</tr>
+<tr>
+<td class="pali-col">Māro tvamasi, pāpima.</td>
+<td class="eng-col">You are Māra the Wicked.</td>
+<td class="chinese-col">你是邪恶的魔罗。</td>
+</tr>
+<tr>
+<td class="pali-col">Na maṃ tvaṃ, pāpima, hitānukampī evaṃ vadesi;</td>
+<td class="eng-col">You don’t speak to me like this out of compassion,</td>
+<td class="chinese-col">你这样对我说话不是出于慈悲，</td>
+</tr>
+<tr>
+<td class="pali-col">ahitānukampī maṃ tvaṃ, pāpima, evaṃ vadesi.</td>
+<td class="eng-col">but with no compassion.</td>
+<td class="chinese-col">而是没有慈悲。</td>
+</tr>
+<tr>
+<td class="pali-col">Tuyhañhi, pāpima, evaṃ hoti:</td>
+<td class="eng-col">For you think:</td>
+<td class="chinese-col">因为你认为：</td>
+</tr>
+<tr>
+<td class="pali-col">“yesaṃ samaṇo gotamo dhammaṃ desessati, te me visayaṃ upātivattissantī”ti.</td>
+<td class="eng-col">“Those who the ascetic Gotama teaches will go beyond my reach.”</td>
+<td class="chinese-col">‘那些被沙门乔达摩教导的人将超越我的掌控。’</td>
+</tr>
+<tr>
+<td class="pali-col">Asammāsambuddhāva pana te, pāpima, samānā sammāsambuddhāmhāti paṭijāniṃsu.</td>
+<td class="eng-col">Those who formerly claimed to be fully awakened Buddhas were not in fact fully awakened Buddhas.</td>
+<td class="chinese-col">那些以前自称完全觉悟的佛陀，事实上并非完全觉悟的佛陀。</td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ kho pana, pāpima, sammāsambuddhova samāno sammāsambuddhomhīti paṭijānāmi.</td>
+<td class="eng-col">But I am.</td>
+<td class="chinese-col">但我就是。</td>
+</tr>
+<tr>
+<td class="pali-col">Desentopi hi, pāpima, tathāgato sāvakānaṃ dhammaṃ tādisova adesentopi hi, pāpima, tathāgato sāvakānaṃ dhammaṃ tādisova.</td>
+<td class="eng-col">The Realized One remains as such whether or not he teaches disciples.</td>
+<td class="chinese-col">无论如来是否教导弟子，他都保持如是。</td>
+</tr>
+<tr>
+<td class="pali-col">Upanentopi hi, pāpima, tathāgato sāvake tādisova, anupanentopi hi, pāpima, tathāgato sāvake tādisova.</td>
+<td class="eng-col">The Realized One remains as such whether or not he presents the teaching to disciples.</td>
+<td class="chinese-col">无论如来是否向弟子呈现教法，他都保持如是。</td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kissa hetu?</td>
+<td class="eng-col">Why is that?</td>
+<td class="chinese-col">为什么会这样？</td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgatassa, pāpima, ye āsavā saṅkilesikā ponobbhavikā sadarā dukkhavipākā āyatiṃ jātijarāmaraṇiyā—</td>
+<td class="eng-col">Because the Realized One has given up the defilements—corruptions that lead to future lives and are hurtful, resulting in suffering and future rebirth, old age, and death.</td>
+<td class="chinese-col">因为如来已经舍弃了烦恼——那些导致未来生命、有害、导致痛苦和未来生、老、死的染污。</td>
+</tr>
+<tr>
+<td class="pali-col">te pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā.</td>
+<td class="eng-col">He has cut them off at the root, made them like a palm stump, obliterated them so they are unable to arise in the future.</td>
+<td class="chinese-col">他已将其连根拔除，使其如同棕榈树桩，彻底清除，使其未来无法生起。</td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, pāpima, tālo matthakacchinno abhabbo puna virūḷhiyā;</td>
+<td class="eng-col">Just as a palm tree with its crown cut off is incapable of further growth,</td>
+<td class="chinese-col">就像一棵被砍去树冠的棕榈树无法再继续生长一样，</td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, pāpima, tathāgatassa ye āsavā saṅkilesikā ponobbhavikā sadarā dukkhavipākā āyatiṃ jātijarāmaraṇiyā—</td>
+<td class="eng-col">the Realized One has given up the defilements—corruptions that lead to future lives and are hurtful, resulting in suffering and future rebirth, old age, and death.</td>
+<td class="chinese-col">如来已经舍弃了烦恼——那些导致未来生命、有害、导致痛苦和未来生、老、死的染污。</td>
+</tr>
+<tr>
+<td class="pali-col">te pahīnā ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṃ anuppādadhammā’ti.</td>
+<td class="eng-col">He has cut them off at the root, made them like a palm stump, obliterated them so they are unable to arise in the future.’”</td>
+<td class="chinese-col">他已将其连根拔除，使其如同棕榈树桩，彻底清除，使其未来无法生起。”</td>
+</tr>
+</table>
+<div id="49.14"></div> <div class="end-of-section" title="end of section [49.13 - (Buddha sees through Māra’s agenda and fear of losing potential victims to nirvana)]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-351e1e85b5" id="l24h-351e1e85b5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">49.14 – (Conclusion: how sutta got named)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Iti hidaṃ mārassa ca anālapanatāya brahmuno ca abhinimantanatāya, tasmā imassa veyyākaraṇassa brahmanimantanikantveva adhivacanan”ti.</td>
+<td class="eng-col">  And so, because of the silencing of Māra, and because of the invitation of Brahmā, the name of this discussion is “On the Invitation of Brahmā”.</td>
+<td class="chinese-col">因此，由于魔罗的噤声和梵天的邀请，这次讨论的名称是“梵天劝请经”。</td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [49 – MN 49 Brahma-nimantanika: On the Invitation of Brahmā]"><small><i>end of section [49 – MN 49 Brahma-nimantanika: On the Invitation of Brahmā]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

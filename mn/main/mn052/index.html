@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>MN-q: Majjhima Nikāya</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#52" title="52 - Aṭṭhakanāgara-sutta: The Man from Aṭṭhakanāgara">52 - Aṭṭhakanāgara</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr edition="" nik="" power="" title="Majjhima" user=""> <span id="sutta-nav-hijack-target">MN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="52" id="52"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">MN 52 Aṭṭhakan-āgara: Man From the City of Aṭṭhaka</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-bdaed2eecb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.0">52.0 - (householder Dasama asked Ānanda for one Dharma to nirvana)</a></li><li class="l24-toc-li" data-l24-node-id="n-4b5308dea1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.1">52.1 - (four jhānas)</a></li><li class="l24-toc-li" data-l24-node-id="n-8b504a1c73"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.5">52.5 - (four brahma vihāras 4bv☮️ )</a></li><li class="l24-toc-li" data-l24-node-id="n-46db9e8457"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.9">52.9 - (first three formless attainments)</a></li><li class="l24-toc-li" data-l24-node-id="n-1e106dfea9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#52.12">52.12 - (householder asked for one Dharma, Ānanda gave him 11)</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;"> <img alt="pic for POJ" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQQNWa2tpMGxF8FxWycO2DGvhHK27snKMg-gbjOlFa-gWBZ49Z7olkmFOzqd0d8b18uZjBLjkQ24_iykDb5rjgtpg2N5Mp-2onm9v3hzkhlbnE0mJjiQNTaEm2nE9URYxjrYu3wbLrhgioG9CRgP1wsczfPMsTE15wBQ_iQzOWmdhqSTBvO0-INXm-CfM/s320/g1.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/> <div> <p></p> </div> </div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col">（摘自B. Sujato 2018/12）</td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">   So I have heard.</td>
+<td class="chinese-col">如是我闻。</td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ āyasmā ānando vesāliyaṃ viharati beluvagāmake.</td>
+<td class="eng-col">At one time Venerable Ānanda was staying near Vesālī in the little village of Beluva.</td>
+<td class="chinese-col">一时，尊者阿难陀住在毗舍离附近，在贝鲁瓦小村。</td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena dasamo gahapati aṭṭhakanāgaro pāṭaliputtaṃ anuppatto hoti kenacideva karaṇīyena.</td>
+<td class="eng-col">Now at that time the householder Dasama from the city of Aṭṭhaka had arrived at Pāṭaliputta on some business.</td>
+<td class="chinese-col">那时，阿吒迦城居士达舍摩因事来到了巴利普达。</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.0" id="52.0"><div class="l24-acc-summary"><h2 class="l24-acc-heading">52.0 – (householder Dasama asked Ānanda for one Dharma to nirvana)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Atha kho dasamo gahapati aṭṭhakanāgaro yena kukkuṭārāmo yena aññataro bhikkhu tenupasaṅkami; upasaṅkamitvā taṃ bhikkhuṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho dasamo gahapati aṭṭhakanāgaro taṃ bhikkhuṃ etadavoca:</td>
+<td class="eng-col">  He went to the Chicken Monastery, approached a certain monk, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col">他去了鸡园精舍，走近一位比丘，顶礼后，坐到一旁，对他说道：</td>
+</tr>
+<tr>
+<td class="pali-col">“kahaṃ nu kho, bhante, āyasmā ānando etarahi viharati?</td>
+<td class="eng-col">“Sir, where is Venerable Ānanda now staying?</td>
+<td class="chinese-col">“世尊，尊者阿难陀现在住在哪里？</td>
+</tr>
+<tr>
+<td class="pali-col">Dassanakāmā hi mayaṃ taṃ āyasmantaṃ ānandan”ti.</td>
+<td class="eng-col">For I want to see him.”</td>
+<td class="chinese-col">因为我想见他。”</td>
+</tr>
+<tr>
+<td class="pali-col">“Eso, gahapati, āyasmā ānando vesāliyaṃ viharati beluvagāmake”ti.</td>
+<td class="eng-col">“Householder, Venerable Ānanda is staying near Vesālī in the little village of Beluva.”</td>
+<td class="chinese-col">“居士，尊者阿难陀住在毗舍离附近，在贝鲁瓦小村。”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho dasamo gahapati aṭṭhakanāgaro pāṭaliputte taṃ karaṇīyaṃ tīretvā yena vesālī yena beluvagāmako yenāyasmā ānando tenupasaṅkami; upasaṅkamitvā āyasmantaṃ ānandaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho dasamo gahapati aṭṭhakanāgaro āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">   Then the householder Dasama, having concluded his business there, went to the little village of Beluva in Vesālī to see Ānanda. He bowed, sat down to one side, and said to Ānanda:</td>
+<td class="chinese-col">然后居士达舍摩在那里办完事后，去到毗舍离的贝鲁瓦小村见阿难陀。他顶礼后，坐到一旁，对阿难陀说：</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“atthi nu kho, bhante ānanda, tena bhagavatā jānatā passatā arahatā sammāsambuddhena ekadhammo akkhāto yattha bhikkhuno appamattassa ātāpino pahitattassa viharato avimuttañceva cittaṃ vimuccati, aparikkhīṇā ca āsavā parikkhayaṃ gacchanti, ananuppattañca anuttaraṃ yogakkhemaṃ anupāpuṇātī”ti?</td>
+<td class="eng-col">“Sir, Ānanda, is there one Dharma that has been rightly explained by the Blessed One—who knows and sees, the perfected one, the fully awakened Buddha—practicing which a assiduous, ardent, and resolute monk’s mind is freed, their defilements are ended, and they arrive at the supreme sanctuary?”</td>
+<td class="chinese-col">“世尊阿难陀，世尊——知者、见者，阿罗汉，正等正觉的佛陀——是否正确解释了一种佛法，精进、热忱、坚定的比丘修行它，心便得解脱，烦恼止息，并达到至高无上的安稳处？”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Atthi kho, gahapati, tena bhagavatā jānatā passatā arahatā sammāsambuddhena ekadhammo akkhāto, yattha bhikkhuno appamattassa ātāpino pahitattassa viharato avimuttañceva cittaṃ vimuccati, aparikkhīṇā ca āsavā parikkhayaṃ gacchanti, ananuppattañca anuttaraṃ yogakkhemaṃ anupāpuṇātī”ti.</td>
+<td class="eng-col">  “There is, householder.”</td>
+<td class="chinese-col">“有，居士。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.1" id="52.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">52.1 – (four jhānas)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">“Katamo pana, bhante ānanda, tena bhagavatā jānatā passatā arahatā sammāsambuddhena ekadhammo akkhāto, yattha bhikkhuno appamattassa ātāpino pahitattassa viharato avimuttañceva cittaṃ vimuccati, aparikkhīṇā ca āsavā parikkhayaṃ gacchanti, ananuppattañca anuttaraṃ yogakkhemaṃ anupāpuṇātī”ti?</td>
+<td class="eng-col"> “And what is that one Dharma?”</td>
+<td class="chinese-col">“那是一种什么佛法？”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idha, gahapati, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  “Householder, it’s when a monk, quite secluded from sensual pleasures, secluded from unskillful Dharmas, enters and remains in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col">“居士，就是比丘完全远离感官享乐，远离不善法，进入并安住于初禅，初禅具有因远离而生的喜和乐，以及寻和伺。</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col">Then they reflect:</td>
+<td class="chinese-col">然后他们思惟：</td>
+</tr>
+<tr>
+<td class="pali-col">‘idampi kho paṭhamaṃ jhānaṃ abhisaṅkhataṃ abhisañcetayitaṃ.</td>
+<td class="eng-col">‘Even this first jhāna is produced by co-activities and intentions.’</td>
+<td class="chinese-col">‘即使这个初禅也是由共同活动和意图产生的。’</td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana kiñci abhisaṅkhataṃ abhisañcetayitaṃ tadaniccaṃ nirodhadhamman’ti pajānāti.</td>
+<td class="eng-col">They understand: ‘But whatever is produced by co-activities and intentions is impermanent and liable to cessation.’</td>
+<td class="chinese-col">他们理解：‘但任何由共同活动和意图产生的事物都是无常的，容易止息的。’</td>
+</tr>
+<tr>
+<td class="pali-col">So tattha ṭhito āsavānaṃ khayaṃ pāpuṇāti.</td>
+<td class="eng-col">Abiding in that they attain the ending of defilements.</td>
+<td class="chinese-col">安住于此，他们证得烦恼的止息。</td>
+</tr>
+<tr>
+<td class="pali-col">No ce āsavānaṃ khayaṃ pāpuṇāti, teneva dhammarāgena tāya dhammanandiyā pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti tattha parinibbāyī anāvattidhammo tasmā lokā.</td>
+<td class="eng-col">If they don’t attain the ending of defilements, with the ending of the five lower fetters they’re reborn spontaneously, because of their passion and love for that meditation. They are nirvana'd there, and are not liable to return from that world.</td>
+<td class="chinese-col">如果他们没有证得烦恼的止息，随着五下分结的止息，他们会因为对那禅定的贪爱而自然转生。他们将在那里证得涅槃，且不会从那个世界返回。</td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, gahapati, tena bhagavatā jānatā passatā arahatā sammāsambuddhena ekadhammo akkhāto, yattha bhikkhuno appamattassa ātāpino pahitattassa viharato avimuttañceva cittaṃ vimuccati, aparikkhīṇā ca āsavā parikkhayaṃ gacchanti, ananuppattañca anuttaraṃ yogakkhemaṃ anupāpuṇāti. (1)</td>
+<td class="eng-col">This is one Dharma that has been rightly explained by the Blessed One—who knows and sees, the perfected one, the fully awakened Buddha—practicing which a assiduous, ardent, and resolute monk’s mind is freed, their defilements are ended, and they arrive at the supreme sanctuary.</td>
+<td class="chinese-col">这就是世尊——知者、见者，阿罗汉，正等正觉的佛陀——正确解释的一种佛法，精进、热忱、坚定的比丘修行它，心便得解脱，烦恼止息，并达到至高无上的安稳处。</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ … pe … dutiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">   Furthermore, as the directed-thought and evaluation are stilled, they enter and remain in the second jhāna …</td>
+<td class="chinese-col">此外，随着寻和伺的止息，他们进入并安住于第二禅……</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idampi kho dutiyaṃ jhānaṃ abhisaṅkhataṃ abhisañcetayitaṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anuttaraṃ yogakkhemaṃ anupāpuṇāti. (2)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu pītiyā ca virāgā … pe … tatiyaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  third jhāna …</td>
+<td class="chinese-col">第三禅……</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idampi kho tatiyaṃ jhānaṃ abhisaṅkhataṃ abhisañcetayitaṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anuttaraṃ yogakkhemaṃ anupāpuṇāti. (3)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu sukhassa ca pahānā … pe … catutthaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">  fourth jhāna …</td>
+<td class="chinese-col">第四禅……</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘idampi kho catutthaṃ jhānaṃ abhisaṅkhataṃ abhisañcetayitaṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anuttaraṃ yogakkhemaṃ anupāpuṇāti. (4)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.5" id="52.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">52.5 – (four brahma vihāras4bv☮️)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu mettāsahagatena cetasā ekaṃ disaṃ pharitvā viharati, tathā dutiyaṃ, tathā tatiyaṃ, tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyābajjhena pharitvā viharati.</td>
+<td class="eng-col">  Furthermore, a monk meditates spreading a heart full of friendly-kindness to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of friendly-kindness to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col">此外，比丘以充满慈爱的心遍满一个方向，然后是第二个，第三个，第四个。同样地，上方，下方，横向， everywhere，四面八方，以充满慈爱的心遍满整个世界——广阔，广大，无量，没有敌意和恶意。</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col">Then they reflect:</td>
+<td class="chinese-col">然后他们思惟：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ayampi kho mettācetovimutti abhisaṅkhatā abhisañcetayitā.</td>
+<td class="eng-col">‘Even this heart’s release by friendly-kindness is produced by co-activities and intentions.’</td>
+<td class="chinese-col">‘即使这种慈心解脱也是由共同活动和意图产生的。’</td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana kiñci abhisaṅkhataṃ abhisañcetayitaṃ tadaniccaṃ nirodhadhamman’ti pajānāti.</td>
+<td class="eng-col">They understand: ‘But whatever is produced by co-activities and intentions is impermanent and liable to cessation.’ …</td>
+<td class="chinese-col">他们理解：‘但任何由共同活动和意图产生的事物都是无常的，容易止息的。’……</td>
+</tr>
+<tr>
+<td class="pali-col">So tattha ṭhito … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anuttaraṃ yogakkhemaṃ anupāpuṇāti. (5)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu karuṇāsahagatena cetasā … pe …</td>
+<td class="eng-col">   Furthermore, a monk meditates spreading a heart full of compassion …</td>
+<td class="chinese-col">此外，比丘以充满悲悯心……</td>
+</tr>
+<tr>
+<td class="pali-col">muditāsahagatena cetasā … pe …</td>
+<td class="eng-col">rejoicing …</td>
+<td class="chinese-col">随喜心……</td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsahagatena cetasā ekaṃ disaṃ pharitvā viharati, tathā dutiyaṃ, tathā tatiyaṃ, tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyābajjhena pharitvā viharati.</td>
+<td class="eng-col">equanimous-observation …</td>
+<td class="chinese-col">舍心禅修……</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayampi kho upekkhācetovimutti abhisaṅkhatā abhisañcetayitā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana kiñci abhisaṅkhataṃ abhisañcetayitaṃ tadaniccaṃ nirodhadhamman’ti pajānāti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha ṭhito … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anuttaraṃ yogakkhemaṃ anupāpuṇāti. (6–8.)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.9" id="52.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">52.9 – (first three formless attainments)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ‘ananto ākāso’ti ākāsānañcāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">  Furthermore, householder, a monk, going totally beyond perceptions of form, with the ending of perceptions of impingement, not focusing on perceptions of diversity, aware that ‘space is infinite’, enters and remains in the dimension of infinite space.</td>
+<td class="chinese-col">此外，居士，比丘完全超越色想，随着冲击想的止息，不专注于多样想，了知‘虚空无边’，进入并安住于空无边处。</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col">Then they reflect:</td>
+<td class="chinese-col">然后他们思惟：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ayampi kho ākāsānañcāyatanasamāpatti abhisaṅkhatā abhisañcetayitā.</td>
+<td class="eng-col">‘Even this attainment of the dimension of infinite space is produced by co-activities and intentions.’</td>
+<td class="chinese-col">‘即使这种空无边处定也是由共同活动和意图产生的。’</td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana kiñci abhisaṅkhataṃ abhisañcetayitaṃ tadaniccaṃ nirodhadhamman’ti pajānāti.</td>
+<td class="eng-col">They understand: ‘But whatever is produced by co-activities and intentions is impermanent and liable to cessation.’ …</td>
+<td class="chinese-col">他们理解：‘但任何由共同活动和意图产生的事物都是无常的，容易止息的。’……</td>
+</tr>
+<tr>
+<td class="pali-col">So tattha ṭhito … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anuttaraṃ yogakkhemaṃ anupāpuṇāti. (9)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu sabbaso ākāsānañcāyatanaṃ samatikkamma ‘anantaṃ viññāṇan’ti viññāṇañcāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">  Furthermore, a monk, going totally beyond the dimension of infinite space, aware that ‘consciousness is infinite’, enters and remains in the dimension of infinite consciousness. …</td>
+<td class="chinese-col">此外，比丘完全超越空无边处，了知‘识无边’，进入并安住于识无边处。……</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayampi kho viññāṇañcāyatanasamāpatti abhisaṅkhatā abhisañcetayitā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana kiñci abhisaṅkhataṃ abhisañcetayitaṃ tadaniccaṃ nirodhadhamman’ti pajānāti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha ṭhito … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anuttaraṃ yogakkhemaṃ anupāpuṇāti. (10)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, gahapati, bhikkhu sabbaso viññāṇañcāyatanaṃ samatikkamma ‘natthi kiñcī’ti ākiñcaññāyatanaṃ upasampajja viharati.</td>
+<td class="eng-col">  Furthermore, a monk, going totally beyond the dimension of infinite consciousness, aware that ‘there is nothing at all’, enters and remains in the dimension of noDharmaness.</td>
+<td class="chinese-col">此外，比丘完全超越识无边处，了知‘一无所有’，进入并安住于无所有处。</td>
+</tr>
+<tr>
+<td class="pali-col">So iti paṭisañcikkhati:</td>
+<td class="eng-col">Then they reflect:</td>
+<td class="chinese-col">然后他们思惟：</td>
+</tr>
+<tr>
+<td class="pali-col">‘ayampi kho ākiñcaññāyatanasamāpatti abhisaṅkhatā abhisañcetayitā.</td>
+<td class="eng-col">‘Even this attainment of the dimension of nothingness is produced by co-activities and intentions.’</td>
+<td class="chinese-col">‘即使这种无所有处定也是由共同活动和意图产生的。’</td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana kiñci abhisaṅkhataṃ abhisañcetayitaṃ tadaniccaṃ nirodhadhamman’ti pajānāti.</td>
+<td class="eng-col">They understand: ‘But whatever is produced by co-activities and intentions is impermanent and liable to cessation.’</td>
+<td class="chinese-col">他们理解：‘但任何由共同活动和意图产生的事物都是无常的，容易止息的。’</td>
+</tr>
+<tr>
+<td class="pali-col">So tattha ṭhito āsavānaṃ khayaṃ pāpuṇāti.</td>
+<td class="eng-col">Abiding in that they attain the ending of defilements.</td>
+<td class="chinese-col">安住于此，他们证得烦恼的止息。</td>
+</tr>
+<tr>
+<td class="pali-col">No ce āsavānaṃ khayaṃ pāpuṇāti, teneva dhammarāgena tāya dhammanandiyā pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti tattha parinibbāyī anāvattidhammo tasmā lokā.</td>
+<td class="eng-col">If they don’t attain the ending of defilements, with the ending of the five lower fetters they’re reborn spontaneously because of their passion and friendly-kindness for that meditation. They are nirvana'd there, and are not liable to return from that world.</td>
+<td class="chinese-col">如果他们没有证得烦恼的止息，随着五下分结的止息，他们会因为对那禅定的贪爱而自然转生。他们将在那里证得涅槃，且不会从那个世界返回。</td>
+</tr>
+<tr>
+<td class="pali-col">Ayampi kho, gahapati, tena bhagavatā jānatā passatā arahatā sammāsambuddhena ekadhammo akkhāto yattha bhikkhuno appamattassa ātāpino pahitattassa viharato avimuttañceva cittaṃ vimuccati, aparikkhīṇā ca āsavā parikkhayaṃ gacchanti, ananuppattañca anuttaraṃ yogakkhemaṃ anupāpuṇātī”ti. (11)</td>
+<td class="eng-col">This too is one Dharma that has been rightly explained by the Blessed One—who knows and sees, the perfected one, the fully awakened Buddha—practicing which a assiduous, ardent, and resolute monk’s mind is freed, their defilements are ended, and they arrive at the supreme sanctuary.”</td>
+<td class="chinese-col">这同样是世尊——知者、见者，阿罗汉，正等正觉的佛陀——正确解释的一种佛法，精进、热忱、坚定的比丘修行它，心便得解脱，烦恼止息，并达到至高无上的安稳处。”</td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="52.12" id="52.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">52.12 – (householder asked for one Dharma, Ānanda gave him 11)</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, dasamo gahapati aṭṭhakanāgaro āyasmantaṃ ānandaṃ etadavoca:</td>
+<td class="eng-col">   When he said this, the householder Dasama said to Venerable Ānanda:</td>
+<td class="chinese-col">他说完后，居士达舍摩对尊者阿难陀说：</td>
+</tr>
+<tr>
+<td class="pali-col">“seyyathāpi, bhante ānanda, puriso ekaṃva nidhimukhaṃ gavesanto sakideva ekādasa nidhimukhāni adhigaccheyya;</td>
+<td class="eng-col">“Sir, suppose a person was looking for an entrance to a hidden treasure. And all at once they’d come across eleven entrances!</td>
+<td class="chinese-col">“世尊，假设一个人正在寻找进入隐藏宝藏的入口。突然间，他发现了十一个入口！</td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho ahaṃ, bhante, ekaṃ amatadvāraṃ gavesanto sakideva ekādasa amatadvārāni alatthaṃ bhāvanāya.</td>
+<td class="eng-col">In the same way, I was searching for the door to the deathless. And all at once I got to hear of eleven doors to the deathless.</td>
+<td class="chinese-col">同样地，我正在寻找通往不死之门的入口。突然间，我听说了通往不死的十一个门。</td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, purisassa agāraṃ ekādasadvāraṃ, so tasmiṃ agāre āditte ekamekenapi dvārena sakkuṇeyya attānaṃ sotthiṃ kātuṃ;</td>
+<td class="eng-col">Suppose a person had a house with eleven doors. If the house caught fire they’d be able to flee to safety through any one of those doors.</td>
+<td class="chinese-col">假设一个人有一栋有十一个门的房子。如果房子着火了，他可以通过其中任何一个门逃到安全的地方。</td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho ahaṃ, bhante, imesaṃ ekādasannaṃ amatadvārānaṃ ekamekenapi amatadvārena sakkuṇissāmi attānaṃ sotthiṃ kātuṃ.</td>
+<td class="eng-col">In the same way, I’m able to flee to safety through any one of these eleven doors to the deathless.</td>
+<td class="chinese-col">同样地，我能够通过这十一个通往不死之门中的任何一个逃到安全的地方。</td>
+</tr>
+<tr>
+<td class="pali-col">Imehi nāma, bhante, aññatitthiyā ācariyassa ācariyadhanaṃ pariyesissanti, kimaṅgaṃ panāhaṃ āyasmato ānandassa pūjaṃ na karissāmī”ti.</td>
+<td class="eng-col">Sir, those who follow other paths seek a fee for the teacher. Why shouldn’t I make an offering to Venerable Ānanda?”</td>
+<td class="chinese-col">世尊，那些遵循其他道路的人向老师寻求报酬。我为什么不向尊者阿难陀供养呢？”</td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho dasamo gahapati aṭṭhakanāgaro pāṭaliputtakañca vesālikañca bhikkhusaṅghaṃ sannipātetvā paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi,</td>
+<td class="eng-col">  Then the householder Dasama, having assembled the Saṅgha from Vesālī and Pāṭaliputta, served and satisfied them with his own hands with a variety of delicious foods.</td>
+<td class="chinese-col">于是居士达舍摩召集了毗舍离和巴利普达的僧伽，亲自用各种美味的食物供养并使他们心满意足。</td>
+</tr>
+<tr>
+<td class="pali-col">ekamekañca bhikkhuṃ paccekaṃ dussayugena acchādesi, āyasmantañca ānandaṃ ticīvarena acchādesi, āyasmato ca ānandassa pañcasatavihāraṃ kārāpesīti.</td>
+<td class="eng-col">He clothed each and every monk in a pair of garments, with a set of three robes for Ānanda. And he had a dwelling worth five hundred built for Ānanda.</td>
+<td class="chinese-col">他给每一位比丘一套衣服，给阿难陀一套三衣。他还为阿难陀建造了一座价值五百的住所。</td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [52 – MN 52 Aṭṭhakan-āgara: Man From the City of Aṭṭhaka]"><small><i>end of section [52 – MN 52 Aṭṭhakan-āgara: Man From the City of Aṭṭhaka]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

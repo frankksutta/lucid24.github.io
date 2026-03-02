@@ -1,0 +1,3621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#19" title="19 -  DN 19 Mahā-govinda: The Great Steward">19 Mahā-govinda</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.1" title="19.1 - The Council of the Gods">19.1 - The Council of the Gods</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.2" title="19.2 - Eight Genuine Praises">19.2 - Eight Genuine Praises</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.3" title="19.3 - On Sanaṅkumāra">19.3 - On Sanaṅkumāra</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.4" title="19.4 - Eight Genuine Praises">19.4 - Eight Genuine Praises</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.5" title="19.5 - The Story of the Steward">19.5 - The Story of the Steward</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#19.6" title="19.6 - The Story of the Great Steward">19.6 - The Story of the Great Steward</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.1" title="19.6.1 - Dividing the Realm">19.6.1 - Dividing the Realm</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.2" title="19.6.2 - A Good Reputation">19.6.2 - A Good Reputation</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.3" title="19.6.3 - A Discussion With Brahmā">19.6.3 - A Discussion With Brahmā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.4" title="19.6.4 - Informing King Reṇu">19.6.4 - Informing King Reṇu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.5" title="19.6.5 - Informing the Six Aristocrats">19.6.5 - Informing the Six Aristocrats</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.6" title="19.6.6 - Informing the Brahmins">19.6.6 - Informing the Brahmins</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.7" title="19.6.7 - Informing the Wives">19.6.7 - Informing the Wives</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#19.6.8" title="19.6.8 - The Great Steward Goes Forth">19.6.8 - The Great Steward Goes Forth</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="19" id="19"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 19 Mahā-govinda: The Great Steward</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-230d7cb690"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.1">19.1 - The Council of the Gods</a></li><li class="l24-toc-li" data-l24-node-id="n-336a4ef0de"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0c9bf72342">19.2 - Eight Genuine Praises</a></li><li class="l24-toc-li" data-l24-node-id="n-3a22a69318"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f37baa793b">19.3 - On Sanaṅkumāra</a></li><li class="l24-toc-li" data-l24-node-id="n-ef7ec76c57"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-bffedfa848">19.4 - Eight Genuine Praises</a></li><li class="l24-toc-li" data-l24-node-id="n-315cb813d5"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.5">19.5 - The Story of the Steward</a></li><li class="l24-toc-li" data-l24-node-id="n-42e831d3a5"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#19.6">19.6 - The Story of the Great Steward</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-582db759d0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.6.1">19.6.1 - Dividing the Realm</a></li><li class="l24-toc-li" data-l24-node-id="n-9c98b1435d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0d3939440f">19.6.2 - A Good Reputation</a></li><li class="l24-toc-li" data-l24-node-id="n-bafd04c7fd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-28a3fc6f5d">19.6.3 - A Discussion With Brahmā</a></li><li class="l24-toc-li" data-l24-node-id="n-69240f80c7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b32691ad96">19.6.4 - Informing King Reṇu</a></li><li class="l24-toc-li" data-l24-node-id="n-791f3105b1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0acde5c733">19.6.5 - Informing the Six Aristocrats</a></li><li class="l24-toc-li" data-l24-node-id="n-ba124eb38b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-9217fca79b">19.6.6 - Informing the Brahmins</a></li><li class="l24-toc-li" data-l24-node-id="n-3d20e79361"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.6.7">19.6.7 - Informing the Wives</a></li><li class="l24-toc-li" data-l24-node-id="n-8b588b9292"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.6.8">19.6.8 - The Great Steward Goes Forth</a></li></ul></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu29bGJVyn_PDZjHQQ5pJjqhWiomKeu__jWh8KfbV3vcvtV5AmGOGBgTRq9EkLDjDnAjtyUfcJ0uM-6SA5i49x8bbI5y8X-YBm8MgvvcIXaZyBCnFRTmIPtOb61rqLlhMzgMPUUmVdjEJls-O2d0nOLixer98r68dhzjq-gEXG_rya_s7XXoWQyi0Ku5M/s320/_8e36ff57-c49e-473a-a3c0-8260b816b620.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 19</td>
+<td class="eng-col">Long Discourses 19</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mahāgovindasutta</td>
+<td class="eng-col">The Great Steward</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe pabbate.</td>
+<td class="eng-col">At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho pañcasikho gandhabbaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṃ gijjhakūṭaṃ pabbataṃ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhito kho pañcasikho gandhabbaputto bhagavantaṃ etadavoca:</td>
+<td class="eng-col">Then, late at night, the fairy Pañcasikha, lighting up the entire Vulture’s Peak, went up to the Buddha, bowed, stood to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yaṃ kho me, bhante, devānaṃ tāvatiṃsānaṃ sammukhā sutaṃ sammukhā paṭiggahitaṃ, ārocemi taṃ bhagavato”ti.</td>
+<td class="eng-col">“Sir, I would tell you of what I heard and learned directly from the gods of the Thirty-Three.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ārocehi me tvaṃ, pañcasikhā”ti bhagavā avoca.</td>
+<td class="eng-col">“Tell me, Pañcasikha,” said the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.1" id="19.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">19.1 – The Council of the Gods</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Devasabhā</td>
+<td class="eng-col">1. The Council of the Gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Purimāni, bhante, divasāni purimatarāni tadahuposathe pannarase pavāraṇāya puṇṇāya puṇṇamāya rattiyā kevalakappā ca devā tāvatiṃsā sudhammāyaṃ sabhāyaṃ sannisinnā honti sannipatitā;</td>
+<td class="eng-col">   “Sir, it was more than a few days ago—on the fifteenth day sabbath on the full moon day at the invitation to admonish held at the end of the rainy season—when all the gods of the Thirty-Three were sitting together in the Hall of Justice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mahatī ca dibbaparisā samantato nisinnā honti, cattāro ca mahārājāno catuddisā nisinnā honti;</td>
+<td class="eng-col">A large assembly of gods was sitting all around, and the Four Great Kings were there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puratthimāya disāya dhataraṭṭho mahārājā pacchimābhimukho nisinno hoti deve purakkhatvā;</td>
+<td class="eng-col">The Great King Dhataraṭṭha was seated to the east, facing west, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dakkhiṇāya disāya virūḷhako mahārājā uttarābhimukho nisinno hoti deve purakkhatvā;</td>
+<td class="eng-col">The Great King Virūḷhaka was seated to the south, facing north, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pacchimāya disāya virūpakkho mahārājā puratthābhimukho nisinno hoti deve purakkhatvā;</td>
+<td class="eng-col">The Great King Virūpakkha was seated to the west, facing east, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uttarāya disāya vessavaṇo mahārājā dakkhiṇābhimukho nisinno hoti deve purakkhatvā.</td>
+<td class="eng-col">The Great King Vessavaṇa was seated to the north, facing south, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā, bhante, kevalakappā ca devā tāvatiṃsā sudhammāyaṃ sabhāyaṃ sannisinnā honti sannipatitā, mahatī ca dibbaparisā samantato nisinnā honti, cattāro ca mahārājāno catuddisā nisinnā honti, idaṃ nesaṃ hoti āsanasmiṃ;</td>
+<td class="eng-col">When the gods of the Thirty-Three have a gathering like this, that is how they are seated.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha pacchā amhākaṃ āsanaṃ hoti.</td>
+<td class="eng-col">After that come our seats.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye te, bhante, devā bhagavati brahmacariyaṃ caritvā adhunūpapannā tāvatiṃsakāyaṃ, te aññe deve atirocanti vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col">  Sir, those gods who had been recently reborn in the company of the Thirty-Three after leading the spiritual life under the Buddha outshine the other gods in beauty and glory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena sudaṃ, bhante, devā tāvatiṃsā attamanā honti pamuditā pītisomanassajātā;</td>
+<td class="eng-col">The gods of the Thirty-Three were uplifted and overjoyed at that, full of rapture and happiness, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘dibbā vata bho kāyā paripūrenti, hāyanti asurakāyā’ti.</td>
+<td class="eng-col">‘The heavenly hosts swell, while the demon hosts dwindle!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhante, sakko devānamindo devānaṃ tāvatiṃsānaṃ sampasādaṃ viditvā imāhi gāthāhi anumodi:</td>
+<td class="eng-col"> Seeing the joy of those gods, Sakka, lord of gods, celebrated with these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Modanti vata bho devā,</td>
+<td class="eng-col"> ‘The gods rejoice—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammataṃ.</td>
+<td class="eng-col">and the natural excellence of the teaching;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nave deve ca passantā,</td>
+<td class="eng-col"> and seeing the new gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavante yasassine;</td>
+<td class="eng-col">so beautiful and glorious,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sugatasmiṃ brahmacariyaṃ,</td>
+<td class="eng-col">who have come here after leading</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">caritvāna idhāgate.</td>
+<td class="eng-col">the spiritual life under the Buddha!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te aññe atirocanti,</td>
+<td class="eng-col"> They outshine the others</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇena yasasāyunā;</td>
+<td class="eng-col">in beauty, glory, and lifespan.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvakā bhūripaññassa,</td>
+<td class="eng-col">Here are the distinguished disciples</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">visesūpagatā idha.</td>
+<td class="eng-col">of he whose wisdom is vast.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ disvāna nandanti,</td>
+<td class="eng-col"> Seeing this, they delight—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammatan’ti.</td>
+<td class="eng-col">and the natural excellence of the teaching!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena sudaṃ, bhante, devā tāvatiṃsā bhiyyoso mattāya attamanā honti pamuditā pītisomanassajātā;</td>
+<td class="eng-col">  The gods of the Thirty-Three were even more uplifted and overjoyed at that, full of rapture and happiness, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘dibbā vata bho, kāyā paripūrenti, hāyanti asurakāyā’ti.</td>
+<td class="eng-col">‘The heavenly hosts swell, while the demon hosts dwindle!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="19.2"></div> <div class="end-of-section" title="end of section [19.1 - The Council of the Gods]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-0c9bf72342" id="l24h-0c9bf72342"><div class="l24-acc-summary"><h2 class="l24-acc-heading">19.2 – Eight Genuine Praises</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Aṭṭhayathābhuccavaṇṇa</td>
+<td class="eng-col">2. Eight Genuine Praises</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, sakko devānamindo devānaṃ tāvatiṃsānaṃ sampasādaṃ viditvā deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">  Seeing the joy of those gods, Sakka, lord of gods, addressed them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘iccheyyātha no tumhe, mārisā, tassa bhagavato aṭṭha yathābhucce vaṇṇe sotun’ti?</td>
+<td class="eng-col">‘Gentlemen, would you like to hear eight genuine praises of the Buddha?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Icchāma mayaṃ, mārisa, tassa bhagavato aṭṭha yathābhucce vaṇṇe sotun’ti.</td>
+<td class="eng-col">‘Indeed we would, sir.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, sakko devānamindo devānaṃ tāvatiṃsānaṃ bhagavato aṭṭha yathābhucce vaṇṇe payirudāhāsi:</td>
+<td class="eng-col">Then Sakka proffered these eight genuine praises of the Buddha:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Taṃ kiṃ maññanti, bhonto devā tāvatiṃsā?</td>
+<td class="eng-col">  ‘What do the good gods of the Thirty-Three think</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāvañca so bhagavā bahujanahitāya paṭipanno bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānaṃ.</td>
+<td class="eng-col">about how much the Buddha has acted for the welfare and happiness of the people, out of compassion for the world, for the benefit, welfare, and happiness of gods and humans?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ bahujanahitāya paṭipannaṃ bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānaṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā. (1)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, who has such compassion for the world, apart from the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Svākkhāto kho pana tena bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhi.</td>
+<td class="eng-col">  Also, the Buddha has explained the teaching well—realizable in this very life, immediately effective, inviting inspection, relevant, so that sensible people can know it for themselves.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ opaneyyikassa dhammassa desetāraṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā. (2)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, who explains such a relevant teaching, apart from the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idaṃ kusalan”ti kho pana tena bhagavatā supaññattaṃ, “idaṃ akusalan”ti supaññattaṃ.</td>
+<td class="eng-col">   Also, the Buddha has clearly described what is skillful and what is unskillful,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idaṃ sāvajjaṃ idaṃ anavajjaṃ, idaṃ sevitabbaṃ idaṃ na sevitabbaṃ, idaṃ hīnaṃ idaṃ paṇītaṃ, idaṃ kaṇhasukkasappaṭibhāgan”ti supaññattaṃ.</td>
+<td class="eng-col">what is blameworthy and what is blameless, what should be cultivated and what should not be cultivated, what is inferior and what is superior, and what is on the side of dark and the side of bright.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kusalākusalasāvajjānavajjasevitabbāsevitabbahīnapaṇītakaṇhasukkasappaṭibhāgānaṃ dhammānaṃ paññāpetāraṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā. (3)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, who so clearly describes all these things, apart from the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Supaññattā kho pana tena bhagavatā sāvakānaṃ nibbānagāminī paṭipadā, saṃsandati nibbānañca paṭipadā ca.</td>
+<td class="eng-col">  Also, the Buddha has clearly described the practice that leads to nirvana for his disciples. And nirvana and the practice come together,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma gaṅgodakaṃ yamunodakena saṃsandati sameti;</td>
+<td class="eng-col">as the waters of the Ganges come together and converge with the waters of the Yamuna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva supaññattā tena bhagavatā sāvakānaṃ nibbānagāminī paṭipadā, saṃsandati nibbānañca paṭipadā ca.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ nibbānagāminiyā paṭipadāya paññāpetāraṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā. (4)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, who so clearly describes the practice that leads to nirvana for his disciples, apart from the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Abhinipphanno kho pana tassa bhagavato lābho abhinipphanno siloko, yāva maññe khattiyā sampiyāyamānarūpā viharanti, vigatamado kho pana so bhagavā āhāraṃ āhāreti.</td>
+<td class="eng-col">   Also, possessions and popularity have accrued to the Buddha, so much that you’d think it would thrill even the aristocrats. But he takes his food free of vanity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vigatamadaṃ āhāraṃ āharayamānaṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā. (5)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, who takes their food so free of vanity, apart from the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Laddhasahāyo kho pana so bhagavā sekhānañceva paṭipannānaṃ khīṇāsavānañca vusitavataṃ.</td>
+<td class="eng-col">  Also, the Buddha has gained companions, both trainees who are practicing, and those with defilements ended who have completed their journey.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te bhagavā apanujja ekārāmataṃ anuyutto viharati.</td>
+<td class="eng-col">The Buddha is committed to the joy of solitude, but doesn’t send them away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ ekārāmataṃ anuyuttaṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā. (6)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, so committed to the joy of solitude, apart from the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yathāvādī kho pana so bhagavā tathākārī, yathākārī tathāvādī, iti yathāvādī tathākārī, yathākārī tathāvādī.</td>
+<td class="eng-col">  Also, the Buddha does as he says, and says as he does, thus: he does as he says, and says as he does.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ dhammānudhammappaṭipannaṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā. (7)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, who so practices in line with the teaching, apart from the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tiṇṇavicikiccho kho pana so bhagavā vigatakathaṅkatho pariyositasaṅkappo ajjhāsayaṃ ādibrahmacariyaṃ.</td>
+<td class="eng-col">  Also, the Buddha has gone beyond doubt and got rid of uncertainty. He has achieved all he wished for regarding the fundamental purpose of the spiritual life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ tiṇṇavicikicchaṃ vigatakathaṅkathaṃ pariyositasaṅkappaṃ ajjhāsayaṃ ādibrahmacariyaṃ imināpaṅgena samannāgataṃ satthāraṃ neva atītaṃse samanupassāma, na panetarahi, aññatra tena bhagavatā’ti. (8)</td>
+<td class="eng-col">I don’t see any Teacher, past or present, who has achieved these things, apart from the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ime kho, bhante, sakko devānamindo devānaṃ tāvatiṃsānaṃ bhagavato aṭṭha yathābhucce vaṇṇe payirudāhāsi.</td>
+<td class="eng-col"> These are the eight genuine praises of the Buddha proffered by Sakka.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena sudaṃ, bhante, devā tāvatiṃsā bhiyyoso mattāya attamanā honti pamuditā pītisomanassajātā bhagavato aṭṭha yathābhucce vaṇṇe sutvā.</td>
+<td class="eng-col">Hearing them, the gods of the Thirty-Three were even more uplifted and overjoyed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra, bhante, ekacce devā evamāhaṃsu:</td>
+<td class="eng-col">Then some gods thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aho vata, mārisā, cattāro sammāsambuddhā loke uppajjeyyuṃ dhammañca deseyyuṃ yathariva bhagavā.</td>
+<td class="eng-col">‘If only four fully awakened Buddhas might arise in the world and teach the Dhamma, just like the Blessed One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadassa bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānan’ti.</td>
+<td class="eng-col">That would be for the welfare and happiness of the people, out of compassion for the world, for the benefit, welfare, and happiness of gods and humans!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekacce devā evamāhaṃsu:</td>
+<td class="eng-col">Other gods thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tiṭṭhantu, mārisā, cattāro sammāsambuddhā, aho vata, mārisā, tayo sammāsambuddhā loke uppajjeyyuṃ dhammañca deseyyuṃ yathariva bhagavā.</td>
+<td class="eng-col">‘Let alone four fully awakened Buddhas; if only three fully awakened Buddhas,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadassa bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānan’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekacce devā evamāhaṃsu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tiṭṭhantu, mārisā, tayo sammāsambuddhā, aho vata, mārisā, dve sammāsambuddhā loke uppajjeyyuṃ dhammañca deseyyuṃ yathariva bhagavā.</td>
+<td class="eng-col">or two fully awakened Buddhas might arise in the world and teach the Dhamma, just like the Blessed One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadassa bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānan’ti.</td>
+<td class="eng-col">That would be for the welfare and happiness of the people, out of compassion for the world, for the benefit, welfare, and happiness of gods and humans!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhante, sakko devānamindo deve tāvatiṃse etadavoca:</td>
+<td class="eng-col">   When they said this, Sakka said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aṭṭhānaṃ kho etaṃ, mārisā, anavakāso, yaṃ ekissā lokadhātuyā dve arahanto sammāsambuddhā apubbaṃ acarimaṃ uppajjeyyuṃ, netaṃ ṭhānaṃ vijjati.</td>
+<td class="eng-col">‘It’s impossible, gentlemen, for two perfected ones, fully awakened Buddhas to arise in the same solar system at the same time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aho vata, mārisā, so bhagavā appābādho appātaṅko ciraṃ dīghamaddhānaṃ tiṭṭheyya.</td>
+<td class="eng-col">May that Blessed One be healthy and well, and remain with us for a long time!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tadassa bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānan’ti.</td>
+<td class="eng-col">That would be for the welfare and happiness of the people, out of compassion for the world, for the benefit, welfare, and happiness of gods and humans!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, yenatthena devā tāvatiṃsā sudhammāyaṃ sabhāyaṃ sannisinnā honti sannipatitā, taṃ atthaṃ cintayitvā taṃ atthaṃ mantayitvā vuttavacanāpi taṃ cattāro mahārājāno tasmiṃ atthe honti.</td>
+<td class="eng-col">Then the gods of the Thirty-Three, having considered and deliberated about the matter for which they were seated together in the Hall of Justice, advised and instructed the Four Great Kings on the subject.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paccānusiṭṭhavacanāpi taṃ cattāro mahārājāno tasmiṃ atthe honti, sakesu sakesu āsanesu ṭhitā avipakkantā.</td>
+<td class="eng-col">And each stood at their own seat without departing.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te vuttavākyā rājāno,</td>
+<td class="eng-col"> The Kings were instructed,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṭiggayhānusāsaniṃ;</td>
+<td class="eng-col">and heeded good advice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vippasannamanā santā,</td>
+<td class="eng-col">With clear and peaceful minds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aṭṭhaṃsu samhi āsaneti.</td>
+<td class="eng-col">they stood by their own seats.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhante, uttarāya disāya uḷāro āloko sañjāyi, obhāso pāturahosi atikkammeva devānaṃ devānubhāvaṃ.</td>
+<td class="eng-col">  Then in the northern quarter a magnificent light arose and radiance appeared, surpassing the glory of the gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, sakko devānamindo deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">Then Sakka, lord of gods, addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yathā kho, mārisā, nimittāni dissanti, uḷāro āloko sañjāyati, obhāso pātubhavati, brahmā pātubhavissati;</td>
+<td class="eng-col">‘As indicated by the signs—light arising and radiance appearing—Brahmā will appear. For this is the precursor for the appearance of Brahmā, namely light arising and radiance appearing.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmuno hetaṃ pubbanimittaṃ pātubhāvāya, yadidaṃ āloko sañjāyati obhāso pātubhavatīti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yathā nimittā dissanti,</td>
+<td class="eng-col"> As indicated by the signs,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmā pātubhavissati;</td>
+<td class="eng-col">Brahmā will appear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brahmuno hetaṃ nimittaṃ,</td>
+<td class="eng-col">For this is the sign of Brahmā:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">obhāso vipulo mahā’ti.</td>
+<td class="eng-col">a light vast and great.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="19.3"></div> <div class="end-of-section" title="end of section [19.2 - Eight Genuine Praises]"><small><i>end of section [19.2 - Eight Genuine Praises]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f37baa793b" id="l24h-f37baa793b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">19.3 – On Sanaṅkumāra</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Sanaṅkumārakathā</td>
+<td class="eng-col">3. On Sanaṅkumāra</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, devā tāvatiṃsā yathāsakesu āsanesu nisīdiṃsu:</td>
+<td class="eng-col">   Then the gods of the Thirty-Three sat in their own seats, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘obhāsametaṃ ñassāma, yaṃvipāko bhavissati, sacchikatvāva naṃ gamissāmā’ti.</td>
+<td class="eng-col">‘We shall find out what has caused that light, and having realized it we shall go to it.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāropi mahārājāno yathāsakesu āsanesu nisīdiṃsu:</td>
+<td class="eng-col">And the Four Great Kings did likewise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘obhāsametaṃ ñassāma, yaṃvipāko bhavissati, sacchikatvāva naṃ gamissāmā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ sutvā devā tāvatiṃsā ekaggā samāpajjiṃsu:</td>
+<td class="eng-col">Hearing that, the gods of the Thirty-Three agreed in unison:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘obhāsametaṃ ñassāma, yaṃvipāko bhavissati, sacchikatvāva naṃ gamissāmā’ti.</td>
+<td class="eng-col">‘We shall find out what has caused that light, and having realized it we shall go to it.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yadā, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, oḷārikaṃ attabhāvaṃ abhinimminitvā pātubhavati.</td>
+<td class="eng-col">  When Brahmā Sanaṅkumāra appears to the gods of the Thirty-Three, he does so after manifesting in a solid corporeal form,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho pana, bhante, brahmuno pakativaṇṇo, anabhisambhavanīyo so devānaṃ tāvatiṃsānaṃ cakkhupathasmiṃ.</td>
+<td class="eng-col">for the gods of the Thirty-Three aren’t able to see a Brahmā’s normal appearance.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, so aññe deve atirocati vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col">When Brahmā Sanaṅkumāra appears to the gods of the Thirty-Three, he outshines the other gods in beauty and glory,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, so vaṇṇo viggaho mānusaṃ viggahaṃ atirocati;</td>
+<td class="eng-col">as a golden statue outshines the human form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhante, yadā brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, so aññe deve atirocati vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, na tassaṃ parisāyaṃ koci devo abhivādeti vā paccuṭṭheti vā āsanena vā nimanteti.</td>
+<td class="eng-col">When Brahmā Sanaṅkumāra appears to the gods of the Thirty-Three, not a single god in that assembly greets him by bowing down or rising up or inviting him to a seat.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbeva tuṇhībhūtā pañjalikā pallaṅkena nisīdanti:</td>
+<td class="eng-col">They all sit silently on their couches with their joined palms raised, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yassadāni devassa pallaṅkaṃ icchissati brahmā sanaṅkumāro, tassa devassa pallaṅke nisīdissatī’ti.</td>
+<td class="eng-col">‘Now Brahmā Sanaṅkumāra will sit on the couch of whatever god he chooses.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana, bhante, devassa brahmā sanaṅkumāro pallaṅke nisīdati, uḷāraṃ so labhati devo vedapaṭilābhaṃ, uḷāraṃ so labhati devo somanassapaṭilābhaṃ.</td>
+<td class="eng-col">And the god on whose couch Brahmā sits is overjoyed and brimming with happiness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, rājā khattiyo muddhāvasitto adhunābhisitto rajjena, uḷāraṃ so labhati vedapaṭilābhaṃ, uḷāraṃ so labhati somanassapaṭilābhaṃ;</td>
+<td class="eng-col">like a king on the day of his coronation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhante, yassa devassa brahmā sanaṅkumāro pallaṅke nisīdati, uḷāraṃ so labhati devo vedapaṭilābhaṃ, uḷāraṃ so labhati devo somanassapaṭilābhaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ sampasādaṃ viditvā antarahito imāhi gāthāhi anumodi:</td>
+<td class="eng-col">Seeing the joy of those gods, Brahmā Sanaṅkumāra celebrated with these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Modanti vata bho devā,</td>
+<td class="eng-col"> ‘The gods rejoice—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammataṃ.</td>
+<td class="eng-col">and the natural excellence of the teaching;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nave deve ca passantā,</td>
+<td class="eng-col"> and seeing the new gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavante yasassine;</td>
+<td class="eng-col">so beautiful and glorious,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sugatasmiṃ brahmacariyaṃ,</td>
+<td class="eng-col">who have come here after leading</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">caritvāna idhāgate.</td>
+<td class="eng-col">the spiritual life under the Buddha!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te aññe atirocanti,</td>
+<td class="eng-col"> They outshine the others</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇena yasasāyunā;</td>
+<td class="eng-col">in beauty, glory, and lifespan.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvakā bhūripaññassa,</td>
+<td class="eng-col">Here are the distinguished disciples</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">visesūpagatā idha.</td>
+<td class="eng-col">of he whose wisdom is vast.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ disvāna nandanti,</td>
+<td class="eng-col"> Seeing this, they delight—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammatan’ti.</td>
+<td class="eng-col">and the natural excellence of the teaching!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro abhāsittha.</td>
+<td class="eng-col">   That is the topic on which Brahmā Sanaṅkumāra spoke.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmuno sanaṅkumārassa bhāsato aṭṭhaṅgasamannāgato saro hoti vissaṭṭho ca viññeyyo ca mañju ca savanīyo ca bindu ca avisārī ca gambhīro ca ninnādī ca.</td>
+<td class="eng-col">And while he was speaking on that topic, his voice had eight qualities: it was clear, comprehensible, charming, audible, rounded, undistorted, deep, and resonant.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathāparisaṃ kho pana, bhante, brahmā sanaṅkumāro sarena viññāpeti, na cassa bahiddhā parisāya ghoso niccharati.</td>
+<td class="eng-col">He makes sure his voice is intelligible as far as the assembly goes, but it doesn’t extend outside the assembly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana, bhante, evaṃ aṭṭhaṅgasamannāgato saro hoti, so vuccati ‘brahmassaro’ti.</td>
+<td class="eng-col">When someone has a voice like this, they’re said to have the voice of Brahmā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, devā tāvatiṃsā brahmānaṃ sanaṅkumāraṃ etadavocuṃ:</td>
+<td class="eng-col">Then the gods of the Thirty-Three said to Brahmā Sanaṅkumāra:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sādhu, mahābrahme, etadeva mayaṃ saṅkhāya modāma;</td>
+<td class="eng-col">‘Good, Great Brahmā! Knowing this, we rejoice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atthi ca sakkena devānamindena tassa bhagavato aṭṭha yathābhuccā vaṇṇā bhāsitā;</td>
+<td class="eng-col">And there are the eight genuine praises of the Buddha spoken by Sakka—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te ca mayaṃ saṅkhāya modāmā’ti.</td>
+<td class="eng-col">knowing them, too, we rejoice.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="19.4"></div> <div class="end-of-section" title="end of section [19.3 - On Sanaṅkumāra]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-bffedfa848" id="l24h-bffedfa848"><div class="l24-acc-summary"><h2 class="l24-acc-heading">19.4 – Eight Genuine Praises</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Aṭṭhayathābhuccavaṇṇa</td>
+<td class="eng-col">4. Eight Genuine Praises</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha, bhante, brahmā sanaṅkumāro sakkaṃ devānamindaṃ etadavoca:</td>
+<td class="eng-col"> Then Brahmā said to Sakka:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sādhu, devānaminda, mayampi tassa bhagavato aṭṭha yathābhucce vaṇṇe suṇeyyāmā’ti.</td>
+<td class="eng-col">‘It would be good, lord of gods, if I could also hear the eight genuine praises of the Buddha.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, mahābrahme’ti kho, bhante, sakko devānamindo brahmuno sanaṅkumārassa bhagavato aṭṭha yathābhucce vaṇṇe payirudāhāsi.</td>
+<td class="eng-col">Saying, ‘Yes, Great Brahmā,’ Sakka repeated the eight genuine praises for him.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ime kho, bhante, sakko devānamindo brahmuno sanaṅkumārassa bhagavato aṭṭha yathābhucce vaṇṇe payirudāhāsi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena sudaṃ, bhante, brahmā sanaṅkumāro attamano hoti pamudito pītisomanassajāto bhagavato aṭṭha yathābhucce vaṇṇe sutvā.</td>
+<td class="eng-col">Hearing them, Brahmā Sanaṅkumāra was uplifted and overjoyed, full of rapture and happiness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha, bhante, brahmā sanaṅkumāro oḷārikaṃ attabhāvaṃ abhinimminitvā kumāravaṇṇī hutvā pañcasikho devānaṃ tāvatiṃsānaṃ pāturahosi.</td>
+<td class="eng-col">Then Brahmā Sanaṅkumāra manifested in a solid corporeal form, taking on the appearance of the youth Pañcasikha, and appeared to the gods of the Thirty-Three.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So vehāsaṃ abbhuggantvā ākāse antalikkhe pallaṅkena nisīdi.</td>
+<td class="eng-col">Rising into the air, he sat cross-legged in the sky,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, balavā puriso supaccatthate vā pallaṅke same vā bhūmibhāge pallaṅkena nisīdeyya;</td>
+<td class="eng-col">like a strong man might sit cross-legged on a well-appointed couch or on level ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhante, brahmā sanaṅkumāro vehāsaṃ abbhuggantvā ākāse antalikkhe pallaṅkena nisīditvā deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">There he addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="19.5" id="19.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">19.5 – The Story of the Steward</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Govindabrāhmaṇavatthu</td>
+<td class="eng-col">5. The Story of the Steward</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Taṃ kiṃ maññanti, bhonto devā tāvatiṃsā, yāva dīgharattaṃ mahāpaññova so bhagavā ahosi.</td>
+<td class="eng-col"> ‘What do the gods of the Thirty-Three think about the extent of the Buddha’s great wisdom?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhūtapubbaṃ, bho, rājā disampati nāma ahosi.</td>
+<td class="eng-col">   Once upon a time, there was a king named Disampati.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disampatissa rañño govindo nāma brāhmaṇo purohito ahosi.</td>
+<td class="eng-col">He had a brahmin high priest named the Steward.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disampatissa rañño reṇu nāma kumāro putto ahosi.</td>
+<td class="eng-col">Disampati’s son was the prince named Reṇu,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Govindassa brāhmaṇassa jotipālo nāma māṇavo putto ahosi.</td>
+<td class="eng-col">while the Steward’s son was the student named Jotipāla.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti reṇu ca rājaputto jotipālo ca māṇavo aññe ca cha khattiyā iccete aṭṭha sahāyā ahesuṃ.</td>
+<td class="eng-col">There were Reṇu the prince, Jotipāla the student, and six other aristocrats; these eight became friends.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, ahorattānaṃ accayena govindo brāhmaṇo kālamakāsi.</td>
+<td class="eng-col">In due course the brahmin Steward passed away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Govinde brāhmaṇe kālaṅkate rājā disampati paridevesi:</td>
+<td class="eng-col">At his passing, King Disampati lamented:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yasmiṃ vata, bho, mayaṃ samaye govinde brāhmaṇe sabbakiccāni sammā vossajjitvā pañcahi kāmaguṇehi samappitā samaṅgībhūtā paricārema, tasmiṃ no samaye govindo brāhmaṇo kālaṅkato”ti.</td>
+<td class="eng-col">“At a time when I have relinquished all my duties to the brahmin Steward and amuse myself, supplied and provided with the five kinds of sensual stimulation, he passes away!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bho, reṇu rājaputto rājānaṃ disampatiṃ etadavoca:</td>
+<td class="eng-col">When he said this, Prince Reṇu said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mā kho tvaṃ, deva, govinde brāhmaṇe kālaṅkate atibāḷhaṃ paridevesi.</td>
+<td class="eng-col">“Sire, don’t lament too much at the Steward’s passing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthi, deva, govindassa brāhmaṇassa jotipālo nāma māṇavo putto paṇḍitataro ceva pitarā, alamatthadasataro ceva pitarā;</td>
+<td class="eng-col">He has a son named Jotipāla, who is even more astute and expert than his father.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yepissa pitā atthe anusāsi, tepi jotipālasseva māṇavassa anusāsaniyā”ti.</td>
+<td class="eng-col">He should manage the affairs that were managed by his father.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, kumārā”ti?</td>
+<td class="eng-col">“Is that so, my prince?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, devā”ti.</td>
+<td class="eng-col">“Yes, sire.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="19.6" id="19.6"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">19.6 – The Story of the Great Steward</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-bf3bc8a4c4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.6.1">19.6.1 - Dividing the Realm</a></li><li class="l24-toc-li" data-l24-node-id="n-264ac35194"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0d3939440f">19.6.2 - A Good Reputation</a></li><li class="l24-toc-li" data-l24-node-id="n-775bfaf5c3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-28a3fc6f5d">19.6.3 - A Discussion With Brahmā</a></li><li class="l24-toc-li" data-l24-node-id="n-6f0081668e"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b32691ad96">19.6.4 - Informing King Reṇu</a></li><li class="l24-toc-li" data-l24-node-id="n-670db82add"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0acde5c733">19.6.5 - Informing the Six Aristocrats</a></li><li class="l24-toc-li" data-l24-node-id="n-ecf04d1d82"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-9217fca79b">19.6.6 - Informing the Brahmins</a></li><li class="l24-toc-li" data-l24-node-id="n-a77bed0262"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.6.7">19.6.7 - Informing the Wives</a></li><li class="l24-toc-li" data-l24-node-id="n-fb0e43be8b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#19.6.8">19.6.8 - The Great Steward Goes Forth</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">6. Mahāgovindavatthu</td>
+<td class="eng-col">6. The Story of the Great Steward</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, rājā disampati aññataraṃ purisaṃ āmantesi:</td>
+<td class="eng-col">   So King Disampati addressed one of his men:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ehi tvaṃ, ambho purisa, yena jotipālo māṇavo tenupasaṅkama; upasaṅkamitvā jotipālaṃ māṇavaṃ evaṃ vadehi:</td>
+<td class="eng-col">“Please, mister, go to the student Jotipāla, and say to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhavamatthu bhavantaṃ jotipālaṃ, rājā disampati bhavantaṃ jotipālaṃ māṇavaṃ āmantayati, rājā disampati bhoto jotipālassa māṇavassa dassanakāmo’”ti.</td>
+<td class="eng-col">‘Best wishes, Jotipāla! You are summoned by King Disampati; he wants to see you.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, devā”ti kho, bho, so puriso disampatissa rañño paṭissutvā yena jotipālo māṇavo tenupasaṅkami; upasaṅkamitvā jotipālaṃ māṇavaṃ etadavoca:</td>
+<td class="eng-col">“Yes, Your Majesty,” replied that man, and did as he was asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhavamatthu bhavantaṃ jotipālaṃ, rājā disampati bhavantaṃ jotipālaṃ māṇavaṃ āmantayati, rājā disampati bhoto jotipālassa māṇavassa dassanakāmo”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho, bho, jotipālo māṇavo tassa purisassa paṭissutvā yena rājā disampati tenupasaṅkami; upasaṅkamitvā disampatinā raññā saddhiṃ sammodi;</td>
+<td class="eng-col">Then Jotipāla went to the king and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho, bho, jotipālaṃ māṇavaṃ rājā disampati etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side, and the king said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“anusāsatu no bhavaṃ jotipālo, mā no bhavaṃ jotipālo anusāsaniyā paccabyāhāsi.</td>
+<td class="eng-col">“May you, Jotipāla, manage my affairs—please don’t turn me down!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pettike taṃ ṭhāne ṭhapessāmi, govindiye abhisiñcissāmī”ti.</td>
+<td class="eng-col">I shall appoint you to your father’s position, and anoint you as Steward.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho, bho, so jotipālo māṇavo disampatissa rañño paccassosi.</td>
+<td class="eng-col">“Yes, sir,” replied Jotipāla.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, rājā disampati jotipālaṃ māṇavaṃ govindiye abhisiñci, taṃ pettike ṭhāne ṭhapesi.</td>
+<td class="eng-col">So the king anointed him as Steward and appointed him to his father’s position.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhisitto jotipālo māṇavo govindiye pettike ṭhāne ṭhapito yepissa pitā atthe anusāsi tepi atthe anusāsati, yepissa pitā atthe nānusāsi tepi atthe anusāsati;</td>
+<td class="eng-col">After his appointment, the Steward Jotipāla managed both the affairs that his father had managed, and other affairs that his father had not managed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yepissa pitā kammante abhisambhosi tepi kammante abhisambhoti, yepissa pitā kammante nābhisambhosi tepi kammante abhisambhoti.</td>
+<td class="eng-col">He organized both the works that his father had organized, and other works that his father had not organized.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ manussā evamāhaṃsu:</td>
+<td class="eng-col">When people noticed this they said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“govindo vata, bho, brāhmaṇo, mahāgovindo vata, bho, brāhmaṇo”ti.</td>
+<td class="eng-col">“The brahmin is indeed a Steward, a Great Steward!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iminā kho evaṃ, bho, pariyāyena jotipālassa māṇavassa govindo mahāgovindotveva samaññā udapādi.</td>
+<td class="eng-col">And that’s how the student Jotipāla came to be known as the Great Steward.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="19.6.1" id="19.6.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.1">§6.1</abbr> – Dividing the Realm</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.1. Rajjasaṃvibhajana</td>
+<td class="eng-col">6.1. Dividing the Realm</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena te cha khattiyā tenupasaṅkami; upasaṅkamitvā te cha khattiye etadavoca:</td>
+<td class="eng-col">   Then the Great Steward went to the six aristocrats and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“disampati kho, bho, rājā jiṇṇo vuddho mahallako addhagato vayoanuppatto, ko nu kho pana, bho, jānāti jīvitaṃ?</td>
+<td class="eng-col">“King Disampati is old, elderly and senior, advanced in years, and has reached the final stage of life. Who knows how long he has to live?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ vijjati, yaṃ disampatimhi raññe kālaṅkate rājakattāro reṇuṃ rājaputtaṃ rajje abhisiñceyyuṃ.</td>
+<td class="eng-col">It’s likely that when he passes away the king-makers will anoint Prince Reṇu as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyantu, bhonto, yena reṇu rājaputto tenupasaṅkamatha; upasaṅkamitvā reṇuṃ rājaputtaṃ evaṃ vadetha:</td>
+<td class="eng-col">Come, sirs, go to Prince Reṇu and say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mayaṃ kho bhoto reṇussa sahāyā piyā manāpā appaṭikūlā, yaṃsukho bhavaṃ taṃsukhā mayaṃ, yaṃdukkho bhavaṃ taṃdukkhā mayaṃ.</td>
+<td class="eng-col">‘Prince Reṇu, we are your friends, dear, beloved, and cherished. We have shared your joys and sorrows.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disampati kho, bho, rājā jiṇṇo vuddho mahallako addhagato vayoanuppatto, ko nu kho pana, bho, jānāti jīvitaṃ?</td>
+<td class="eng-col">King Disampati is old, elderly and senior, advanced in years, and has reached the final stage of life. Who knows how long he has to live?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ vijjati, yaṃ disampatimhi raññe kālaṅkate rājakattāro bhavantaṃ reṇuṃ rajje abhisiñceyyuṃ.</td>
+<td class="eng-col">It’s likely that when he passes away the king-makers will anoint you as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace bhavaṃ reṇu rajjaṃ labhetha, saṃvibhajetha no rajjenā’”ti.</td>
+<td class="eng-col">If you should gain kingship, share it with us.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho, bho, te cha khattiyā mahāgovindassa brāhmaṇassa paṭissutvā yena reṇu rājaputto tenupasaṅkamiṃsu; upasaṅkamitvā reṇuṃ rājaputtaṃ etadavocuṃ:</td>
+<td class="eng-col">“Yes, sir,” replied the six aristocrats. They went to Prince Reṇu and put the proposal to him. The prince replied:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mayaṃ kho bhoto reṇussa sahāyā piyā manāpā appaṭikūlā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃsukho bhavaṃ taṃsukhā mayaṃ, yaṃdukkho bhavaṃ taṃdukkhā mayaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disampati kho, bho, rājā jiṇṇo vuddho mahallako addhagato vayoanuppatto, ko nu kho pana bho jānāti jīvitaṃ?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ vijjati, yaṃ disampatimhi raññe kālaṅkate rājakattāro bhavantaṃ reṇuṃ rajje abhisiñceyyuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace bhavaṃ reṇu rajjaṃ labhetha, saṃvibhajetha no rajjenā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ko nu kho, bho, añño mama vijite sukho bhavetha, aññatra bhavantebhi?</td>
+<td class="eng-col">“Who else, sirs, in my realm ought to prosper if not you?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sacāhaṃ, bho, rajjaṃ labhissāmi, saṃvibhajissāmi vo rajjenā”ti.</td>
+<td class="eng-col">If I gain kingship, I will share it with you all.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, ahorattānaṃ accayena rājā disampati kālamakāsi.</td>
+<td class="eng-col">   In due course King Disampati passed away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disampatimhi raññe kālaṅkate rājakattāro reṇuṃ rājaputtaṃ rajje abhisiñciṃsu.</td>
+<td class="eng-col">At his passing, the king-makers anointed Prince Reṇu as king.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhisitto reṇu rajjena pañcahi kāmaguṇehi samappito samaṅgībhūto paricāreti.</td>
+<td class="eng-col">But after being anointed, King Reṇu amused himself, supplied and provided with the five kinds of sensual stimulation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena te cha khattiyā tenupasaṅkami; upasaṅkamitvā te cha khattiye etadavoca:</td>
+<td class="eng-col">Then the Great Steward went to the six aristocrats and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“disampati kho, bho, rājā kālaṅkato.</td>
+<td class="eng-col">“King Disampati has passed away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhisitto reṇu rajjena pañcahi kāmaguṇehi samappito samaṅgībhūto paricāreti.</td>
+<td class="eng-col">But after being anointed, King Reṇu amused himself, supplied and provided with the five kinds of sensual stimulation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho pana, bho, jānāti, madanīyā kāmā?</td>
+<td class="eng-col">Who knows the intoxicating power of sensual pleasures?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āyantu, bhonto, yena reṇu rājā tenupasaṅkamatha; upasaṅkamitvā reṇuṃ rājānaṃ evaṃ vadetha:</td>
+<td class="eng-col">Come, sirs, go to Prince Reṇu and say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘disampati kho, bho, rājā kālaṅkato, abhisitto bhavaṃ reṇu rajjena, sarati bhavaṃ taṃ vacanan’”ti?</td>
+<td class="eng-col">‘Sir, King Disampati has passed away, and you have been anointed as king. Do you remember what you said?’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho, bho, te cha khattiyā mahāgovindassa brāhmaṇassa paṭissutvā yena reṇu rājā tenupasaṅkamiṃsu; upasaṅkamitvā reṇuṃ rājānaṃ etadavocuṃ:</td>
+<td class="eng-col">  “Yes, sir,” replied the six aristocrats. They went to Prince Reṇu and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“disampati kho, bho, rājā kālaṅkato, abhisitto bhavaṃ reṇu rajjena, sarati bhavaṃ taṃ vacanan”ti?</td>
+<td class="eng-col">“Sir, King Disampati has passed away, and you have been anointed as king. Do you remember what you said?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sarāmahaṃ, bho, taṃ vacanaṃ.</td>
+<td class="eng-col">“I remember, sirs.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, bho, pahoti imaṃ mahāpathaviṃ uttarena āyataṃ dakkhiṇena sakaṭamukhaṃ sattadhā samaṃ suvibhattaṃ vibhajitun”ti?</td>
+<td class="eng-col">Who is able to neatly divide into seven equal parts this great land, so broad in the north and narrow as the front of a cart in the south?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ko nu kho, bho, añño pahoti, aññatra mahāgovindena brāhmaṇenā”ti?</td>
+<td class="eng-col">“Who else, sir, if not the Great Steward?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, reṇu rājā aññataraṃ purisaṃ āmantesi:</td>
+<td class="eng-col">So King Reṇu addressed one of his men:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ehi tvaṃ, ambho purisa, yena mahāgovindo brāhmaṇo tenupasaṅkama; upasaṅkamitvā mahāgovindaṃ brāhmaṇaṃ evaṃ vadehi:</td>
+<td class="eng-col">“Please, mister, go to the brahmin Great Steward and say that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rājā taṃ, bhante, reṇu āmantetī’”ti.</td>
+<td class="eng-col">King Reṇu summons him.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, devā”ti kho, bho, so puriso reṇussa rañño paṭissutvā yena mahāgovindo brāhmaṇo tenupasaṅkami; upasaṅkamitvā mahāgovindaṃ brāhmaṇaṃ etadavoca:</td>
+<td class="eng-col">“Yes, Your Majesty,” replied that man, and did as he was asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“rājā taṃ, bhante, reṇu āmantetī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho, bho, mahāgovindo brāhmaṇo tassa purisassa paṭissutvā yena reṇu rājā tenupasaṅkami; upasaṅkamitvā reṇunā raññā saddhiṃ sammodi.</td>
+<td class="eng-col">Then the Great Steward went to the king and exchanged greetings with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho, bho, mahāgovindaṃ brāhmaṇaṃ reṇu rājā etadavoca:</td>
+<td class="eng-col">When the greetings and polite conversation were over, he sat down to one side, and the king said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“etu, bhavaṃ govindo imaṃ mahāpathaviṃ uttarena āyataṃ dakkhiṇena sakaṭamukhaṃ sattadhā samaṃ suvibhattaṃ vibhajatū”ti.</td>
+<td class="eng-col">“Come, let the good Steward neatly divide into seven equal parts this great land, so broad in the north and narrow as the front of a cart in the south.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho bho mahāgovindo brāhmaṇo reṇussa rañño paṭissutvā imaṃ mahāpathaviṃ uttarena āyataṃ dakkhiṇena sakaṭamukhaṃ sattadhā samaṃ suvibhattaṃ vibhaji.</td>
+<td class="eng-col">“Yes, sir,” replied the Great Steward, and did as he was asked.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbāni sakaṭamukhāni paṭṭhapesi.</td>
+<td class="eng-col">All were set up like the fronts of carts,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra sudaṃ majjhe reṇussa rañño janapado hoti.</td>
+<td class="eng-col">with King Reṇu’s nation in the center.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dantapuraṃ kaliṅgānaṃ,</td>
+<td class="eng-col"> Dantapura for the Kaliṅgas;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">assakānañca potanaṃ;</td>
+<td class="eng-col">Potana for the Assakas;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahesayaṃ avantīnaṃ,</td>
+<td class="eng-col">Mahissati for the Avantis;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sovīrānañca rorukaṃ.</td>
+<td class="eng-col">Roruka for the Sovīras;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mithilā ca videhānaṃ,</td>
+<td class="eng-col"> Mithila for the Videhas;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">campā aṅgesu māpitā;</td>
+<td class="eng-col">Campā was made for the Aṅgas;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bārāṇasī ca kāsīnaṃ,</td>
+<td class="eng-col">and Varanasi for the Kāsīs:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ete govindamāpitāti.</td>
+<td class="eng-col">these were laid out by the Steward.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, te cha khattiyā yathāsakena lābhena attamanā ahesuṃ paripuṇṇasaṅkappā:</td>
+<td class="eng-col">  Then those six aristocrats were delighted with their respective gains, having achieved all they wished for:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yaṃ vata no ahosi icchitaṃ, yaṃ ākaṅkhitaṃ, yaṃ adhippetaṃ, yaṃ abhipatthitaṃ, taṃ no laddhan”ti.</td>
+<td class="eng-col">“We have received exactly what we wanted, what we wished for, what we desired, what we yearned for.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sattabhū brahmadatto ca,</td>
+<td class="eng-col"> Sattabhū and Brahmadatta,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vessabhū bharato saha;</td>
+<td class="eng-col">Vessabhū and Bharata,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Reṇu dve dhataraṭṭhā ca,</td>
+<td class="eng-col">Reṇu and the two Dhataraṭṭhas:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tadāsuṃ satta bhāradhāti.</td>
+<td class="eng-col">these are the seven Bhāratas.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Paṭhamabhāṇavāro niṭṭhito.</td>
+<td class="eng-col">The first recitation section is finished.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="19.6.2"></div> <div class="end-of-section" title="end of section [19.6.1 - Dividing the Realm]"><small><i>end of section [19.6.1 - Dividing the Realm]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-0d3939440f" id="l24h-0d3939440f"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.2">§6.2</abbr> – A Good Reputation</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.2. Kittisaddaabbhuggamana</td>
+<td class="eng-col">6.2. A Good Reputation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, te cha khattiyā yena mahāgovindo brāhmaṇo tenupasaṅkamiṃsu; upasaṅkamitvā mahāgovindaṃ brāhmaṇaṃ etadavocuṃ:</td>
+<td class="eng-col">  Then the six aristocrats approached the Great Steward and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yathā kho bhavaṃ govindo reṇussa rañño sahāyo piyo manāpo appaṭikūlo.</td>
+<td class="eng-col">“Steward, just as you are King Reṇu’s friend, dear, beloved, and cherished,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evameva kho bhavaṃ govindo amhākampi sahāyo piyo manāpo appaṭikūlo, anusāsatu no bhavaṃ govindo;</td>
+<td class="eng-col">you are also our friend.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mā no bhavaṃ govindo anusāsaniyā paccabyāhāsī”ti.</td>
+<td class="eng-col">Would you manage our affairs? Please don’t turn us down!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bho”ti kho mahāgovindo brāhmaṇo tesaṃ channaṃ khattiyānaṃ paccassosi.</td>
+<td class="eng-col">“Yes, sirs,” replied the Great Steward.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo satta ca rājāno khattiye muddhāvasitte rajje anusāsi, satta ca brāhmaṇamahāsāle satta ca nhātakasatāni mante vācesi.</td>
+<td class="eng-col">Then the Great Steward managed the realms of the seven kings. And he taught seven well-to-do brahmins, and seven hundred bathed initiates to recite the hymns.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindassa brāhmaṇassa aparena samayena evaṃ kalyāṇo kittisaddo abbhuggacchi:</td>
+<td class="eng-col">   After some time he got this good reputation:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sakkhi mahāgovindo brāhmaṇo brahmānaṃ passati, sakkhi mahāgovindo brāhmaṇo brahmunā sākaccheti sallapati mantetī”ti.</td>
+<td class="eng-col">“The Great Steward sees Brahmā in person! The Great Steward discusses, converses, and consults with Brahmā in person!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindassa brāhmaṇassa etadahosi:</td>
+<td class="eng-col">Then the Great Steward thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mayhaṃ kho evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col">“I have the reputation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkhi mahāgovindo brāhmaṇo brahmānaṃ passati, sakkhi mahāgovindo brāhmaṇo brahmunā sākaccheti sallapati mantetī’ti.</td>
+<td class="eng-col">of seeing Brahmā in person, and discussing with him in person.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panāhaṃ brahmānaṃ passāmi, na brahmunā sākacchemi, na brahmunā sallapāmi, na brahmunā mantemi.</td>
+<td class="eng-col">But I don’t.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutaṃ kho pana metaṃ brāhmaṇānaṃ vuddhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ:</td>
+<td class="eng-col">I have heard that brahmins of the past who were elderly and senior, the teachers of teachers, said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo vassike cattāro māse paṭisallīyati, karuṇaṃ jhānaṃ jhāyati, so brahmānaṃ passati brahmunā sākaccheti brahmunā sallapati brahmunā mantetī’ti.</td>
+<td class="eng-col">‘Whoever goes on retreat for the four months of the rainy season and practices the jhāna on compassion sees Brahmā and discusses with him.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ vassike cattāro māse paṭisallīyeyyaṃ, karuṇaṃ jhānaṃ jhāyeyyan”ti.</td>
+<td class="eng-col">Why don’t I do that?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena reṇu rājā tenupasaṅkami; upasaṅkamitvā reṇuṃ rājānaṃ etadavoca:</td>
+<td class="eng-col">  So the Great Steward went to King Reṇu and told him of the situation, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mayhaṃ kho, bho, evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkhi mahāgovindo brāhmaṇo brahmānaṃ passati, sakkhi mahāgovindo brāhmaṇo brahmunā sākaccheti sallapati mantetī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panāhaṃ, bho, brahmānaṃ passāmi, na brahmunā sākacchemi, na brahmunā sallapāmi, na brahmunā mantemi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutaṃ kho pana metaṃ brāhmaṇānaṃ vuddhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo vassike cattāro māse paṭisallīyati, karuṇaṃ jhānaṃ jhāyati, so brahmānaṃ passati, brahmunā sākaccheti brahmunā sallapati brahmunā mantetī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Icchāmahaṃ, bho, vassike cattāro māse paṭisallīyituṃ, karuṇaṃ jhānaṃ jhāyituṃ;</td>
+<td class="eng-col">“Sir, I wish to go on retreat for the four months of the rainy season and practice the jhāna on compassion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">namhi kenaci upasaṅkamitabbo aññatra ekena bhattābhihārenā”ti.</td>
+<td class="eng-col">No one should approach me, except for the one who brings my meal.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yassadāni bhavaṃ govindo kālaṃ maññatī”ti.</td>
+<td class="eng-col">“Please do so, Steward, at your convenience.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena te cha khattiyā tenupasaṅkami; upasaṅkamitvā te cha khattiye etadavoca:</td>
+<td class="eng-col">   Then the Great Steward went to the six aristocrats to put the same proposal, and received the same reply.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mayhaṃ kho, bho, evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkhi mahāgovindo brāhmaṇo brahmānaṃ passati, sakkhi mahāgovindo brāhmaṇo brahmunā sākaccheti sallapati mantetī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panāhaṃ, bho, brahmānaṃ passāmi, na brahmunā sākacchemi, na brahmunā sallapāmi, na brahmunā mantemi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutaṃ kho pana metaṃ brāhmaṇānaṃ vuddhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo vassike cattāro māse paṭisallīyati, karuṇaṃ jhānaṃ jhāyati, so brahmānaṃ passati brahmunā sākaccheti brahmunā sallapati brahmunā mantetī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Icchāmahaṃ, bho, vassike cattāro māse paṭisallīyituṃ, karuṇaṃ jhānaṃ jhāyituṃ;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">namhi kenaci upasaṅkamitabbo aññatra ekena bhattābhihārenā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yassadāni bhavaṃ govindo kālaṃ maññatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena te satta ca brāhmaṇamahāsālā satta ca nhātakasatāni tenupasaṅkami; upasaṅkamitvā te satta ca brāhmaṇamahāsāle satta ca nhātakasatāni etadavoca:</td>
+<td class="eng-col">  He also went to the seven well-to-do brahmins and seven hundred bathed initiates and put to them the same proposal, adding:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mayhaṃ kho, bho, evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkhi mahāgovindo brāhmaṇo brahmānaṃ passati, sakkhi mahāgovindo brāhmaṇo brahmunā sākaccheti sallapati mantetī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panāhaṃ, bho, brahmānaṃ passāmi, na brahmunā sākacchemi, na brahmunā sallapāmi, na brahmunā mantemi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutaṃ kho pana metaṃ brāhmaṇānaṃ vuddhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo vassike cattāro māse paṭisallīyati, karuṇaṃ jhānaṃ jhāyati, so brahmānaṃ passati, brahmunā sākaccheti, brahmunā sallapati, brahmunā mantetī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena hi, bho, yathāsute yathāpariyatte mante vitthārena sajjhāyaṃ karotha, aññamaññañca mante vācetha;</td>
+<td class="eng-col">“Sirs, recite the hymns in detail as you have learned and memorized them, and teach each other how to recite.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">icchāmahaṃ, bho, vassike cattāro māse paṭisallīyituṃ, karuṇaṃ jhānaṃ jhāyituṃ;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">namhi kenaci upasaṅkamitabbo aññatra ekena bhattābhihārenā”ti.</td>
+<td class="eng-col">And they too said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yassadāni bhavaṃ govindo kālaṃ maññatī”ti.</td>
+<td class="eng-col">“Please do so, Steward, at your convenience.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena cattārīsā bhariyā sādisiyo tenupasaṅkami; upasaṅkamitvā cattārīsā bhariyā sādisiyo etadavoca:</td>
+<td class="eng-col">   Then the Great Steward went to his forty equal wives to put the same proposal to them, and received the same reply.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“mayhaṃ kho, bhotī, evaṃ kalyāṇo kittisaddo abbhuggato:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sakkhi mahāgovindo brāhmaṇo brahmānaṃ passati, sakkhi mahāgovindo brāhmaṇo brahmunā sākaccheti sallapati mantetī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panāhaṃ, bhotī, brahmānaṃ passāmi, na brahmunā sākacchemi, na brahmunā sallapāmi, na brahmunā mantemi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutaṃ kho pana metaṃ brāhmaṇānaṃ vuddhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo vassike cattāro māse paṭisallīyati, karuṇaṃ jhānaṃ jhāyati, so brahmānaṃ passati, brahmunā sākaccheti, brahmunā sallapati, brahmunā mantetī’ti,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">icchāmahaṃ, bhotī, vassike cattāro māse paṭisallīyituṃ, karuṇaṃ jhānaṃ jhāyituṃ;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">namhi kenaci upasaṅkamitabbo aññatra ekena bhattābhihārenā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yassadāni bhavaṃ govindo kālaṃ maññatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo puratthimena nagarassa navaṃ sandhāgāraṃ kārāpetvā vassike cattāro māse paṭisallīyi, karuṇaṃ jhānaṃ jhāyi;</td>
+<td class="eng-col">  Then the Great Steward had a new meeting hall built to the east of his citadel, where he went on retreat for the four months of the rainy season and practiced the jhāna on compassion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāssudha koci upasaṅkamati aññatra ekena bhattābhihārena.</td>
+<td class="eng-col">And no one approached him except the one who brought him meals.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindassa brāhmaṇassa catunnaṃ māsānaṃ accayena ahudeva ukkaṇṭhanā ahu paritassanā:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sutaṃ kho pana metaṃ brāhmaṇānaṃ vuddhānaṃ mahallakānaṃ ācariyapācariyānaṃ bhāsamānānaṃ:</td>
+<td class="eng-col">“I have heard that brahmins of the past said that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yo vassike cattāro māse paṭisallīyati, karuṇaṃ jhānaṃ jhāyati, so brahmānaṃ passati, brahmunā sākaccheti brahmunā sallapati brahmunā mantetī’ti.</td>
+<td class="eng-col">whoever goes on retreat for the four months of the rainy season and practices the jhāna on compassion sees Brahmā and discusses with him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na kho panāhaṃ brahmānaṃ passāmi, na brahmunā sākacchemi na brahmunā sallapāmi na brahmunā mantemī”ti.</td>
+<td class="eng-col">But I neither see Brahmā nor discuss with him.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="19.6.3"></div> <div class="end-of-section" title="end of section [19.6.2 - A Good Reputation]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-28a3fc6f5d" id="l24h-28a3fc6f5d"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.3">§6.3</abbr> – A Discussion With Brahmā</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.3. Brahmunāsākacchā</td>
+<td class="eng-col">6.3. A Discussion With Brahmā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, brahmā sanaṅkumāro mahāgovindassa brāhmaṇassa cetasā cetoparivitakkamaññāya—seyyathāpi nāma balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ samiñjeyya; evameva—brahmaloke antarahito mahāgovindassa brāhmaṇassa sammukhe pāturahosi.</td>
+<td class="eng-col">   And then Brahmā Sanaṅkumāra, knowing what the Great Steward was thinking, as easily as a strong person would extend or contract their arm, vanished from the Brahmā realm and reappeared in the Great Steward’s presence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindassa brāhmaṇassa ahudeva bhayaṃ ahu chambhitattaṃ ahu lomahaṃso yathā taṃ adiṭṭhapubbaṃ rūpaṃ disvā.</td>
+<td class="eng-col">At that, the Great Steward became frightened, scared, his hair standing on end, as he had never seen such a sight before.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo bhīto saṃviggo lomahaṭṭhajāto brahmānaṃ sanaṅkumāraṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">So he addressed Brahmā Sanaṅkumāra in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vaṇṇavā yasavā sirimā,</td>
+<td class="eng-col"> “Who might you be, sir,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ko nu tvamasi mārisa;</td>
+<td class="eng-col">so beautiful, glorious, majestic?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajānantā taṃ pucchāma,</td>
+<td class="eng-col">Not knowing, I ask—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kathaṃ jānemu taṃ mayan”ti.</td>
+<td class="eng-col">how am I to know who you are?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Maṃ ve kumāraṃ jānanti,</td>
+<td class="eng-col"> “In the Brahmā realm they know me</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmaloke sanantanaṃ;</td>
+<td class="eng-col">as ‘The Eternal Youth’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbe jānanti maṃ devā,</td>
+<td class="eng-col">All the gods know me thus,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evaṃ govinda jānahi”.</td>
+<td class="eng-col">and so you should know me, Steward.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Āsanaṃ udakaṃ pajjaṃ,</td>
+<td class="eng-col"> “A Brahmā deserves a seat and water,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">madhusākañca brahmuno;</td>
+<td class="eng-col">foot-salve, and sweet cakes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Agghe bhavantaṃ pucchāma,</td>
+<td class="eng-col">Sir, I ask you to please accept</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">agghaṃ kurutu no bhavaṃ”.</td>
+<td class="eng-col">these gifts of hospitality.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Paṭiggaṇhāma te agghaṃ,</td>
+<td class="eng-col"> “I accept the gifts of hospitality</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ tvaṃ govinda bhāsasi;</td>
+<td class="eng-col">of which you speak.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Diṭṭhadhammahitatthāya,</td>
+<td class="eng-col">I grant you the opportunity</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samparāya sukhāya ca;</td>
+<td class="eng-col">to ask whatever you desire—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katāvakāso pucchassu,</td>
+<td class="eng-col">about welfare and benefit in this life,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ kiñci abhipatthitan”ti.</td>
+<td class="eng-col">or happiness in lives to come.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindassa brāhmaṇassa etadahosi:</td>
+<td class="eng-col">   Then the Great Steward thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“katāvakāso khomhi brahmunā sanaṅkumārena.</td>
+<td class="eng-col">“Brahmā Sanaṅkumāra has granted me an opportunity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiṃ nu kho ahaṃ brahmānaṃ sanaṅkumāraṃ puccheyyaṃ diṭṭhadhammikaṃ vā atthaṃ samparāyikaṃ vā”ti?</td>
+<td class="eng-col">Should I ask him about what is beneficial for this life or lives to come?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindassa brāhmaṇassa etadahosi:</td>
+<td class="eng-col">Then the Great Steward thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kusalo kho ahaṃ diṭṭhadhammikānaṃ atthānaṃ, aññepi maṃ diṭṭhadhammikaṃ atthaṃ pucchanti.</td>
+<td class="eng-col">“I’m an expert in what is beneficial for this life, and others even ask me about it.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ brahmānaṃ sanaṅkumāraṃ samparāyikaññeva atthaṃ puccheyyan”ti.</td>
+<td class="eng-col">Why don’t I ask Brahmā about the benefit that specifically applies to lives to come?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo brahmānaṃ sanaṅkumāraṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">So he addressed Brahmā Sanaṅkumāra in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Pucchāmi brahmānaṃ sanaṅkumāraṃ,</td>
+<td class="eng-col"> “I’m in doubt, so I ask Brahmā—who is free of doubt—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kaṅkhī akaṅkhiṃ paravediyesu;</td>
+<td class="eng-col">about things one may learn from another.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katthaṭṭhito kimhi ca sikkhamāno,</td>
+<td class="eng-col">Standing on what, training in what</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pappoti macco amataṃ brahmalokan”ti.</td>
+<td class="eng-col">may a mortal reach the deathless Brahmā realm?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Hitvā mamattaṃ manujesu brahme,</td>
+<td class="eng-col"> “He among men, O brahmin, has given up possessions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekodibhūto karuṇedhimutto;</td>
+<td class="eng-col">become one, compassionate,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nirāmagandho virato methunasmā,</td>
+<td class="eng-col">free from the stench of decay, and refraining from sex.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etthaṭṭhito ettha ca sikkhamāno;</td>
+<td class="eng-col">Standing on that, training in that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pappoti macco amataṃ brahmalokan”ti.</td>
+<td class="eng-col">a mortal may reach the deathless Brahmā realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Hitvā mamattan’ti ahaṃ, bhoto, ājānāmi.</td>
+<td class="eng-col">  “Sir, I understand what ‘giving up possessions’ means.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhekacco appaṃ vā bhogakkhandhaṃ pahāya mahantaṃ vā bhogakkhandhaṃ pahāya appaṃ vā ñātiparivaṭṭaṃ pahāya mahantaṃ vā ñātiparivaṭṭaṃ pahāya kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajati,</td>
+<td class="eng-col">It’s when someone gives up a large or small fortune, and a large or small family circle. They shave off hair and beard, dress in ocher robes, and go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iti ‘hitvā mamattan’ti ahaṃ, bhoto, ājānāmi.</td>
+<td class="eng-col">That’s how I understand ‘giving up possessions’.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Ekodibhūto’ti ahaṃ, bhoto, ājānāmi.</td>
+<td class="eng-col">  Sir, I understand what ‘oneness’ means.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhekacco vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ,</td>
+<td class="eng-col">It’s when someone frequents a secluded lodging—a wilderness, the root of a tree, a hill, a ravine, a mountain cave, a charnel ground, a forest, the open air, a heap of straw.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iti ‘ekodibhūto’ti ahaṃ, bhoto, ājānāmi.</td>
+<td class="eng-col">That’s how I understand ‘oneness’.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">‘Karuṇedhimutto’ti ahaṃ, bhoto, ājānāmi.</td>
+<td class="eng-col"> Sir, I understand what ‘compassionate’ means.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhekacco karuṇāsahagatena cetasā ekaṃ disaṃ pharitvā viharati, tathā dutiyaṃ, tathā tatiyaṃ, tathā catutthaṃ. Iti uddhamadhotiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ karuṇāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">It’s when someone meditates spreading a heart full of compassion to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of compassion to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti ‘karuṇedhimutto’ti ahaṃ, bhoto, ājānāmi.</td>
+<td class="eng-col">That’s how I understand ‘compassionate’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āmagandhe ca kho ahaṃ, bhoto, bhāsamānassa na ājānāmi.</td>
+<td class="eng-col">But I don’t understand what you say about the stench of decay.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ke āmagandhā manujesu brahme,</td>
+<td class="eng-col"> What among men, O Brahmā, is the stench of decay?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ete avidvā idha brūhi dhīra;</td>
+<td class="eng-col">I don’t understand, so tell me, wise one:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kenāvaṭā vāti pajā kurutu,</td>
+<td class="eng-col">wrapped in what do people stink,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āpāyikā nivutabrahmalokā”ti.</td>
+<td class="eng-col">headed for hell, shut out of the Brahmā realm?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kodho mosavajjaṃ nikati ca dubbho,</td>
+<td class="eng-col">  “Anger, lies, fraud, and deceit,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kadariyatā atimāno usūyā;</td>
+<td class="eng-col">miserliness, vanity, jealousy,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Icchā vivicchā paraheṭhanā ca,</td>
+<td class="eng-col">desire, stinginess, harassing others,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lobho ca doso ca mado ca moho;</td>
+<td class="eng-col">greed, hate, pride, and delusion—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Etesu yuttā anirāmagandhā,</td>
+<td class="eng-col">those bound to such things have the stench of decay;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āpāyikā nivutabrahmalokā”ti.</td>
+<td class="eng-col">they’re headed for hell, shut out of the Brahmā realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yathā kho ahaṃ, bhoto, āmagandhe bhāsamānassa ājānāmi. Te na sunimmadayā agāraṃ ajjhāvasatā.</td>
+<td class="eng-col"> “As I understand what you say about the stench of decay, it’s not easy to quell while living at home.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth from the lay life to homelessness!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yassadāni bhavaṃ govindo kālaṃ maññatī”ti.</td>
+<td class="eng-col">“Please do so, Steward, at your convenience.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="19.6.4"></div> <div class="end-of-section" title="end of section [19.6.3 - A Discussion With Brahmā]"><small><i>end of section [19.6.3 - A Discussion With Brahmā]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-b32691ad96" id="l24h-b32691ad96"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.4">§6.4</abbr> – Informing King Reṇu</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.4. Reṇurājaāmantanā</td>
+<td class="eng-col">6.4. Informing King Reṇu</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena reṇu rājā tenupasaṅkami; upasaṅkamitvā reṇuṃ rājānaṃ etadavoca:</td>
+<td class="eng-col">  So the Great Steward went to King Reṇu and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“aññaṃ dāni bhavaṃ purohitaṃ pariyesatu, yo bhoto rajjaṃ anusāsissati.</td>
+<td class="eng-col">“Sir, please now find another high priest to manage the affairs of state for you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Icchāmahaṃ, bho, agārasmā anagāriyaṃ pabbajituṃ.</td>
+<td class="eng-col">I wish to go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā.</td>
+<td class="eng-col">As I understand what Brahmā says about the stench of decay, it’s not easy to quell while living at home.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Āmantayāmi rājānaṃ,</td>
+<td class="eng-col"> I announce to King Reṇu,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">reṇuṃ bhūmipatiṃ ahaṃ;</td>
+<td class="eng-col">the lord of the land:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tvaṃ pajānassu rajjena,</td>
+<td class="eng-col">you must learn how to rule,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāhaṃ porohicce rame”.</td>
+<td class="eng-col">for I no longer care for my ministry.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sace te ūnaṃ kāmehi,</td>
+<td class="eng-col"> “If you’re lacking any pleasures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ahaṃ paripūrayāmi te;</td>
+<td class="eng-col">I’ll supply them for you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo taṃ hiṃsati vāremi,</td>
+<td class="eng-col">I’ll protect you from any harm,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhūmisenāpati ahaṃ;</td>
+<td class="eng-col">for I command the nation’s army.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tuvaṃ pitā ahaṃ putto,</td>
+<td class="eng-col">You are my father, I am your son!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">mā no govinda pājahi”.</td>
+<td class="eng-col">O Steward, please don’t leave!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Namatthi ūnaṃ kāmehi,</td>
+<td class="eng-col"> “I’m lacking no pleasures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hiṃsitā me na vijjati;</td>
+<td class="eng-col">and no-one is harming me.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Amanussavaco sutvā,</td>
+<td class="eng-col">I’ve heard a non-human voice,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tasmāhaṃ na gahe rame”.</td>
+<td class="eng-col">so I no longer care for lay life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Amanusso kathaṃvaṇṇo,</td>
+<td class="eng-col">  “What was that non-human like?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kiṃ te atthaṃ abhāsatha;</td>
+<td class="eng-col">What did he say to you,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañca sutvā jahāsi no,</td>
+<td class="eng-col">hearing which you would abandon</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">gehe amhe ca kevalī”.</td>
+<td class="eng-col">our house and all our people?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Upavutthassa me pubbe,</td>
+<td class="eng-col"> “Before entering this retreat,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yiṭṭhukāmassa me sato;</td>
+<td class="eng-col">I only liked to sacrifice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aggi pajjalito āsi,</td>
+<td class="eng-col">I kindled the sacred flame,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kusapattaparitthato.</td>
+<td class="eng-col">strewn about with kusa grass.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tato me brahmā pāturahu,</td>
+<td class="eng-col"> But then Brahmā appeared to me,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmalokā sanantano;</td>
+<td class="eng-col">the Eternal Youth from the Brahmā realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So me pañhaṃ viyākāsi,</td>
+<td class="eng-col">He answered my question,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">taṃ sutvā na gahe rame”.</td>
+<td class="eng-col">hearing which I no longer care for lay life.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Saddahāmi ahaṃ bhoto,</td>
+<td class="eng-col"> “I have faith, O Steward,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ tvaṃ govinda bhāsasi;</td>
+<td class="eng-col">in that of which you speak.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Amanussavaco sutvā,</td>
+<td class="eng-col">Having heard a non-human voice,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kathaṃ vattetha aññathā.</td>
+<td class="eng-col">what else could you do?</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te taṃ anuvattissāma,</td>
+<td class="eng-col"> We will follow your example,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">satthā govinda no bhavaṃ;</td>
+<td class="eng-col">Steward, be my Teacher!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Maṇi yathā veḷuriyo,</td>
+<td class="eng-col">Like a gem of beryl—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">akāco vimalo subho;</td>
+<td class="eng-col">flawless, immaculate, beautiful—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ suddhā carissāma,</td>
+<td class="eng-col">that’s how pure we shall live,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">govindassānusāsaneti.</td>
+<td class="eng-col">in the Steward’s dispensation.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sace bhavaṃ govindo agārasmā anagāriyaṃ pabbajissati, mayampi agārasmā anagāriyaṃ pabbajissāma.</td>
+<td class="eng-col"> If the Steward is going forth from the lay life to homelessness, we shall do so too. Your destiny shall be ours.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="19.6.5"></div> <div class="end-of-section" title="end of section [19.6.4 - Informing King Reṇu]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-0acde5c733" id="l24h-0acde5c733"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.5">§6.5</abbr> – Informing the Six Aristocrats</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.5. Chakhattiyaāmantanā</td>
+<td class="eng-col">6.5. Informing the Six Aristocrats</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena te cha khattiyā tenupasaṅkami; upasaṅkamitvā te cha khattiye etadavoca:</td>
+<td class="eng-col">   Then the Great Steward went to the six aristocrats and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“aññaṃ dāni bhavanto purohitaṃ pariyesantu, yo bhavantānaṃ rajje anusāsissati.</td>
+<td class="eng-col">“Sirs, please now find another high priest to manage the affairs of state for you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Icchāmahaṃ, bho, agārasmā anagāriyaṃ pabbajituṃ.</td>
+<td class="eng-col">I wish to go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā.</td>
+<td class="eng-col">As I understand what Brahmā says about the stench of decay, it’s not easy to quell while living at home.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth from the lay life to homelessness!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, te cha khattiyā ekamantaṃ apakkamma evaṃ samacintesuṃ:</td>
+<td class="eng-col">Then the six aristocrats withdrew to one side and thought up a plan:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ime kho brāhmaṇā nāma dhanaluddhā;</td>
+<td class="eng-col">“These brahmins are really greedy for wealth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yannūna mayaṃ mahāgovindaṃ brāhmaṇaṃ dhanena sikkheyyāmā”ti.</td>
+<td class="eng-col">Why don’t we try to persuade him with wealth?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mahāgovindaṃ brāhmaṇaṃ upasaṅkamitvā evamāhaṃsu:</td>
+<td class="eng-col">They returned to the Great Steward and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saṃvijjati kho, bho, imesu sattasu rajjesu pahūtaṃ sāpateyyaṃ, tato bhoto yāvatakena attho, tāvatakaṃ āharīyatan”ti.</td>
+<td class="eng-col">“In these seven kingdoms there is abundant wealth. We’ll get you as much as you want.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Alaṃ, bho, mamapidaṃ pahūtaṃ sāpateyyaṃ bhavantānaṃyeva vāhasā.</td>
+<td class="eng-col">“Enough, sirs. I already have abundant wealth, owing to my lords.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamahaṃ sabbaṃ pahāya agārasmā anagāriyaṃ pabbajissāmi.</td>
+<td class="eng-col">Giving up all that, I shall go forth.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, te cha khattiyā ekamantaṃ apakkamma evaṃ samacintesuṃ:</td>
+<td class="eng-col">Then the six aristocrats withdrew to one side and thought up a plan:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ime kho brāhmaṇā nāma itthiluddhā;</td>
+<td class="eng-col">“These brahmins are really greedy for women.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yannūna mayaṃ mahāgovindaṃ brāhmaṇaṃ itthīhi sikkheyyāmā”ti.</td>
+<td class="eng-col">Why don’t we try to persuade him with women?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te mahāgovindaṃ brāhmaṇaṃ upasaṅkamitvā evamāhaṃsu:</td>
+<td class="eng-col">They returned to the Great Steward and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saṃvijjanti kho, bho, imesu sattasu rajjesu pahūtā itthiyo, tato bhoto yāvatikāhi attho, tāvatikā ānīyatan”ti.</td>
+<td class="eng-col">“In these seven kingdoms there are many women. We’ll get you as many as you want.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Alaṃ, bho, mamapimā cattārīsā bhariyā sādisiyo.</td>
+<td class="eng-col">“Enough, sirs. I already have forty equal wives.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tāpāhaṃ sabbā pahāya agārasmā anagāriyaṃ pabbajissāmi.</td>
+<td class="eng-col">Giving up all them, I shall go forth.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbajissāmahaṃ, bho, agārasmā anagāriyanti”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sace bhavaṃ govindo agārasmā anagāriyaṃ pabbajissati, mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">   “If the Steward is going forth from the lay life to homelessness, we shall do so too. Your destiny shall be ours.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sace jahatha kāmāni,</td>
+<td class="eng-col"> “If you all give up sensual pleasures,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yattha satto puthujjano;</td>
+<td class="eng-col">to which ordinary people are attached,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ārambhavho daḷhā hotha,</td>
+<td class="eng-col">exert yourselves, being strong,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khantībalasamāhitā.</td>
+<td class="eng-col">and possessing the power of patience.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Esa maggo ujumaggo,</td>
+<td class="eng-col"> This path is the straight path,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">esa maggo anuttaro;</td>
+<td class="eng-col">this path is supreme.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saddhammo sabbhi rakkhito,</td>
+<td class="eng-col">Guarded by the good, the true teaching</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmalokūpapattiyā”ti.</td>
+<td class="eng-col">leads to rebirth in the Brahmā realm.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tena hi bhavaṃ govindo satta vassāni āgametu.</td>
+<td class="eng-col">  “Well then, sir, please wait for seven years.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sattannaṃ vassānaṃ accayena mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">When seven years have passed, we shall go forth with you.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aticiraṃ kho, bho, satta vassāni, nāhaṃ sakkomi, bhavante, satta vassāni āgametuṃ.</td>
+<td class="eng-col"> “Seven years is too long, sirs. I cannot wait that long.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho pana, bho, jānāti jīvitānaṃ.</td>
+<td class="eng-col">Who knows what will happen to the living?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gamanīyo samparāyo, mantāyaṃ boddhabbaṃ, kattabbaṃ kusalaṃ, caritabbaṃ brahmacariyaṃ, natthi jātassa amaraṇaṃ.</td>
+<td class="eng-col">We are heading to the next life. We must think about this and wake up! We must do what’s good and live the spiritual life, for no-one born can escape death.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi bhavaṃ govindo chabbassāni āgametu … pe …</td>
+<td class="eng-col">“Well then, sir, please wait for six years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pañca vassāni āgametu …</td>
+<td class="eng-col">five years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattāri vassāni āgametu …</td>
+<td class="eng-col">four years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tīṇi vassāni āgametu …</td>
+<td class="eng-col">three years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dve vassāni āgametu …</td>
+<td class="eng-col">two years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ vassaṃ āgametu, ekassa vassassa accayena mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">one year,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aticiraṃ kho, bho, ekaṃ vassaṃ, nāhaṃ sakkomi bhavante ekaṃ vassaṃ āgametuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho pana, bho, jānāti jīvitānaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gamanīyo samparāyo, mantāyaṃ boddhabbaṃ, kattabbaṃ kusalaṃ, caritabbaṃ brahmacariyaṃ, natthi jātassa amaraṇaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā,</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi bhavaṃ govindo satta māsāni āgametu, sattannaṃ māsānaṃ accayena mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">seven months,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tena hi bhavaṃ govindo cha māsāni āgametu … pe …</td>
+<td class="eng-col"> six months,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pañca māsāni āgametu …</td>
+<td class="eng-col">five months,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattāri māsāni āgametu …</td>
+<td class="eng-col">four months,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tīṇi māsāni āgametu …</td>
+<td class="eng-col">three months,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dve māsāni āgametu …</td>
+<td class="eng-col">two months,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ māsaṃ āgametu …</td>
+<td class="eng-col">one month,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">addhamāsaṃ āgametu, addhamāsassa accayena mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">or even a fortnight. When a fortnight has passed, we shall go forth. Your destiny shall be ours.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Aticiraṃ kho, bho, addhamāso, nāhaṃ sakkomi bhavante addhamāsaṃ āgametuṃ.</td>
+<td class="eng-col">   “A fortnight is too long, sirs. I cannot wait that long.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho pana, bho, jānāti jīvitānaṃ.</td>
+<td class="eng-col">Who knows what will happen to the living?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gamanīyo samparāyo, mantāyaṃ boddhabbaṃ, kattabbaṃ kusalaṃ, caritabbaṃ brahmacariyaṃ, natthi jātassa amaraṇaṃ.</td>
+<td class="eng-col">We are heading to the next life. We must think about this and wake up! We must do what’s good and live the spiritual life, for no-one born can escape death.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā,</td>
+<td class="eng-col">As I understand what Brahmā says about the stench of decay, it’s not easy to quell while living at home.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth from the lay life to homelessness.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi bhavaṃ govindo sattāhaṃ āgametu, yāva mayaṃ sake puttabhātaro rajjena anusāsissāma, sattāhassa accayena mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">“Well then, sir, please wait for a week, so that we can instruct our sons and brothers in kingship. When a week has passed, we shall go forth. Your destiny shall be ours.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na ciraṃ kho, bho, sattāhaṃ, āgamessāmahaṃ bhavante sattāhan”ti.</td>
+<td class="eng-col">“A week is not too long, sirs. I will wait that long.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="19.6.6"></div> <div class="end-of-section" title="end of section [19.6.5 - Informing the Six Aristocrats]"><small><i>end of section [19.6.5 - Informing the Six Aristocrats]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="l24h-9217fca79b" id="l24h-9217fca79b"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.6">§6.6</abbr> – Informing the Brahmins</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.6. Brāhmaṇamahāsālādīnaṃāmantanā</td>
+<td class="eng-col">6.6. Informing the Brahmins</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena te satta ca brāhmaṇamahāsālā satta ca nhātakasatāni tenupasaṅkami; upasaṅkamitvā te satta ca brāhmaṇamahāsāle satta ca nhātakasatāni etadavoca:</td>
+<td class="eng-col">   Then the Great Steward also went to the seven well-to-do brahmins and seven hundred bathed initiates and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“aññaṃ dāni bhavanto ācariyaṃ pariyesantu, yo bhavantānaṃ mante vācessati.</td>
+<td class="eng-col">“Sirs, please now find another teacher to teach you to recite the hymns.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Icchāmahaṃ, bho, agārasmā anagāriyaṃ pabbajituṃ.</td>
+<td class="eng-col">I wish to go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa. Te na sunimmadayā agāraṃ ajjhāvasatā,</td>
+<td class="eng-col">As I understand what Brahmā says about the stench of decay, it’s not easy to quell while living at home.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth from the lay life to homelessness.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Mā bhavaṃ govindo agārasmā anagāriyaṃ pabbaji.</td>
+<td class="eng-col">“Please don’t go forth from the lay life to homelessness!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajjā, bho, appesakkhā ca appalābhā ca;</td>
+<td class="eng-col">The life of one gone forth is of little influence or profit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmaññaṃ mahesakkhañca mahālābhañcā”ti.</td>
+<td class="eng-col">Whereas the life of a brahmin is of great influence and profit.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Mā bhavanto evaṃ avacuttha: ‘pabbajjā appesakkhā ca appalābhā ca, brahmaññaṃ mahesakkhañca mahālābhañcā’ti.</td>
+<td class="eng-col">“Please, sirs, don’t say that.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu kho, bho, aññatra mayā mahesakkhataro vā mahālābhataro vā.</td>
+<td class="eng-col">Who has greater influence and profit than myself?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahañhi, bho, etarahi rājāva raññaṃ brahmāva brāhmaṇānaṃ devatāva gahapatikānaṃ.</td>
+<td class="eng-col">For now I am like a king to kings, like Brahmā to brahmins, like a deity to householders.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamahaṃ sabbaṃ pahāya agārasmā anagāriyaṃ pabbajissāmi.</td>
+<td class="eng-col">Giving up all that, I shall go forth.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā.</td>
+<td class="eng-col">As I understand what Brahmā says about the stench of decay, it’s not easy to quell while living at home.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajissāmahaṃ, bho, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth from the lay life to homelessness.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sace bhavaṃ govindo agārasmā anagāriyaṃ pabbajissati, mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">“If the Steward is going forth from the lay life to homelessness, we shall do so too. Your destiny shall be ours.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="19.6.7" id="19.6.7"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.7">§6.7</abbr> – Informing the Wives</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.7. Bhariyānaṃāmantanā</td>
+<td class="eng-col">6.7. Informing the Wives</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo yena cattārīsā bhariyā sādisiyo tenupasaṅkami; upasaṅkamitvā cattārīsā bhariyā sādisiyo etadavoca:</td>
+<td class="eng-col">  Then the Great Steward went to his forty equal wives and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yā bhotīnaṃ icchati, sakāni vā ñātikulāni gacchatu aññaṃ vā bhattāraṃ pariyesatu.</td>
+<td class="eng-col">“Ladies, please do whatever you wish, whether returning to your own families, or finding another husband.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Icchāmahaṃ, bhotī, agārasmā anagāriyaṃ pabbajituṃ.</td>
+<td class="eng-col">I wish to go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathā kho pana me sutaṃ brahmuno āmagandhe bhāsamānassa, te na sunimmadayā agāraṃ ajjhāvasatā.</td>
+<td class="eng-col">As I understand what Brahmā says about the stench of decay, it’s not easy to quell while living at home.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajissāmahaṃ, bhotī, agārasmā anagāriyan”ti.</td>
+<td class="eng-col">I shall go forth from the lay life to homelessness.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tvaññeva no ñāti ñātikāmānaṃ, tvaṃ pana bhattā bhattukāmānaṃ.</td>
+<td class="eng-col">“You are the only family we want! You are the only husband we want!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sace bhavaṃ govindo agārasmā anagāriyaṃ pabbajissati, mayampi agārasmā anagāriyaṃ pabbajissāma, atha yā te gati, sā no gati bhavissatī”ti.</td>
+<td class="eng-col">If you are going forth from the lay life to homelessness, we shall do so too. Your destiny shall be ours.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="19.6.8" id="19.6.8"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="19.6.8">§6.8</abbr> – The Great Steward Goes Forth</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">6.8. Mahāgovindapabbajjā</td>
+<td class="eng-col">6.8. The Great Steward Goes Forth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bho, mahāgovindo brāhmaṇo tassa sattāhassa accayena kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbaji.</td>
+<td class="eng-col">   When a week had passed, the Great Steward shaved off his hair and beard, dressed in ocher robes, and went forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pabbajitaṃ pana mahāgovindaṃ brāhmaṇaṃ satta ca rājāno khattiyā muddhāvasittā satta ca brāhmaṇamahāsālā satta ca nhātakasatāni cattārīsā ca bhariyā sādisiyo anekāni ca khattiyasahassāni anekāni ca brāhmaṇasahassāni anekāni ca gahapatisahassāni anekehi ca itthāgārehi itthiyo kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā mahāgovindaṃ brāhmaṇaṃ agārasmā anagāriyaṃ pabbajitaṃ anupabbajiṃsu.</td>
+<td class="eng-col">And when he had gone forth, the seven anointed aristocrat kings, the seven brahmins with seven hundred initiates, the forty equal wives, and many thousands of aristocrats, brahmins, householders, and many harem women shaved off their hair and beards, dressed in ocher robes, and went forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tāya sudaṃ, bho, parisāya parivuto mahāgovindo brāhmaṇo gāmanigamarājadhānīsu cārikaṃ carati.</td>
+<td class="eng-col">Escorted by that assembly, the Great Steward wandered on tour among the villages, towns, and capital cities.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ kho pana, bho, tena samayena mahāgovindo brāhmaṇo gāmaṃ vā nigamaṃ vā upasaṅkamati, tattha rājāva hoti raññaṃ, brahmāva brāhmaṇānaṃ, devatāva gahapatikānaṃ.</td>
+<td class="eng-col">And at that time, whenever he arrived at a village or town, he was like a king to kings, like Brahmā to brahmins, like a deity to householders.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena manussā khipanti vā upakkhalanti vā.</td>
+<td class="eng-col">And whenever people sneezed or tripped over</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te evamāhaṃsu:</td>
+<td class="eng-col">they’d say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“namatthu mahāgovindassa brāhmaṇassa, namatthu satta purohitassā”ti.</td>
+<td class="eng-col">“Homage to the Great Steward! Homage to the high priest for the seven!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Mahāgovindo, bho, brāhmaṇo mettāsahagatena cetasā ekaṃ disaṃ pharitvā vihāsi, tathā dutiyaṃ, tathā tatiyaṃ, tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā vihāsi.</td>
+<td class="eng-col">  And the Great Steward meditated spreading a heart full of love to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, he spread a heart full of love to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karuṇāsahagatena cetasā … pe …</td>
+<td class="eng-col">He meditated spreading a heart full of compassion …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">muditāsahagatena cetasā … pe …</td>
+<td class="eng-col">rejoicing …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsahagatena cetasā … pe … abyāpajjena pharitvā vihāsi.</td>
+<td class="eng-col">equanimity to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, he spread a heart full of equanimity to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvakānañca brahmalokasahabyatāya maggaṃ desesi.</td>
+<td class="eng-col">And he taught his disciples the path to rebirth in the company of Brahmā.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye kho pana, bho, tena samayena mahāgovindassa brāhmaṇassa sāvakā sabbenasabbaṃ sāsanaṃ ājāniṃsu.</td>
+<td class="eng-col">   Those of his disciples who completely understood the Great Steward’s instructions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te kāyassa bhedā paraṃ maraṇā sugatiṃ brahmalokaṃ upapajjiṃsu.</td>
+<td class="eng-col">at the breaking up of the body, after death, were reborn in the Brahmā realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye na sabbenasabbaṃ sāsanaṃ ājāniṃsu, te kāyassa bhedā paraṃ maraṇā appekacce paranimmitavasavattīnaṃ devānaṃ sahabyataṃ upapajjiṃsu;</td>
+<td class="eng-col">Of those disciples who only partly understood the Great Steward’s instructions, some were reborn in the company of the Gods Who Control the Creations of Others,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appekacce nimmānaratīnaṃ devānaṃ sahabyataṃ upapajjiṃsu;</td>
+<td class="eng-col">while some were reborn in the company of the Gods Who Love to Create,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appekacce tusitānaṃ devānaṃ sahabyataṃ upapajjiṃsu;</td>
+<td class="eng-col">or the Joyful Gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appekacce yāmānaṃ devānaṃ sahabyataṃ upapajjiṃsu;</td>
+<td class="eng-col">or the Gods of Yama,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appekacce tāvatiṃsānaṃ devānaṃ sahabyataṃ upapajjiṃsu;</td>
+<td class="eng-col">or the Gods of the Thirty-Three,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">appekacce cātumahārājikānaṃ devānaṃ sahabyataṃ upapajjiṃsu;</td>
+<td class="eng-col">or the Gods of the Four Great Kings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye sabbanihīnaṃ kāyaṃ paripūresuṃ te gandhabbakāyaṃ paripūresuṃ.</td>
+<td class="eng-col">And at the very least they swelled the hosts of the fairies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, bho, sabbesaṃyeva tesaṃ kulaputtānaṃ amoghā pabbajjā ahosi avañjhā saphalā saudrayā’ti.</td>
+<td class="eng-col">And so the going forth of all those respectable people was not in vain, was not wasted, but was fruitful and fertile.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sarati taṃ bhagavā”ti?</td>
+<td class="eng-col">Do you remember this, Blessed One?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sarāmahaṃ, pañcasikha.</td>
+<td class="eng-col">  “I remember, Pañcasikha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ tena samayena mahāgovindo brāhmaṇo ahosiṃ.</td>
+<td class="eng-col">I myself was the brahmin Great Steward at that time.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ tesaṃ sāvakānaṃ brahmalokasahabyatāya maggaṃ desesiṃ.</td>
+<td class="eng-col">And I taught those disciples the path to rebirth in the company of Brahmā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kho pana me, pañcasikha, brahmacariyaṃ na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattati, yāvadeva brahmalokūpapattiyā.</td>
+<td class="eng-col">But that spiritual path of mine doesn’t lead to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana. It only leads as far as rebirth in the Brahmā realm.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ kho pana me, pañcasikha, brahmacariyaṃ ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati.</td>
+<td class="eng-col"> But this spiritual path does lead to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamañca taṃ, pañcasikha, brahmacariyaṃ ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati?</td>
+<td class="eng-col">And what is the spiritual path that leads to nirvana?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayameva ariyo aṭṭhaṅgiko maggo.</td>
+<td class="eng-col">It is simply this noble eightfold path, that is:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathidaṃ—sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi.</td>
+<td class="eng-col">right view, right thought, right speech, right action, right livelihood, right effort, right remembering, and right undistractible-lucidity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho taṃ, pañcasikha, brahmacariyaṃ ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati.</td>
+<td class="eng-col">This is the spiritual path that leads to disillusionment, dispassion, cessation, peace, insight, awakening, and nirvana.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye kho pana me, pañcasikha, sāvakā sabbenasabbaṃ sāsanaṃ ājānanti, te āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharanti;</td>
+<td class="eng-col">   Those of my disciples who completely understand my instructions realize the undefiled freedom of heart and freedom by wisdom in this very life. And they live having realized it with their own insight due to the ending of defilements.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye na sabbenasabbaṃ sāsanaṃ ājānanti, te pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātikā honti tattha parinibbāyino anāvattidhammā tasmā lokā.</td>
+<td class="eng-col">Of those disciples who only partly understand my instructions, some, with the ending of the five lower fetters, become reborn spontaneously. They are nirvana'd there, and are not liable to return from that world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye na sabbenasabbaṃ sāsanaṃ ājānanti, appekacce tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmino honti sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karissanti.</td>
+<td class="eng-col">Some, with the ending of three fetters, and the weakening of greed, hate, and delusion, become once-returners. They come back to this world once only, then make an end of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye na sabbenasabbaṃ sāsanaṃ ājānanti, appekacce tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā honti avinipātadhammā niyatā sambodhiparāyaṇā.</td>
+<td class="eng-col">And some, with the ending of three fetters, become stream-enterers, not liable to be reborn in the underworld, bound for awakening.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iti kho, pañcasikha, sabbesaṃyeva imesaṃ kulaputtānaṃ amoghā pabbajjā avañjhā saphalā saudrayā”ti.</td>
+<td class="eng-col">And so the going forth of all those respectable people was not in vain, was not wasted, but was fruitful and fertile.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Attamano pañcasikho gandhabbaputto bhagavato bhāsitaṃ abhinanditvā anumoditvā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā tatthevantaradhāyīti.</td>
+<td class="eng-col">Delighted, the fairy Pañcasikha approved and agreed with what the Buddha said. He bowed and respectfully circled the Buddha, keeping him on his right, before vanishing right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [19 -  DN 19 Mahā-govinda: The Great Steward]
+end of section [19.6 - The Story of the Great Steward]
+end of section [19.6.8 - The Great Steward Goes Forth]"><small><i>end of section [19 -  DN 19 Mahā-govinda: The Great Steward]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

@@ -1,0 +1,2580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#26" title="26 – DN 26 Cakkavatti: The Wheel-Turning Monarch">26 Cakkavatti</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.1" title="26.1 -  Taking Refuge in Oneself">26.1 -  Taking Refuge in Oneself</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#26.2" title="26.2 -  King Daḷhanemi">26.2 -  King Daḷhanemi</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.2.1" title="26.2.1 - The Noble Duties of a Wheel-Turning Monarch">26.2.1 - The Noble Duties of a Wheel-Turning Monar…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.2.2" title="26.2.2 – The Wheel-Treasure Appears">26.2.2 – The Wheel-Treasure Appears</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.3" title="26.3 -  On Subsequent Wheel-Turning Monarchs">26.3 -  On Subsequent Wheel-Turning Monarchs</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.4" title="26.4 -  On the Period of Decline">26.4 -  On the Period of Decline</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.5" title="26.5 -  When People Live for Ten Years">26.5 -  When People Live for Ten Years</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.6" title="26.6 -  The Period of Growth">26.6 -  The Period of Growth</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.7" title="26.7 -  The Time of King Saṅkha">26.7 -  The Time of King Saṅkha</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.8" title="26.8 -  The Arising of the Buddha Metteyya">26.8 -  The Arising of the Buddha Metteyya</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#26.9" title="26.9 -  On Long Life and Beauty for Mendicants">26.9 -  On Long Life and Beauty for Mendicants</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="26" id="26"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 26 Cakkavatti: The Wheel-Turning Monarch</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-dbed367a32"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.1">26.1 - Taking Refuge in Oneself</a></li><li class="l24-toc-li" data-l24-node-id="n-e68695efd9"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#26.2">26.2 - King Daḷhanemi</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-39f62cdd54"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.2.1">26.2.1 - The Noble Duties of a Wheel-Turning Monarch</a></li><li class="l24-toc-li" data-l24-node-id="n-1e0c3ef4c9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.2.2">26.2.2 – The Wheel-Treasure Appears</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-9a707db959"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-cab6bdc23e">26.3 - On Subsequent Wheel-Turning Monarchs</a></li><li class="l24-toc-li" data-l24-node-id="n-40fd22cf55"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.4">26.4 - On the Period of Decline</a></li><li class="l24-toc-li" data-l24-node-id="n-75966d5f11"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-a318ac84f0">26.5 - When People Live for Ten Years</a></li><li class="l24-toc-li" data-l24-node-id="n-4dcc31c784"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-8d6f09f436">26.6 - The Period of Growth</a></li><li class="l24-toc-li" data-l24-node-id="n-6a2b3d7e22"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-25afbae391">26.7 - The Time of King Saṅkha</a></li><li class="l24-toc-li" data-l24-node-id="n-e23efa3c98"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.8">26.8 - The Arising of the Buddha Metteyya</a></li><li class="l24-toc-li" data-l24-node-id="n-9e551f0b16"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.9">26.9 - On Long Life and Beauty for Mendicants</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHYujNriTnQ8YvDCBn8Mw_08WBWvwpaXiObNfqDxv1PejgS3plcAydBYWm-W7kUd6lzy3b0FwpQZki4po0NW3ObrFLloN1l3npzsuCbRtFNGcSX0eADCRyMW8qEzSdOnFlErFKGH5aXUy65WxhiQOPsem4lgNEeTXd7MFJkKyIPUZG7t4wsShMqEn_AQQ/s320/_55469dab-4588-4858-9ed2-37fe2960bd5a.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 26</td>
+<td class="eng-col">Long Discourses 26</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="26.1" id="26.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.1 – Taking Refuge in Oneself</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Cakkavattisutta</td>
+<td class="eng-col">The Wheel-Turning Monarch</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">1. Attadīpasaraṇatā</td>
+<td class="eng-col">1. Taking Refuge in Oneself</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā magadhesu viharati mātulāyaṃ.</td>
+<td class="eng-col">At one time the Buddha was staying in the land of the Magadhans at Mātulā.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tatra kho bhagavā bhikkhū āmantesi:</td>
+<td class="eng-col">There the Buddha addressed the mendicants:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhikkhavo”ti.</td>
+<td class="eng-col">“Mendicants!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhaddante”ti te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Venerable sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Attadīpā, bhikkhave, viharatha attasaraṇā anaññasaraṇā, dhammadīpā dhammasaraṇā anaññasaraṇā.</td>
+<td class="eng-col"> “Mendicants, be your own island, your own refuge, with no other refuge. Let the teaching be your island and your refuge, with no other refuge.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathañca pana, bhikkhave, bhikkhu attadīpo viharati attasaraṇo anaññasaraṇo, dhammadīpo dhammasaraṇo anaññasaraṇo?</td>
+<td class="eng-col">And how does a mendicant do this?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">They meditate observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāsu vedanānupassī … pe …</td>
+<td class="eng-col">They meditate observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte cittānupassī … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, bhikkhave, bhikkhu attadīpo viharati attasaraṇo anaññasaraṇo, dhammadīpo dhammasaraṇo anaññasaraṇo.</td>
+<td class="eng-col">That’s how a mendicant is their own island, their own refuge, with no other refuge. That’s how they let the teaching be their island and their refuge, with no other refuge.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Gocare, bhikkhave, caratha sake pettike visaye.</td>
+<td class="eng-col"> You should roam inside your own territory, the domain of your fathers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gocare, bhikkhave, carataṃ sake pettike visaye na lacchati māro otāraṃ, na lacchati māro ārammaṇaṃ.</td>
+<td class="eng-col">If you roam inside your own territory, the domain of your fathers, Māra won’t catch you or get hold of you.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kusalānaṃ, bhikkhave, dhammānaṃ samādānahetu evamidaṃ puññaṃ pavaḍḍhati.</td>
+<td class="eng-col">It is due to undertaking skillful qualities that this merit grows.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="26.2" id="26.2"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">26.2 – King Daḷhanemi</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-611e8e9599"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.2.1">26.2.1 - The Noble Duties of a Wheel-Turning Monarch</a></li><li class="l24-toc-li" data-l24-node-id="n-11f38ab040"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#26.2.2">26.2.2 – The Wheel-Treasure Appears</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Daḷhanemicakkavattirājā</td>
+<td class="eng-col">2. King Daḷhanemi</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhūtapubbaṃ, bhikkhave, rājā daḷhanemi nāma ahosi cakkavattī dhammiko dhammarājā cāturanto vijitāvī janapadatthāvariyappatto sattaratanasamannāgato.</td>
+<td class="eng-col">   Once upon a time, mendicants, there was a king named Daḷhanemi who was a wheel-turning monarch, a just and principled king. His dominion extended to all four sides, he achieved stability in the country, and he possessed the seven treasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassimāni satta ratanāni ahesuṃ seyyathidaṃ—</td>
+<td class="eng-col">He had the following seven treasures:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkaratanaṃ hatthiratanaṃ assaratanaṃ maṇiratanaṃ itthiratanaṃ gahapatiratanaṃ pariṇāyakaratanameva sattamaṃ.</td>
+<td class="eng-col">the wheel, the elephant, the horse, the jewel, the woman, the treasurer, and the counselor as the seventh treasure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parosahassaṃ kho panassa puttā ahesuṃ sūrā vīraṅgarūpā parasenappamaddanā.</td>
+<td class="eng-col">He had over a thousand sons who were valiant and heroic, crushing the armies of his enemies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ pathaviṃ sāgarapariyantaṃ adaṇḍena asatthena dhammena abhivijiya ajjhāvasi.</td>
+<td class="eng-col">After conquering this land girt by sea, he reigned by principle, without rod or sword.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā daḷhanemi bahunnaṃ vassānaṃ bahunnaṃ vassasatānaṃ bahunnaṃ vassasahassānaṃ accayena aññataraṃ purisaṃ āmantesi:</td>
+<td class="eng-col">   Then, after many years, many hundred years, many thousand years had passed, King Daḷhanemi addressed one of his men:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yadā tvaṃ, ambho purisa, passeyyāsi dibbaṃ cakkaratanaṃ osakkitaṃ ṭhānā cutaṃ, atha me āroceyyāsī’ti.</td>
+<td class="eng-col">‘My good man, when you see that the heavenly wheel-treasure has receded back from its place, please tell me.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, devā’ti kho, bhikkhave, so puriso rañño daḷhanemissa paccassosi.</td>
+<td class="eng-col">‘Yes, Your Majesty,’ replied that man.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho, bhikkhave, so puriso bahunnaṃ vassānaṃ bahunnaṃ vassasatānaṃ bahunnaṃ vassasahassānaṃ accayena dibbaṃ cakkaratanaṃ osakkitaṃ ṭhānā cutaṃ, disvāna yena rājā daḷhanemi tenupasaṅkami; upasaṅkamitvā rājānaṃ daḷhanemiṃ etadavoca:</td>
+<td class="eng-col">After many thousand years had passed, that man saw that the heavenly wheel-treasure had receded back from its place. So he went to King Daḷhanemi and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yagghe, deva, jāneyyāsi, dibbaṃ te cakkaratanaṃ osakkitaṃ ṭhānā cutan’ti.</td>
+<td class="eng-col">‘Please sire, you should know that your heavenly wheel-treasure has receded back from its place.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā daḷhanemi jeṭṭhaputtaṃ kumāraṃ āmantāpetvā etadavoca:</td>
+<td class="eng-col">So the king summoned the crown prince and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘dibbaṃ kira me, tāta kumāra, cakkaratanaṃ osakkitaṃ ṭhānā cutaṃ.</td>
+<td class="eng-col">‘Dear prince, my heavenly wheel-treasure has receded back from its place.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutaṃ kho pana metaṃ—</td>
+<td class="eng-col">I’ve heard that</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yassa rañño cakkavattissa dibbaṃ cakkaratanaṃ osakkati ṭhānā cavati, na dāni tena raññā ciraṃ jīvitabbaṃ hotīti.</td>
+<td class="eng-col">when this happens to a wheel-turning monarch, he does not have long to live.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhuttā kho pana me mānusakā kāmā, samayo dāni me dibbe kāme pariyesituṃ.</td>
+<td class="eng-col">I have enjoyed human pleasures. Now it is time for me to seek heavenly pleasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ehi tvaṃ, tāta kumāra, imaṃ samuddapariyantaṃ pathaviṃ paṭipajja.</td>
+<td class="eng-col">Come, dear prince, rule this land surrounded by ocean!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahaṃ pana kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajissāmī’ti.</td>
+<td class="eng-col">I shall shave off my hair and beard, dress in ocher robes, and go forth from the lay life to homelessness.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā daḷhanemi jeṭṭhaputtaṃ kumāraṃ sādhukaṃ rajje samanusāsitvā kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbaji.</td>
+<td class="eng-col"> And so, after carefully instructing the crown prince in kingship, King Daḷhanemi shaved off his hair and beard, dressed in ocher robes, and went forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sattāhapabbajite kho pana, bhikkhave, rājisimhi dibbaṃ cakkaratanaṃ antaradhāyi.</td>
+<td class="eng-col">Seven days later the heavenly wheel-treasure vanished.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, aññataro puriso yena rājā khattiyo muddhābhisitto tenupasaṅkami; upasaṅkamitvā rājānaṃ khattiyaṃ muddhābhisittaṃ etadavoca:</td>
+<td class="eng-col">  Then a certain man approached the newly anointed aristocrat king and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yagghe, deva, jāneyyāsi, dibbaṃ cakkaratanaṃ antarahitan’ti.</td>
+<td class="eng-col">‘Please sire, you should know that the heavenly wheel-treasure has vanished.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā khattiyo muddhābhisitto dibbe cakkaratane antarahite anattamano ahosi, anattamanatañca paṭisaṃvedesi.</td>
+<td class="eng-col">At that the king was unhappy and experienced unhappiness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So yena rājisi tenupasaṅkami; upasaṅkamitvā rājisiṃ etadavoca:</td>
+<td class="eng-col">He went to the royal sage and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yagghe, deva, jāneyyāsi, dibbaṃ cakkaratanaṃ antarahitan’ti.</td>
+<td class="eng-col">‘Please sire, you should know that the heavenly wheel-treasure has vanished.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, rājisi rājānaṃ khattiyaṃ muddhābhisittaṃ etadavoca:</td>
+<td class="eng-col">When he said this, the royal sage said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mā kho tvaṃ, tāta, dibbe cakkaratane antarahite anattamano ahosi, mā anattamanatañca paṭisaṃvedesi, na hi te, tāta, dibbaṃ cakkaratanaṃ pettikaṃ dāyajjaṃ.</td>
+<td class="eng-col">‘Don’t be unhappy at the vanishing of the wheel-treasure. My dear, the wheel-treasure is not inherited from your father.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iṅgha tvaṃ, tāta, ariye cakkavattivatte vattāhi.</td>
+<td class="eng-col">Come now, my dear, implement the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ṭhānaṃ kho panetaṃ vijjati, yaṃ te ariye cakkavattivatte vattamānassa tadahuposathe pannarase sīsaṃnhātassa uposathikassa uparipāsādavaragatassa dibbaṃ cakkaratanaṃ pātubhavissati sahassāraṃ sanemikaṃ sanābhikaṃ sabbākāraparipūran’ti.</td>
+<td class="eng-col">If you do so, it’s possible that—on a fifteenth day sabbath, having bathed your head and gone upstairs in the stilt longhouse to observe the sabbath—the heavenly wheel-treasure will appear to you, with a thousand spokes, with rim and hub, complete in every detail.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="26.2.1" id="26.2.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="26.2.1">§2.1</abbr> – The Noble Duties of a Wheel-Turning Monarch</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">2.1. Cakkavattiariyavatta</td>
+<td class="eng-col">2.1. The Noble Duties of a Wheel-Turning Monarch</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Katamaṃ pana taṃ, deva, ariyaṃ cakkavattivattan’ti?</td>
+<td class="eng-col">   ‘But sire, what are the noble duties of a wheel-turning monarch?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Tena hi tvaṃ, tāta, dhammaṃyeva nissāya dhammaṃ sakkaronto dhammaṃ garuṃ karonto dhammaṃ mānento dhammaṃ pūjento dhammaṃ apacāyamāno dhammaddhajo dhammaketu dhammādhipateyyo dhammikaṃ rakkhāvaraṇaguttiṃ saṃvidahassu antojanasmiṃ balakāyasmiṃ khattiyesu anuyantesu brāhmaṇagahapatikesu negamajānapadesu samaṇabrāhmaṇesu migapakkhīsu.</td>
+<td class="eng-col">‘Well then, my dear, relying only on principle—honoring, respecting, and venerating principle, having principle as your flag, banner, and authority—provide just protection and security for your court, troops, aristocrats, vassals, brahmins and householders, people of town and country, ascetics and brahmins, beasts and birds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mā ca te, tāta, vijite adhammakāro pavattittha.</td>
+<td class="eng-col">Do not let injustice prevail in the realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye ca te, tāta, vijite adhanā assu, tesañca dhanamanuppadeyyāsi.</td>
+<td class="eng-col">Pay money to the penniless in the realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye ca te, tāta, vijite samaṇabrāhmaṇā madappamādā paṭiviratā khantisoracce niviṭṭhā ekamattānaṃ damenti, ekamattānaṃ samenti, ekamattānaṃ parinibbāpenti, te kālena kālaṃ upasaṅkamitvā paripuccheyyāsi pariggaṇheyyāsi:</td>
+<td class="eng-col">And there are ascetics and brahmins in the realm who avoid intoxication and negligence, are settled in patience and gentleness, and who tame, calm, and extinguish themselves. From time to time you should go up to them and ask:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ, bhante, kusalaṃ, kiṃ akusalaṃ, kiṃ sāvajjaṃ, kiṃ anavajjaṃ, kiṃ sevitabbaṃ, kiṃ na sevitabbaṃ, kiṃ me karīyamānaṃ dīgharattaṃ ahitāya dukkhāya assa, kiṃ vā pana me karīyamānaṃ dīgharattaṃ hitāya sukhāya assā”ti?</td>
+<td class="eng-col">“Sirs, what is skillful? What is unskillful? What is blameworthy? What is blameless? What should be cultivated? What should not be cultivated? Doing what leads to my lasting harm and suffering? Doing what leads to my lasting welfare and happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ sutvā yaṃ akusalaṃ taṃ abhinivajjeyyāsi, yaṃ kusalaṃ taṃ samādāya vatteyyāsi.</td>
+<td class="eng-col">Having heard them, you should reject what is unskillful and undertake and follow what is skillful.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho, tāta, taṃ ariyaṃ cakkavattivattan’ti.</td>
+<td class="eng-col">These are the noble duties of a wheel-turning monarch.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="26.2.2" id="26.2.2"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="26.2.2">§2.2</abbr> – The Wheel-Treasure Appears</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">2.2. Cakkaratanapātubhāva</td>
+<td class="eng-col">2.2. The Wheel-Treasure Appears</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, devā’ti kho, bhikkhave, rājā khattiyo muddhābhisitto rājisissa paṭissutvā ariye cakkavattivatte vatti.</td>
+<td class="eng-col">  ‘Yes, Your Majesty,’ replied the new king to the royal sage. And he implemented the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa ariye cakkavattivatte vattamānassa tadahuposathe pannarase sīsaṃnhātassa uposathikassa uparipāsādavaragatassa</td>
+<td class="eng-col">While he was implementing them, on a fifteenth day sabbath, he had bathed his head and gone upstairs in the stilt longhouse to observe the sabbath.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dibbaṃ cakkaratanaṃ pāturahosi sahassāraṃ sanemikaṃ sanābhikaṃ sabbākāraparipūraṃ.</td>
+<td class="eng-col">And the heavenly wheel-treasure appeared to him, with a thousand spokes, with rim and hub, complete in every detail.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna rañño khattiyassa muddhābhisittassa etadahosi:</td>
+<td class="eng-col">Seeing this, the king thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sutaṃ kho pana metaṃ—yassa rañño khattiyassa muddhābhisittassa tadahuposathe pannarase sīsaṃnhātassa uposathikassa uparipāsādavaragatassa dibbaṃ cakkaratanaṃ pātubhavati sahassāraṃ sanemikaṃ sanābhikaṃ sabbākāraparipūraṃ, so hoti rājā cakkavattīti.</td>
+<td class="eng-col">‘I have heard that when the heavenly wheel-treasure appears to a king in this way, he becomes a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Assaṃ nu kho ahaṃ rājā cakkavattī’ti.</td>
+<td class="eng-col">Am I then a wheel-turning monarch?’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā khattiyo muddhābhisitto uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā vāmena hatthena bhiṅkāraṃ gahetvā dakkhiṇena hatthena cakkaratanaṃ abbhukkiri:</td>
+<td class="eng-col">  Then the anointed king, rising from his seat and arranging his robe over one shoulder, took a ceremonial vase in his left hand and besprinkled the wheel-treasure with his right hand, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pavattatu bhavaṃ cakkaratanaṃ, abhivijinātu bhavaṃ cakkaratanan’ti.</td>
+<td class="eng-col">‘Roll forth, O wheel-treasure! Triumph, O wheel-treasure!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho taṃ, bhikkhave, cakkaratanaṃ puratthimaṃ disaṃ pavatti, anvadeva rājā cakkavattī saddhiṃ caturaṅginiyā senāya. Yasmiṃ kho pana, bhikkhave, padese cakkaratanaṃ patiṭṭhāsi, tattha rājā cakkavattī vāsaṃ upagacchi saddhiṃ caturaṅginiyā senāya.</td>
+<td class="eng-col"> Then the wheel-treasure rolled towards the east. And the king followed it together with his army of four divisions. In whatever place the wheel-treasure stood still, there the king came to stay together with his army.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, bhikkhave, puratthimāya disāya paṭirājāno, te rājānaṃ cakkavattiṃ upasaṅkamitvā evamāhaṃsu:</td>
+<td class="eng-col">And any opposing rulers of the eastern quarter came to the wheel-turning monarch and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi kho, mahārāja, svāgataṃ te mahārāja, sakaṃ te, mahārāja, anusāsa, mahārājā’ti.</td>
+<td class="eng-col">‘Come, great king! Welcome, great king! We are yours, great king, instruct us.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā cakkavattī evamāha:</td>
+<td class="eng-col">The wheel-turning monarch said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāṇo na hantabbo, adinnaṃ nādātabbaṃ, kāmesumicchā na caritabbā, musā na bhāsitabbā, majjaṃ na pātabbaṃ, yathābhuttañca bhuñjathā’ti.</td>
+<td class="eng-col">‘Do not kill living creatures. Do not steal. Do not commit sexual misconduct. Do not lie. Do not drink alcohol. Maintain the current level of taxation.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, bhikkhave, puratthimāya disāya paṭirājāno, te rañño cakkavattissa anuyantā ahesuṃ.</td>
+<td class="eng-col">And so the opposing rulers of the eastern quarter became his vassals.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho taṃ, bhikkhave, cakkaratanaṃ puratthimaṃ samuddaṃ ajjhogāhetvā paccuttaritvā dakkhiṇaṃ disaṃ pavatti … pe …</td>
+<td class="eng-col">   Then the wheel-treasure, having plunged into the eastern ocean and emerged again, rolled towards the south. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dakkhiṇaṃ samuddaṃ ajjhogāhetvā paccuttaritvā pacchimaṃ disaṃ pavatti, anvadeva rājā cakkavattī saddhiṃ caturaṅginiyā senāya.</td>
+<td class="eng-col">Having plunged into the southern ocean and emerged again, it rolled towards the west. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ kho pana, bhikkhave, padese cakkaratanaṃ patiṭṭhāsi, tattha rājā cakkavattī vāsaṃ upagacchi saddhiṃ caturaṅginiyā senāya.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, bhikkhave, pacchimāya disāya paṭirājāno, te rājānaṃ cakkavattiṃ upasaṅkamitvā evamāhaṃsu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi kho, mahārāja, svāgataṃ te, mahārāja, sakaṃ te, mahārāja, anusāsa, mahārājā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā cakkavattī evamāha:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāṇo na hantabbo, adinnaṃ nādātabbaṃ, kāmesumicchā na caritabbā, musā na bhāsitabbā, majjaṃ na pātabbaṃ, yathābhuttañca bhuñjathā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, bhikkhave, pacchimāya disāya paṭirājāno, te rañño cakkavattissa anuyantā ahesuṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho taṃ, bhikkhave, cakkaratanaṃ pacchimaṃ samuddaṃ ajjhogāhetvā paccuttaritvā uttaraṃ disaṃ pavatti, anvadeva rājā cakkavattī saddhiṃ caturaṅginiyā senāya.</td>
+<td class="eng-col"> Having plunged into the western ocean and emerged again, it rolled towards the north, followed by the king together with his army of four divisions.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yasmiṃ kho pana, bhikkhave, padese cakkaratanaṃ patiṭṭhāsi, tattha rājā cakkavattī vāsaṃ upagacchi saddhiṃ caturaṅginiyā senāya.</td>
+<td class="eng-col">In whatever place the wheel-treasure stood still, there the king came to stay together with his army.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, bhikkhave, uttarāya disāya paṭirājāno, te rājānaṃ cakkavattiṃ upasaṅkamitvā evamāhaṃsu:</td>
+<td class="eng-col">And any opposing rulers of the northern quarter came to the wheel-turning monarch and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ehi kho, mahārāja, svāgataṃ te, mahārāja, sakaṃ te, mahārāja, anusāsa, mahārājā’ti.</td>
+<td class="eng-col">‘Come, great king! Welcome, great king! We are yours, great king, instruct us.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājā cakkavattī evamāha:</td>
+<td class="eng-col">The wheel-turning monarch said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘pāṇo na hantabbo, adinnaṃ nādātabbaṃ, kāmesumicchā na caritabbā, musā na bhāsitabbā, majjaṃ na pātabbaṃ, yathābhuttañca bhuñjathā’ti.</td>
+<td class="eng-col">‘Do not kill living creatures. Do not steal. Do not commit sexual misconduct. Do not lie. Do not drink alcohol. Maintain the current level of taxation.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye kho pana, bhikkhave, uttarāya disāya paṭirājāno, te rañño cakkavattissa anuyantā ahesuṃ.</td>
+<td class="eng-col">And so the rulers of the northern quarter became his vassals.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho taṃ, bhikkhave, cakkaratanaṃ samuddapariyantaṃ pathaviṃ abhivijinitvā tameva rājadhāniṃ paccāgantvā rañño cakkavattissa antepuradvāre atthakaraṇapamukhe akkhāhataṃ maññe aṭṭhāsi rañño cakkavattissa antepuraṃ upasobhayamānaṃ.</td>
+<td class="eng-col"> And then the wheel-treasure, having triumphed over this land surrounded by ocean, returned to the royal capital. There it stood still by the gate to the royal compound at the High Court as if fixed to an axle, illuminating the royal compound.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="26.3"></div> <div class="end-of-section" title="end of section [26.2 -  King Daḷhanemi]
+end of section [26.2.2 – The Wheel-Treasure Appears]"><small><i>end of section [26.2 -  King Daḷhanemi]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-cab6bdc23e" id="l24h-cab6bdc23e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.3 – On Subsequent Wheel-Turning Monarchs</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Dutiyādicakkavattikathā</td>
+<td class="eng-col">3. On Subsequent Wheel-Turning Monarchs</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyopi kho, bhikkhave, rājā cakkavattī … pe …</td>
+<td class="eng-col">   And for a second time,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatiyopi kho, bhikkhave, rājā cakkavattī …</td>
+<td class="eng-col">and a third,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">catutthopi kho, bhikkhave, rājā cakkavattī …</td>
+<td class="eng-col">a fourth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pañcamopi kho, bhikkhave, rājā cakkavattī …</td>
+<td class="eng-col">a fifth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">chaṭṭhopi kho, bhikkhave, rājā cakkavattī …</td>
+<td class="eng-col">a sixth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sattamopi kho, bhikkhave, rājā cakkavattī bahunnaṃ vassānaṃ bahunnaṃ vassasatānaṃ bahunnaṃ vassasahassānaṃ accayena aññataraṃ purisaṃ āmantesi:</td>
+<td class="eng-col">and a seventh time, a wheel-turning monarch was established in exactly the same way. And after many years the seventh wheel-turning monarch went forth, handing the realm over to the crown prince.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yadā tvaṃ, ambho purisa, passeyyāsi dibbaṃ cakkaratanaṃ osakkitaṃ ṭhānā cutaṃ, atha me āroceyyāsī’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, devā’ti kho, bhikkhave, so puriso rañño cakkavattissa paccassosi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho, bhikkhave, so puriso bahunnaṃ vassānaṃ bahunnaṃ vassasatānaṃ bahunnaṃ vassasahassānaṃ accayena dibbaṃ cakkaratanaṃ osakkitaṃ ṭhānā cutaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna yena rājā cakkavattī tenupasaṅkami; upasaṅkamitvā rājānaṃ cakkavattiṃ etadavoca:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yagghe, deva, jāneyyāsi, dibbaṃ te cakkaratanaṃ osakkitaṃ ṭhānā cutan’ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā cakkavattī jeṭṭhaputtaṃ kumāraṃ sādhukaṃ rajje samanusāsitvā kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbaji.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sattāhapabbajite kho pana, bhikkhave, rājisimhi dibbaṃ cakkaratanaṃ antaradhāyi.</td>
+<td class="eng-col">Seven days later the heavenly wheel-treasure vanished.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, aññataro puriso yena rājā khattiyo muddhābhisitto tenupasaṅkami; upasaṅkamitvā rājānaṃ khattiyaṃ muddhābhisittaṃ etadavoca:</td>
+<td class="eng-col">  Then a certain man approached the newly anointed aristocrat king and said:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yagghe, deva, jāneyyāsi, dibbaṃ cakkaratanaṃ antarahitan’ti?</td>
+<td class="eng-col">‘Please sire, you should know that the heavenly wheel-treasure has vanished.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā khattiyo muddhābhisitto dibbe cakkaratane antarahite anattamano ahosi. Anattamanatañca paṭisaṃvedesi;</td>
+<td class="eng-col">At that the king was unhappy and experienced unhappiness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">no ca kho rājisiṃ upasaṅkamitvā ariyaṃ cakkavattivattaṃ pucchi.</td>
+<td class="eng-col">But he didn’t go to the royal sage and ask about the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So samateneva sudaṃ janapadaṃ pasāsati.</td>
+<td class="eng-col">He just governed the country according to his own ideas.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa samatena janapadaṃ pasāsato pubbenāparaṃ janapadā na pabbanti, yathā taṃ pubbakānaṃ rājūnaṃ ariye cakkavattivatte vattamānānaṃ.</td>
+<td class="eng-col">So governed, the nations did not prosper like before, as they had when former kings implemented the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, amaccā pārisajjā gaṇakamahāmattā anīkaṭṭhā dovārikā mantassājīvino sannipatitvā rājānaṃ khattiyaṃ muddhābhisittaṃ etadavocuṃ:</td>
+<td class="eng-col">  Then the ministers and counselors, the treasury officials, military officers, guardsmen, and advisers gathered and said to the king:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na kho te, deva, samatena sudaṃ janapadaṃ pasāsato pubbenāparaṃ janapadā pabbanti, yathā taṃ pubbakānaṃ rājūnaṃ ariye cakkavattivatte vattamānānaṃ.</td>
+<td class="eng-col">‘Sire, when governed according to your own ideas, the nations do not prosper like before, as they did when former kings implemented the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃvijjanti kho te, deva, vijite amaccā pārisajjā gaṇakamahāmattā anīkaṭṭhā dovārikā mantassājīvino mayañceva aññe ca ye mayaṃ ariyaṃ cakkavattivattaṃ dhārema.</td>
+<td class="eng-col">In your realm are found ministers and counselors, treasury officials, military officers, guardsmen, and advisers—both ourselves and others—who remember the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Iṅgha tvaṃ, deva, amhe ariyaṃ cakkavattivattaṃ puccha.</td>
+<td class="eng-col">Please, Your Majesty, ask us about the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te mayaṃ ariyaṃ cakkavattivattaṃ puṭṭhā byākarissāmā’ti.</td>
+<td class="eng-col">We will answer you.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="26.4" id="26.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.4 – On the Period of Decline</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Āyuvaṇṇādiparihānikathā</td>
+<td class="eng-col">4. On the Period of Decline</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā khattiyo muddhābhisitto amacce pārisajje gaṇakamahāmatte anīkaṭṭhe dovārike mantassājīvino sannipātetvā ariyaṃ cakkavattivattaṃ pucchi.</td>
+<td class="eng-col">   So the anointed king asked the assembled ministers and counselors, treasury officials, military officers, guardsmen, and advisers about the noble duties of a wheel-turning monarch.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa te ariyaṃ cakkavattivattaṃ puṭṭhā byākariṃsu.</td>
+<td class="eng-col">And they answered him.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ sutvā dhammikañhi kho rakkhāvaraṇaguttiṃ saṃvidahi, no ca kho adhanānaṃ dhanamanuppadāsi.</td>
+<td class="eng-col">But after listening to them, he didn’t provide just protection and security. Nor did he pay money to the penniless in the realm.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adhanānaṃ dhane ananuppadiyamāne dāliddiyaṃ vepullamagamāsi.</td>
+<td class="eng-col">And so poverty grew widespread.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dāliddiye vepullaṃ gate aññataro puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyi.</td>
+<td class="eng-col">When poverty was widespread, a certain person stole from others, with the intention to commit theft.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aggahesuṃ.</td>
+<td class="eng-col">They arrested him</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gahetvā rañño khattiyassa muddhābhisittassa dassesuṃ:</td>
+<td class="eng-col">and presented him to the king, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ, deva, puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti.</td>
+<td class="eng-col">‘Your Majesty, this person stole from others with the intention to commit theft.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, rājā khattiyo muddhābhisitto taṃ purisaṃ etadavoca:</td>
+<td class="eng-col">The king said to that person:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saccaṃ kira tvaṃ, ambho purisa, paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti?</td>
+<td class="eng-col">‘Is it really true, mister, that you stole from others with the intention to commit theft?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Saccaṃ, devā’ti.</td>
+<td class="eng-col">‘It’s true, sire.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ kāraṇā’ti?</td>
+<td class="eng-col">‘What was the reason?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na hi, deva, jīvāmī’ti.</td>
+<td class="eng-col">‘Sire, I can’t survive.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā khattiyo muddhābhisitto tassa purisassa dhanamanuppadāsi:</td>
+<td class="eng-col">So the king paid some money to that person, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘iminā tvaṃ, ambho purisa, dhanena attanā ca jīvāhi, mātāpitaro ca posehi, puttadārañca posehi, kammante ca payojehi, samaṇabrāhmaṇesu uddhaggikaṃ dakkhiṇaṃ patiṭṭhāpehi sovaggikaṃ sukhavipākaṃ saggasaṃvattanikan’ti.</td>
+<td class="eng-col">‘With this money, mister, keep yourself alive, and provide for your mother and father, partners and children. Work for a living, and establish an uplifting teacher’s offering for ascetics and brahmins that’s conducive to heaven, ripens in happiness, and leads to heaven.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, devā’ti kho, bhikkhave, so puriso rañño khattiyassa muddhābhisittassa paccassosi.</td>
+<td class="eng-col">‘Yes, Your Majesty,’ replied that man.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aññataropi kho, bhikkhave, puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyi.</td>
+<td class="eng-col">  But then another man stole something from others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aggahesuṃ.</td>
+<td class="eng-col">They arrested him</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gahetvā rañño khattiyassa muddhābhisittassa dassesuṃ:</td>
+<td class="eng-col">and presented him to the king, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ, deva, puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti.</td>
+<td class="eng-col">‘Your Majesty, this person stole from others.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, rājā khattiyo muddhābhisitto taṃ purisaṃ etadavoca:</td>
+<td class="eng-col">The king said to that person:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saccaṃ kira tvaṃ, ambho purisa, paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti?</td>
+<td class="eng-col">‘Is it really true, mister, that you stole from others?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Saccaṃ, devā’ti.</td>
+<td class="eng-col">‘It’s true, sire.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ kāraṇā’ti?</td>
+<td class="eng-col">‘What was the reason?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na hi, deva, jīvāmī’ti.</td>
+<td class="eng-col">‘Sire, I can’t survive.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā khattiyo muddhābhisitto tassa purisassa dhanamanuppadāsi:</td>
+<td class="eng-col">So the king paid some money to that person, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘iminā tvaṃ, ambho purisa, dhanena attanā ca jīvāhi, mātāpitaro ca posehi, puttadārañca posehi, kammante ca payojehi, samaṇabrāhmaṇesu uddhaggikaṃ dakkhiṇaṃ patiṭṭhāpehi sovaggikaṃ sukhavipākaṃ saggasaṃvattanikan’ti.</td>
+<td class="eng-col">‘With this money, mister, keep yourself alive, and provide for your mother and father, partners and children. Work for a living, and establish an uplifting teacher’s offering for ascetics and brahmins that’s conducive to heaven, ripens in happiness, and leads to heaven.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, devā’ti kho, bhikkhave, so puriso rañño khattiyassa muddhābhisittassa paccassosi.</td>
+<td class="eng-col">‘Yes, Your Majesty,’ replied that man.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Assosuṃ kho, bhikkhave, manussā:</td>
+<td class="eng-col">   People heard about this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ye kira, bho, paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyanti, tesaṃ rājā dhanamanuppadetī’ti.</td>
+<td class="eng-col">‘It seems the king is paying money to anyone who steals from others!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutvāna tesaṃ etadahosi:</td>
+<td class="eng-col">It occurred to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yannūna mayampi paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyeyyāmā’ti.</td>
+<td class="eng-col">‘Why don’t we steal from others?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, aññataro puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyi.</td>
+<td class="eng-col">So then another man stole something from others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aggahesuṃ.</td>
+<td class="eng-col">They arrested him</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gahetvā rañño khattiyassa muddhābhisittassa dassesuṃ:</td>
+<td class="eng-col">and presented him to the king, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ, deva, puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti.</td>
+<td class="eng-col">‘Your Majesty, this person stole from others.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, rājā khattiyo muddhābhisitto taṃ purisaṃ etadavoca:</td>
+<td class="eng-col">The king said to that person:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saccaṃ kira tvaṃ, ambho purisa, paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti?</td>
+<td class="eng-col">‘Is it really true, mister, that you stole from others?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Saccaṃ, devā’ti.</td>
+<td class="eng-col">‘It’s true, sire.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Kiṃ kāraṇā’ti?</td>
+<td class="eng-col">‘What was the reason?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na hi, deva, jīvāmī’ti.</td>
+<td class="eng-col">‘Sire, I can’t survive.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rañño khattiyassa muddhābhisittassa etadahosi:</td>
+<td class="eng-col">Then the king thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sace kho ahaṃ yo yo paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyissati, tassa tassa dhanamanuppadassāmi, evamidaṃ adinnādānaṃ pavaḍḍhissati.</td>
+<td class="eng-col">‘If I pay money to anyone who steals from others, it will only increase the stealing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūnāhaṃ imaṃ purisaṃ sunisedhaṃ nisedheyyaṃ, mūlaghaccaṃ kareyyaṃ, sīsamassa chindeyyan’ti.</td>
+<td class="eng-col">I’d better make an end of this person, finish him off, and chop off his head.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, rājā khattiyo muddhābhisitto purise āṇāpesi:</td>
+<td class="eng-col">Then he ordered his men:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘tena hi, bhaṇe, imaṃ purisaṃ daḷhāya rajjuyā pacchābāhaṃ gāḷhabandhanaṃ bandhitvā khuramuṇḍaṃ karitvā kharassarena paṇavena rathikāya rathikaṃ siṅghāṭakena siṅghāṭakaṃ parinetvā dakkhiṇena dvārena nikkhamitvā dakkhiṇato nagarassa sunisedhaṃ nisedhetha, mūlaghaccaṃ karotha, sīsamassa chindathā’ti.</td>
+<td class="eng-col">‘Well then, my men, tie this man’s arms tightly behind his back with a strong rope. Shave his head and march him from street to street and square to square to the beating of a harsh drum. Then take him out the south gate and make an end of him, finish him off, and chop off his head.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Evaṃ, devā’ti kho, bhikkhave, te purisā rañño khattiyassa muddhābhisittassa paṭissutvā taṃ purisaṃ daḷhāya rajjuyā pacchābāhaṃ gāḷhabandhanaṃ bandhitvā khuramuṇḍaṃ karitvā kharassarena paṇavena rathikāya rathikaṃ siṅghāṭakena siṅghāṭakaṃ parinetvā dakkhiṇena dvārena nikkhamitvā dakkhiṇato nagarassa sunisedhaṃ nisedhesuṃ, mūlaghaccaṃ akaṃsu, sīsamassa chindiṃsu.</td>
+<td class="eng-col">‘Yes, Your Majesty,’ they replied, and did as he commanded.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Assosuṃ kho, bhikkhave, manussā:</td>
+<td class="eng-col">   People heard about this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ye kira, bho, paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyanti, te rājā sunisedhaṃ nisedheti, mūlaghaccaṃ karoti, sīsāni tesaṃ chindatī’ti.</td>
+<td class="eng-col">‘It seems the king is chopping the head off anyone who steals from others!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sutvāna tesaṃ etadahosi:</td>
+<td class="eng-col">It occurred to them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yannūna mayampi tiṇhāni satthāni kārāpessāma, tiṇhāni satthāni kārāpetvā yesaṃ adinnaṃ theyyasaṅkhātaṃ ādiyissāma, te sunisedhaṃ nisedhessāma, mūlaghaccaṃ karissāma, sīsāni tesaṃ chindissāmā’ti.</td>
+<td class="eng-col">‘We’d better have sharp swords made. Then when we steal from others, we’ll make an end of them, finish them off, and chop off their heads.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te tiṇhāni satthāni kārāpesuṃ, tiṇhāni satthāni kārāpetvā gāmaghātampi upakkamiṃsu kātuṃ, nigamaghātampi upakkamiṃsu kātuṃ, nagaraghātampi upakkamiṃsu kātuṃ, panthaduhanampi upakkamiṃsu kātuṃ.</td>
+<td class="eng-col">They had sharp swords made. Then they started to make raids on villages, towns, and cities, and to infest the highways.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yesaṃ te adinnaṃ theyyasaṅkhātaṃ ādiyanti, te sunisedhaṃ nisedhenti, mūlaghaccaṃ karonti, sīsāni tesaṃ chindanti.</td>
+<td class="eng-col">And they chopped the heads off anyone they stole from.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, adhanānaṃ dhane ananuppadiyamāne dāliddiyaṃ vepullamagamāsi, dāliddiye vepullaṃ gate adinnādānaṃ vepullamagamāsi, adinnādāne vepullaṃ gate satthaṃ vepullamagamāsi, satthe vepullaṃ gate pāṇātipāto vepullamagamāsi, pāṇātipāte vepullaṃ gate tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">  And so, mendicants, from not paying money to the penniless, poverty became widespread. When poverty was widespread, theft became widespread. When theft was widespread, swords became widespread. When swords were widespread, killing living creatures became widespread. And for the sentient beings among whom killing was widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ asītivassasahassāyukānaṃ manussānaṃ cattārīsavassasahassāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people lived for 80,000 years, but their children lived for 40,000 years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cattārīsavassasahassāyukesu, bhikkhave, manussesu aññataro puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyi.</td>
+<td class="eng-col"> Among the people who lived for 40,000 years, a certain person stole something from others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aggahesuṃ.</td>
+<td class="eng-col">They arrested him</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gahetvā rañño khattiyassa muddhābhisittassa dassesuṃ:</td>
+<td class="eng-col">and presented him to the king, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ayaṃ, deva, puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti.</td>
+<td class="eng-col">‘Your Majesty, this person stole from others.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ vutte, bhikkhave, rājā khattiyo muddhābhisitto taṃ purisaṃ etadavoca:</td>
+<td class="eng-col">The king said to that person:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘saccaṃ kira tvaṃ, ambho purisa, paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti?</td>
+<td class="eng-col">‘Is it really true, mister, that you stole from others?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Na hi, devā’ti sampajānamusā abhāsi.</td>
+<td class="eng-col">‘No, sire,’ he said, deliberately lying.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, adhanānaṃ dhane ananuppadiyamāne dāliddiyaṃ vepullamagamāsi. Dāliddiye vepullaṃ gate adinnādānaṃ vepullamagamāsi, adinnādāne vepullaṃ gate satthaṃ vepullamagamāsi. Satthe vepullaṃ gate pāṇātipāto vepullamagamāsi, pāṇātipāte vepullaṃ gate musāvādo vepullamagamāsi, musāvāde vepullaṃ gate tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">   And so, mendicants, from not paying money to the penniless, poverty, theft, swords, and killing became widespread. When killing was widespread, lying became widespread. And for the sentient beings among whom lying was widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ cattārīsavassasahassāyukānaṃ manussānaṃ vīsativassasahassāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for 40,000 years had children who lived for 20,000 years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Vīsativassasahassāyukesu, bhikkhave, manussesu aññataro puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyi.</td>
+<td class="eng-col"> Among the people who lived for 20,000 years, a certain person stole something from others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tamenaṃ aññataro puriso rañño khattiyassa muddhābhisittassa ārocesi:</td>
+<td class="eng-col">Someone else reported this to the king:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘itthannāmo, deva, puriso paresaṃ adinnaṃ theyyasaṅkhātaṃ ādiyī’ti pesuññamakāsi.</td>
+<td class="eng-col">‘Your Majesty, such-and-such person stole from others,’ he said, going behind his back.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, adhanānaṃ dhane ananuppadiyamāne dāliddiyaṃ vepullamagamāsi. Dāliddiye vepullaṃ gate adinnādānaṃ vepullamagamāsi, adinnādāne vepullaṃ gate satthaṃ vepullamagamāsi, satthe vepullaṃ gate pāṇātipāto vepullamagamāsi, pāṇātipāte vepullaṃ gate musāvādo vepullamagamāsi, musāvāde vepullaṃ gate pisuṇā vācā vepullamagamāsi, pisuṇāya vācāya vepullaṃ gatāya tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">  And so, mendicants, from not paying money to the penniless, poverty, theft, swords, killing, and lying became widespread. When lying was widespread, backbiting became widespread. And for the sentient beings among whom backbiting was widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ vīsativassasahassāyukānaṃ manussānaṃ dasavassasahassāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for 20,000 years had children who lived for 10,000 years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasavassasahassāyukesu, bhikkhave, manussesu ekidaṃ sattā vaṇṇavanto honti, ekidaṃ sattā dubbaṇṇā.</td>
+<td class="eng-col">  Among the people who lived for 10,000 years, some were more beautiful than others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tattha ye te sattā dubbaṇṇā, te vaṇṇavante satte abhijjhāyantā paresaṃ dāresu cārittaṃ āpajjiṃsu.</td>
+<td class="eng-col">And the ugly beings, coveting the beautiful ones, committed adultery with others’ wives.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, adhanānaṃ dhane ananuppadiyamāne dāliddiyaṃ vepullamagamāsi. Dāliddiye vepullaṃ gate … pe … kāmesumicchācāro vepullamagamāsi, kāmesumicchācāre vepullaṃ gate tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col"> And so, mendicants, from not paying money to the penniless, poverty, theft, swords, killing, lying, and backbiting became widespread. When backbiting was widespread, sexual misconduct became widespread. And for the sentient beings among whom sexual misconduct was widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ dasavassasahassāyukānaṃ manussānaṃ pañcavassasahassāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for 10,000 years had children who lived for 5,000 years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcavassasahassāyukesu, bhikkhave, manussesu dve dhammā vepullamagamaṃsu—</td>
+<td class="eng-col">  Among the people who lived for 5,000 years, two things became widespread:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pharusāvācā samphappalāpo ca.</td>
+<td class="eng-col">harsh speech and talking nonsense.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dvīsu dhammesu vepullaṃ gatesu tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">For the sentient beings among whom these two things were widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ pañcavassasahassāyukānaṃ manussānaṃ appekacce aḍḍhateyyavassasahassāyukā, appekacce dvevassasahassāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for 5,000 years had some children who lived for 2,500 years, while others lived for 2,000 years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aḍḍhateyyavassasahassāyukesu, bhikkhave, manussesu abhijjhābyāpādā vepullamagamaṃsu.</td>
+<td class="eng-col"> Among the people who lived for 2,500 years, desire and ill will became widespread.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhijjhābyāpādesu vepullaṃ gatesu tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">For the sentient beings among whom desire and ill will were widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ aḍḍhateyyavassasahassāyukānaṃ manussānaṃ vassasahassāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for 2,500 years had children who lived for 1,000 years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Vassasahassāyukesu, bhikkhave, manussesu micchādiṭṭhi vepullamagamāsi.</td>
+<td class="eng-col"> Among the people who lived for 1,000 years, wrong view became widespread.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Micchādiṭṭhiyā vepullaṃ gatāya tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">For the sentient beings among whom wrong view was widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ vassasahassāyukānaṃ manussānaṃ pañcavassasatāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for 1,000 years had children who lived for five hundred years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Pañcavassasatāyukesu, bhikkhave, manussesu tayo dhammā vepullamagamaṃsu—</td>
+<td class="eng-col"> Among the people who lived for five hundred years, three things became widespread:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">adhammarāgo visamalobho micchādhammo.</td>
+<td class="eng-col">illicit desire, immoral greed, and wrong thoughts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tīsu dhammesu vepullaṃ gatesu tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">For the sentient beings among whom these three things were widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ pañcavassasatāyukānaṃ manussānaṃ appekacce aḍḍhateyyavassasatāyukā, appekacce dvevassasatāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for five hundred years had some children who lived for two hundred and fifty years, while others lived for two hundred years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Aḍḍhateyyavassasatāyukesu, bhikkhave, manussesu ime dhammā vepullamagamaṃsu.</td>
+<td class="eng-col"> Among the people who lived for two hundred and fifty years, three things became widespread:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Amatteyyatā apetteyyatā asāmaññatā abrahmaññatā na kule jeṭṭhāpacāyitā.</td>
+<td class="eng-col">Lack of due respect for mother and father, ascetics and brahmins, and failure to honor the elders in the family.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iti kho, bhikkhave, adhanānaṃ dhane ananuppadiyamāne dāliddiyaṃ vepullamagamāsi.</td>
+<td class="eng-col">   And so, mendicants, from not paying money to the penniless, all these things became widespread—poverty,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dāliddiye vepullaṃ gate adinnādānaṃ vepullamagamāsi.</td>
+<td class="eng-col">theft,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Adinnādāne vepullaṃ gate satthaṃ vepullamagamāsi.</td>
+<td class="eng-col">swords,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Satthe vepullaṃ gate pāṇātipāto vepullamagamāsi.</td>
+<td class="eng-col">killing,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pāṇātipāte vepullaṃ gate musāvādo vepullamagamāsi.</td>
+<td class="eng-col">lying,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Musāvāde vepullaṃ gate pisuṇā vācā vepullamagamāsi.</td>
+<td class="eng-col">backbiting,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pisuṇāya vācāya vepullaṃ gatāya kāmesumicchācāro vepullamagamāsi.</td>
+<td class="eng-col">sexual misconduct,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāmesumicchācāre vepullaṃ gate dve dhammā vepullamagamaṃsu, pharusā vācā samphappalāpo ca.</td>
+<td class="eng-col">harsh speech and talking nonsense,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dvīsu dhammesu vepullaṃ gatesu abhijjhābyāpādā vepullamagamaṃsu.</td>
+<td class="eng-col">desire and ill will,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhijjhābyāpādesu vepullaṃ gatesu micchādiṭṭhi vepullamagamāsi.</td>
+<td class="eng-col">wrong view,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Micchādiṭṭhiyā vepullaṃ gatāya tayo dhammā vepullamagamaṃsu, adhammarāgo visamalobho micchādhammo.</td>
+<td class="eng-col">illicit desire, immoral greed, and wrong thoughts,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tīsu dhammesu vepullaṃ gatesu ime dhammā vepullamagamaṃsu, amatteyyatā apetteyyatā asāmaññatā abrahmaññatā na kule jeṭṭhāpacāyitā.</td>
+<td class="eng-col">and lack of due respect for mother and father, ascetics and brahmins, and failure to honor the elders in the family.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imesu dhammesu vepullaṃ gatesu tesaṃ sattānaṃ āyupi parihāyi, vaṇṇopi parihāyi.</td>
+<td class="eng-col">For the sentient beings among whom these things were widespread, their lifespan and beauty declined.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi parihāyamānānaṃ vaṇṇenapi parihāyamānānaṃ aḍḍhateyyavassasatāyukānaṃ manussānaṃ vassasatāyukā puttā ahesuṃ.</td>
+<td class="eng-col">Those people who lived for two hundred and fifty years had children who lived for a hundred years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="26.5"></div> <div class="end-of-section" title="end of section [26.4 -  On the Period of Decline]"><small><i>end of section [26.4 -  On the Period of Decline]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-a318ac84f0" id="l24h-a318ac84f0"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.5 – When People Live for Ten Years</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Dasavassāyukasamaya</td>
+<td class="eng-col">5. When People Live for Ten Years</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhavissati, bhikkhave, so samayo, yaṃ imesaṃ manussānaṃ dasavassāyukā puttā bhavissanti.</td>
+<td class="eng-col">  There will come a time, mendicants, when these people will have children who live for ten years.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu pañcavassikā kumārikā alaṃpateyyā bhavissanti.</td>
+<td class="eng-col">Among the people who live for ten years, girls will be marriageable at five.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu imāni rasāni antaradhāyissanti, seyyathidaṃ—</td>
+<td class="eng-col">The following flavors will disappear:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sappi navanītaṃ telaṃ madhu phāṇitaṃ loṇaṃ.</td>
+<td class="eng-col">ghee, butter, oil, honey, molasses, and salt.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu kudrūsako aggaṃ bhojanānaṃ bhavissati.</td>
+<td class="eng-col">The best kind of food will be finger millet,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, etarahi sālimaṃsodano aggaṃ bhojanānaṃ;</td>
+<td class="eng-col">just as fine rice with meat is the best kind of food today.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhikkhave, dasavassāyukesu manussesu kudrūsako aggaṃ bhojanānaṃ bhavissati.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu dasa kusalakammapathā sabbena sabbaṃ antaradhāyissanti, dasa akusalakammapathā atibyādippissanti.</td>
+<td class="eng-col">  The ten ways of doing skillful deeds will totally disappear, and the ten ways of doing unskillful deeds will explode in popularity.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu kusalantipi na bhavissati, kuto pana kusalassa kārako.</td>
+<td class="eng-col">Those people will not even have the word ‘skillful’, still less anyone who does what is skillful.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu ye te bhavissanti amatteyyā apetteyyā asāmaññā abrahmaññā na kule jeṭṭhāpacāyino, te pujjā ca bhavissanti pāsaṃsā ca.</td>
+<td class="eng-col">And anyone who disrespects mother and father, ascetics and brahmins, and fails to honor the elders in the family will be venerated and praised,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, etarahi matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino pujjā ca pāsaṃsā ca;</td>
+<td class="eng-col">just as the opposite is venerated and praised today.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhikkhave, dasavassāyukesu manussesu ye te bhavissanti amatteyyā apetteyyā asāmaññā abrahmaññā na kule jeṭṭhāpacāyino, te pujjā ca bhavissanti pāsaṃsā ca.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu na bhavissati mātāti vā mātucchāti vā mātulānīti vā ācariyabhariyāti vā garūnaṃ dārāti vā.</td>
+<td class="eng-col">  There’ll be no recognition of the status of mother, aunts, or wives and partners of teachers and respected people.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sambhedaṃ loko gamissati yathā ajeḷakā kukkuṭasūkarā soṇasiṅgālā.</td>
+<td class="eng-col">The world will become promiscuous, like goats and sheep, chickens and pigs, and dogs and jackals.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu tesaṃ sattānaṃ aññamaññamhi tibbo āghāto paccupaṭṭhito bhavissati tibbo byāpādo tibbo manopadoso tibbaṃ vadhakacittaṃ.</td>
+<td class="eng-col">  They’ll be full of hostility towards each other, with acute ill will, malevolence, and thoughts of murder.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mātupi puttamhi puttassapi mātari;</td>
+<td class="eng-col">Even a mother will feel like this for her child, and the child for its mother,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pitupi puttamhi puttassapi pitari;</td>
+<td class="eng-col">father for child, child for father,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhātupi bhaginiyā bhaginiyāpi bhātari tibbo āghāto paccupaṭṭhito bhavissati tibbo byāpādo tibbo manopadoso tibbaṃ vadhakacittaṃ.</td>
+<td class="eng-col">brother for sister, and sister for brother.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhikkhave, māgavikassa migaṃ disvā tibbo āghāto paccupaṭṭhito hoti tibbo byāpādo tibbo manopadoso tibbaṃ vadhakacittaṃ;</td>
+<td class="eng-col">They’ll be just like a deer hunter when he sees a deer—full of hostility, ill will, malevolence, and thoughts of killing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhikkhave, dasavassāyukesu manussesu tesaṃ sattānaṃ aññamaññamhi tibbo āghāto paccupaṭṭhito bhavissati tibbo byāpādo tibbo manopadoso tibbaṃ vadhakacittaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mātupi puttamhi puttassapi mātari;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pitupi puttamhi puttassapi pitari;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhātupi bhaginiyā bhaginiyāpi bhātari tibbo āghāto paccupaṭṭhito bhavissati tibbo byāpādo tibbo manopadoso tibbaṃ vadhakacittaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dasavassāyukesu, bhikkhave, manussesu sattāhaṃ satthantarakappo bhavissati.</td>
+<td class="eng-col">  Among the people who live for ten years, there will be an interregnum of swords lasting seven days.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te aññamaññamhi migasaññaṃ paṭilabhissanti.</td>
+<td class="eng-col">During that time they will see each other as beasts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ tiṇhāni satthāni hatthesu pātubhavissanti.</td>
+<td class="eng-col">Sharp swords will appear in their hands,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te tiṇhena satthena ‘esa migo esa migo’ti aññamaññaṃ jīvitā voropessanti.</td>
+<td class="eng-col">with which they’ll take each other’s life, crying ‘It’s a beast! It’s a beast!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho tesaṃ, bhikkhave, sattānaṃ ekaccānaṃ evaṃ bhavissati:</td>
+<td class="eng-col"> But then some of those beings will think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mā ca mayaṃ kañci, mā ca amhe koci, yannūna mayaṃ tiṇagahanaṃ vā vanagahanaṃ vā rukkhagahanaṃ vā nadīviduggaṃ vā pabbatavisamaṃ vā pavisitvā vanamūlaphalāhārā yāpeyyāmā’ti.</td>
+<td class="eng-col">‘Let us neither be perpetrators nor victims! Why don’t we hide in thick grass, thick jungle, thick trees, inaccessible riverlands, or rugged mountains and survive on forest roots and fruits?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te tiṇagahanaṃ vā vanagahanaṃ vā rukkhagahanaṃ vā nadīviduggaṃ vā pabbatavisamaṃ vā pavisitvā sattāhaṃ vanamūlaphalāhārā yāpessanti.</td>
+<td class="eng-col">So that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te tassa sattāhassa accayena tiṇagahanā vanagahanā rukkhagahanā nadīviduggā pabbatavisamā nikkhamitvā aññamaññaṃ āliṅgitvā sabhāgāyissanti samassāsissanti:</td>
+<td class="eng-col">When those seven days have passed, having emerged from their hiding places and embraced each other, they will come together in one voice and cry:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘diṭṭhā, bho, sattā jīvasi, diṭṭhā, bho, sattā jīvasī’ti.</td>
+<td class="eng-col">‘How fantastic, dear being, you live! How fantastic, dear being, you live!’</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="26.6"></div> <div class="end-of-section" title="end of section [26.5 -  When People Live for Ten Years]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-8d6f09f436" id="l24h-8d6f09f436"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.6 – The Period of Growth</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Āyuvaṇṇādivaḍḍhanakathā</td>
+<td class="eng-col">6. The Period of Growth</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho tesaṃ, bhikkhave, sattānaṃ evaṃ bhavissati:</td>
+<td class="eng-col">  Then those beings will think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mayaṃ kho akusalānaṃ dhammānaṃ samādānahetu evarūpaṃ āyataṃ ñātikkhayaṃ pattā.</td>
+<td class="eng-col">‘It’s because we undertook unskillful things that we suffered such an extensive loss of our relatives.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ kusalaṃ kareyyāma.</td>
+<td class="eng-col">We’d better do what’s skillful.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiṃ kusalaṃ kareyyāma?</td>
+<td class="eng-col">What skillful thing should we do?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ pāṇātipātā virameyyāma, idaṃ kusalaṃ dhammaṃ samādāya vatteyyāmā’ti.</td>
+<td class="eng-col">Why don’t we refrain from killing living creatures? Having undertaken this skillful thing we’ll live by it.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te pāṇātipātā viramissanti, idaṃ kusalaṃ dhammaṃ samādāya vattissanti.</td>
+<td class="eng-col">So that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te kusalānaṃ dhammānaṃ samādānahetu āyunāpi vaḍḍhissanti, vaṇṇenapi vaḍḍhissanti.</td>
+<td class="eng-col">Because of undertaking this skillful thing, their lifespan and beauty will grow.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi vaḍḍhamānānaṃ vaṇṇenapi vaḍḍhamānānaṃ dasavassāyukānaṃ manussānaṃ vīsativassāyukā puttā bhavissanti.</td>
+<td class="eng-col">Those people who live for ten years will have children who live for twenty years.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho tesaṃ, bhikkhave, sattānaṃ evaṃ bhavissati:</td>
+<td class="eng-col">  Then those beings will think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘mayaṃ kho kusalānaṃ dhammānaṃ samādānahetu āyunāpi vaḍḍhāma, vaṇṇenapi vaḍḍhāma.</td>
+<td class="eng-col">‘Because of undertaking this skillful thing, our lifespan and beauty are growing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ bhiyyoso mattāya kusalaṃ kareyyāma.</td>
+<td class="eng-col">Why don’t we do even more skillful things?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiṃ kusalaṃ kareyyāma?</td>
+<td class="eng-col">What skillful thing should we do?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yannūna mayaṃ adinnādānā virameyyāma …</td>
+<td class="eng-col">Why don’t we refrain from stealing …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāmesumicchācārā virameyyāma …</td>
+<td class="eng-col">sexual misconduct …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">musāvādā virameyyāma …</td>
+<td class="eng-col">lying …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pisuṇāya vācāya virameyyāma …</td>
+<td class="eng-col">backbiting …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pharusāya vācāya virameyyāma …</td>
+<td class="eng-col">harsh speech …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">samphappalāpā virameyyāma …</td>
+<td class="eng-col">and talking nonsense.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">abhijjhaṃ pajaheyyāma …</td>
+<td class="eng-col">Why don’t we give up covetousness …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">byāpādaṃ pajaheyyāma …</td>
+<td class="eng-col">ill will …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">micchādiṭṭhiṃ pajaheyyāma …</td>
+<td class="eng-col">wrong view …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tayo dhamme pajaheyyāma—</td>
+<td class="eng-col">three things:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">adhammarāgaṃ visamalobhaṃ micchādhammaṃ …</td>
+<td class="eng-col">illicit desire, immoral greed, and wrong thoughts.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yannūna mayaṃ matteyyā assāma petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino, idaṃ kusalaṃ dhammaṃ samādāya vatteyyāmā’ti.</td>
+<td class="eng-col">Why don’t we pay due respect to mother and father, ascetics and brahmins, honoring the elders in our families? Having undertaken this skillful thing we’ll live by it.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te matteyyā bhavissanti petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino, idaṃ kusalaṃ dhammaṃ samādāya vattissanti.</td>
+<td class="eng-col">So that’s what they do.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te kusalānaṃ dhammānaṃ samādānahetu āyunāpi vaḍḍhissanti, vaṇṇenapi vaḍḍhissanti.</td>
+<td class="eng-col">  Because of undertaking this skillful thing, their lifespan and beauty will grow.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ āyunāpi vaḍḍhamānānaṃ vaṇṇenapi vaḍḍhamānānaṃ vīsativassāyukānaṃ manussānaṃ cattārīsavassāyukā puttā bhavissanti …</td>
+<td class="eng-col">Those people who live for twenty years will have children who live for forty years.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattārīsavassāyukānaṃ manussānaṃ asītivassāyukā puttā bhavissanti …</td>
+<td class="eng-col">Those people who live for forty years will have children who live for eighty years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asītivassāyukānaṃ manussānaṃ saṭṭhivassasatāyukā puttā bhavissanti …</td>
+<td class="eng-col">then a hundred and sixty years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṭṭhivassasatāyukānaṃ manussānaṃ vīsatitivassasatāyukā puttā bhavissanti …</td>
+<td class="eng-col">three hundred and twenty years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vīsatitivassasatāyukānaṃ manussānaṃ cattārīsachabbassasatāyukā puttā bhavissanti.</td>
+<td class="eng-col">six hundred and forty years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattārīsachabbassasatāyukānaṃ manussānaṃ dvevassasahassāyukā puttā bhavissanti …</td>
+<td class="eng-col">2,000 years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dvevassasahassāyukānaṃ manussānaṃ cattārivassasahassāyukā puttā bhavissanti …</td>
+<td class="eng-col">4,000 years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattārivassasahassāyukānaṃ manussānaṃ aṭṭhavassasahassāyukā puttā bhavissanti …</td>
+<td class="eng-col">8,000 years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aṭṭhavassasahassāyukānaṃ manussānaṃ vīsativassasahassāyukā puttā bhavissanti …</td>
+<td class="eng-col">20,000 years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vīsativassasahassāyukānaṃ manussānaṃ cattārīsavassasahassāyukā puttā bhavissanti …</td>
+<td class="eng-col">40,000 years,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cattārīsavassasahassāyukānaṃ manussānaṃ asītivassasahassāyukā puttā bhavissanti …</td>
+<td class="eng-col">and finally 80,000 years.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">asītivassasahassāyukesu, bhikkhave, manussesu pañcavassasatikā kumārikā alaṃpateyyā bhavissanti.</td>
+<td class="eng-col">Among the people who live for 80,000 years, girls will be marriageable at five hundred.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="26.7"></div> <div class="end-of-section" title="end of section [26.6 -  The Period of Growth]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-25afbae391" id="l24h-25afbae391"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.7 – The Time of King Saṅkha</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Saṅkharājauppatti</td>
+<td class="eng-col">7. The Time of King Saṅkha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asītivassasahassāyukesu, bhikkhave, manussesu tayo ābādhā bhavissanti, icchā, anasanaṃ, jarā.</td>
+<td class="eng-col"> Among the people who live for 80,000 years, there will be just three afflictions: greed, starvation, and old age.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asītivassasahassāyukesu, bhikkhave, manussesu ayaṃ jambudīpo iddho ceva bhavissati phīto ca, kukkuṭasampātikā gāmanigamarājadhāniyo.</td>
+<td class="eng-col">India will be successful and prosperous. The villages, towns, and capital cities will be no more than a chicken’s flight apart.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asītivassasahassāyukesu, bhikkhave, manussesu ayaṃ jambudīpo avīci maññe phuṭo bhavissati manussehi, seyyathāpi naḷavanaṃ vā saravanaṃ vā.</td>
+<td class="eng-col">And the land will be as crowded as hell, just full of people, like a thicket of rushes or reeds.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asītivassasahassāyukesu, bhikkhave, manussesu ayaṃ bārāṇasī ketumatī nāma rājadhānī bhavissati iddhā ceva phītā ca bahujanā ca ākiṇṇamanussā ca subhikkhā ca.</td>
+<td class="eng-col">The royal capital will be our Benares, but renamed Ketumati. And it will be successful, prosperous, populous, full of people, with plenty of food.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asītivassasahassāyukesu, bhikkhave, manussesu imasmiṃ jambudīpe caturāsītinagarasahassāni bhavissanti ketumatīrājadhānīpamukhāni.</td>
+<td class="eng-col">There will be 84,000 cities in India, with the royal capital of Ketumati foremost.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asītivassasahassāyukesu, bhikkhave, manussesu ketumatiyā rājadhāniyā saṅkho nāma rājā uppajjissati cakkavattī dhammiko dhammarājā cāturanto vijitāvī janapadatthāvariyappatto sattaratanasamannāgato.</td>
+<td class="eng-col">And in the royal capital of Ketumati a king named Saṅkha will arise, a wheel-turning monarch, a just and principled king. His dominion will extend to all four sides, he will achieve stability in the country, and possess the seven treasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassimāni satta ratanāni bhavissanti, seyyathidaṃ—</td>
+<td class="eng-col">He will have the following seven treasures:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cakkaratanaṃ hatthiratanaṃ assaratanaṃ maṇiratanaṃ itthiratanaṃ gahapatiratanaṃ pariṇāyakaratanameva sattamaṃ.</td>
+<td class="eng-col">the wheel, the elephant, the horse, the jewel, the woman, the treasurer, and the counselor as the seventh treasure.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Parosahassaṃ kho panassa puttā bhavissanti sūrā vīraṅgarūpā parasenappamaddanā.</td>
+<td class="eng-col">He will have over a thousand sons who are valiant and heroic, crushing the armies of his enemies.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ pathaviṃ sāgarapariyantaṃ adaṇḍena asatthena dhammena abhivijiya ajjhāvasissati.</td>
+<td class="eng-col">After conquering this land girt by sea, he will reign by principle, without rod or sword.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="26.8" id="26.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.8 – The Arising of the Buddha Metteyya</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Metteyyabuddhuppāda</td>
+<td class="eng-col">8. The Arising of the Buddha Metteyya</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Asītivassasahassāyukesu, bhikkhave, manussesu metteyyo nāma bhagavā loke uppajjissati arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā.</td>
+<td class="eng-col">   And the Blessed One named Metteyya will arise in the world—perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those who wish to train, teacher of gods and humans, awakened, blessed—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpāhametarahi loke uppanno arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā.</td>
+<td class="eng-col">just as I have arisen today.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ sassamaṇabrāhmaṇiṃ pajaṃ sadevamanussaṃ sayaṃ abhiññā sacchikatvā pavedessati, seyyathāpāhametarahi imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ sassamaṇabrāhmaṇiṃ pajaṃ sadevamanussaṃ sayaṃ abhiññā sacchikatvā pavedemi.</td>
+<td class="eng-col">He will realize with his own insight this world—with its gods, Māras and Brahmās, this population with its ascetics and brahmins, gods and humans—and make it known to others, just as I do today.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So dhammaṃ desessati ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ sātthaṃ sabyañjanaṃ kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāsessati;</td>
+<td class="eng-col">He will teach the Dhamma that’s good in the beginning, good in the middle, and good in the end, meaningful and well-phrased. And he will reveal a spiritual practice that’s entirely full and pure,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">seyyathāpāhametarahi dhammaṃ desemi ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ sātthaṃ sabyañjanaṃ kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāsemi.</td>
+<td class="eng-col">just as I do today.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So anekasahassaṃ bhikkhusaṃghaṃ pariharissati, seyyathāpāhametarahi anekasataṃ bhikkhusaṃghaṃ pariharāmi.</td>
+<td class="eng-col">He will look after a Saṅgha of many thousand mendicants, just as I look after a Saṅgha of many hundreds today.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhikkhave, saṅkho nāma rājā yo so yūpo raññā mahāpanādena kārāpito.</td>
+<td class="eng-col">   Then King Saṅkha will have the sacrificial post that had been built by King Mahāpanāda raised up.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ yūpaṃ ussāpetvā ajjhāvasitvā taṃ datvā vissajjitvā samaṇabrāhmaṇakapaṇaddhikavaṇibbakayācakānaṃ dānaṃ datvā metteyyassa bhagavato arahato sammāsambuddhassa santike kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajissati.</td>
+<td class="eng-col">After staying there, he will give it away to ascetics and brahmins, paupers, vagrants, travelers, and beggars. Then, having shaved off his hair and beard and dressed in ocher robes, he will go forth from the lay life to homelessness in the Buddha Metteyya’s presence.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So evaṃ pabbajito samāno eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto nacirasseva—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti, tadanuttaraṃ—brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharissati.</td>
+<td class="eng-col">Soon after going forth, living withdrawn, diligent, keen, and resolute, he will realize the supreme end of the spiritual path in this very life. He will live having achieved with his own insight the goal for which people from good families rightly go forth from the lay life to homelessness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Attadīpā, bhikkhave, viharatha attasaraṇā anaññasaraṇā, dhammadīpā dhammasaraṇā anaññasaraṇā.</td>
+<td class="eng-col">  Mendicants, be your own island, your own refuge, with no other refuge. Let the teaching be your island and your refuge, with no other refuge.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kathañca, bhikkhave, bhikkhu attadīpo viharati attasaraṇo anaññasaraṇo dhammadīpo dhammasaraṇo anaññasaraṇo?</td>
+<td class="eng-col">And how does a mendicant do this?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāsu vedanānupassī … pe …</td>
+<td class="eng-col">They meditate observing an aspect of feelings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">citte cittānupassī … pe …</td>
+<td class="eng-col">mind …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">principles—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ kho, bhikkhave, bhikkhu attadīpo viharati attasaraṇo anaññasaraṇo dhammadīpo dhammasaraṇo anaññasaraṇo.</td>
+<td class="eng-col">That’s how a mendicant is their own island, their own refuge, with no other refuge. That’s how they let the teaching be their island and their refuge, with no other refuge.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="26.9" id="26.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">26.9 – On Long Life and Beauty for Mendicants</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Bhikkhunoāyuvaṇṇādivaḍḍhanakathā</td>
+<td class="eng-col">9. On Long Life and Beauty for Mendicants</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gocare, bhikkhave, caratha sake pettike visaye.</td>
+<td class="eng-col">  Mendicants, you should roam inside your own territory, the domain of your fathers.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Gocare, bhikkhave, carantā sake pettike visaye āyunāpi vaḍḍhissatha, vaṇṇenapi vaḍḍhissatha, sukhenapi vaḍḍhissatha, bhogenapi vaḍḍhissatha, balenapi vaḍḍhissatha.</td>
+<td class="eng-col">Doing so, you will grow in life span, beauty, happiness, wealth, and power.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kiñca, bhikkhave, bhikkhuno āyusmiṃ?</td>
+<td class="eng-col"> And what is long life for a mendicant?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu chandasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti,</td>
+<td class="eng-col">It’s when a mendicant develops the basis of psychic power that has undistractible-lucidity due to enthusiasm, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vīriyasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti,</td>
+<td class="eng-col">They develop the basis of psychic power that has undistractible-lucidity due to energy, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cittasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti,</td>
+<td class="eng-col">They develop the basis of psychic power that has undistractible-lucidity due to mental development, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vīmaṃsāsamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">They develop the basis of psychic power that has undistractible-lucidity due to inquiry, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So imesaṃ catunnaṃ iddhipādānaṃ bhāvitattā bahulīkatattā ākaṅkhamāno kappaṃ vā tiṭṭheyya kappāvasesaṃ vā.</td>
+<td class="eng-col">Having developed and cultivated these four bases of psychic power they may, if they wish, live on for the eon or what’s left of the eon.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho, bhikkhave, bhikkhuno āyusmiṃ.</td>
+<td class="eng-col">This is long life for a mendicant.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kiñca, bhikkhave, bhikkhuno vaṇṇasmiṃ?</td>
+<td class="eng-col">  And what is beauty for a mendicant?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu sīlavā hoti, pātimokkhasaṃvarasaṃvuto viharati ācāragocarasampanno, aṇumattesu vajjesu bhayadassāvī, samādāya sikkhati sikkhāpadesu.</td>
+<td class="eng-col">It’s when a mendicant is ethical, restrained in the monastic code, and has appropriate behavior and means of collecting alms. Seeing danger in the slightest flaw, they keep the rules they’ve undertaken.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho, bhikkhave, bhikkhuno vaṇṇasmiṃ.</td>
+<td class="eng-col">This is beauty for a mendicant.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kiñca, bhikkhave, bhikkhuno sukhasmiṃ?</td>
+<td class="eng-col"> And what is happiness for a mendicant?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">It’s when a mendicant, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vitakkavicārānaṃ vūpasamā … pe … dutiyaṃ jhānaṃ …</td>
+<td class="eng-col">As the directed-thought and evaluation are stilled, they enter and remain in the second jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tatiyaṃ jhānaṃ …</td>
+<td class="eng-col">third jhāna …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">catutthaṃ jhānaṃ upasampajja viharati.</td>
+<td class="eng-col">fourth jhāna.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho, bhikkhave, bhikkhuno, sukhasmiṃ.</td>
+<td class="eng-col">This is happiness for a mendicant.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kiñca, bhikkhave, bhikkhuno bhogasmiṃ?</td>
+<td class="eng-col"> And what is wealth for a mendicant?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu mettāsahagatena cetasā ekaṃ disaṃ pharitvā viharati tathā dutiyaṃ. Tathā tatiyaṃ. Tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">It’s when a monk meditates spreading a heart full of love to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of love to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Karuṇāsahagatena cetasā … pe …</td>
+<td class="eng-col">They meditate spreading a heart full of compassion …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">muditāsahagatena cetasā … pe …</td>
+<td class="eng-col">rejoicing …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">upekkhāsahagatena cetasā ekaṃ disaṃ pharitvā viharati. Tathā dutiyaṃ. Tathā tatiyaṃ. Tathā catutthaṃ. Iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</td>
+<td class="eng-col">equanimity to one direction, and to the second, and to the third, and to the fourth. In the same way above, below, across, everywhere, all around, they spread a heart full of equanimity to the whole world—abundant, expansive, limitless, free of enmity and ill will.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho, bhikkhave, bhikkhuno bhogasmiṃ.</td>
+<td class="eng-col">This is wealth for a mendicant.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kiñca, bhikkhave, bhikkhuno balasmiṃ?</td>
+<td class="eng-col"> And what is power for a mendicant?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bhikkhave, bhikkhu āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati.</td>
+<td class="eng-col">It’s when a mendicant realizes the undefiled freedom of heart and freedom by wisdom in this very life. And they live having realized it with their own insight due to the ending of defilements.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ kho, bhikkhave, bhikkhuno balasmiṃ.</td>
+<td class="eng-col">This is power for a mendicant.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nāhaṃ, bhikkhave, aññaṃ ekabalampi samanupassāmi yaṃ evaṃ duppasahaṃ, yathayidaṃ, bhikkhave, mārabalaṃ.</td>
+<td class="eng-col">  Mendicants, I do not see a single power so hard to defeat as the power of Māra.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kusalānaṃ, bhikkhave, dhammānaṃ samādānahetu evamidaṃ puññaṃ pavaḍḍhatī”ti.</td>
+<td class="eng-col">It is due to undertaking skillful qualities that this merit grows.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamavoca bhagavā.</td>
+<td class="eng-col"> That is what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.</td>
+<td class="eng-col">Satisfied, the mendicants were happy with what the Buddha said.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [26 – DN 26 Cakkavatti: The Wheel-Turning Monarch]
+end of section [26.9 -  On Long Life and Beauty for Mendicants]"><small><i>end of section [26 – DN 26 Cakkavatti: The Wheel-Turning Monarch]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

@@ -1,0 +1,2341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DN</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#18" title="18 -  DN 18 Janavasabha: with Janavasabha">18 Janavasabha</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.1" title="18.1 -  Declaring the Rebirths of People From Nādika and Elsewhere">18.1 -  Declaring the Rebirths of People From Nādi…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.2" title="18.2 -  Ānanda’s Suggestion">18.2 -  Ānanda’s Suggestion</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.3" title="18.3 -  Janavasabha the Spirit">18.3 -  Janavasabha the Spirit</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.4" title="18.4 -  The Council of the Gods">18.4 -  The Council of the Gods</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.5" title="18.5 -  On Sanaṅkumāra">18.5 -  On Sanaṅkumāra</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.6" title="18.6 -  Developing the Bases of Psychic Power">18.6 -  Developing the Bases of Psychic Power</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#18.7" title="18.7 -  The Three Openings">18.7 -  The Three Openings</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="( Though not explicitly using the labels &lt;a href="><abbr title="the four jhānas">4j🌕</abbr>, <a href="../../../sted/7sb/index.html"><abbr title="7sb☀️ satta bojjh-aṅgaṃ: seven awakening factors">7sb☀️</abbr></a>, vitakka/thinking, clearly 3 openings use  the 7sb sequence of  <a href="../../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a> and <a href="../../../dn/main/dn02/index.html">DN <sup>2</sup></a> (where samadhi sambojjhanga = 4 jhanas) )"&gt;( Though not explicitly using the labels {{++4jℹ️}…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.7.1" title="18.7.1 - (1) hear Dharma to escape lust, uses 7sb to think about Dharma to arouse piti and sukha of first jhana">18.7.1 - (1) hear Dharma to escape lust, uses 7sb…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#18.7.2" title="18.7.2 - (2) hear Dharma to attain 4 jhanas, uses 7sb to think about Dharma to arouse piti and sukha of first jhana">18.7.2 - (2) hear Dharma to attain 4 jhanas, uses…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="( follow the word ‘passaddhi’ (&lt;a href="><abbr title="5. 🌊 Passaddhi sam-bojjh-aṅgaṃ: Pacification awakening factor">5🌊</abbr>) - the gradual cessation of them is the 4 jhanas in the 6 passadhis of <a href="../../../sn/main/sn36/index.html#36.11">SN <sup>36.11</sup></a>)"&gt;( follow the word ‘passaddhi’ (<a href="../../../sted/7sb/5passaddhi/index.html"><abbr title="5. 🌊 Passaddhi sam-bojjh-aṅgaṃ: Pacification awakening factor">5🌊</abbr></a>) - the…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-4" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#18.7.3" title="18.7.3 - (3) hear Dharma to differentiate kusala from akusala, uses 7sb to think about Dharma to arouse piti and sukha of first jhana">18.7.3 - (3) hear Dharma to differentiate kusala f…</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-4">
+<li class="side-toc-item" style="--side-toc-level:5;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span ..="" class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="( This is describing how Dhamma-vicaya-sambojjhanga &lt;a href=">2💭🕵️ works  <a href="../../../sn/main/sn46/index.html#46.2">SN <sup>46.2</sup></a>)"&gt;( This is describing how Dhamma-vicaya-sambojjhang…</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.8" title="18.8 -  remembering Meditation">18.8 -  remembering Meditation</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#18.9" title="18.9 -  Seven Prerequisites of undistractible-lucidity">18.9 -  Seven Prerequisites of undistractible-luci…</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<span class="side-toc-link side-toc-text side-toc-leaf side-toc-container" title="(conclusion)">(conclusion)</span>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="__TOC_USE__" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt; <b> <abbr collection="" edition="" power="" title="DNN" user=""> <span id="sutta-nav-hijack-target">DN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <details class="l24-acc l24-h1" data-l24-acc-id="18" id="18"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading">DN 18 Janavasabha: with Janavasabha</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-245a6f77f7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.1">18.1 - Declaring the Rebirths of People From Nādika and Elsewhere</a></li><li class="l24-toc-li" data-l24-node-id="n-a12e15a8dc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.2">18.2 - Ānanda’s Suggestion</a></li><li class="l24-toc-li" data-l24-node-id="n-cc77e78e58"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-5f9a1f8d98">18.3 - Janavasabha the Spirit</a></li><li class="l24-toc-li" data-l24-node-id="n-181c4887e0"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-d5a6c79420">18.4 - The Council of the Gods</a></li><li class="l24-toc-li" data-l24-node-id="n-063d8e3093"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c3f932f26a">18.5 - On Sanaṅkumāra</a></li><li class="l24-toc-li" data-l24-node-id="n-818f2e4d7c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-4aebec7a02">18.6 - Developing the Bases of Psychic Power</a></li><li class="l24-toc-li" data-l24-node-id="n-e2800c3f88"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#18.7">18.7 - The Three Openings</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-439605754a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-600f0e199f">( Though not explicitly using the labels 4j🌕 , 7sb☀️ , vitakka/thinking, clearly 3 openings use the 7sb sequence of SN 46.3 and DN 2 (where samadhi sambojjhanga = 4 jhanas) )</a></li><li class="l24-toc-li" data-l24-node-id="n-b180d58385"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.7.1">18.7.1 - (1) hear Dharma to escape lust, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</a></li><li class="l24-toc-li" data-l24-node-id="n-e94180bbe5"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#18.7.2">18.7.2 - (2) hear Dharma to attain 4 jhanas, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-62e325bebd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ed92646a92">( follow the word ‘passaddhi’ ( 5🌊 ) - the gradual cessation of them is the 4 jhanas in the 6 passadhis of SN 36.11 )</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-999579ddca"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#18.7.3">18.7.3 - (3) hear Dharma to differentiate kusala from akusala, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-aca3ecb494"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-18115a2a36">( This is describing how Dhamma-vicaya-sambojjhanga 2💭🕵️ works SN 46.2 )</a></li></ul></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-4e2a3abc20"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-782b74166b">18.8 - remembering Meditation</a></li><li class="l24-toc-li" data-l24-node-id="n-027fbd6fce"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.9">18.9 - Seven Prerequisites of undistractible-lucidity</a></li><li class="l24-toc-li" data-l24-node-id="n-4b215a3286"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-0831d37a1a">(conclusion)</a></li></ul></div></details>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for DN" class="img1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0CXAeMrIMuKXkfodHwbhDJBSN58J0x0kdn9HXksM3V7uyWgrQ8xM14zhWIZtcNQnOoMJxK72hW3Abtpdj_1mJlph9mLQ0pFIWFpJUmBWB0bDtF0pXPEEAIGgbzOM4afdM4cTTRdQeN0mWxd2darIYbQ6IuSJOYxMM1JCAuP-_zCwvOmpZCa9L4yuDDak/s320/_481069de-1c23-4b65-ae34-2f11ce31ae07.jpg" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col"></td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dīgha Nikāya 18</td>
+<td class="eng-col">Long Discourses 18</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.1" id="18.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.1 – Declaring the Rebirths of People From Nādika and Elsewhere</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Janavasabhasutta</td>
+<td class="eng-col">With Janavasabha</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">1. Nātikiyādibyākaraṇa</td>
+<td class="eng-col">1. Declaring the Rebirths of People From Nādika and Elsewhere</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā nātike viharati giñjakāvasathe.</td>
+<td class="eng-col">At one time the Buddha was staying at Nādika in the brick house.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena kho pana samayena bhagavā parito parito janapadesu paricārake abbhatīte kālaṅkate upapattīsu byākaroti kāsikosalesu vajjimallesu cetivaṃsesu kurupañcālesu majjhasūrasenesu:</td>
+<td class="eng-col">Now at that time the Buddha was explaining the rebirths of devotees all over the nations; the Kāsis and Kosalans, Vajjis and Mallas, Cetīs and Vaṁsas, Kurus and Pañcālas, Macchas and Sūrasenas.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asu amutra upapanno, asu amutra upapanno.</td>
+<td class="eng-col">“This one is reborn here, while that one is reborn there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paropaññāsa nātikiyā paricārakā abbhatītā kālaṅkatā pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātikā tattha parinibbāyino anāvattidhammā tasmā lokā.</td>
+<td class="eng-col">Over fifty devotees in Nādika have passed away having ended the five lower fetters. They’ve been reborn spontaneously, and will be nirvana'd there, not liable to return from that world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhikā navuti nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmino, sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karissanti.</td>
+<td class="eng-col">More than ninety devotees in Nādika have passed away having ended three fetters, and weakened greed, hate, and delusion. They’re once-returners, who will come back to this world once only, then make an end of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sātirekāni pañcasatāni nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā avinipātadhammā niyatā sambodhiparāyaṇā”ti.</td>
+<td class="eng-col">In excess of five hundred devotees in Nādika have passed away having ended three fetters. They’re stream-enterers, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Assosuṃ kho nātikiyā paricārakā:</td>
+<td class="eng-col">   When the devotees of Nādika heard about the Buddha’s</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhagavā kira parito parito janapadesu paricārake abbhatīte kālaṅkate upapattīsu byākaroti kāsikosalesu vajjimallesu cetivaṃsesu kurupañcālesu majjhasūrasenesu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asu amutra upapanno, asu amutra upapanno.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paropaññāsa nātikiyā paricārakā abbhatītā kālaṅkatā pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātikā tattha parinibbāyino anāvattidhammā tasmā lokā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhikā navuti nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmino sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karissanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sātirekāni pañcasatāni nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā avinipātadhammā niyatā sambodhiparāyaṇā’”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena ca nātikiyā paricārakā attamanā ahesuṃ pamuditā pītisomanassajātā bhagavato pañhaveyyākaraṇaṃ sutvā.</td>
+<td class="eng-col">answers to those questions, they were uplifted and overjoyed, full of rapture and happiness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Assosi kho āyasmā ānando:</td>
+<td class="eng-col">  Venerable Ānanda heard of the Buddha’s statements and the Nādikans’ happiness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhagavā kira parito parito janapadesu paricārake abbhatīte kālaṅkate upapattīsu byākaroti kāsikosalesu vajjimallesu cetivaṃsesu kurupañcālesu majjhasūrasenesu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asu amutra upapanno, asu amutra upapanno.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paropaññāsa nātikiyā paricārakā abbhatītā kālaṅkatā pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātikā tattha parinibbāyino anāvattidhammā tasmā lokā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhikā navuti nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmino sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karissanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sātirekāni pañcasatāni nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā avinipātadhammā niyatā sambodhiparāyaṇā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena ca nātikiyā paricārakā attamanā ahesuṃ pamuditā pītisomanassajātā bhagavato pañhaveyyākaraṇaṃ sutvā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.2" id="18.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.2 – Ānanda’s Suggestion</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Ānandaparikathā</td>
+<td class="eng-col">2. Ānanda’s Suggestion</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmato ānandassa etadahosi:</td>
+<td class="eng-col">   Then Venerable Ānanda thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ime kho panāpi ahesuṃ māgadhakā paricārakā bahū ceva rattaññū ca abbhatītā kālaṅkatā.</td>
+<td class="eng-col">“But there were also Magadhan devotees—many, and of long standing too—who have passed away.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suññā maññe aṅgamagadhā aṅgamāgadhakehi paricārakehi abbhatītehi kālaṅkatehi.</td>
+<td class="eng-col">You’d think that Aṅga and Magadha were empty of devotees who have passed away!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te kho panāpi ahesuṃ buddhe pasannā dhamme pasannā saṃghe pasannā sīlesu paripūrakārino.</td>
+<td class="eng-col">But they too had confidence in the Buddha, the teaching, and the Saṅgha, and had fulfilled their ethics.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te abbhatītā kālaṅkatā bhagavatā abyākatā;</td>
+<td class="eng-col">The Buddha hasn’t declared their passing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tesampissa sādhu veyyākaraṇaṃ, bahujano pasīdeyya, tato gaccheyya sugatiṃ.</td>
+<td class="eng-col">It would be good to do so, for many people would gain confidence, and so be reborn in a good place.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho panāpi ahosi rājā māgadho seniyo bimbisāro dhammiko dhammarājā hito brāhmaṇagahapatikānaṃ negamānañceva jānapadānañca.</td>
+<td class="eng-col">That King Seniya Bimbisāra of Magadha was a just and principled king who benefited the brahmins and householders of town and country.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apissudaṃ manussā kittayamānarūpā viharanti:</td>
+<td class="eng-col">People still sing his praises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘evaṃ no so dhammiko dhammarājā sukhāpetvā kālaṅkato, evaṃ mayaṃ tassa dhammikassa dhammarañño vijite phāsu viharimhā’ti.</td>
+<td class="eng-col">‘That just and principled king, who made us so happy, has passed away. Life was good under his dominion.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So kho panāpi ahosi buddhe pasanno dhamme pasanno saṃghe pasanno sīlesu paripūrakārī.</td>
+<td class="eng-col">He too had confidence in the Buddha, the teaching, and the Saṅgha, and had fulfilled his ethics.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apissudaṃ manussā evamāhaṃsu:</td>
+<td class="eng-col">People say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yāva maraṇakālāpi rājā māgadho seniyo bimbisāro bhagavantaṃ kittayamānarūpo kālaṅkato’ti.</td>
+<td class="eng-col">‘Until his dying day, King Bimbisāra sang the Buddha’s praises!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So abbhatīto kālaṅkato bhagavatā abyākato.</td>
+<td class="eng-col">The Buddha hasn’t declared his passing.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassapissa sādhu veyyākaraṇaṃ bahujano pasīdeyya, tato gaccheyya sugatiṃ.</td>
+<td class="eng-col">It would be good to do so, for many people would gain confidence, and so be reborn in a good place.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavato kho pana sambodhi magadhesu.</td>
+<td class="eng-col">Besides, the Buddha was awakened in Magadha;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha kho pana bhagavato sambodhi magadhesu, kathaṃ tatra bhagavā māgadhake paricārake abbhatīte kālaṅkate upapattīsu na byākareyya.</td>
+<td class="eng-col">so why hasn’t he declared the rebirth of the Magadhan devotees?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā ce kho pana māgadhake paricārake abbhatīte kālaṅkate upapattīsu na byākareyya, dīnamanā tenassu māgadhakā paricārakā;</td>
+<td class="eng-col">If he fails to do so, they will be dejected.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yena kho panassu dīnamanā māgadhakā paricārakā kathaṃ te bhagavā na byākareyyā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idamāyasmā ānando māgadhake paricārake ārabbha eko raho anuvicintetvā rattiyā paccūsasamayaṃ paccuṭṭhāya yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca:</td>
+<td class="eng-col">   After pondering the fate of the Magadhan devotees alone in private, Ānanda rose at the crack of dawn and went to see the Buddha. He bowed, sat down to one side, and told the Buddha of his concerns, finishing by saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“sutaṃ metaṃ, bhante:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bhagavā kira parito parito janapadesu paricārake abbhatīte kālaṅkate upapattīsu byākaroti kāsikosalesu vajjimallesu cetivaṃsesu kurupañcālesu majjhasūrasenesu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“asu amutra upapanno, asu amutra upapanno.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Paropaññāsa nātikiyā paricārakā abbhatītā kālaṅkatā pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātikā tattha parinibbāyino anāvattidhammā tasmā lokā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sādhikā navuti nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmino, sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karissanti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sātirekāni pañcasatāni nātikiyā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā avinipātadhammā niyatā sambodhiparāyaṇāti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena ca nātikiyā paricārakā attamanā ahesuṃ pamuditā pītisomanassajātā bhagavato pañhaveyyākaraṇaṃ sutvā”’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho panāpi, bhante, ahesuṃ māgadhakā paricārakā bahū ceva rattaññū ca abbhatītā kālaṅkatā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suññā maññe aṅgamagadhā aṅgamāgadhakehi paricārakehi abbhatītehi kālaṅkatehi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Te kho panāpi, bhante, ahesuṃ buddhe pasannā dhamme pasannā saṅghe pasannā sīlesu paripūrakārino, te abbhatītā kālaṅkatā bhagavatā abyākatā.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesampissa sādhu veyyākaraṇaṃ, bahujano pasīdeyya, tato gaccheyya sugatiṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho panāpi, bhante, ahosi rājā māgadho seniyo bimbisāro dhammiko dhammarājā hito brāhmaṇagahapatikānaṃ negamānañceva jānapadānañca.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apissudaṃ manussā kittayamānarūpā viharanti:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘evaṃ no so dhammiko dhammarājā sukhāpetvā kālaṅkato.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ mayaṃ tassa dhammikassa dhammarañño vijite phāsu viharimhā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So kho panāpi, bhante, ahosi buddhe pasanno dhamme pasanno saṅghe pasanno sīlesu paripūrakārī.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Apissudaṃ manussā evamāhaṃsu:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘yāva maraṇakālāpi rājā māgadho seniyo bimbisāro bhagavantaṃ kittayamānarūpo kālaṅkato’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So abbhatīto kālaṅkato bhagavatā abyākato;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassapissa sādhu veyyākaraṇaṃ, bahujano pasīdeyya, tato gaccheyya sugatiṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavato kho pana, bhante, sambodhi magadhesu.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yattha kho pana, bhante, bhagavato sambodhi magadhesu, kathaṃ tatra bhagavā māgadhake paricārake abbhatīte kālaṅkate upapattīsu na byākareyya?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā ce kho pana, bhante, māgadhake paricārake abbhatīte kālaṅkate upapattīsu na byākareyya, dīnamanā tenassu māgadhakā paricārakā;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yena kho panassu dīnamanā māgadhakā paricārakā kathaṃ te bhagavā na byākareyyā”ti.</td>
+<td class="eng-col">“Why hasn’t the Buddha declared the rebirth of the Magadhan devotees? If he fails to do so, they will be dejected.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idamāyasmā ānando māgadhake paricārake ārabbha bhagavato sammukhā parikathaṃ katvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā pakkāmi.</td>
+<td class="eng-col">Then Ānanda, after making this suggestion regarding the Magadhan devotees, got up from his seat, bowed, and respectfully circled the Buddha, keeping him on his right, before leaving.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho bhagavā acirapakkante āyasmante ānande pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya nātikaṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">   Soon after Ānanda had left, the Buddha robed up in the morning and, taking his bowl and robe, entered Nādika for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nātike piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto pāde pakkhāletvā giñjakāvasathaṃ pavisitvā māgadhake paricārake ārabbha aṭṭhiṃ katvā manasikatvā sabbaṃ cetasā samannāharitvā paññatte āsane nisīdi:</td>
+<td class="eng-col">He wandered for alms in Nādika. After the meal, on his return from alms-round, he washed his feet and entered the brick house. He paid heed, paid attention, and concentrated wholeheartedly on the fate of Magadhan devotees, and sat on the seat spread out, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“gatiṃ nesaṃ jānissāmi abhisamparāyaṃ, yaṃgatikā te bhavanto yaṃabhisamparāyā”ti.</td>
+<td class="eng-col">“I shall know their destiny, where they are reborn in the next life.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho bhagavā māgadhake paricārake:</td>
+<td class="eng-col">And he saw where they had been reborn.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yaṃgatikā te bhavanto yaṃabhisamparāyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho bhagavā sāyanhasamayaṃ paṭisallānā vuṭṭhito giñjakāvasathā nikkhamitvā vihārapacchāyāyaṃ paññatte āsane nisīdi.</td>
+<td class="eng-col">Then in the late afternoon, the Buddha came out of retreat. Emerging from the brick house, he sat on the seat spread out in the shade of the porch.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā ānando yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca:</td>
+<td class="eng-col">  Then Venerable Ānanda went up to the Buddha, bowed, sat down to one side, and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“upasantapadisso, bhante, bhagavā bhātiriva bhagavato mukhavaṇṇo vippasannattā indriyānaṃ.</td>
+<td class="eng-col">“Sir, you look so serene; your face seems to shine owing to the clarity of your faculties.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Santena nūnajja, bhante, bhagavā vihārena vihāsī”ti?</td>
+<td class="eng-col">Have you been abiding in a peaceful meditation today, sir?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yadeva kho me tvaṃ, ānanda, māgadhake paricārake ārabbha sammukhā parikathaṃ katvā uṭṭhāyāsanā pakkanto, tadevāhaṃ nātike piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto pāde pakkhāletvā giñjakāvasathaṃ pavisitvā māgadhake paricārake ārabbha aṭṭhiṃ katvā manasikatvā sabbaṃ cetasā samannāharitvā paññatte āsane nisīdiṃ:</td>
+<td class="eng-col">  The Buddha then recounted what had happened since speaking to Ānanda, revealing that he had seen the destiny of the Magadhan devotees. He continued:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘gatiṃ nesaṃ jānissāmi abhisamparāyaṃ, yaṅgatikā te bhavanto yaṃabhisamparāyā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasaṃ kho ahaṃ, ānanda, māgadhake paricārake ‘yaṅgatikā te bhavanto yaṃabhisamparāyā’ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="18.3"></div> <div class="end-of-section" title="end of section [18.2 -  Ānanda’s Suggestion]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-5f9a1f8d98" id="l24h-5f9a1f8d98"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.3 – Janavasabha the Spirit</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Janavasabhayakkha</td>
+<td class="eng-col">3. Janavasabha the Spirit</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, ānanda, antarahito yakkho saddamanussāvesi:</td>
+<td class="eng-col"> “Then, Ānanda an invisible spirit called out:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘janavasabho ahaṃ, bhagavā;</td>
+<td class="eng-col">‘I am Janavasabha, Blessed One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">janavasabho ahaṃ, sugatā’ti.</td>
+<td class="eng-col">I am Janavasabha, Holy One!’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Abhijānāsi no tvaṃ, ānanda, ito pubbe evarūpaṃ nāmadheyyaṃ sutaṃ yadidaṃ janavasabho”ti?</td>
+<td class="eng-col">Ānanda, do you recall having previously heard such a name as Janavasabha?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Na kho ahaṃ, bhante, abhijānāmi ito pubbe evarūpaṃ nāmadheyyaṃ sutaṃ yadidaṃ janavasabhoti, api ca me, bhante, lomāni haṭṭhāni ‘janavasabho’ti nāmadheyyaṃ sutvā.</td>
+<td class="eng-col">  “No, sir. But when I heard the word, I got goosebumps!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, bhante, etadahosi:</td>
+<td class="eng-col">I thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hi nūna so orako yakkho bhavissati yadidaṃ evarūpaṃ nāmadheyyaṃ supaññattaṃ yadidaṃ janavasabho’”ti.</td>
+<td class="eng-col">‘This must be no ordinary spirit to bear such an exalted name as Janavasabha.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Anantarā kho, ānanda, saddapātubhāvā uḷāravaṇṇo me yakkho sammukhe pāturahosi.</td>
+<td class="eng-col">“After making himself heard while invisible, Ānanda, a very beautiful spirit appeared in front of me.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dutiyakampi saddamanussāvesi:</td>
+<td class="eng-col">And for a second time he called out:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘bimbisāro ahaṃ, bhagavā;</td>
+<td class="eng-col">‘I am Bimbisāra, Blessed One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bimbisāro ahaṃ, sugatāti.</td>
+<td class="eng-col">I am Bimbisāra, Holy One!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ sattamaṃ kho ahaṃ, bhante, vessavaṇassa mahārājassa sahabyataṃ upapajjāmi, so tato cuto manussarājā bhavituṃ pahomi.</td>
+<td class="eng-col">This is the seventh time I have been reborn in the company of the Great King Vessavaṇa. After passing away from there, I am now able to become a king of non-humans.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ito satta tato satta,</td>
+<td class="eng-col"> Seven from here, seven from there—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṃsārāni catuddasa;</td>
+<td class="eng-col">fourteen transmigrations in all.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nivāsamabhijānāmi,</td>
+<td class="eng-col">That’s how many past lives</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yattha me vusitaṃ pure.</td>
+<td class="eng-col">I can recollect.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dīgharattaṃ kho ahaṃ, bhante, avinipāto avinipātaṃ sañjānāmi, āsā ca pana me santiṭṭhati sakadāgāmitāyā’”ti.</td>
+<td class="eng-col"> For a long time I’ve known that I won’t be reborn in the underworld, but that I still hope to become a once-returner.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Acchariyamidaṃ āyasmato janavasabhassa yakkhassa, abbhutamidaṃ āyasmato janavasabhassa yakkhassa.</td>
+<td class="eng-col">  ‘It’s incredible and amazing that you, the venerable spirit Janavasabha, should say:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Dīgharattaṃ kho ahaṃ, bhante, avinipāto avinipātaṃ sañjānāmī’ti ca vadesi, ‘āsā ca pana me santiṭṭhati sakadāgāmitāyā’ti ca vadesi, kutonidānaṃ panāyasmā janavasabho yakkho evarūpaṃ uḷāraṃ visesādhigamaṃ sañjānātī”ti?</td>
+<td class="eng-col">“For a long time I’ve been aware that I won’t be reborn in the underworld” and also “But I still hope to become a once-returner.” But from what source do you know that you’ve achieved such a high distinction?’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘Na aññatra, bhagavā, tava sāsanā, na aññatra, sugata, tava sāsanā;</td>
+<td class="eng-col">‘None other than the Blessed One’s instruction! None other than the Holy One’s instruction!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yadagge ahaṃ, bhante, bhagavati ekantikato abhippasanno, tadagge ahaṃ, bhante, dīgharattaṃ avinipāto avinipātaṃ sañjānāmi, āsā ca pana me santiṭṭhati sakadāgāmitāya.</td>
+<td class="eng-col">From the day I had absolute devotion to the Buddha I have known that I won’t be reborn in the underworld, but that I still hope to become a once-returner.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāhaṃ, bhante, vessavaṇena mahārājena pesito virūḷhakassa mahārājassa santike kenacideva karaṇīyena addasaṃ bhagavantaṃ antarāmagge giñjakāvasathaṃ pavisitvā māgadhake paricārake ārabbha aṭṭhiṃ katvā manasikatvā sabbaṃ cetasā samannāharitvā nisinnaṃ:</td>
+<td class="eng-col">Just now, sir, I had been sent out by the great king Vessavaṇa to the great king Virūḷhaka’s presence on some business, and on the way I saw the Buddha giving his attention to the fate of the Magadhan devotees.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“gatiṃ nesaṃ jānissāmi abhisamparāyaṃ, yaṃgatikā te bhavanto yaṃabhisamparāyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anacchariyaṃ kho panetaṃ, bhante, yaṃ vessavaṇassa mahārājassa tassaṃ parisāyaṃ bhāsato sammukhā sutaṃ sammukhā paṭiggahitaṃ:</td>
+<td class="eng-col">But it comes as no surprise that I have heard and learned the fate of the Magadhan devotees in the presence of the great king Vessavaṇa as he was speaking to his assembly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yaṃgatikā te bhavanto yaṃabhisamparāyā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, bhante, etadahosi:</td>
+<td class="eng-col">It occurred to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“bhagavantañca dakkhāmi, idañca bhagavato ārocessāmī”ti.</td>
+<td class="eng-col">“I shall see the Buddha and inform him of this.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho me, bhante, dvepaccayā bhagavantaṃ dassanāya upasaṅkamituṃ.</td>
+<td class="eng-col">These are the two reasons I’ve come to see the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="18.4"></div> <div class="end-of-section" title="end of section [18.3 -  Janavasabha the Spirit]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-d5a6c79420" id="l24h-d5a6c79420"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.4 – The Council of the Gods</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Devasabhā</td>
+<td class="eng-col">4. The Council of the Gods</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Purimāni, bhante, divasāni purimatarāni tadahuposathe pannarase vassūpanāyikāya puṇṇāya puṇṇamāya rattiyā kevalakappā ca devā tāvatiṃsā sudhammāyaṃ sabhāyaṃ sannisinnā honti sannipatitā.</td>
+<td class="eng-col">   Sir, it was more than a few days ago—on the fifteenth day sabbath on the full moon day at the entry to the rainy season—when all the gods of the Thirty-Three were sitting together in the Hall of Justice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Mahatī ca dibbaparisā samantato nisinnā honti, cattāro ca mahārājāno catuddisā nisinnā honti.</td>
+<td class="eng-col">A large assembly of gods was sitting all around, and the Four Great Kings were there.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Puratthimāya disāya dhataraṭṭho mahārājā pacchimābhimukho nisinno hoti deve purakkhatvā;</td>
+<td class="eng-col">The Great King Dhataraṭṭha was seated to the east, facing west, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dakkhiṇāya disāya virūḷhako mahārājā uttarābhimukho nisinno hoti deve purakkhatvā;</td>
+<td class="eng-col">The Great King Virūḷhaka was seated to the south, facing north, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">pacchimāya disāya virūpakkho mahārājā puratthābhimukho nisinno hoti deve purakkhatvā;</td>
+<td class="eng-col">The Great King Virūpakkha was seated to the west, facing east, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">uttarāya disāya vessavaṇo mahārājā dakkhiṇābhimukho nisinno hoti deve purakkhatvā.</td>
+<td class="eng-col">The Great King Vessavaṇa was seated to the north, facing south, in front of his gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā, bhante, kevalakappā ca devā tāvatiṃsā sudhammāyaṃ sabhāyaṃ sannisinnā honti sannipatitā, mahatī ca dibbaparisā samantato nisinnā honti, cattāro ca mahārājāno catuddisā nisinnā honti. Idaṃ nesaṃ hoti āsanasmiṃ;</td>
+<td class="eng-col">When the gods of the Thirty-Three have a gathering like this, that is how they are seated.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">atha pacchā amhākaṃ āsanaṃ hoti.</td>
+<td class="eng-col">After that come our seats.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye te, bhante, devā bhagavati brahmacariyaṃ caritvā adhunūpapannā tāvatiṃsakāyaṃ, te aññe deve atirocanti vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col">Sir, those gods who had been recently reborn in the company of the Thirty-Three after leading the spiritual life under the Buddha outshone the other gods in beauty and glory.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tena sudaṃ, bhante, devā tāvatiṃsā attamanā honti pamuditā pītisomanassajātā:</td>
+<td class="eng-col">The gods of the Thirty-Three were uplifted and overjoyed at that, full of rapture and happiness, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“dibbā vata bho kāyā paripūrenti, hāyanti asurakāyā”ti.</td>
+<td class="eng-col">“The heavenly hosts swell, while the demon hosts dwindle!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, sakko devānamindo devānaṃ tāvatiṃsānaṃ sampasādaṃ viditvā imāhi gāthāhi anumodi:</td>
+<td class="eng-col">Seeing the joy of those gods, Sakka, lord of gods, celebrated with these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Modanti vata bho devā,</td>
+<td class="eng-col"> “The gods rejoice—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammataṃ.</td>
+<td class="eng-col">and the natural excellence of the teaching;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nave deve ca passantā,</td>
+<td class="eng-col"> and seeing the new gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavante yasassine;</td>
+<td class="eng-col">so beautiful and glorious,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sugatasmiṃ brahmacariyaṃ,</td>
+<td class="eng-col">who have come here after leading</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">caritvāna idhāgate.</td>
+<td class="eng-col">the spiritual life under the Buddha!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te aññe atirocanti,</td>
+<td class="eng-col"> They outshine the others</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇena yasasāyunā;</td>
+<td class="eng-col">in beauty, glory, and lifespan.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvakā bhūripaññassa,</td>
+<td class="eng-col">Here are the distinguished disciples</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">visesūpagatā idha.</td>
+<td class="eng-col">of he whose wisdom is vast.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ disvāna nandanti,</td>
+<td class="eng-col"> Seeing this, they delight—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammatan”ti.</td>
+<td class="eng-col">and the natural excellence of the teaching.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tena sudaṃ, bhante, devā tāvatiṃsā bhiyyoso mattāya attamanā honti pamuditā pītisomanassajātā</td>
+<td class="eng-col">  The gods of the Thirty-Three were even more uplifted and overjoyed at that, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“dibbā vata, bho, kāyā paripūrenti, hāyanti asurakāyā”ti.</td>
+<td class="eng-col">“The heavenly hosts swell, while the demon hosts dwindle!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, yenatthena devā tāvatiṃsā sudhammāyaṃ sabhāyaṃ sannisinnā honti sannipatitā, taṃ atthaṃ cintayitvā taṃ atthaṃ mantayitvā vuttavacanāpi taṃ cattāro mahārājāno tasmiṃ atthe honti. Paccānusiṭṭhavacanāpi taṃ cattāro mahārājāno tasmiṃ atthe honti,</td>
+<td class="eng-col">Then the gods of the Thirty-Three, having considered and deliberated about the matter for which they were seated together in the Hall of Justice, advised and instructed the Four Great Kings on the subject.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakesu sakesu āsanesu ṭhitā avipakkantā.</td>
+<td class="eng-col">And each stood at his own seat without departing.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te vuttavākyā rājāno,</td>
+<td class="eng-col"> The Kings were instructed,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paṭiggayhānusāsaniṃ;</td>
+<td class="eng-col">and heeded good advice.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vippasannamanā santā,</td>
+<td class="eng-col">With clear and peaceful minds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aṭṭhaṃsu samhi āsaneti.</td>
+<td class="eng-col">they stood by their own seats.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhante, uttarāya disāya uḷāro āloko sañjāyi, obhāso pāturahosi atikkammeva devānaṃ devānubhāvaṃ.</td>
+<td class="eng-col">  Then in the northern quarter a magnificent light arose and radiance appeared, surpassing the glory of the gods.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, sakko devānamindo deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">Then Sakka, lord of gods, addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yathā kho, mārisā, nimittāni dissanti, uḷāro āloko sañjāyati, obhāso pātubhavati, brahmā pātubhavissati. Brahmuno hetaṃ pubbanimittaṃ pātubhāvāya yadidaṃ āloko sañjāyati obhāso pātubhavatī”ti.</td>
+<td class="eng-col">“As indicated by the signs—light arising and radiance appearing—Brahmā will appear. For this is the precursor for the appearance of Brahmā, namely light arising and radiance appearing.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yathā nimittā dissanti,</td>
+<td class="eng-col"> As indicated by the signs,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">brahmā pātubhavissati;</td>
+<td class="eng-col">Brahmā will appear.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Brahmuno hetaṃ nimittaṃ,</td>
+<td class="eng-col">For this is the sign of Brahmā:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">obhāso vipulo mahāti.</td>
+<td class="eng-col">a light vast and great.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="18.5"></div> <div class="end-of-section" title="end of section [18.4 -  The Council of the Gods]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c3f932f26a" id="l24h-c3f932f26a"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.5 – On Sanaṅkumāra</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Sanaṅkumārakathā</td>
+<td class="eng-col">5. On Sanaṅkumāra</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho, bhante, devā tāvatiṃsā yathāsakesu āsanesu nisīdiṃsu:</td>
+<td class="eng-col">   Then the gods of the Thirty-Three sat in their own seats, saying:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“obhāsametaṃ ñassāma, yaṃvipāko bhavissati, sacchikatvāva naṃ gamissāmā”ti.</td>
+<td class="eng-col">“We shall find out what has caused that light, and having realized it we shall go to it.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cattāropi mahārājāno yathāsakesu āsanesu nisīdiṃsu:</td>
+<td class="eng-col">And the Four Great Kings did likewise.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“obhāsametaṃ ñassāma yaṃvipāko bhavissati, sacchikatvāva naṃ gamissāmā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idaṃ sutvā devā tāvatiṃsā ekaggā samāpajjiṃsu:</td>
+<td class="eng-col">Hearing that, the gods of the Thirty-Three agreed in unison:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“obhāsametaṃ ñassāma, yaṃvipāko bhavissati, sacchikatvāva naṃ gamissāmā”ti.</td>
+<td class="eng-col">“We shall find out what has caused that light, and having realized it we shall go to it.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yadā, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, oḷārikaṃ attabhāvaṃ abhinimminitvā pātubhavati.</td>
+<td class="eng-col">   When Brahmā Sanaṅkumāra appears to the gods of the Thirty-Three, he does so after manifesting in a solid corporeal form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yo kho pana, bhante, brahmuno pakativaṇṇo anabhisambhavanīyo so devānaṃ tāvatiṃsānaṃ cakkhupathasmiṃ.</td>
+<td class="eng-col">For the gods of the Thirty-Three aren’t able to see a Brahmā’s normal appearance.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, so aññe deve atirocati vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col">When Brahmā Sanaṅkumāra appears to the gods of the Thirty-Three, he outshines the other gods in beauty and glory,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, sovaṇṇo viggaho mānusaṃ viggahaṃ atirocati;</td>
+<td class="eng-col">as a golden statue outshines the human form.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhante, yadā brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, so aññe deve atirocati vaṇṇena ceva yasasā ca.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yadā, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ pātubhavati, na tassaṃ parisāyaṃ koci devo abhivādeti vā paccuṭṭheti vā āsanena vā nimanteti.</td>
+<td class="eng-col">When Brahmā Sanaṅkumāra appears to the gods of the Thirty-Three, not a single god in that assembly greets him by bowing down or rising up or inviting him to a seat.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbeva tuṇhībhūtā pañjalikā pallaṅkena nisīdanti:</td>
+<td class="eng-col">They all sit silently on their couches with their joined palms raised, thinking:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yassadāni devassa pallaṅkaṃ icchissati brahmā sanaṅkumāro, tassa devassa pallaṅke nisīdissatī”ti.</td>
+<td class="eng-col">“Now Brahmā Sanaṅkumāra will sit on the couch of whatever god he chooses.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yassa kho pana, bhante, devassa brahmā sanaṅkumāro pallaṅke nisīdati, uḷāraṃ so labhati devo vedapaṭilābhaṃ; uḷāraṃ so labhati devo somanassapaṭilābhaṃ.</td>
+<td class="eng-col">  And the god on whose couch Brahmā sits is overjoyed and brimming with happiness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, rājā khattiyo muddhāvasitto adhunābhisitto rajjena, uḷāraṃ so labhati vedapaṭilābhaṃ, uḷāraṃ so labhati somanassapaṭilābhaṃ;</td>
+<td class="eng-col">like a king on the day of his coronation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhante, yassa devassa brahmā sanaṅkumāro pallaṅke nisīdati, uḷāraṃ so labhati devo vedapaṭilābhaṃ, uḷāraṃ so labhati devo somanassapaṭilābhaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha, bhante, brahmā sanaṅkumāro oḷārikaṃ attabhāvaṃ abhinimminitvā kumāravaṇṇī hutvā pañcasikho devānaṃ tāvatiṃsānaṃ pāturahosi.</td>
+<td class="eng-col">Then Brahmā Sanaṅkumāra manifested in a solid corporeal form, taking on the appearance of the youth Pañcasikha, and appeared to the gods of the Thirty-Three.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So vehāsaṃ abbhuggantvā ākāse antalikkhe pallaṅkena nisīdi.</td>
+<td class="eng-col">Rising into the air, he sat cross-legged in the sky,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bhante, balavā puriso supaccatthate vā pallaṅke same vā bhūmibhāge pallaṅkena nisīdeyya;</td>
+<td class="eng-col">like a strong man might sit cross-legged on a well-appointed couch or on level ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bhante, brahmā sanaṅkumāro vehāsaṃ abbhuggantvā ākāse antalikkhe pallaṅkena nisīditvā devānaṃ tāvatiṃsānaṃ sampasādaṃ viditvā imāhi gāthāhi anumodi:</td>
+<td class="eng-col">Seeing the joy of those gods, Brahmā Sanaṅkumāra celebrated with these verses:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Modanti vata bho devā,</td>
+<td class="eng-col"> “The gods rejoice—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammataṃ.</td>
+<td class="eng-col">and the natural excellence of the teaching;</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Nave deve ca passantā,</td>
+<td class="eng-col"> and seeing the new gods,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇavante yasassine;</td>
+<td class="eng-col">so beautiful and glorious,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sugatasmiṃ brahmacariyaṃ,</td>
+<td class="eng-col">who have come here after leading</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">caritvāna idhāgate.</td>
+<td class="eng-col">the spiritual life under the Buddha!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Te aññe atirocanti,</td>
+<td class="eng-col"> They outshine the others</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vaṇṇena yasasāyunā;</td>
+<td class="eng-col">in beauty, glory, and lifespan.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvakā bhūripaññassa,</td>
+<td class="eng-col">Here are the distinguished disciples</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">visesūpagatā idha.</td>
+<td class="eng-col">of he whose wisdom is vast.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Idaṃ disvāna nandanti,</td>
+<td class="eng-col"> Seeing this, they delight—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathāgataṃ namassantā,</td>
+<td class="eng-col">revering the Realized One,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammassa ca sudhammatan”ti.</td>
+<td class="eng-col">and the natural excellence of the teaching!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsittha;</td>
+<td class="eng-col">  That is the topic on which Brahmā Sanaṅkumāra spoke.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imamatthaṃ, bhante, brahmuno sanaṅkumārassa bhāsato aṭṭhaṅgasamannāgato saro hoti vissaṭṭho ca viññeyyo ca mañju ca savanīyo ca bindu ca avisārī ca gambhīro ca ninnādī ca.</td>
+<td class="eng-col">And while he was speaking on that topic, his voice had eight qualities: it was clear, comprehensible, charming, audible, rounded, undistorted, deep, and resonant.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yathāparisaṃ kho pana, bhante, brahmā sanaṅkumāro sarena viññāpeti; na cassa bahiddhā parisāya ghoso niccharati.</td>
+<td class="eng-col">He makes sure his voice is intelligible as far as the assembly goes, but it doesn’t extend outside the assembly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yassa kho pana, bhante, evaṃ aṭṭhaṅgasamannāgato saro hoti, so vuccati “brahmassaro”ti.</td>
+<td class="eng-col">When someone has a voice like this, they’re said to have the voice of Brahmā.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhante, brahmā sanaṅkumāro tettiṃse attabhāve abhinimminitvā devānaṃ tāvatiṃsānaṃ pallaṅkena nisīditvā deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">   Then Brahmā Sanaṅkumāra, having manifested thirty-three corporeal forms, sat down on the couches of each of the gods of the Thirty-Three and addressed them:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“taṃ kiṃ maññanti, bhonto devā tāvatiṃsā, yāvañca so bhagavā bahujanahitāya paṭipanno bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussānaṃ.</td>
+<td class="eng-col">“What do the good gods of the Thirty-Three think about how much the Buddha has acted for the welfare and happiness of the people, for the benefit, welfare, and happiness of gods and humans?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, bho, buddhaṃ saraṇaṃ gatā dhammaṃ saraṇaṃ gatā saṃghaṃ saraṇaṃ gatā sīlesu paripūrakārino te kāyassa bhedā paraṃ maraṇā appekacce paranimmitavasavattīnaṃ devānaṃ sahabyataṃ upapajjanti, appekacce nimmānaratīnaṃ devānaṃ sahabyataṃ upapajjanti, appekacce tusitānaṃ devānaṃ sahabyataṃ upapajjanti, appekacce yāmānaṃ devānaṃ sahabyataṃ upapajjanti, appekacce tāvatiṃsānaṃ devānaṃ sahabyataṃ upapajjanti, appekacce cātumahārājikānaṃ devānaṃ sahabyataṃ upapajjanti.</td>
+<td class="eng-col">For consider those who have gone for refuge to the Buddha, the teaching, and the Saṅgha, and have fulfilled their ethics. When their bodies break up, after death, some are reborn in the company of the Gods Who Control the Creations of Others, some with the Gods Who Love to Create, some with the Joyful Gods, some with the Gods of Yama, some with the Gods of the Thirty-Three, and some with the Gods of the Four Great Kings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye sabbanihīnaṃ kāyaṃ paripūrenti, te gandhabbakāyaṃ paripūrentī”ti.</td>
+<td class="eng-col">And at the very least they swell the hosts of the fairies.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsittha;</td>
+<td class="eng-col">  That is the topic on which Brahmā Sanaṅkumāra spoke.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imamatthaṃ, bhante, brahmuno sanaṅkumārassa bhāsato ghosoyeva devā maññanti:</td>
+<td class="eng-col">And while he was speaking on that topic, each of the gods fancied:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yvāyaṃ mama pallaṅke svāyaṃ ekova bhāsatī”ti.</td>
+<td class="eng-col">“The one sitting on my couch is the only one speaking.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ekasmiṃ bhāsamānasmiṃ,</td>
+<td class="eng-col"> When one is speaking,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe bhāsanti nimmitā;</td>
+<td class="eng-col">all the forms speak.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekasmiṃ tuṇhimāsīne,</td>
+<td class="eng-col">When one sits in silence,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbe tuṇhī bhavanti te.</td>
+<td class="eng-col">they all remain silent.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Tadāsu devā maññanti,</td>
+<td class="eng-col"> But those gods imagine—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tāvatiṃsā sahindakā;</td>
+<td class="eng-col">the Thirty-Three with their Lord—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yvāyaṃ mama pallaṅkasmiṃ,</td>
+<td class="eng-col">that the one on their seat</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">svāyaṃ ekova bhāsatīti.</td>
+<td class="eng-col">is the only one to speak.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho, bhante, brahmā sanaṅkumāro ekattena attānaṃ upasaṃharati, ekattena attānaṃ upasaṃharitvā sakkassa devānamindassa pallaṅke pallaṅkena nisīditvā deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">   The Brahmā Sanaṅkumāra merged into one corporeal form. Then he sat on the couch of Sakka, lord of gods, and addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="18.6"></div> <div class="end-of-section" title="end of section [18.5 -  On Sanaṅkumāra]"><small><i>end of section [18.5 -  On Sanaṅkumāra]</i></small><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-4aebec7a02" id="l24h-4aebec7a02"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.6 – Developing the Bases of Psychic Power</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Bhāvitaiddhipāda</td>
+<td class="eng-col">6. Developing the Bases of Psychic Power</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññanti, bhonto devā tāvatiṃsā, yāva supaññattā cime tena bhagavatā jānatā passatā arahatā sammāsambuddhena cattāro iddhipādā paññattā iddhipahutāya iddhivisavitāya iddhivikubbanatāya.</td>
+<td class="eng-col"> “What do the good gods of the Thirty-Three think about how much the four bases of psychic power have been clearly described by the Blessed One—the one who knows and sees, the perfected one, the fully awakened Buddha—for the multiplication, generation, and transformation of corporeal forms through psychic power?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha bho bhikkhu chandasamādhippadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">It’s when a mendicant develops the basis of psychic power that has undistractible-lucidity due to enthusiasm, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vīriyasamādhippadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">They develop the basis of psychic power that has undistractible-lucidity due to energy, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cittasamādhippadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">They develop the basis of psychic power that has undistractible-lucidity due to mental development, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vīmaṃsāsamādhippadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti.</td>
+<td class="eng-col">They develop the basis of psychic power that has undistractible-lucidity due to inquiry, and active effort.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, bho, tena bhagavatā jānatā passatā arahatā sammāsambuddhena cattāro iddhipādā paññattā iddhipahutāya iddhivisavitāya iddhivikubbanatāya.</td>
+<td class="eng-col">These are the four bases of psychic power that have been clearly described by the Buddha, for the multiplication, generation, and transformation of corporeal forms through psychic power.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye hi keci bho atītamaddhānaṃ samaṇā vā brāhmaṇā vā anekavihitaṃ iddhividhaṃ paccanubhosuṃ, sabbe te imesaṃyeva catunnaṃ iddhipādānaṃ bhāvitattā bahulīkatattā.</td>
+<td class="eng-col">  All the ascetics and brahmins in the past,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yepi hi keci bho anāgatamaddhānaṃ samaṇā vā brāhmaṇā vā anekavihitaṃ iddhividhaṃ paccanubhossanti, sabbe te imesaṃyeva catunnaṃ iddhipādānaṃ bhāvitattā bahulīkatattā.</td>
+<td class="eng-col">future,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yepi hi keci bho etarahi samaṇā vā brāhmaṇā vā anekavihitaṃ iddhividhaṃ paccanubhonti, sabbe te imesaṃyeva catunnaṃ iddhipādānaṃ bhāvitattā bahulīkatattā.</td>
+<td class="eng-col">or present who wield the many kinds of psychic power do so by developing and cultivating these four bases of psychic power.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Passanti no, bhonto devā tāvatiṃsā, mamapimaṃ evarūpaṃ iddhānubhāvan”ti?</td>
+<td class="eng-col">Gentlemen, do you see such psychic might and power in me?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, mahābrahme”ti.</td>
+<td class="eng-col">“Yes, Great Brahmā.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ahampi kho bho imesaṃyeva catunnañca iddhipādānaṃ bhāvitattā bahulīkatattā evaṃ mahiddhiko evaṃmahānubhāvo”ti.</td>
+<td class="eng-col">“I too became so mighty and powerful by developing and cultivating these four bases of psychic power.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsittha.</td>
+<td class="eng-col">That is the topic on which Brahmā Sanaṅkumāra spoke.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsitvā deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">And having spoken about that, he addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h2" data-l24-acc-id="18.7" id="18.7"><summary><span class="l24-acc-twisty">+</span><h2 class="l24-acc-heading">18.7 – The Three Openings</h2></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-9e89ae7497"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-600f0e199f">( Though not explicitly using the labels 4j🌕 , 7sb☀️ , vitakka/thinking, clearly 3 openings use the 7sb sequence of SN 46.3 and DN 2 (where samadhi sambojjhanga = 4 jhanas) )</a></li><li class="l24-toc-li" data-l24-node-id="n-3bc19b6ef1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#18.7.1">18.7.1 - (1) hear Dharma to escape lust, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</a></li><li class="l24-toc-li" data-l24-node-id="n-798c0c597e"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#18.7.2">18.7.2 - (2) hear Dharma to attain 4 jhanas, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-607ef41436"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ed92646a92">( follow the word ‘passaddhi’ ( 5🌊 ) - the gradual cessation of them is the 4 jhanas in the 6 passadhis of SN 36.11 )</a></li></ul></li><li class="l24-toc-li" data-l24-node-id="n-07215f2e66"><button aria-label="Expand/Collapse" class="l24-toc-toggle" data-l24-toc-toggle="1" type="button">+</button><a class="l24-toc-link" href="#18.7.3">18.7.3 - (3) hear Dharma to differentiate kusala from akusala, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</a><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-006e1f30b8"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-18115a2a36">( This is describing how Dhamma-vicaya-sambojjhanga 2💭🕵️ works SN 46.2 )</a></li></ul></li></ul></div></details>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-600f0e199f" id="l24h-600f0e199f"><div class="l24-acc-summary"><h4 class="l24-acc-heading">( Though not explicitly using the labels <a href="../../../sted/4j/index.html"><abbr title="the four jhānas">4j🌕</abbr></a>, <a href="../../../sted/7sb/index.html"><abbr title="7sb☀️ satta bojjh-aṅgaṃ: seven awakening factors">7sb☀️</abbr></a>, vitakka/thinking, clearly 3 openings use  the 7sb sequence of  <a href="../../../sn/main/sn46/index.html#46.3">SN <sup>46.3</sup></a> and <a href="../../../dn/main/dn02/index.html">DN <sup>2</sup></a> (where samadhi sambojjhanga = 4 jhanas) )</h4></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Tividhaokāsādhigama</td>
+<td class="eng-col">7. The Three Openings</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññanti, bhonto devā tāvatiṃsā, yāvañcidaṃ tena bhagavatā jānatā passatā arahatā sammāsambuddhena tayo okāsādhigamā anubuddhā sukhassādhigamāya.</td>
+<td class="eng-col"> “What do the good gods of the Thirty-Three think about how much the Buddha has understood the three opportunities for achieving happiness?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame tayo?</td>
+<td class="eng-col">What three?</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h3" data-l24-acc-id="18.7.1" id="18.7.1"><div class="l24-acc-summary"><h3 class="l24-acc-heading"><abbr title="18.7.1">§7.1</abbr> – (1) hear Dharma to escape lust, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</h3></div></div>
+<table>
+<tr>
+<td class="pali-col">Idha bho ekacco saṃsaṭṭho viharati kāmehi saṃsaṭṭho akusalehi dhammehi.</td>
+<td class="eng-col">First, take someone who lives mixed up with sensual pleasures and unskillful qualities.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So aparena samayena ariyadhammaṃ suṇāti, yoniso manasi karoti, dhammānudhammaṃ paṭipajjati.</td>
+<td class="eng-col">After some time they hear the noble teaching, properly attend to how it applies to them, and practice accordingly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ariyadhammassavanaṃ āgamma yonisomanasikāraṃ dhammānudhammappaṭipattiṃ asaṃsaṭṭho viharati kāmehi asaṃsaṭṭho akusalehi dhammehi.</td>
+<td class="eng-col">They live aloof from sensual pleasures and unskillful qualities.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa asaṃsaṭṭhassa kāmehi asaṃsaṭṭhassa akusalehi dhammehi uppajjati sukhaṃ, sukhā bhiyyo somanassaṃ.</td>
+<td class="eng-col">That gives rise to pleasure, and more than pleasure, happiness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bho, pamudā pāmojjaṃ jāyetha;</td>
+<td class="eng-col">like the virtuous-mirth that’s born from experiencing mirth [derived by witnessing Dharmic virtue].</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bho, asaṃsaṭṭhassa kāmehi asaṃsaṭṭhassa akusalehi dhammehi uppajjati sukhaṃ, sukhā bhiyyo somanassaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, bho, tena bhagavatā jānatā passatā arahatā sammāsambuddhena paṭhamo okāsādhigamo anubuddho sukhassādhigamāya.</td>
+<td class="eng-col">This is the first opportunity for achieving happiness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h3" data-l24-acc-id="18.7.2" id="18.7.2"><summary><span class="l24-acc-twisty">+</span><h3 class="l24-acc-heading"><abbr title="18.7.2">§7.2</abbr> – (2) hear Dharma to attain 4 jhanas, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</h3></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-84797b4622"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-ed92646a92">( follow the word ‘passaddhi’ ( 5🌊 ) - the gradual cessation of them is the 4 jhanas in the 6 passadhis of SN 36.11 )</a></li></ul></div></details>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-ed92646a92" id="l24h-ed92646a92"><div class="l24-acc-summary"><h4 class="l24-acc-heading">( follow the word ‘passaddhi’ (<a href="../../../sted/7sb/5passaddhi/index.html"><abbr title="5. 🌊 Passaddhi sam-bojjh-aṅgaṃ: Pacification awakening factor">5🌊</abbr></a>) - the gradual cessation of them is the 4 jhanas in the 6 passadhis of <a href="../../../sn/main/sn36/index.html#36.11">SN <sup>36.11</sup></a>)</h4></div></div>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, bho, idhekaccassa oḷārikā kāyasaṅkhārā appaṭippassaddhā honti, oḷārikā vacīsaṅkhārā appaṭippassaddhā honti, oḷārikā cittasaṅkhārā appaṭippassaddhā honti.</td>
+<td class="eng-col">   Next, take someone whose coarse physical, verbal, and mental processes have not been pacified.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So aparena samayena ariyadhammaṃ suṇāti, yoniso manasi karoti, dhammānudhammaṃ paṭipajjati.</td>
+<td class="eng-col">After some time they hear the teaching of the noble ones, properly attend to how it applies to them, and practice accordingly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa ariyadhammassavanaṃ āgamma yonisomanasikāraṃ dhammānudhammappaṭipattiṃ oḷārikā kāyasaṅkhārā paṭippassambhanti, oḷārikā vacīsaṅkhārā paṭippassambhanti, oḷārikā cittasaṅkhārā paṭippassambhanti.</td>
+<td class="eng-col">Their coarse physical, verbal, and mental processes are pacified.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa oḷārikānaṃ kāyasaṅkhārānaṃ paṭippassaddhiyā oḷārikānaṃ vacīsaṅkhārānaṃ paṭippassaddhiyā oḷārikānaṃ cittasaṅkhārānaṃ paṭippassaddhiyā uppajjati sukhaṃ, sukhā bhiyyo somanassaṃ.</td>
+<td class="eng-col">That gives rise to pleasure, and more than pleasure, happiness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bho, pamudā pāmojjaṃ jāyetha;</td>
+<td class="eng-col">like the joy that’s born from gladness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho bho oḷārikānaṃ kāyasaṅkhārānaṃ paṭippassaddhiyā oḷārikānaṃ vacīsaṅkhārānaṃ paṭippassaddhiyā oḷārikānaṃ cittasaṅkhārānaṃ paṭippassaddhiyā uppajjati sukhaṃ, sukhā bhiyyo somanassaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, bho, tena bhagavatā jānatā passatā arahatā sammāsambuddhena dutiyo okāsādhigamo anubuddho sukhassādhigamāya.</td>
+<td class="eng-col">This is the second opportunity for achieving happiness.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h3" data-l24-acc-id="18.7.3" id="18.7.3"><summary><span class="l24-acc-twisty">+</span><h3 class="l24-acc-heading"><abbr title="18.7.3">§7.3</abbr> – (3) hear Dharma to differentiate kusala from akusala, uses 7sb to think about Dharma to arouse piti and sukha of first jhana</h3></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-19a9441077"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-18115a2a36">( This is describing how Dhamma-vicaya-sambojjhanga 2💭🕵️ works SN 46.2 )</a></li></ul></div></details>
+<div class="l24-acc l24-leaf l24-h4" data-l24-acc-id="l24h-18115a2a36" id="l24h-18115a2a36"><div class="l24-acc-summary"><h4 class="l24-acc-heading">( This is describing how Dhamma-vicaya-sambojjhanga <a href="../../../sted/7sb/2dhamma/index.html">2💭🕵️</a> works  <a href="../../../sn/main/sn46/index.html#46.2">SN <sup>46.2</sup></a>)</h4></div></div>
+<table>
+<tr>
+<td class="pali-col">Puna caparaṃ, bho, idhekacco ‘idaṃ kusalan’ti yathābhūtaṃ nappajānāti, ‘idaṃ akusalan’ti yathābhūtaṃ nappajānāti.</td>
+<td class="eng-col">   Next, take someone who doesn’t truly understand what is skillful and what is unskillful,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Idaṃ sāvajjaṃ idaṃ anavajjaṃ, idaṃ sevitabbaṃ idaṃ na sevitabbaṃ, idaṃ hīnaṃ idaṃ paṇītaṃ, idaṃ kaṇhasukkasappaṭibhāgan’ti yathābhūtaṃ nappajānāti.</td>
+<td class="eng-col">what is blameworthy and what is blameless, what should be cultivated and what should not be cultivated, what is inferior and what is superior, and what is on the side of dark and the side of bright.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So aparena samayena ariyadhammaṃ suṇāti, yoniso manasi karoti, dhammānudhammaṃ paṭipajjati.</td>
+<td class="eng-col">After some time they hear the teaching of the noble ones, properly attend to how it applies to them, and practice accordingly.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So ariyadhammassavanaṃ āgamma yonisomanasikāraṃ dhammānudhammappaṭipattiṃ, ‘idaṃ kusalan’ti yathābhūtaṃ pajānāti, ‘idaṃ akusalan’ti yathābhūtaṃ pajānāti.</td>
+<td class="eng-col">They truly understand what is skillful and what is unskillful, and so on.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Idaṃ sāvajjaṃ idaṃ anavajjaṃ, idaṃ sevitabbaṃ idaṃ na sevitabbaṃ, idaṃ hīnaṃ idaṃ paṇītaṃ, idaṃ kaṇhasukkasappaṭibhāgan’ti yathābhūtaṃ pajānāti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa evaṃ jānato evaṃ passato avijjā pahīyati, vijjā uppajjati.</td>
+<td class="eng-col">Knowing and seeing like this, ignorance is given up and knowledge arises.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa avijjāvirāgā vijjuppādā uppajjati sukhaṃ, sukhā bhiyyo somanassaṃ.</td>
+<td class="eng-col">That gives rise to pleasure, and more than pleasure, happiness,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi, bho, pamudā pāmojjaṃ jāyetha;</td>
+<td class="eng-col">like the joy that’s born from gladness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva kho, bho, avijjāvirāgā vijjuppādā uppajjati sukhaṃ, sukhā bhiyyo somanassaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ayaṃ kho, bho, tena bhagavatā jānatā passatā arahatā sammāsambuddhena tatiyo okāsādhigamo anubuddho sukhassādhigamāya.</td>
+<td class="eng-col">This is the third opportunity for achieving happiness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, bho, tena bhagavatā jānatā passatā arahatā sammāsambuddhena tayo okāsādhigamā anubuddhā sukhassādhigamāyā”ti.</td>
+<td class="eng-col">These are the three opportunities for achieving happiness that have been understood by the Buddha.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsittha,</td>
+<td class="eng-col">That is the topic on which Brahmā Sanaṅkumāra spoke.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsitvā deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">And having spoken about that, he addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div id="18.8"></div> <div class="end-of-section" title="end of section [18.7 -  The Three Openings]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-782b74166b" id="l24h-782b74166b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.8 – remembering Meditation</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Catusatipaṭṭhāna</td>
+<td class="eng-col">8. remembering Meditation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññanti, bhonto devā tāvatiṃsā, yāva supaññattā cime tena bhagavatā jānatā passatā arahatā sammāsambuddhena cattāro satipaṭṭhānā paññattā kusalassādhigamāya.</td>
+<td class="eng-col"> “What do the good gods of the Thirty-Three think about how much the Buddha has clearly described the four kinds of remembering meditation for achieving what is skillful?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame cattāro?</td>
+<td class="eng-col">What four?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idha, bho, bhikkhu ajjhattaṃ kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">It’s when a mendicant meditates by observing an aspect of the body internally—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattaṃ kāye kāyānupassī viharanto tattha sammā samādhiyati, sammā vippasīdati.</td>
+<td class="eng-col">As they meditate in this way, they become rightly undistractify-&amp;-lucidifyd in that, and rightly serene.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha sammā samāhito sammā vippasanno bahiddhā parakāye ñāṇadassanaṃ abhinibbatteti.</td>
+<td class="eng-col">Then they give rise to knowledge and vision of other people’s bodies externally.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattaṃ vedanāsu vedanānupassī viharati … pe …</td>
+<td class="eng-col">They meditate observing an aspect of feelings internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahiddhā paravedanāsu ñāṇadassanaṃ abhinibbatteti.</td>
+<td class="eng-col">Then they give rise to knowledge and vision of other people’s feelings externally.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattaṃ citte cittānupassī viharati … pe …</td>
+<td class="eng-col">They meditate observing an aspect of the mind internally …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bahiddhā paracitte ñāṇadassanaṃ abhinibbatteti.</td>
+<td class="eng-col">Then they give rise to knowledge and vision of other people’s minds externally.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattaṃ dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</td>
+<td class="eng-col">They meditate observing an aspect of principles internally—keen, aware, and rememberful, rid of desire and aversion for the world.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ajjhattaṃ dhammesu dhammānupassī viharanto tattha sammā samādhiyati, sammā vippasīdati.</td>
+<td class="eng-col">As they meditate in this way, they become rightly undistractify-&amp;-lucidifyd in that, and rightly serene.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So tattha sammā samāhito sammā vippasanno bahiddhā paradhammesu ñāṇadassanaṃ abhinibbatteti.</td>
+<td class="eng-col">Then they give rise to knowledge and vision of other people’s principles externally.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime kho, bho, tena bhagavatā jānatā passatā arahatā sammāsambuddhena cattāro satipaṭṭhānā paññattā kusalassādhigamāyā”ti.</td>
+<td class="eng-col">These are the four kinds of remembering meditation that the Buddha has clearly described for achieving what is skillful.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsittha.</td>
+<td class="eng-col">That is the topic on which Brahmā Sanaṅkumāra spoke.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsitvā deve tāvatiṃse āmantesi:</td>
+<td class="eng-col">And having spoken about that, he addressed the gods of the Thirty-Three:</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="18.9" id="18.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">18.9 – Seven Prerequisites of undistractible-lucidity</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Sattasamādhiparikkhāra</td>
+<td class="eng-col">9. Seven Prerequisites of undistractible-lucidity</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññanti, bhonto devā tāvatiṃsā, yāva supaññattā cime tena bhagavatā jānatā passatā arahatā sammāsambuddhena satta samādhiparikkhārā sammāsamādhissa paribhāvanāya sammāsamādhissa pāripūriyā.</td>
+<td class="eng-col">  “What do the good gods of the Thirty-Three think about how much the Buddha has clearly described the seven prerequisites of undistractible-lucidity for the development and fulfillment of right undistractible-lucidity?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame satta?</td>
+<td class="eng-col">What seven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati.</td>
+<td class="eng-col">Right view, right thought, right speech, right action, right livelihood, right effort, and right remembering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yā kho, bho, imehi sattahaṅgehi cittassa ekaggatā parikkhatā, ayaṃ vuccati, bho, ariyo sammāsamādhi saupaniso itipi saparikkhāro itipi.</td>
+<td class="eng-col">Unification of mind with these seven factors as prerequisites is called noble right undistractible-lucidity ‘with its vital conditions’ and ‘with its prerequisites’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sammādiṭṭhissa, bho, sammāsaṅkappo pahoti, sammāsaṅkappassa sammāvācā pahoti, sammāvācassa sammākammanto pahoti. Sammākammantassa sammāājīvo pahoti, sammāājīvassa sammāvāyāmo pahoti, sammāvāyāmassa sammāsati pahoti, sammāsatissa sammāsamādhi pahoti, sammāsamādhissa sammāñāṇaṃ pahoti, sammāñāṇassa sammāvimutti pahoti.</td>
+<td class="eng-col">Right view gives rise to right thought. Right thought gives rise to right speech. Right speech gives rise to right action. Right action gives rise to right livelihood. Right livelihood gives rise to right effort. Right effort gives rise to right remembering. Right remembering gives rise to right undistractible-lucidity. Right undistractible-lucidity gives rise to right knowledge. Right knowledge gives rise to right freedom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yañhi taṃ, bho, sammā vadamāno vadeyya:</td>
+<td class="eng-col">So if anything should be rightly described as</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhi apārutā amatassa dvārā’ti idameva taṃ sammā vadamāno vadeyya.</td>
+<td class="eng-col">‘a teaching that’s well explained by the Buddha, realizable in this very life, immediately effective, inviting inspection, relevant, so that sensible people can know it for themselves; and the doors to the deathless are flung open,’ it’s this.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Svākkhāto hi, bho, bhagavatā dhammo sandiṭṭhiko, akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhi apārutā amatassa dvārā.</td>
+<td class="eng-col">For the teaching is well explained by the Buddha—realizable in this very life, immediately effective, inviting inspection, relevant, so that sensible people can know it for themselves—and the doors of the deathless are flung open.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye hi keci, bho, buddhe aveccappasādena samannāgatā, dhamme aveccappasādena samannāgatā, saṅghe aveccappasādena samannāgatā, ariyakantehi sīlehi samannāgatā, ye cime opapātikā dhammavinītā sātirekāni catuvīsatisatasahassāni māgadhakā paricārakā abbhatītā kālaṅkatā tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā avinipātadhammā niyatā sambodhiparāyaṇā.</td>
+<td class="eng-col">  Whoever has experiential confidence in the Buddha, the teaching, and the Saṅgha, and has the ethical conduct loved by the noble ones; and whoever is spontaneously reborn, and is trained in the teaching; in excess of 2,400,000 such Magadhan devotees have passed away having ended three fetters. They’re stream-enterers, not liable to be reborn in the underworld, bound for awakening.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atthi cevettha sakadāgāmino.</td>
+<td class="eng-col">And there are once-returners here, too.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atthāyaṃ itarā pajā,</td>
+<td class="eng-col"> And as for other people</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">puññābhāgāti me mano;</td>
+<td class="eng-col">who I think have shared in merit—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṅkhātuṃ nopi sakkomi,</td>
+<td class="eng-col">I couldn’t even number them,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">musāvādassa ottappan”ti.</td>
+<td class="eng-col">for fear of speaking falsely.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-0831d37a1a" id="l24h-0831d37a1a"><div class="l24-acc-summary"><h2 class="l24-acc-heading"> (conclusion) </h2></div></div>
+<table>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro bhāsittha, imamatthaṃ, bhante, brahmuno sanaṅkumārassa bhāsato vessavaṇassa mahārājassa evaṃ cetaso parivitakko udapādi:</td>
+<td class="eng-col">  That is the topic on which Brahmā Sanaṅkumāra spoke. And while he was speaking on that topic, this thought came to the great king Vessavaṇa:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“acchariyaṃ vata bho, abbhutaṃ vata bho, evarūpopi nāma uḷāro satthā bhavissati, evarūpaṃ uḷāraṃ dhammakkhānaṃ, evarūpā uḷārā visesādhigamā paññāyissantī”ti.</td>
+<td class="eng-col">“It’s incredible, it’s amazing! That there should be such a magnificent Teacher, and such a magnificent exposition of the teaching! And that such achievements of high distinction should be made known!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha, bhante, brahmā sanaṅkumāro vessavaṇassa mahārājassa cetasā cetoparivitakkamaññāya vessavaṇaṃ mahārājānaṃ etadavoca:</td>
+<td class="eng-col">And then Brahmā Sanaṅkumāra, knowing what the great king Vessavaṇa was thinking, said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“taṃ kiṃ maññati bhavaṃ vessavaṇo mahārājā atītampi addhānaṃ evarūpo uḷāro satthā ahosi, evarūpaṃ uḷāraṃ dhammakkhānaṃ, evarūpā uḷārā visesādhigamā paññāyiṃsu.</td>
+<td class="eng-col">“What does Great King Vessavaṇa think? In the past, too, there was such a magnificent Teacher, and such a magnificent exposition of the teaching! And such achievements of high distinction were made known!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Anāgatampi addhānaṃ evarūpo uḷāro satthā bhavissati, evarūpaṃ uḷāraṃ dhammakkhānaṃ, evarūpā uḷārā visesādhigamā paññāyissantī”ti.</td>
+<td class="eng-col">In the future, too, there will be such a magnificent Teacher, and such a magnificent exposition of the teaching! And such achievements of high distinction will be made known!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imamatthaṃ, bhante, brahmā sanaṅkumāro devānaṃ tāvatiṃsānaṃ abhāsi, imamatthaṃ vessavaṇo mahārājā brahmuno sanaṅkumārassa devānaṃ tāvatiṃsānaṃ bhāsato sammukhā sutaṃ sammukhā paṭiggahitaṃ sayaṃ parisāyaṃ ārocesi’”.</td>
+<td class="eng-col">   That, sir, is the topic on which Brahmā Sanaṅkumāra spoke to the gods of the Thirty-Three. And the great king Vessavaṇa, having heard and learned it in the presence of Brahmā as he was speaking on that topic, informed his own assembly.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Imamatthaṃ janavasabho yakkho vessavaṇassa mahārājassa sayaṃ parisāyaṃ bhāsato sammukhā sutaṃ sammukhā paṭiggahitaṃ bhagavato ārocesi.</td>
+<td class="eng-col"> And the spirit Janavasabha, having heard and learned it in the presence of the great king Vessavaṇa as he was speaking on that topic to his own assembly, informed the Buddha.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Imamatthaṃ bhagavā janavasabhassa yakkhassa sammukhā sutvā sammukhā paṭiggahetvā sāmañca abhiññāya āyasmato ānandassa ārocesi, imamatthamāyasmā ānando bhagavato sammukhā sutvā sammukhā paṭiggahetvā ārocesi bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikānaṃ.</td>
+<td class="eng-col">And the Buddha, having heard and learned it in the presence of the spirit Janavasabha, and also from his own direct knowledge, informed Venerable Ānanda. And Venerable Ānanda, having heard and learned it in the presence of the Buddha, informed the monks, nuns, laymen, and laywomen.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tayidaṃ brahmacariyaṃ iddhañceva phītañca vitthārikaṃ bāhujaññaṃ puthubhūtaṃ yāva devamanussehi suppakāsitanti.</td>
+<td class="eng-col">And that’s how this spiritual life has become successful and prosperous, extensive, popular, widespread, and well proclaimed wherever there are gods and humans.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [18 -  DN 18 Janavasabha: with Janavasabha]"><small><i>end of section [18 -  DN 18 Janavasabha: with Janavasabha]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

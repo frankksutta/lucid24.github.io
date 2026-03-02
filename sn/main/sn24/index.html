@@ -1,0 +1,4494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24" title="24 - SN 24 Diṭṭhi Saṃyutta: Connected Discourses on Views">SN 24 Diṭṭhi</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24..1.." title="24..1.. - SN 24 vagga 1 Sotāpatti: Stream-Entry">v1 Sotāpatti</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.1" title="24.1 - SN 24.1 Vāta: Winds">24.1 Vāta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.2" title="24.2 - SN 24.2 Etaṃmama: This Is Mine">24.2 Etaṃmama</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.3" title="24.3 - SN 24.3 Soattā: This Is My Self">24.3 Soattā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.4" title="24.4 - SN 24.4 Nocamesiyā: It Might Not Be Mine">24.4 Nocamesiyā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.5" title="24.5 - SN 24.5 Natthidinna: There’s No Meaning in Giving">24.5 Natthidinna</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.6" title="24.6 - SN 24.6 Karoto: Acting">24.6 Karoto</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.7" title="24.7 - SN 24.7 Hetu: Cause">24.7 Hetu</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.8" title="24.8 - SN 24.8 Mahādiṭṭhi: The Extensive View">24.8 Mahādiṭṭhi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.9" title="24.9 - SN 24.9 Sassatadiṭṭhi: The World is Eternal">24.9 Sassatadiṭṭhi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.10" title="24.10 - SN 24.10 Asassatadiṭṭhi: The World Is Not Eternal">24.10 Asassatadiṭṭhi</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.11" title="24.11 - SN 24.11 Antavā: The World Is Finite">24.11 Antavā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.12" title="24.12 - SN 24.12 Anantavā: The World Is Infinite">24.12 Anantavā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.13" title="24.13 - SN 24.13 Taṃjīvaṃtaṃsarīraṃ: The Soul and the Body Are Identical">24.13 Taṃjīvaṃtaṃsarīraṃ</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.14" title="24.14 - SN 24.14 Aññaṃjīvaṃaññaṃsarīraṃ: The Soul and the Body Are Different Things">24.14 Aññaṃjīvaṃaññaṃsarīraṃ</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.15" title="24.15 - SN 24.15 Hotitathāgato: A Realized One Exists">24.15 Hotitathāgato</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.16" title="24.16 - SN 24.16 Nahotitathāgato: A Realized One Doesn’t Exist">24.16 Nahotitathāgato</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.17" title="24.17 - SN 24.17 Hoticanacahotitathāgato: A Realized One Both Exists and Doesn’t Exist">24.17 Hoticanacahotitathāgato</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.18" title="24.18 - SN 24.18 Nevahotinanahotitathāgato: A Realized One Neither Exists Nor Doesn’t Exist">24.18 Nevahotinanahotitathāgato</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-3" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24..2.." title="24..2.. - SN 24 vagga 2 Dutiyagamana: The Second Round">v2 Dutiyagamana</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-3">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.19" title="24.19 - SN 24.19 Vāta: Winds">24.19 Vāta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.36" title="24.36 - SN 24.36 Nevahotinanahoti: Neither Exists Nor Doesn’t Exist">24.36 Nevahotinanahoti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.37" title="24.37 - SN 24.37 Rūpīattā: The Self Has Form">24.37 Rūpīattā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.38" title="24.38 - SN 24.38 Arūpīattā: The Self Is Formless">24.38 Arūpīattā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.39" title="24.39 - SN 24.39 Rūpīcaarūpīcaattā: The Self Has Form and Is Formless">24.39 Rūpīcaarūpīcaattā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.40" title="24.40 - SN 24.40 Nevarūpīnārūpīattā: The Self Neither Has Form Nor Is Formless">24.40 Nevarūpīnārūpīattā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.41" title="24.41 - SN 24.41 Ekantasukhī: The Self Is Perfectly Happy">24.41 Ekantasukhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.42" title="24.42 - SN 24.42 Ekantadukkhī: Exclusively Suffering">24.42 Ekantadukkhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.43" title="24.43 - SN 24.43 Sukhadukkhī: The Self Is Happy and Suffering">24.43 Sukhadukkhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.44" title="24.44 - SN 24.44 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering">24.44 Adukkhamasukhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-4" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24..3.." title="24..3.. - SN 24 vagga 3 Tatiyagamana: The Third Round">v3 Tatiyagamana</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-4">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.45" title="24.45 - SN 24.45 Navāta: Winds">24.45 Navāta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.70" title="24.70 - SN 24.70 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering">24.70 Adukkhamasukhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-5" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#24..4.." title="24..4.. - SN 24 vagga 4 Catutthagamana: The Fourth Round">v4 Catutthagamana</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-5">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.71" title="24.71 - SN 24.71 Navāta: Winds">24.71 Navāta</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#24.96" title="24.96 - SN 24.96 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering">24.96 Adukkhamasukhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="24" id="24"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 24 Diṭṭhi Saṃyutta: Connected Discourses on Views</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1teGh0ySe5DtnuFwjQSRwndOA7GyTZj7e&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 24</td>
+<td class="eng-col">Linked Discourses 24</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<details class="l24-acc l24-h1" data-l24-acc-id="24..1.." id="24..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="24..1.. - SN 24 vagga 1 Sotāpatti: Stream-Entry">§</abbr> – SN 24 vagga 1 Sotāpatti: Stream-Entry</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-0808765293"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.1">24.1 - SN 24.1 Vāta: Winds</a></li><li class="l24-toc-li" data-l24-node-id="n-3bc4aeb65f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-aaf025c73c">24.2 - SN 24.2 Etaṃmama: This Is Mine</a></li><li class="l24-toc-li" data-l24-node-id="n-b66fb221bd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-4d47619692">24.3 - SN 24.3 Soattā: This Is My Self</a></li><li class="l24-toc-li" data-l24-node-id="n-1c17d019d6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-c8e00e0d17">24.4 - SN 24.4 Nocamesiyā: It Might Not Be Mine</a></li><li class="l24-toc-li" data-l24-node-id="n-0996a4607f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-4a92143f1b">24.5 - SN 24.5 Natthidinna: There’s No Meaning in Giving</a></li><li class="l24-toc-li" data-l24-node-id="n-7831587e1d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-8d63021d04">24.6 - SN 24.6 Karoto: Acting</a></li><li class="l24-toc-li" data-l24-node-id="n-bff3f43adc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-4f339cc0f0">24.7 - SN 24.7 Hetu: Cause</a></li><li class="l24-toc-li" data-l24-node-id="n-6071eed9ae"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-7be7b5a360">24.8 - SN 24.8 Mahādiṭṭhi: The Extensive View</a></li><li class="l24-toc-li" data-l24-node-id="n-494153abe1"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-bb4ad43d93">24.9 - SN 24.9 Sassatadiṭṭhi: The World is Eternal</a></li><li class="l24-toc-li" data-l24-node-id="n-1e0369f0cc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b6c4c2d1b9">24.10 - SN 24.10 Asassatadiṭṭhi: The World Is Not Eternal</a></li><li class="l24-toc-li" data-l24-node-id="n-3b4c6fbd9f"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.11">24.11 - SN 24.11 Antavā: The World Is Finite</a></li><li class="l24-toc-li" data-l24-node-id="n-921f062c89"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.12">24.12 - SN 24.12 Anantavā: The World Is Infinite</a></li><li class="l24-toc-li" data-l24-node-id="n-60746f5db2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.13">24.13 - SN 24.13 Taṃjīvaṃtaṃsarīraṃ: The Soul and the Body Are Identical</a></li><li class="l24-toc-li" data-l24-node-id="n-49ac39e73c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.14">24.14 - SN 24.14 Aññaṃjīvaṃaññaṃsarīraṃ: The Soul and the Body Are Different Things</a></li><li class="l24-toc-li" data-l24-node-id="n-67dc86c24c"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.15">24.15 - SN 24.15 Hotitathāgato: A Realized One Exists</a></li><li class="l24-toc-li" data-l24-node-id="n-450fde88f7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.16">24.16 - SN 24.16 Nahotitathāgato: A Realized One Doesn’t Exist</a></li><li class="l24-toc-li" data-l24-node-id="n-e55c0d4fbb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.17">24.17 - SN 24.17 Hoticanacahotitathāgato: A Realized One Both Exists and Doesn’t Exist</a></li><li class="l24-toc-li" data-l24-node-id="n-f3df802c1d"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.18">24.18 - SN 24.18 Nevahotinanahotitathāgato: A Realized One Neither Exists Nor Doesn’t Exist</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Sotāpattivagga</td>
+<td class="eng-col">1. Stream-Entry</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.1" id="24.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.1 Vāta: Winds</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Vātasutta</td>
+<td class="eng-col">1. Winds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane.</td>
+<td class="eng-col">  At one time the Buddha was staying near Sāvatthī in Jeta’s Grove.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā bhagavaṃnettikā bhagavaṃpaṭisaraṇā. Sādhu vata, bhante, bhagavantaññeva paṭibhātu etassa bhāsitassa attho. Bhagavato sutvā bhikkhū dhāressantī”ti.</td>
+<td class="eng-col"> “Our Dharmas are rooted in the Buddha. He is our guide and our refuge. Sir, may the Buddha himself please clarify the meaning of this. The monks will listen and remember it.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, bhikkhave, suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti.</td>
+<td class="eng-col">“Well then, monks, listen and pay close attention, I will speak.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ.</td>
+<td class="eng-col">“Yes, sir,” they replied.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhagavā etadavoca:</td>
+<td class="eng-col">The Buddha said this:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">  “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col">What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Vedanā niccā vā aniccā vā”ti …</td>
+<td class="eng-col"> “Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti, dukkhasamudayepissa kaṅkhā pahīnā hoti, dukkhanirodhepissa kaṅkhā pahīnā hoti, dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.2"></div> <div class="end-of-section" title="end of section [24.1 - SN 24.1 Vāta: Winds]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-aaf025c73c" id="l24h-aaf025c73c"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.2 Etaṃmama: This Is Mine</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Etaṃmamasutta</td>
+<td class="eng-col">2. This Is Mine</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’ti.</td>
+<td class="eng-col">‘This is mine, I am this, this is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’ti.</td>
+<td class="eng-col">‘This is mine, I am this, this is my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.3"></div> <div class="end-of-section" title="end of section [24.2 - SN 24.2 Etaṃmama: This Is Mine]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-4d47619692" id="l24h-4d47619692"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.3 Soattā: This Is My Self</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Soattāsutta</td>
+<td class="eng-col">3. This Is My Self</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘so attā, so loko, so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo’”ti?</td>
+<td class="eng-col">‘The self and the cosmos are one and the same. After passing away I will be permanent, everlasting, eternal, and imperishable’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe ….</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘so attā, so loko, so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo’ti.</td>
+<td class="eng-col">‘The self and the cosmos are one and the same. After passing away I will be permanent, everlasting, eternal, and imperishable.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘so attā, so loko, so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo’ti.</td>
+<td class="eng-col">‘The self and the cosmos are one and the same. After passing away I will be permanent, everlasting, eternal, and imperishable.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘so attā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">avipariṇāmadhammo’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘so attā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">avipariṇāmadhammo’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘so attā, so loko, so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.4"></div> <div class="end-of-section" title="end of section [24.3 - SN 24.3 Soattā: This Is My Self]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-c8e00e0d17" id="l24h-c8e00e0d17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.4 Nocamesiyā: It Might Not Be Mine</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Nocamesiyāsutta</td>
+<td class="eng-col">4. It Might Not Be Mine</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘no cassaṃ, no ca me siyā, nābhavissa, na me bhavissatī’”ti?</td>
+<td class="eng-col">‘I might not be, and it might not be mine. I will not be, and it will not be mine’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe ….</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">  “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘no cassaṃ, no ca me siyā, nābhavissa, na me bhavissatī’ti.</td>
+<td class="eng-col">‘It might not be, and it might not be mine. It will not be, and it will not be mine.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘no cassaṃ, no ca me siyā, nābhavissa, na me bhavissatī’ti.</td>
+<td class="eng-col">‘It might not be, and it might not be mine. It will not be, and it will not be mine.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘no cassaṃ, no ca me siyā, nābhavissa, na me bhavissatī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘no cassaṃ, no ca me siyā, nābhavissa, na me bhavissatī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘no cassaṃ, no ca me siyā, nābhavissa, na me bhavissatī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.5"></div> <div class="end-of-section" title="end of section [24.4 - SN 24.4 Nocamesiyā: It Might Not Be Mine]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-4a92143f1b" id="l24h-4a92143f1b"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.5 Natthidinna: There’s No Meaning in Giving</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Natthidinnasutta</td>
+<td class="eng-col">5. There’s No Meaning in Giving</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi dinnaṃ, natthi yiṭṭhaṃ, natthi hutaṃ, natthi sukatadukkaṭānaṃ kammānaṃ phalaṃ vipāko; natthi ayaṃ loko, natthi paro loko, natthi mātā, natthi pitā, natthi sattā opapātikā; natthi loke samaṇabrāhmaṇā sammaggatā sammāpaṭipannā ye imañca lokaṃ parañca lokaṃ sayaṃ abhiññā sacchikatvā pavedenti.</td>
+<td class="eng-col">‘There’s no meaning in giving, sacrifice, or offerings. There’s no fruit or result of good and bad deeds. There’s no afterlife. There are no duties to mother and father. No beings are reborn spontaneously. And there’s no ascetic or brahmin who is well attained and practiced, and who describes the afterlife after realizing it with their own insight.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cātumahābhūtiko ayaṃ puriso yadā kālaṃ karoti pathavī pathavīkāyaṃ anupeti anupagacchati, āpo āpokāyaṃ anupeti anupagacchati, tejo tejokāyaṃ anupeti anupagacchati, vāyo vāyokāyaṃ anupeti anupagacchati.</td>
+<td class="eng-col">This person is made up of the four primary elements. When they die, the earth in their body merges and coalesces with the main mass of earth. The water in their body merges and coalesces with the main mass of water. The fire in their body merges and coalesces with the main mass of fire. The air in their body merges and coalesces with the main mass of air.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ākāsaṃ indriyāni saṅkamanti.</td>
+<td class="eng-col">The faculties are transferred to space.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Āsandipañcamā purisā mataṃ ādāya gacchanti.</td>
+<td class="eng-col">Four men with a bier carry away the corpse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yāva āḷāhanā padāni paññāyanti.</td>
+<td class="eng-col">Their footprints show the way to the cemetery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāpotakāni aṭṭhīni bhavanti.</td>
+<td class="eng-col">The bones become bleached.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhassantā āhutiyo.</td>
+<td class="eng-col">Offerings dedicated to the gods end in ashes.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dattupaññattaṃ yadidaṃ dānaṃ.</td>
+<td class="eng-col">Giving is a doctrine of morons.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tesaṃ tucchaṃ musā vilāpo ye keci atthikavādaṃ vadanti.</td>
+<td class="eng-col">When anyone affirms a positive teaching it’s just baseless, false nonsense.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bāle ca paṇḍite ca kāyassa bhedā ucchijjanti vinassanti na honti paraṃ maraṇā’”ti?</td>
+<td class="eng-col">Both the foolish and the astute are annihilated and destroyed when their body breaks up, and don’t exist after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi dinnaṃ, natthi yiṭṭhaṃ … pe …</td>
+<td class="eng-col">‘There’s no meaning in giving, sacrifice, or offerings. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyassa bhedā ucchijjanti vinassanti na honti paraṃ maraṇā’ti.</td>
+<td class="eng-col">Both the foolish and the astute are annihilated and destroyed when their body breaks up, and don’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi dinnaṃ, natthi yiṭṭhaṃ … pe …</td>
+<td class="eng-col">‘There’s no meaning in giving, sacrifice, or offerings. …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyassa bhedā ucchijjanti vinassanti na honti paraṃ maraṇā’ti.</td>
+<td class="eng-col">Both the foolish and the astute are annihilated and destroyed when their body breaks up, and don’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col">  What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi dinnaṃ, natthi yiṭṭhaṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyassa bhedā ucchijjanti vinassanti na honti paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi dinnaṃ, natthi yiṭṭhaṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāyassa bhedā ucchijjanti vinassanti na honti paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi dinnaṃ, natthi yiṭṭhaṃ … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye keci atthikavādaṃ vadanti;</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bāle ca paṇḍite ca kāyassa bhedā ucchijjanti vinassanti na honti paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.6"></div> <div class="end-of-section" title="end of section [24.5 - SN 24.5 Natthidinna: There’s No Meaning in Giving]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-8d63021d04" id="l24h-8d63021d04"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.6 Karoto: Acting</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Karotosutta</td>
+<td class="eng-col">6. Acting</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘karoto kārayato chindato chedāpayato pacato pācāpayato socato socāpayato kilamato kilamāpayato phandato phandāpayato pāṇamatipātayato adinnaṃ ādiyato sandhiṃ chindato nillopaṃ harato ekāgārikaṃ karoto paripanthe tiṭṭhato paradāraṃ gacchato musā bhaṇato karoto na karīyati pāpaṃ.</td>
+<td class="eng-col">‘Nothing bad is done by the doer when they punish, mutilate, torture, aggrieve, oppress, intimidate, or when they encourage others to do the same. Nothing bad is done when they kill, steal, break into houses, plunder wealth, steal from isolated buildings, commit highway robbery, commit adultery, and lie.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Khurapariyantena cepi cakkena yo imissā pathaviyā pāṇe ekamaṃsakhalaṃ ekamaṃsapuñjaṃ kareyya, natthi tatonidānaṃ pāpaṃ, natthi pāpassa āgamo.</td>
+<td class="eng-col">If you were to reduce all the living creatures of this earth to one heap and mass of flesh with a razor-edged chakram, no evil comes of that, and no outcome of evil.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dakkhiṇañcepi gaṅgāya tīraṃ gaccheyya; hananto ghātento chindanto chedāpento pacanto pācento, natthi tatonidānaṃ pāpaṃ, natthi pāpassa āgamo.</td>
+<td class="eng-col">If you were to go along the south bank of the Ganges killing, mutilating, and torturing, and encouraging others to do the same, no evil comes of that, and no outcome of evil.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Uttarañcepi gaṅgāya tīraṃ gaccheyya; dadanto dāpento yajanto yajāpento, natthi tatonidānaṃ puññaṃ, natthi puññassa āgamo.</td>
+<td class="eng-col">If you were to go along the north bank of the Ganges giving and sacrificing and encouraging others to do the same, no merit comes of that, and no outcome of merit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dānena damena saṃyamena saccavajjena natthi puññaṃ natthi puññassa āgamo’”ti.</td>
+<td class="eng-col">In giving, self-control, restraint, and truthfulness there is no merit or outcome of merit’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘karoto kārayato … pe …</td>
+<td class="eng-col">‘The one who acts does nothing wrong …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">natthi puññaṃ natthi puññassa āgamo’ti.</td>
+<td class="eng-col">there is no merit or outcome of merit.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘karoto kārayato … pe …</td>
+<td class="eng-col">‘The one who acts does nothing wrong …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">natthi puññaṃ natthi puññassa āgamo’ti.</td>
+<td class="eng-col">there is no merit or outcome of merit.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘karoto … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">natthi puññaṃ natthi puññassa āgamo”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘karoto kārayato … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">natthi puññaṃ natthi puññassa āgamo’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘karoto kārayato … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">natthi puññaṃ natthi puññassa āgamo’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.7"></div> <div class="end-of-section" title="end of section [24.6 - SN 24.6 Karoto: Acting]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-4f339cc0f0" id="l24h-4f339cc0f0"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.7 Hetu: Cause</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Hetusutta</td>
+<td class="eng-col">7. Cause</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi hetu, natthi paccayo sattānaṃ saṅkilesāya.</td>
+<td class="eng-col">‘There is no cause or condition for the corruption of sentient beings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahetū appaccayā sattā saṅkilissanti.</td>
+<td class="eng-col">Sentient beings are corrupted without cause or reason.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Natthi hetu, natthi paccayo sattānaṃ visuddhiyā.</td>
+<td class="eng-col">There’s no cause or condition for the purification of sentient beings.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ahetū appaccayā sattā visujjhanti.</td>
+<td class="eng-col">Sentient beings are purified without cause or reason.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Natthi balaṃ natthi vīriyaṃ natthi purisathāmo natthi purisaparakkamo.</td>
+<td class="eng-col">There is no power, no energy, no manly strength or vigor.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbe sattā sabbe pāṇā sabbe bhūtā sabbe jīvā avasā abalā avīriyā niyatisaṅgatibhāvapariṇatā chasvevābhijātīsu sukhadukkhaṃ paṭisaṃvedentī’”ti?</td>
+<td class="eng-col">All sentient beings, all living creatures, all beings, all souls lack control, power, and energy. Molded by destiny, circumstance, and nature, they experience pleasure and pain in the six classes of rebirth’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi hetu, natthi paccayo … pe …</td>
+<td class="eng-col">‘There is no cause or condition …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ paṭisaṃvedentī’ti.</td>
+<td class="eng-col">they experience pleasure and pain in the six classes of rebirth.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi hetu, natthi paccayo … pe …</td>
+<td class="eng-col">‘There is no cause or condition …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ paṭisaṃvedentī’ti.</td>
+<td class="eng-col">they experience pleasure and pain in the six classes of rebirth.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi hetu, natthi paccayo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ paṭisaṃvedentī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi hetu, natthi paccayo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ paṭisaṃvedentī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘natthi hetu natthi paccayo … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ paṭisaṃvedentī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col">  “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.8"></div> <div class="end-of-section" title="end of section [24.7 - SN 24.7 Hetu: Cause]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-7be7b5a360" id="l24h-7be7b5a360"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.8 Mahādiṭṭhi: The Extensive View</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Mahādiṭṭhisutta</td>
+<td class="eng-col">8. The Extensive View</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sattime kāyā akaṭā, akaṭavidhā, animmitā, animmātā, vañjhā, kūṭaṭṭhā, esikaṭṭhāyiṭṭhitā;</td>
+<td class="eng-col">‘There are these seven substances that are not made, not derived, not created, without a creator, barren, steady as a mountain peak, standing firm like a pillar.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te na iñjanti, na vipariṇamanti, na aññamaññaṃ byābādhenti; nālaṃ aññamaññassa sukhāya vā dukkhāya vā sukhadukkhāya vā.</td>
+<td class="eng-col">They don’t move or deteriorate or obstruct each other. They’re unable to cause pleasure, pain, or neutral feeling to each other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katame satta?</td>
+<td class="eng-col">What seven?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pathavīkāyo, āpokāyo, tejokāyo, vāyokāyo, sukhe, dukkhe, jīve sattame.</td>
+<td class="eng-col">The substances of earth, water, fire, air; pleasure, pain, and the soul is the seventh.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ime satta kāyā akaṭā, akaṭavidhā, animmitā, animmātā, vañjhā, kūṭaṭṭhā esikaṭṭhāyiṭṭhitā;</td>
+<td class="eng-col">These seven substances are not made, not derived, not created, without a creator, barren, steady as a mountain peak, standing firm like a pillar.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te na iñjanti, na vipariṇamanti, na aññamaññaṃ byābādhenti; nālaṃ aññamaññassa sukhāya vā dukkhāya vā sukhadukkhāya vā.</td>
+<td class="eng-col">They don’t move or deteriorate or obstruct each other. They’re unable to cause pleasure, pain, or neutral feeling to each other.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yopi tiṇhena satthena sīsaṃ chindati, na sopi kañci jīvitā voropeti;</td>
+<td class="eng-col">If you chop off someone’s head with a sharp sword, you don’t take anyone’s life.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sattannaṃ tveva kāyānamantarena satthaṃ vivaramanupavisati.</td>
+<td class="eng-col">The sword simply passes through the gap between the seven substances.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Cuddasa kho panimāni yonipamukhasatasahassāni saṭṭhi ca satāni cha ca satāni pañca ca kammuno satāni pañca ca kammāni, tīṇi ca kammāni, kamme ca aḍḍhakamme ca dvaṭṭhipaṭipadā, dvaṭṭhantarakappā, chaḷābhijātiyo, aṭṭha purisabhūmiyo, ekūnapaññāsa ājīvakasate, ekūnapaññāsa paribbājakasate, ekūnapaññāsa nāgavāsasate, vīse indriyasate, tiṃse nirayasate, chattiṃsarajodhātuyo, satta saññīgabbhā, satta asaññīgabbhā, satta nigaṇṭhigabbhā, satta devā, satta mānusā, satta pesācā, satta sarā, satta pavuṭā, satta papātā, satta ca papātasatāni, satta supinā, satta supinasatāni, cullāsīti mahākappino satasahassāni, yāni bāle ca paṇḍite ca sandhāvitvā saṃsaritvā dukkhassantaṃ karissanti.</td>
+<td class="eng-col">There are 1.4 million main wombs, and 6,000, and 600. There are 500 deeds, and five, and three. There are deeds and half-deeds. There are 62 paths, 62 sub-eons, six classes of rebirth, and eight stages in a person’s life. There are 4,900 Ājīvaka ascetics, 4,900 wanderers, and 4,900 naked ascetics. There are 2,000 faculties, 3,000 hells, and 36 realms of dust. There are seven percipient embryos, seven non-percipient embryos, and seven embryos without attachments. There are seven gods, seven humans, and seven goblins. There are seven lakes, seven winds, seven cliffs, and 700 cliffs. There are seven dreams and 700 dreams. There are 8.4 million great eons through which the foolish and the astute transmigrate before making an end of suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tattha natthi imināhaṃ sīlena vā vatena vā tapena vā brahmacariyena vā aparipakkaṃ vā kammaṃ paripācessāmi;</td>
+<td class="eng-col">And here there is no such thing as this: “By this precept or observance or mortification or spiritual life I shall force unripened deeds to bear their fruit, or eliminate old deeds by experiencing their results little by little”—for that cannot be.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paripakkaṃ vā kammaṃ phussa phussa byantīkarissāmīti hevaṃ natthi doṇamite sukhadukkhe pariyantakate saṃsāre, natthi hāyanavaḍḍhane, natthi ukkaṃsāvakaṃse.</td>
+<td class="eng-col">Pleasure and pain are allotted. Transmigration lasts only for a limited period, so there’s no increase or decrease, no getting better or worse.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Seyyathāpi nāma suttaguḷe khitte nibbeṭhiyamānameva paleti;</td>
+<td class="eng-col">It’s like how, when you toss a ball of string, it rolls away unraveling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">evameva bāle ca paṇḍite ca nibbeṭhiyamānā sukhadukkhaṃ palentī’”ti?</td>
+<td class="eng-col">In the same way, after transmigrating the foolish and the astute will make an end of suffering’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sattime kāyā akaṭā, akaṭavidhā … pe …</td>
+<td class="eng-col">‘There are these seven substances that are not made …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ palentī’ti.</td>
+<td class="eng-col">the foolish and the astute will make an end of suffering.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sattime kāyā akaṭā, akaṭavidhā … pe …</td>
+<td class="eng-col">‘There are these seven substances that are not made …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ palentī’ti.</td>
+<td class="eng-col">the foolish and the astute will make an end of suffering.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col">  What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sattime kāyā akaṭā akaṭavidhā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sukhadukkhaṃ palentī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sattime kāyā akaṭā akaṭavidhā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nibbeṭhiyamānā sukhadukkhaṃ palentī’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.9"></div> <div class="end-of-section" title="end of section [24.8 - SN 24.8 Mahādiṭṭhi: The Extensive View]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-bb4ad43d93" id="l24h-bb4ad43d93"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.9 Sassatadiṭṭhi: The World is Eternal</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Sassatadiṭṭhisutta</td>
+<td class="eng-col">9. The World is Eternal</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’”ti?</td>
+<td class="eng-col">‘The world is eternal’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’ti.</td>
+<td class="eng-col">‘The world is eternal.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling … perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’ti.</td>
+<td class="eng-col">‘The world is eternal.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col">  What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘sassato loko’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.10"></div> <div class="end-of-section" title="end of section [24.9 - SN 24.9 Sassatadiṭṭhi: The World is Eternal]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b6c4c2d1b9" id="l24h-b6c4c2d1b9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.10 Asassatadiṭṭhi: The World Is Not Eternal</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Asassatadiṭṭhisutta</td>
+<td class="eng-col">10. The World Is Not Eternal</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato loko’”ti?</td>
+<td class="eng-col">‘The world is not eternal’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati … pe …</td>
+<td class="eng-col"> “When form exists …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato loko’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘asassato loko’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti … pe … dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col"> “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.11" id="24.11"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.11 Antavā: The World Is Finite</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">11. Antavāsutta</td>
+<td class="eng-col">11. The World Is Finite</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘antavā loko’”ti?</td>
+<td class="eng-col">‘The world is finite’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyato sambodhiparāyano”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.12" id="24.12"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.12 Anantavā: The World Is Infinite</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">12. Anantavāsutta</td>
+<td class="eng-col">12. The World Is Infinite</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘anantavā loko’”ti?</td>
+<td class="eng-col">‘The world is infinite’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyato sambodhiparāyano”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.13" id="24.13"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.13 Taṃjīvaṃtaṃsarīraṃ: The Soul and the Body Are Identical</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">13. Taṃjīvaṃtaṃsarīraṃsutta</td>
+<td class="eng-col">13. The Soul and the Body Are Identical</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘taṃ jīvaṃ taṃ sarīran’”ti?</td>
+<td class="eng-col">‘The soul and the body are identical’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyato sambodhiparāyano”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.14" id="24.14"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.14 Aññaṃjīvaṃaññaṃsarīraṃ: The Soul and the Body Are Different Things</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">14. Aññaṃjīvaṃaññaṃsarīraṃsutta</td>
+<td class="eng-col">14. The Soul and the Body Are Different Things</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘aññaṃ jīvaṃ aññaṃ sarīran’”ti?</td>
+<td class="eng-col">‘The soul and the body are different things’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyato sambodhiparāyano”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.15" id="24.15"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.15 Hotitathāgato: A Realized One Exists</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">15. Hotitathāgatosutta</td>
+<td class="eng-col">15. A Realized One Exists</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘A Realized One exists after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyato sambodhiparāyano”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.16" id="24.16"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.16 Nahotitathāgato: A Realized One Doesn’t Exist</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">16. Nahotitathāgatosutta</td>
+<td class="eng-col">16. A Realized One Doesn’t Exist</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘A Realized One doesn’t exist after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyato sambodhiparāyano”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.17" id="24.17"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.17 Hoticanacahotitathāgato: A Realized One Both Exists and Doesn’t Exist</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">17. Hoticanacahotitathāgatosutta</td>
+<td class="eng-col">17. A Realized One Both Exists and Doesn’t Exist</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘hoti ca na ca hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘A Realized One both exists and doesn’t exist after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">niyato sambodhiparāyano”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.18" id="24.18"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.18 Nevahotinanahotitathāgato: A Realized One Neither Exists Nor Doesn’t Exist</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">18. Nevahotinanahotitathāgatosutta</td>
+<td class="eng-col">18. A Realized One Neither Exists Nor Doesn’t Exist</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti, na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti, na na hoti tathāgato paraṃ maraṇā’”ti … pe ….</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death’ …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti, na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā tampi niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">“That which is seen, heard, thought, cognized, searched, and explored by the mind: is that permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti, na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yato kho, bhikkhave, ariyasāvakassa imesu ca ṭhānesu kaṅkhā pahīnā hoti, dukkhepissa kaṅkhā pahīnā hoti, dukkhasamudayepissa kaṅkhā pahīnā hoti, dukkhanirodhepissa kaṅkhā pahīnā hoti, dukkhanirodhagāminiyā paṭipadāyapissa kaṅkhā pahīnā hoti—</td>
+<td class="eng-col">  “When a noble-one's-disciple has given up doubt in these six cases, and has given up doubt in suffering, its origin, its cessation, and the practice that leads to its cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.</td>
+<td class="eng-col">they’re called a noble-one's-disciple who is a stream-enterer, not liable to be reborn in the underworld, bound for awakening.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aṭṭhārasamaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24..2.."></div> <div class="end-of-section" title="end of section [24..1.. - SN 24 vagga 1 Sotāpatti: Stream-Entry]"><small><i>end of section [24..1.. - SN 24 vagga 1 Sotāpatti: Stream-Entry]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-4a0876e8c1" id="l24h-4a0876e8c1"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="24..2.. - SN 24 vagga 2 Dutiyagamana: The Second Round">§</abbr> – SN 24 vagga 2 Dutiyagamana: The Second Round</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-cc07fe23bb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.19">24.19 - SN 24.19 Vāta: Winds</a></li><li class="l24-toc-li" data-l24-node-id="n-a213ff0026"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-85cf90a3d8">24.36 - SN 24.36 Nevahotinanahoti: Neither Exists Nor Doesn’t Exist</a></li><li class="l24-toc-li" data-l24-node-id="n-681304b6ca"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-6f0c51f2eb">24.37 - SN 24.37 Rūpīattā: The Self Has Form</a></li><li class="l24-toc-li" data-l24-node-id="n-54c398e170"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.38">24.38 - SN 24.38 Arūpīattā: The Self Is Formless</a></li><li class="l24-toc-li" data-l24-node-id="n-bdc579bf05"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.39">24.39 - SN 24.39 Rūpīcaarūpīcaattā: The Self Has Form and Is Formless</a></li><li class="l24-toc-li" data-l24-node-id="n-4a3d33bdfd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.40">24.40 - SN 24.40 Nevarūpīnārūpīattā: The Self Neither Has Form Nor Is Formless</a></li><li class="l24-toc-li" data-l24-node-id="n-aea03710f6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.41">24.41 - SN 24.41 Ekantasukhī: The Self Is Perfectly Happy</a></li><li class="l24-toc-li" data-l24-node-id="n-a54cd7234a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.42">24.42 - SN 24.42 Ekantadukkhī: Exclusively Suffering</a></li><li class="l24-toc-li" data-l24-node-id="n-da7a086625"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.43">24.43 - SN 24.43 Sukhadukkhī: The Self Is Happy and Suffering</a></li><li class="l24-toc-li" data-l24-node-id="n-fc3e6b1522"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.44">24.44 - SN 24.44 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">2. Dutiyagamanavagga</td>
+<td class="eng-col">2. The Second Round</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.19" id="24.19"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.19 Vāta: Winds</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">19. Vātasutta</td>
+<td class="eng-col">19. Winds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā, esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati … pe …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col">  What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe … vipariṇāmadhammaṃ,</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya—</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, dukkhe sati, dukkhaṃ upādāya, dukkhaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“And so, when suffering exists, because of grasping suffering and insisting on suffering, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’”ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe … vipariṇāmadhammaṃ,</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, dukkhe sati, dukkhaṃ upādāya, dukkhaṃ abhinivissa evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“And so, when suffering exists, because of grasping suffering and insisting on suffering, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā, esikaṭṭhāyiṭṭhitā’”ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">20–​35. Etaṃmamādisutta</td>
+<td class="eng-col">20–35. This Is Mine, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Purimavagge viya aṭṭhārasa veyyākaraṇāni vitthāretabbānīti.)</td>
+<td class="eng-col">(These should be expanded in the same way as discourses 2 through 17 of the previous chapter.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.36"></div> <div class="end-of-section" title="end of section [24.19 - SN 24.19 Vāta: Winds]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-85cf90a3d8" id="l24h-85cf90a3d8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.36 Nevahotinanahoti: Neither Exists Nor Doesn’t Exist</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">36. Nevahotinanahotisutta</td>
+<td class="eng-col">36. Neither Exists Nor Doesn’t Exist</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanāya sati …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti.</td>
+<td class="eng-col">‘a Realized One neither exists nor doesn’t exist after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe … vipariṇāmadhammaṃ,</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, dukkhe sati, dukkhaṃ upādāya, dukkhaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“And so, when suffering exists, because of grasping suffering and insisting on suffering, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death.’” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe … vipariṇāmadhammaṃ,</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, dukkhe sati, dukkhaṃ upādāya dukkhaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“And so, when suffering exists, because of grasping suffering and insisting on suffering, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘neva hoti na na hoti tathāgato paraṃ maraṇā’”ti.</td>
+<td class="eng-col">‘A Realized One neither exists nor doesn’t exist after death.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.37"></div> <div class="end-of-section" title="end of section [24.36 - SN 24.36 Nevahotinanahoti: Neither Exists Nor Doesn’t Exist]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-6f0c51f2eb" id="l24h-6f0c51f2eb"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.37 Rūpīattā: The Self Has Form</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">37. Rūpīattāsutta</td>
+<td class="eng-col">37. The Self Has Form</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘rūpī attā hoti arogo paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘The self has form and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.38" id="24.38"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.38 Arūpīattā: The Self Is Formless</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">38. Arūpīattāsutta</td>
+<td class="eng-col">38. The Self Is Formless</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘arūpī attā hoti arogo paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘The self is formless and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Peyyālo.)</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.39" id="24.39"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.39 Rūpīcaarūpīcaattā: The Self Has Form and Is Formless</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">39. Rūpīcaarūpīcaattāsutta</td>
+<td class="eng-col">39. The Self Has Form and Is Formless</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Rūpī ca arūpī ca attā hoti arogo paraṃ maraṇā”ti … pe ….</td>
+<td class="eng-col">“‘The self has form and is formless, and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.40" id="24.40"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.40 Nevarūpīnārūpīattā: The Self Neither Has Form Nor Is Formless</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">40. Nevarūpīnārūpīattāsutta</td>
+<td class="eng-col">40. The Self Neither Has Form Nor Is Formless</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Neva rūpī nārūpī attā hoti arogo paraṃ maraṇā”ti … pe ….</td>
+<td class="eng-col"> “‘The self neither has form nor is formless, and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.41" id="24.41"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.41 Ekantasukhī: The Self Is Perfectly Happy</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">41. Ekantasukhīsutta</td>
+<td class="eng-col">41. The Self Is Perfectly Happy</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ekantasukhī attā hoti arogo paraṃ maraṇā”ti … pe ….</td>
+<td class="eng-col"> “‘The self is perfectly happy, and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.42" id="24.42"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.42 Ekantadukkhī: Exclusively Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">42. Ekantadukkhīsutta</td>
+<td class="eng-col">42. Exclusively Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ekantadukkhī attā hoti arogo paraṃ maraṇā”ti … pe ….</td>
+<td class="eng-col">  “‘The self is exclusively suffering, and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.43" id="24.43"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.43 Sukhadukkhī: The Self Is Happy and Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">43. Sukhadukkhīsutta</td>
+<td class="eng-col">43. The Self Is Happy and Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Sukhadukkhī attā hoti arogo paraṃ maraṇā”ti … pe ….</td>
+<td class="eng-col"> “‘The self is happy and suffering, and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.44" id="24.44"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.44 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">44. Adukkhamasukhīsutta</td>
+<td class="eng-col">44. The Self Is Neither Happy Nor Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Adukkhamasukhī attā hoti arogo paraṃ maraṇā”ti?</td>
+<td class="eng-col"> “‘The self is neither happy nor suffering, and is sound after death’?” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe …</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24..3.."></div> <div class="end-of-section" title="end of section [24..2.. - SN 24 vagga 2 Dutiyagamana: The Second Round]"><small><i>end of section [24..2.. - SN 24 vagga 2 Dutiyagamana: The Second Round]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-948518524a" id="l24h-948518524a"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="24..3.. - SN 24 vagga 3 Tatiyagamana: The Third Round">§</abbr> – SN 24 vagga 3 Tatiyagamana: The Third Round</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-bb71069aa3"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.45">24.45 - SN 24.45 Navāta: Winds</a></li><li class="l24-toc-li" data-l24-node-id="n-ef53497610"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-61b6756d84">24.70 - SN 24.70 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">3. Tatiyagamanavagga</td>
+<td class="eng-col">3. The Third Round</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.45" id="24.45"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.45 Navāta: Winds</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">45. Navātasutta</td>
+<td class="eng-col">45. Winds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe ….</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati—</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na vātā vāyanti … pe …</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vedanāya sati …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe …</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vipariṇāmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, yadaniccaṃ taṃ dukkhaṃ.</td>
+<td class="eng-col">“And so, what’s impermanent is suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiṃ sati, tadupādāya, evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">When this exists, grasping at this, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’”ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe … vipariṇāmadhammaṃ,</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, yadaniccaṃ taṃ dukkhaṃ.</td>
+<td class="eng-col">“And so, what’s impermanent is suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiṃ sati, tadupādāya evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">When this exists, grasping at this, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’”ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">46–​69. Etaṃmamādisutta</td>
+<td class="eng-col">46–69. This Is Not Mine, etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Dutiyavagge viya catuvīsati suttāni pūretabbāni.)</td>
+<td class="eng-col"> (To be completed in the same way as discourses 20 through 43 of the second chapter.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.70"></div> <div class="end-of-section" title="end of section [24.45 - SN 24.45 Navāta: Winds]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-61b6756d84" id="l24h-61b6756d84"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.70 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">70. Adukkhamasukhīsutta</td>
+<td class="eng-col">70. The Self Is Neither Happy Nor Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’”ti?</td>
+<td class="eng-col">“‘The self is neither happy nor suffering, and is sound after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe ….</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’”ti.</td>
+<td class="eng-col">‘The self is neither happy nor suffering, and is sound after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’ti.</td>
+<td class="eng-col">‘The self is neither happy nor suffering, and is sound after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col"> What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe … vipariṇāmadhammaṃ,</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, yadaniccaṃ taṃ dukkhaṃ.</td>
+<td class="eng-col">“And so, what’s impermanent is suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiṃ sati, tadupādāya evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">When this exists, grasping at this, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’”ti.</td>
+<td class="eng-col">‘The self is neither happy nor suffering, and is sound after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā … pe …</td>
+<td class="eng-col">Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante” … pe … vipariṇāmadhammaṃ,</td>
+<td class="eng-col">“Impermanent, sir.” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya:</td>
+<td class="eng-col">“But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’”ti?</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Iti kho, bhikkhave, yadaniccaṃ taṃ dukkhaṃ.</td>
+<td class="eng-col">“And so, what’s impermanent is suffering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmiṃ sati, tadupādāya evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">When this exists, grasping at this, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’”ti.</td>
+<td class="eng-col">‘The self is neither happy nor suffering, and is sound after death.’”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Chabbīsatimaṃ.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24..4.."></div> <div class="end-of-section" title="end of section [24..3.. - SN 24 vagga 3 Tatiyagamana: The Third Round]
+end of section [24.70 - SN 24.70 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering]"><small><i>end of section [24..3.. - SN 24 vagga 3 Tatiyagamana: The Third Round]</i></small><span class="glyph">❧</span></div>
+<details class="l24-acc l24-h1" data-l24-acc-id="l24h-9abd56bcb2" id="l24h-9abd56bcb2"><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="24..4.. - SN 24 vagga 4 Catutthagamana: The Fourth Round">§</abbr> – SN 24 vagga 4 Catutthagamana: The Fourth Round</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-61dac2f269"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#24.71">24.71 - SN 24.71 Navāta: Winds</a></li><li class="l24-toc-li" data-l24-node-id="n-4efe76e2eb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-b8c1e5c305">24.96 - SN 24.96 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">4. Catutthagamanavagga</td>
+<td class="eng-col">4. The Fourth Round</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="24.71" id="24.71"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.71 Navāta: Winds</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">71. Navātasutta</td>
+<td class="eng-col">71. Winds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā esikaṭṭhāyiṭṭhitā’”ti?</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe ….</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati … pe …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘na vātā vāyanti … pe … esikaṭṭhāyiṭṭhitā’”ti.</td>
+<td class="eng-col">‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col">What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and liable to fall apart, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and liable to fall apart, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tasmātiha, bhikkhave, yaṃ kiñci rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā, oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ rūpaṃ: ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.</td>
+<td class="eng-col"> “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all form—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yā kāci vedanā …</td>
+<td class="eng-col">You should truly see any kind of feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā kāci saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye keci saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ: ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.</td>
+<td class="eng-col">consciousness at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all consciousness—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ passaṃ … pe …</td>
+<td class="eng-col"> Seeing this …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāparaṃ itthattāyāti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘… there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">72–​95. Etaṃmamādisutta</td>
+<td class="eng-col">72–95. This Is Not Mine, Etc.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">(Dutiyavagge viya catuvīsati suttāni pūretabbāni.)</td>
+<td class="eng-col"> (To be completed in the same way as the 24 discourses of the second chapter.)</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="24.96"></div> <div class="end-of-section" title="end of section [24.71 - SN 24.71 Navāta: Winds]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-b8c1e5c305" id="l24h-b8c1e5c305"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 24.96 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">96. Adukkhamasukhīsutta</td>
+<td class="eng-col">96. The Self Is Neither Happy Nor Suffering</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Kismiṃ nu kho, bhikkhave, sati, kiṃ upādāya, kiṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">“monks, when what exists, because of grasping what and insisting on what, does the view arise:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’”ti?</td>
+<td class="eng-col">‘The self is neither happy nor suffering, and is sound after death’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Bhagavaṃmūlakā no, bhante, dhammā … pe ….</td>
+<td class="eng-col">“Our Dharmas are rooted in the Buddha. …”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpe kho, bhikkhave, sati, rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col"> “When form exists, because of grasping form and insisting on form, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’ti.</td>
+<td class="eng-col">‘The self is neither happy nor suffering, and is sound after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vedanāya sati …</td>
+<td class="eng-col">When feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññāya sati …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhāresu sati …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇe sati, viññāṇaṃ upādāya, viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati:</td>
+<td class="eng-col">consciousness exists, because of grasping consciousness and insisting on consciousness, the view arises:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘adukkhamasukhī attā hoti arogo paraṃ maraṇā’ti.</td>
+<td class="eng-col">‘The self is neither happy nor suffering, and is sound after death.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Taṃ kiṃ maññatha, bhikkhave,</td>
+<td class="eng-col">  What do you think, monks?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">rūpaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">Is form permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and liable to fall apart, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Vedanā …</td>
+<td class="eng-col">“Is feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viññāṇaṃ niccaṃ vā aniccaṃ vā”ti?</td>
+<td class="eng-col">consciousness permanent or impermanent?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Aniccaṃ, bhante”.</td>
+<td class="eng-col">“Impermanent, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti?</td>
+<td class="eng-col">“But if it’s impermanent, is it suffering or happiness?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Dukkhaṃ, bhante”.</td>
+<td class="eng-col">“Suffering, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ:</td>
+<td class="eng-col">“But if it’s impermanent, suffering, and liable to fall apart, is it fit to be regarded thus:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘etaṃ mama, esohamasmi, eso me attā’”ti?</td>
+<td class="eng-col">‘This is mine, I am this, this is my self’?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“No hetaṃ, bhante”.</td>
+<td class="eng-col">“No, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tasmātiha, bhikkhave, yaṃ kiñci rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ rūpaṃ: ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.</td>
+<td class="eng-col"> “So you should truly see any kind of form at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all form—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yā kāci vedanā …</td>
+<td class="eng-col">You should truly see any kind of feeling …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yā kāci saññā …</td>
+<td class="eng-col">perception …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye keci saṅkhārā …</td>
+<td class="eng-col">co-doings …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā, oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ: ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.</td>
+<td class="eng-col">consciousness at all—past, future, or present; internal or external; coarse or fine; inferior or superior; far or near: all consciousness—with right understanding: ‘This is not mine, I am not this, this is not my self.’</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ passaṃ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati.</td>
+<td class="eng-col"> Seeing this, a learned noble-one's-disciple grows disenchanted with form, feeling, perception, co-doings, and consciousness.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nibbindaṃ virajjati; virāgā vimuccati. Vimuttasmiṃ vimuttamiti ñāṇaṃ hoti.</td>
+<td class="eng-col">Being disenchanted, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānātī”ti.</td>
+<td class="eng-col">They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is no return to any state of existence.’”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Diṭṭhisaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on views are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [24..4.. - SN 24 vagga 4 Catutthagamana: The Fourth Round]
+end of section [24.96 - SN 24.96 Adukkhamasukhī: The Self Is Neither Happy Nor Suffering]"><small><i>end of section [24..4.. - SN 24 vagga 4 Catutthagamana: The Fourth Round]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

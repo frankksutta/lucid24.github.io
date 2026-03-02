@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#28" title="28 - SN 28 Sāriputta Saṃyutta: Connected Discourses with Sāriputta">SN 28 Sāriputta</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#28..1.." title="28..1.. - SN 28 vagga 1 Sāriputta: With Sāriputta">v1 Sāriputta</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.1" title="28.1 - SN 28.1 Vivekaja: Born of Seclusion">28.1 Vivekaja</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.2" title="28.2 - SN 28.2 Avitakka: Without directing-thought">28.2 Avitakka</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.3" title="28.3 - SN 28.3 Pīti: Rapture">28.3 Pīti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.4" title="28.4 - SN 28.4 Upekkhā: equanimous-observation">28.4 Upekkhā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.5" title="28.5 - SN 28.5 Ākāsānañcāyatana: The Dimension of Infinite Space">28.5 Ākāsānañcāyatana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.6" title="28.6 - SN 28.6 Viññāṇañcāyatana: The Dimension of Infinite Consciousness">28.6 Viññāṇañcāyatana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.7" title="28.7 - SN 28.7 Ākiñcaññāyatana: The Dimension of Nothingness">28.7 Ākiñcaññāyatana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.8" title="28.8 - SN 28.8 Nevasaññānāsaññāyatana: The Dimension of Neither Perception Nor Non-Perception">28.8 Nevasaññānāsaññāyatana</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.9" title="28.9 - SN 28.9 Nirodhasamāpatti: The Attainment of Cessation">28.9 Nirodhasamāpatti</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#28.10" title="28.10 - SN 28.10 Sucimukhī: With Sucimukhī">28.10 Sucimukhī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="28" id="28"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 28 Sāriputta Saṃyutta: Connected Discourses with Sāriputta</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1-ARHljPAVqh1N3G9gw-3W3XeMNQniSFr&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst4)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 28</td>
+<td class="eng-col">Linked Discourses 28</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="28..1.." id="28..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="28..1.. - SN 28 vagga 1 Sāriputta: With Sāriputta">§</abbr> – SN 28 vagga 1 Sāriputta: With Sāriputta</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-207f4e590b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.1">28.1 - SN 28.1 Vivekaja: Born of Seclusion</a></li><li class="l24-toc-li" data-l24-node-id="n-14ea60c00b"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.2">28.2 - SN 28.2 Avitakka: Without directing-thought</a></li><li class="l24-toc-li" data-l24-node-id="n-1a8ebe5d65"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.3">28.3 - SN 28.3 Pīti: Rapture</a></li><li class="l24-toc-li" data-l24-node-id="n-5dfcf277e7"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.4">28.4 - SN 28.4 Upekkhā: equanimous-observation</a></li><li class="l24-toc-li" data-l24-node-id="n-f6f7bc2ea2"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.5">28.5 - SN 28.5 Ākāsānañcāyatana: The Dimension of Infinite Space</a></li><li class="l24-toc-li" data-l24-node-id="n-b1b87494e6"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.6">28.6 - SN 28.6 Viññāṇañcāyatana: The Dimension of Infinite Consciousness</a></li><li class="l24-toc-li" data-l24-node-id="n-e93ad29d4a"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.7">28.7 - SN 28.7 Ākiñcaññāyatana: The Dimension of Nothingness</a></li><li class="l24-toc-li" data-l24-node-id="n-a640a7bdda"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.8">28.8 - SN 28.8 Nevasaññānāsaññāyatana: The Dimension of Neither Perception Nor Non-Perception</a></li><li class="l24-toc-li" data-l24-node-id="n-bc0cd7b0cc"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.9">28.9 - SN 28.9 Nirodhasamāpatti: The Attainment of Cessation</a></li><li class="l24-toc-li" data-l24-node-id="n-d51f482cab"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#28.10">28.10 - SN 28.10 Sucimukhī: With Sucimukhī</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Sāriputtavagga</td>
+<td class="eng-col">1. With Sāriputta</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.1" id="28.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.1 Vivekaja: Born of Seclusion</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Vivekajasutta</td>
+<td class="eng-col">1. Born of Seclusion</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā sāriputto sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col"> At one time Venerable Sāriputta was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">Then Venerable Sāriputta robed up in the morning and, taking his bowl and robe, entered Sāvatthī for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto yena andhavanaṃ tenupasaṅkami divāvihārāya.</td>
+<td class="eng-col">He wandered for alms in Sāvatthī. After the meal, on his return from alms-round, he went to the Dark Forest,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Andhavanaṃ ajjhogāhetvā aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">plunged deep into it, and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto sāyanhasamayaṃ paṭisallānā vuṭṭhito yena jetavanaṃ anāthapiṇḍikassa ārāmo tenupasaṅkami.</td>
+<td class="eng-col"> Then in the late afternoon, Sāriputta came out of retreat and went to Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho āyasmā ānando āyasmantaṃ sāriputtaṃ dūratova āgacchantaṃ.</td>
+<td class="eng-col">Venerable Ānanda saw him coming off in the distance,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Disvāna āyasmantaṃ sāriputtaṃ etadavoca:</td>
+<td class="eng-col">and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“vippasannāni kho te, āvuso sāriputta, indriyāni; parisuddho mukhavaṇṇo pariyodāto.</td>
+<td class="eng-col">“Reverend Sāriputta, your faculties are so very clear, and your complexion is pure and bright.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamenāyasmā sāriputto ajja vihārena vihāsī”ti?</td>
+<td class="eng-col">What meditation were you practicing today?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">  “Reverend, quite secluded from sensual pleasures, secluded from unskillful Dharmas, I entered and remained in the first jhāna, which has the rapture and pleasure born of seclusion, while directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, na evaṃ hoti:</td>
+<td class="eng-col">But it didn’t occur to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ paṭhamaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ paṭhamaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ paṭhamā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the first jhāna’ or ‘I have entered the first jhāna’ or ‘I am emerging from the first jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathā hi panāyasmato sāriputtassa dīgharattaṃ ahaṅkāramamaṅkāramānānusayā susamūhatā.</td>
+<td class="eng-col">“That must be because Venerable Sāriputta has long ago totally eradicated ego, possessiveness, and the underlying tendency to conceit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā āyasmato sāriputtassa na evaṃ hoti:</td>
+<td class="eng-col">That’s why it didn’t occur to you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘ahaṃ paṭhamaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ paṭhamaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ paṭhamā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the first jhāna’ or ‘I have entered the first jhāna’ or ‘I am emerging from the first jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.2" id="28.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.2 Avitakka: Without directing-thought</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Avitakkasutta</td>
+<td class="eng-col">2. Without directing-thought</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho āyasmā ānando … pe … āyasmantaṃ sāriputtaṃ etadavoca:</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“vippasannāni kho te, āvuso sāriputta, indriyāni; parisuddho mukhavaṇṇo pariyodāto.</td>
+<td class="eng-col">“Reverend Sāriputta, your faculties are so very clear, and your complexion is pure and bright.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamenāyasmā sāriputto ajja vihārena vihāsī”ti?</td>
+<td class="eng-col">What meditation were you practicing today?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col"> “Reverend, as the directed-thought and evaluation were stilled, I entered and remained in the second jhāna, which has the rapture and pleasure born of undistractible-lucidity, with internal clarity and confidence, and unified mind, without directing-thought and evaluation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, na evaṃ hoti:</td>
+<td class="eng-col">But it didn’t occur to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ dutiyaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ dutiyaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ dutiyā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the second jhāna’ or ‘I have entered the second jhāna’ or ‘I am emerging from the second jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathā hi panāyasmato sāriputtassa dīgharattaṃ ahaṅkāramamaṅkāramānānusayā susamūhatā.</td>
+<td class="eng-col">“That must be because Venerable Sāriputta has long ago totally eradicated ego, possessiveness, and the underlying tendency to conceit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā āyasmato sāriputtassa na evaṃ hoti:</td>
+<td class="eng-col">That’s why it didn’t occur to you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘ahaṃ dutiyaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ dutiyaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ dutiyā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the second jhāna’ or ‘I have entered the second jhāna’ or ‘I am emerging from the second jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.3" id="28.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.3 Pīti: Rapture</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Pītisutta</td>
+<td class="eng-col">3. Rapture</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho āyasmā ānando … pe …</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“vippasannāni kho te, āvuso sāriputta, indriyāni; parisuddho mukhavaṇṇo pariyodāto.</td>
+<td class="eng-col">“Reverend Sāriputta, your faculties are so very clear, and your complexion is pure and bright.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamenāyasmā sāriputto ajja vihārena vihāsī”ti?</td>
+<td class="eng-col">What meditation were you practicing today?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, pītiyā ca virāgā upekkhako ca vihāsiṃ sato ca sampajāno sukhañca kāyena paṭisaṃvedemi; yaṃ taṃ ariyā ācikkhanti ‘upekkhako satimā sukhavihārī’ti tatiyaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col">  “Reverend, with the fading away of rapture, I entered and remained in the third jhāna, where I meditated with equanimous-observation, rememberful and aware, personally experiencing pleasure with the flesh and blood physical body of which the noble ones declare, ‘Equanimous and rememberful, one meditates in pleasure.’</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, na evaṃ hoti:</td>
+<td class="eng-col">But it didn’t occur to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ tatiyaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ tatiyaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ tatiyā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the third jhāna’ or ‘I have entered the third jhāna’ or ‘I am emerging from the third jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathā hi panāyasmato sāriputtassa dīgharattaṃ ahaṅkāramamaṅkāramānānusayā susamūhatā.</td>
+<td class="eng-col">“That must be because Venerable Sāriputta has long ago totally eradicated ego, possessiveness, and the underlying tendency to conceit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā āyasmato sāriputtassa na evaṃ hoti:</td>
+<td class="eng-col">That’s why it didn’t occur to you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘ahaṃ tatiyaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ tatiyaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ tatiyā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the third jhāna’ or ‘I have entered the third jhāna’ or ‘I am emerging from the third jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.4" id="28.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.4 Upekkhā: equanimous-observation</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Upekkhāsutta</td>
+<td class="eng-col">4. equanimous-observation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho āyasmā ānando … pe …</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“vippasannāni kho te, āvuso sāriputta, indriyāni; parisuddho mukhavaṇṇo pariyodāto.</td>
+<td class="eng-col">“Reverend Sāriputta, your faculties are so very clear, and your complexion is pure and bright.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Katamenāyasmā sāriputto ajja vihārena vihāsī”ti?</td>
+<td class="eng-col">What meditation were you practicing today?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharāmi.</td>
+<td class="eng-col"> “Reverend, with the giving up of pleasure and pain, and the ending of former happiness and sadness, I entered and remained in the fourth jhāna, without pleasure or pain, with pure equanimous-observation and remembering.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, na evaṃ hoti:</td>
+<td class="eng-col">But it didn’t occur to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ catutthaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ catutthaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ catutthā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the fourth jhāna’ or ‘I have entered the fourth jhāna’ or ‘I am emerging from the fourth jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathā hi panāyasmato sāriputtassa dīgharattaṃ ahaṅkāramamaṅkāramānānusayā susamūhatā.</td>
+<td class="eng-col">“That must be because Venerable Sāriputta has long ago totally eradicated ego, possessiveness, and the underlying tendency to conceit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā āyasmato sāriputtassa na evaṃ hoti:</td>
+<td class="eng-col">That’s why it didn’t occur to you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘ahaṃ catutthaṃ jhānaṃ samāpajjāmī’ti vā ‘ahaṃ catutthaṃ jhānaṃ samāpanno’ti vā ‘ahaṃ catutthā jhānā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the fourth jhāna’ or ‘I have entered the fourth jhāna’ or ‘I am emerging from the fourth jhāna’.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.5" id="28.5"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.5 Ākāsānañcāyatana: The Dimension of Infinite Space</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Ākāsānañcāyatanasutta</td>
+<td class="eng-col">5. The Dimension of Infinite Space</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho āyasmā ānando … pe …</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāhaṃ, āvuso, sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ananto ākāsoti ākāsānañcāyatanaṃ upasampajja viharāmi … pe …</td>
+<td class="eng-col">“Reverend, going totally beyond perceptions of form, with the ending of perceptions of impingement, not focusing on perceptions of diversity, aware that ‘space is infinite’, I entered and remained in the dimension of infinite space. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vuṭṭhitoti vā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.6" id="28.6"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.6 Viññāṇañcāyatana: The Dimension of Infinite Consciousness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Viññāṇañcāyatanasutta</td>
+<td class="eng-col">6. The Dimension of Infinite Consciousness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Addasā kho āyasmā ānando … pe …</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāhaṃ, āvuso, sabbaso ākāsānañcāyatanaṃ samatikkamma anantaṃ viññāṇanti viññāṇañcāyatanaṃ upasampajja viharāmi … pe …</td>
+<td class="eng-col">“Reverend, going totally beyond the dimension of infinite space, aware that ‘consciousness is infinite’, I entered and remained in the dimension of infinite consciousness. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vuṭṭhitoti vā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.7" id="28.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.7 Ākiñcaññāyatana: The Dimension of Nothingness</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Ākiñcaññāyatanasutta</td>
+<td class="eng-col">7. The Dimension of Nothingness</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto … pe …</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāhaṃ, āvuso, sabbaso viññāṇañcāyatanaṃ samatikkamma, natthi kiñcīti ākiñcaññāyatanaṃ upasampajja viharāmi … pe …</td>
+<td class="eng-col">“Reverend, going totally beyond the dimension of infinite consciousness, aware that ‘there is nothing at all’, I entered and remained in the dimension of nothingness. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vuṭṭhitoti vā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.8" id="28.8"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.8 Nevasaññānāsaññāyatana: The Dimension of Neither Perception Nor Non-Perception</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Nevasaññānāsaññāyatanasutta</td>
+<td class="eng-col"> 8. The Dimension of Neither Perception Nor Non-Perception</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto … pe …</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“idhāhaṃ, āvuso, ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanaṃ upasampajja viharāmi … pe …</td>
+<td class="eng-col">“Reverend, going totally beyond the dimension of nothingness, I entered and remained in the dimension of neither perception nor non-perception. …” …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vuṭṭhitoti vā”ti.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.9" id="28.9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.9 Nirodhasamāpatti: The Attainment of Cessation</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Nirodhasamāpattisutta</td>
+<td class="eng-col">9. The Attainment of Cessation</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto … pe ….</td>
+<td class="eng-col">Venerable Ānanda saw Venerable Sāriputta …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Idhāhaṃ, āvuso, sabbaso nevasaññānāsaññāyatanaṃ samatikkamma saññāvedayitanirodhaṃ upasampajja viharāmi.</td>
+<td class="eng-col">“Reverend, going totally beyond the dimension of neither perception nor non-perception, I entered and remained in the cessation of perception and feeling.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tassa mayhaṃ, āvuso, na evaṃ hoti:</td>
+<td class="eng-col">But it didn’t occur to me:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘ahaṃ saññāvedayitanirodhaṃ samāpajjāmī’ti vā ‘ahaṃ saññāvedayitanirodhaṃ samāpanno’ti vā ‘ahaṃ saññāvedayitanirodhā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the cessation of perception and feeling’ or ‘I have entered the cessation of perception and feeling’ or ‘I am emerging from the cessation of perception and feeling’.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tathā hi panāyasmato sāriputtassa dīgharattaṃ ahaṅkāramamaṅkāramānānusayā susamūhatā.</td>
+<td class="eng-col">“That must be because Venerable Sāriputta has long ago totally eradicated ego, possessiveness, and the underlying tendency to conceit.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tasmā āyasmato sāriputtassa na evaṃ hoti:</td>
+<td class="eng-col">That’s why it didn’t occur to you:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“‘ahaṃ saññāvedayitanirodhaṃ samāpajjāmī’ti vā ‘ahaṃ saññāvedayitanirodhaṃ samāpanno’ti vā ‘ahaṃ saññāvedayitanirodhā vuṭṭhito’ti vā”ti.</td>
+<td class="eng-col">‘I am entering the cessation of perception and feeling’ or ‘I have entered the cessation of perception and feeling’ or ‘I am emerging from the cessation of perception and feeling’.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="28.10" id="28.10"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 28.10 Sucimukhī: With Sucimukhī</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Sucimukhīsutta</td>
+<td class="eng-col">10. With Sucimukhī</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekaṃ samayaṃ āyasmā sāriputto rājagahe viharati veḷuvane kalandakanivāpe.</td>
+<td class="eng-col"> At one time Venerable Sāriputta was staying near Rājagaha, in the Bamboo Grove, the squirrels’ feeding ground.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āyasmā sāriputto pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya rājagahe piṇḍāya pāvisi.</td>
+<td class="eng-col">Then he robed up in the morning and, taking his bowl and robe, entered Rājagaha for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Rājagahe sapadānaṃ piṇḍāya caritvā taṃ piṇḍapātaṃ aññataraṃ kuṭṭamūlaṃ nissāya paribhuñjati.</td>
+<td class="eng-col">After wandering indiscriminately for alms-food in Rājagaha, he ate his alms-food by a wall.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sucimukhī paribbājikā yenāyasmā sāriputto tenupasaṅkami; upasaṅkamitvā āyasmantaṃ sāriputtaṃ etadavoca:</td>
+<td class="eng-col">Then the wanderer Sucimukhī went up to Venerable Sāriputta and said to him:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu kho, samaṇa, adhomukho bhuñjasī”ti?</td>
+<td class="eng-col">  “Ascetic, do you eat facing downwards?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na khvāhaṃ, bhagini, adhomukho bhuñjāmī”ti.</td>
+<td class="eng-col">“No, sister.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, samaṇa, ubbhamukho bhuñjasī”ti?</td>
+<td class="eng-col">“Well then, do you eat facing upwards?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na khvāhaṃ, bhagini, ubbhamukho bhuñjāmī”ti.</td>
+<td class="eng-col">“No, sister.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, samaṇa, disāmukho bhuñjasī”ti?</td>
+<td class="eng-col">“Well then, do you eat facing the cardinal directions?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na khvāhaṃ, bhagini, disāmukho bhuñjāmī”ti.</td>
+<td class="eng-col">“No, sister.”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Tena hi, samaṇa, vidisāmukho bhuñjasī”ti?</td>
+<td class="eng-col">“Well then, do you eat facing the intermediate directions?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na khvāhaṃ, bhagini, vidisāmukho bhuñjāmī”ti.</td>
+<td class="eng-col">“No, sister.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“‘Kiṃ nu, samaṇa, adhomukho bhuñjasī’ti iti puṭṭho samāno ‘na khvāhaṃ, bhagini, adhomukho bhuñjāmī’ti vadesi.</td>
+<td class="eng-col"> “When asked if you eat facing all these directions, you answer ‘no, sister’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Tena hi, samaṇa, ubbhamukho bhuñjasī’ti iti puṭṭho samāno ‘na khvāhaṃ, bhagini, ubbhamukho bhuñjāmī’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Tena hi, samaṇa, disāmukho bhuñjasī’ti iti puṭṭho samāno ‘na khvāhaṃ, bhagini, disāmukho bhuñjāmī’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">‘Tena hi, samaṇa, vidisāmukho bhuñjasī’ti iti puṭṭho samāno ‘na khvāhaṃ, bhagini, vidisāmukho bhuñjāmī’ti vadesi.</td>
+<td class="eng-col"></td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Kathañcarahi, samaṇa, bhuñjasī”ti?</td>
+<td class="eng-col"> How exactly do you eat, ascetic?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Ye hi keci, bhagini, samaṇabrāhmaṇā vatthuvijjātiracchānavijjāya micchājīvena jīvikaṃ kappenti, ime vuccanti, bhagini, samaṇabrāhmaṇā ‘adhomukhā bhuñjantī’ti.</td>
+<td class="eng-col">“Sister, those ascetics and brahmins who earn a living by geomancy—an unworthy branch of knowledge, a wrong livelihood—are said to eat facing downwards.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, bhagini, samaṇabrāhmaṇā nakkhattavijjātiracchānavijjāya micchājīvena jīvikaṃ kappenti, ime vuccanti, bhagini, samaṇabrāhmaṇā ‘ubbhamukhā bhuñjantī’ti.</td>
+<td class="eng-col">Those ascetics and brahmins who earn a living by astrology—an unworthy branch of knowledge, a wrong livelihood—are said to eat facing upwards.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, bhagini, samaṇabrāhmaṇā dūteyyapahiṇagamanānuyogāya micchājīvena jīvikaṃ kappenti, ime vuccanti, bhagini, samaṇabrāhmaṇā ‘disāmukhā bhuñjantī’ti.</td>
+<td class="eng-col">Those ascetics and brahmins who earn a living by running errands and messages—a wrong livelihood—are said to eat facing the cardinal directions.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ye hi keci, bhagini, samaṇabrāhmaṇā aṅgavijjātiracchānavijjāya micchājīvena jīvikaṃ kappenti, ime vuccanti, bhagini, samaṇabrāhmaṇā ‘vidisāmukhā bhuñjantī’ti.</td>
+<td class="eng-col">Those ascetics and brahmins who earn a living by palmistry—an unworthy branch of knowledge, a wrong livelihood—are said to eat facing the intermediate directions.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">So khvāhaṃ, bhagini, na vatthuvijjātiracchānavijjāya micchājīvena jīvikaṃ kappemi, na nakkhattavijjātiracchānavijjāya micchājīvena jīvikaṃ kappemi, na dūteyyapahiṇagamanānuyogāya micchājīvena jīvikaṃ kappemi, na aṅgavijjātiracchānavijjāya micchājīvena jīvikaṃ kappemi.</td>
+<td class="eng-col"> I don’t earn a living by any of these means.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Dhammena bhikkhaṃ pariyesāmi;</td>
+<td class="eng-col">I seek alms in a Dharmic manner,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dhammena bhikkhaṃ pariyesitvā bhuñjāmī”ti.</td>
+<td class="eng-col">and I eat it in a Dharmic manner.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho sucimukhī paribbājikā rājagahe rathiyāya rathiyaṃ, siṅghāṭakena siṅghāṭakaṃ upasaṅkamitvā evamārocesi:</td>
+<td class="eng-col">  Then Sucimukhī the wanderer went around Rājagaha from street to street, from square to square, and announced:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“dhammikaṃ samaṇā sakyaputtiyā āhāraṃ āhārenti;</td>
+<td class="eng-col">“The Sakyan ascetics eat food in a Dharmic manner!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">anavajjaṃ samaṇā sakyaputtiyā āhāraṃ āhārenti.</td>
+<td class="eng-col">The Sakyan ascetics eat food blamelessly!</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Detha samaṇānaṃ sakyaputtiyānaṃ piṇḍan”ti.</td>
+<td class="eng-col">Give almsfood to the Sakyan ascetics!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sāriputtasaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on Sāriputta are complete.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [28..1.. - SN 28 vagga 1 Sāriputta: With Sāriputta]
+end of section [28.10 - SN 28.10 Sucimukhī: With Sucimukhī]"><small><i>end of section [28..1.. - SN 28 vagga 1 Sāriputta: With Sāriputta]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>

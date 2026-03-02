@@ -1,0 +1,2186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SN all</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- CSS and theme system will be automatically added by Python script -->
+<!-- Shared CSS (suttas/css) -->
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<!-- Shared JS (suttas/js) -->
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<link href="../../../css/base.css" rel="stylesheet"/>
+<link href="../../../css/layout.css" rel="stylesheet"/>
+<link href="../../../css/components.css" rel="stylesheet"/>
+<link href="../../../css/theme-overrides.css" rel="stylesheet"/>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/sidebar.js"></script>
+<script defer="" src="../../../js/toc.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+<style>
+.end-of-section {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+.end-of-section .glyph {
+  font-weight: bold;
+  margin-left: 0.4em;
+}
+</style>
+<style id="l24-accordion-style">
+/* L24 AutoTOC Accordion (details/summary) */
+:root{
+  color-scheme: light dark;
+  --l24-acc-border: rgba(127,127,127,0.45);
+  --l24-acc-bg: rgba(127,127,127,0.10);
+  --l24-acc-bg2: rgba(127,127,127,0.06);
+  --l24-acc-pad: 6px;
+  --l24-acc-radius: 8px;
+}
+details.l24-acc{
+  border: 1px solid var(--l24-acc-border);
+  border-radius: var(--l24-acc-radius);
+  margin: 10px 0;
+  background: var(--l24-acc-bg2);
+}
+details.l24-acc > summary{
+  list-style: none;
+  cursor: pointer;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+
+
+div.l24-leaf > .l24-acc-summary{
+  cursor: default;
+  padding: var(--l24-acc-pad);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--l24-acc-bg);
+  border-radius: var(--l24-acc-radius);
+}
+details.l24-acc > summary::-webkit-details-marker{ display:none; }
+.l24-acc-twisty{
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  flex: 0 0 auto;
+  background: transparent;
+}
+details.l24-acc[open] .l24-acc-twisty{ font-weight: 700; }
+.l24-acc-heading{
+  margin: 0;
+  padding: 0;
+  display: inline;
+  font: inherit;
+}
+.l24-acc-controls{
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+}
+.l24-acc-allbtn{
+  border: 1px solid var(--l24-acc-border);
+  background: transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.l24-acc-body{
+  padding: 8px 12px;
+}
+.l24-toc-ul{
+  list-style: none;
+  margin: 6px 0 6px 0;
+  padding-left: 16px;
+}
+.l24-toc-li{
+  margin: 4px 0;
+}
+.l24-toc-link{
+  text-decoration: none;
+  color: inherit;
+}
+.l24-toc-link:hover{ text-decoration: underline; }
+.l24-toc-toggle{
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--l24-acc-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.l24-toc-spacer{
+  display: inline-block;
+  width: 22px;
+  margin-right: 6px;
+}
+.l24-toc-li.l24-collapsed > ul{ display:none; }
+
+
+/* Auto-scale accordion header font by source heading level (h1..h6)
+   Applies to both <details> accordions and leaf wrappers.
+   Safe: typography only; does not affect layout push/slide logic. */
+.l24-acc.l24-h1 .l24-acc-heading{ font-size: 1.65em; font-weight: 800; line-height: 1.15; }
+.l24-acc.l24-h2 .l24-acc-heading{ font-size: 1.40em; font-weight: 750; line-height: 1.18; }
+.l24-acc.l24-h3 .l24-acc-heading{ font-size: 1.22em; font-weight: 700; line-height: 1.20; }
+.l24-acc.l24-h4 .l24-acc-heading{ font-size: 1.10em; font-weight: 650; line-height: 1.22; }
+.l24-acc.l24-h5 .l24-acc-heading{ font-size: 1.02em; font-weight: 600; line-height: 1.24; }
+.l24-acc.l24-h6 .l24-acc-heading{ font-size: 0.96em; font-weight: 600; line-height: 1.26; }
+
+/* Ensure moved headings don't add extra vertical jump inside summary */
+.l24-acc-heading{ margin: 0; padding: 0; }
+</style><link href="../../../css/autotoc-thumbs.css" rel="stylesheet"/></head>
+<body>
+<div class="sidebar side-toc-sidebar" id="mySidebar">
+<div class="sidebar-nav side-toc-nav">
+<button aria-label="Expand all" class="sidebar-nav-btn toc-icon-btn toc-expand-all" onclick="sideTocExpandAll()" title="Expand all" type="button"></button>
+<button aria-label="Collapse all" class="sidebar-nav-btn toc-icon-btn toc-collapse-all" onclick="sideTocCollapseAll()" title="Collapse all" type="button"></button>
+<button aria-label="Close sidebar" class="sidebar-nav-btn toc-icon-btn toc-close" onclick="closeNav()" title="Close sidebar" type="button"></button>
+</div>
+<nav aria-label="Sidebar table of contents" class="side-toc">
+<ul class="side-toc-list">
+<li class="side-toc-item" style="--side-toc-level:2;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-1" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#5" title="5 - SN 5 Bhikkhunī Saṃyutta: Connected Discourses with the Nuns">SN 5 Bhikkhunī</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-1">
+<li class="side-toc-item" style="--side-toc-level:3;">
+<div class="side-toc-row">
+<button aria-controls="side-toc-children-2" aria-expanded="false" aria-label="Toggle section" class="side-toc-toggle" type="button"></button>
+<a class="side-toc-link side-toc-text" href="#5..1.." title="5..1.. - SN 5 vagga 1 Bhikkhunī: Nuns">v1 Bhikkhunī</a>
+<button aria-hidden="true" class="side-toc-toggle-spacer" tabindex="-1" type="button"></button>
+</div>
+<ul class="side-toc-list side-toc-children" hidden="" id="side-toc-children-2">
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.1" title="5.1 - SN 5.1 Āḷavikā: With Āḷavikā">5.1 Āḷavikā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.2" title="5.2 - SN 5.2 Somā: With Somā">5.2 Somā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.3" title="5.3 - SN 5.3 Kisāgotamī: With Kisāgotamī">5.3 Kisāgotamī</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.4" title="5.4 - SN 5.4 Vijayā: With Vijayā">5.4 Vijayā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.5" title="5.5 - SN 5.5 Uppalavaṇṇā: With Uppalavaṇṇā">5.5 Uppalavaṇṇā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.6" title="5.6 - SN 5.6 Cālā: With Cālā">5.6 Cālā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.7" title="5.7 - SN 5.7 Upacālā: With Upacālā">5.7 Upacālā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.8" title="5.8 - SN 5.8 Sīsupacālā: With Sīsupacālā">5.8 Sīsupacālā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.9" title="5.9 - SN 5.9 Selā: With Selā">5.9 Selā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+<li class="side-toc-item" style="--side-toc-level:4;">
+<div class="side-toc-row">
+<span aria-hidden="true" class="side-toc-toggle-placeholder"></span>
+<a class="side-toc-link side-toc-text side-toc-leaf" href="#5.10" title="5.10 - SN 5.10 Vajirā: With Vajirā">5.10 Vajirā</a>
+<span aria-hidden="true" class="side-toc-toggle-spacer side-toc-toggle-placeholder"></span>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+<div class="sticky">
+<button class="openbtn" data-toc-use="1" id="tocHamburger" onclick="toggleNav()" title="toggle toc on/off">☰</button>  
+<span class="monochrome-emoji">
+<a href="../../../index.html"><abbr title="4 noble truths, Lucid24.org home page">🏠</abbr></a> &gt; <a href="../../../tped/m/major-texts/index.html"><abbr title="Major texts, EBT and otherwise">🏛️</abbr></a> &gt;  <b> <abbr collection="" edition="" power="" title="SN" user=""> <span id="sutta-nav-hijack-target">SN-q</span> </abbr> </b> 
+
+   
+        <form onsubmit="load_sutta(document.getElementById('fname').value); return false;" style="display: inline;">
+<label for="fname"><abbr title="type a section number to jump to in the input box, then hit 'enter'">🦘</abbr></label>
+<input id="fname" style="max-width:50px;" type="text" value="1"/>
+</form>
+<div class="menu-container">
+<a aria-label="Jump to top" class="menu-button top-btn" href="#top" title="Jump to top of page, table of contents">🔝</a>
+</div>
+</span>
+<div class="menu-container">
+<button class="menu-button" onclick="toggleLangMenu()" title="Toggle languages">🌐</button>
+<div class="menu-content" id="langMenu">
+<a href="#" onclick="showAllLangs(); return false;">All Languages</a>
+<a href="#" onclick="showPaliEng(); return false;">Pāḷi + English</a>
+<a href="#" onclick="showPaliChi(); return false;">Pāḷi + Chinese</a>
+<a href="#" onclick="showEngChi(); return false;">English + Chinese</a>
+<div class="menu-divider"></div>
+<a href="#" onclick="showPali(); return false;">Pāḷi only</a>
+<a href="#" onclick="showEnglish(); return false;">English only</a>
+<a href="#" onclick="showChinese(); return false;">Chinese only</a>
+</div>
+</div>
+<!-- Enhanced Settings Menu with Font Preferences -->
+<div class="menu-container">
+<button class="settings-btn" onclick="toggleSettingsMenu()" title="Settings">⚙️</button>
+<div class="menu-content" id="settingsMenu">
+<a href="#" id="themes-menu-link">🎨 Themes</a>
+<a href="#" id="font-size-menu-link">📝 Font Size</a>
+<a href="#" id="font-family-menu-link">🔤 Font Families</a>
+<a href="#" id="line-spacing-menu-link">📐 Line Spacing</a>
+<a href="#" id="margins-menu-link">📏 Margins</a>
+<div class="menu-divider"></div>
+<a href="#" id="reset-preferences-link">🔄 Reset Visual Preferences</a>
+</div>
+<div class="menu-content" id="themesSubmenu" style="display: none; top: 40px; right: 0;">
+<div class="menu-section-header">Light Themes</div>
+<div class="theme-item" data-theme="sepia">📜 Sepia</div>
+<div class="theme-item" data-theme="light">☀️ Light</div>
+<div class="theme-item" data-theme="cream">🥛 Cream</div>
+<div class="menu-section-header">Dark Themes</div>
+<div class="theme-item" data-theme="tokyo-storm">⛈️ Tokyo Storm</div>
+<div class="theme-item" data-theme="catppuccin-mocha">🍫 Catppuccin Mocha</div>
+<div class="theme-item" data-theme="material-dark">🌙 Material Dark</div>
+<div class="theme-item" data-theme="dracula">🧛 Dracula</div>
+<div class="theme-item" data-theme="github-dark">🐙 GitHub Dark</div>
+</div>
+<!-- Font Size Submenu -->
+<div class="menu-content" id="fontSizeSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustFontSize(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A-</button>
+<span id="font-size-display" style="min-width: 40px; text-align: center;">16px</span>
+<button onclick="adjustFontSize(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">A+</button>
+<button onclick="resetFontSize()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Font Family Submenu -->
+<div class="menu-content" id="fontFamilySubmenu" style="display: none; top: 40px; right: 0; min-width: 320px; max-height: 400px; overflow-y: auto;">
+<div class="menu-section-header" style="text-align:center;">
+            🔤 Font Family Preferences
+        </div>
+<!-- Pali Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">📿 Pali Text:</div>
+<select id="pali-font-select" onchange="updatePaliFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia (Serif)</option>
+<option value="garamond">Garamond</option>
+<option value="palatino">Palatino</option>
+<option value="bookantiqua">Book Antiqua</option>
+<option value="liberation">Liberation Serif</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="pali-preview">bhikkhave, sabbe saṅkhārā aniccā</span>
+</div>
+</div>
+<!-- English Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇺🇸 English Text:</div>
+<select id="english-font-select" onchange="updateEnglishFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default">Default (System)</option>
+<option value="arial">Arial</option>
+<option value="helvetica">Helvetica</option>
+<option value="verdana">Verdana</option>
+<option value="tahoma">Tahoma</option>
+<option value="trebuchet">Trebuchet MS</option>
+<option value="opensans">Open Sans</option>
+<option value="lato">Lato</option>
+<option value="roboto">Roboto</option>
+<option value="times">Times New Roman</option>
+<option value="georgia">Georgia</option>
+<option value="cambria">Cambria</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="english-preview">All conditioned things are impermanent</span>
+</div>
+</div>
+<!-- Chinese Font Selection -->
+<div style="padding: 8px 16px; border-bottom: 1px solid #ddd;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">🇹🇼 Chinese Text:</div>
+<!-- Chinese Script Type -->
+<div style="margin-bottom: 6px;">
+<label style="font-size: 11px; font-weight: bold;">Script Type:</label>
+<div style="margin-top: 2px;">
+<label style="display: inline-block; margin-right: 12px; font-size: 10px; cursor: pointer;">
+<input checked="" name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="traditional"/>
+                        繁體 Traditional
+                    </label>
+<label style="display: inline-block; font-size: 10px; cursor: pointer;">
+<input name="chinese-script" onchange="updateChineseScript(this.value)" style="margin-right: 2px;" type="radio" value="simplified"/>
+                        简体 Simplified  
+                    </label>
+</div>
+</div>
+<!-- Font Family Selection -->
+<select id="chinese-font-select" onchange="updateChineseFont(this.value)" style="width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 3px; font-size: 11px;">
+<option value="default-traditional">Default Traditional</option>
+<option value="default-simplified">Default Simplified</option>
+<option value="mingti">明體 Ming Ti (Traditional)</option>
+<option value="kaiti">楷體 Kai Ti (Traditional)</option>
+<option value="yahei">微軟雅黑 Microsoft YaHei</option>
+<option value="simhei">SimHei 黑體</option>
+<option value="simsun">SimSun 宋體</option>
+<option value="pingfang">蘋方 PingFang</option>
+<option value="noto">Noto CJK</option>
+</select>
+<div style="font-size: 10px; color: #666; margin-top: 2px;">
+                Preview: <span id="chinese-preview">一切有為法皆是無常</span>
+</div>
+</div>
+<!-- Reset and Close -->
+<div style="padding: 8px 16px; text-align: center;">
+<button onclick="resetAllFontFamilies()" style="margin-right: 8px; padding: 4px 12px; background: #ff6b6b; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Reset All Fonts
+            </button>
+<button onclick="hideAllSubmenus()" style="padding: 4px 12px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 10px;">
+                Close
+            </button>
+</div>
+</div>
+<!-- Line Spacing Submenu -->
+<div class="menu-content" id="lineSpacingSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustLineSpacing(-1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Tighter</button>
+<span id="line-spacing-display" style="min-width: 50px; text-align: center;">1.2</span>
+<button onclick="adjustLineSpacing(1)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Looser</button>
+<button onclick="resetLineSpacing()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Margins Submenu -->
+<div class="menu-content" id="marginsSubmenu" style="display: none; top: 40px; right: 0;">
+<div style="padding: 8px 16px; display: flex; gap: 8px; align-items: center;">
+<button onclick="adjustMargins(-5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Narrow</button>
+<span id="margin-display" style="min-width: 50px; text-align: center;">20px</span>
+<button onclick="adjustMargins(5)" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Wide</button>
+<button onclick="resetMargins()" style="padding: 4px 8px; border: 1px solid #ccc; background: #fff; cursor: pointer;">Reset</button>
+</div>
+</div>
+<!-- Reset Preferences Submenu -->
+<div class="menu-content" id="resetPreferencesSubmenu" style="display: none; top: 40px; right: 0; min-width: 280px;">
+<div class="menu-section-header" style="text-align:center;">
+            🔄 Reset Visual Preferences
+        </div>
+<div style="padding: 12px 16px; border-bottom: 1px solid #ddd;">
+<button onclick="resetAllPreferences()" style="width: 100%; padding: 8px; background: #ff6b6b; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                🚨 Reset Everything to Defaults
+            </button>
+<div style="font-size: 11px; color: #666; margin-top: 4px; text-align: center;">
+                Theme, fonts, size, spacing, margins
+            </div>
+</div>
+<div style="padding: 8px 16px;">
+<div style="font-weight: bold; margin-bottom: 8px; font-size: 12px;">Individual Resets:</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetThemeOnly()" style="width: 100%; padding: 6px; background: #4ecdc4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🎨 Reset Theme (to Sepia)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontFamiliesOnly()" style="width: 100%; padding: 6px; background: #9b59b6; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    🔤 Reset Font Families
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetFontOnly()" style="width: 100%; padding: 6px; background: #45b7d1; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📝 Reset Font Size (to 16px)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetSpacingOnly()" style="width: 100%; padding: 6px; background: #96ceb4; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📐 Reset Line Spacing (to 1.2)
+                </button>
+</div>
+<div style="margin-bottom: 6px;">
+<button onclick="resetMarginsOnly()" style="width: 100%; padding: 6px; background: #feca57; color: white; border: none; border-radius: 3px; cursor: pointer; font-size: 12px;">
+                    📏 Reset Margins (to 20px)
+                </button>
+</div>
+</div>
+<div style="padding: 8px 16px; border-top: 1px solid #ddd; background: #f9f9f9;">
+<div style="font-weight: bold; margin-bottom: 6px; font-size: 12px;">Preference Scope:</div>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input checked="" name="prefScope" style="margin-right: 4px;" type="radio" value="page"/>
+                📄 This page only
+            </label>
+<label style="display: block; margin-bottom: 4px; font-size: 11px; cursor: pointer;">
+<input name="prefScope" style="margin-right: 4px;" type="radio" value="global"/>
+                🌐 All Lucid24 pages
+            </label>
+<div style="font-size: 10px; color: #666; margin-top: 4px;">
+                Global preferences sync across all pages
+            </div>
+</div>
+<div style="text-align: center; padding: 8px;">
+<button onclick="hideAllSubmenus()" style="padding: 4px 16px; background: #ddd; border: none; border-radius: 3px; cursor: pointer; font-size: 11px;">
+                Close
+            </button>
+</div>
+</div>
+</div>
+<!-- end of menu container -->
+</div>
+<script>
+(function () {
+  var btn = document.getElementById("tocHamburger");
+  if (!btn) return;
+
+  var v = (btn.getAttribute("data-toc-use") || "1").trim().toLowerCase();
+  var useToc = !(v === "0" || v === "false" || v === "off" || v === "no");
+
+  if (!useToc) {
+    btn.removeAttribute("onclick");
+    btn.setAttribute("disabled", "disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("title", "No TOC for this page");
+    btn.style.opacity = "0.45";
+    btn.style.cursor = "not-allowed";
+    btn.classList.add("openbtn--disabled");
+  }
+})();
+</script>
+<div id="main"> <div class="l24-acc l24-leaf l24-h1" data-l24-acc-id="5" id="5"><div class="l24-acc-summary"><h1 class="l24-acc-heading">SN 5 Bhikkhunī Saṃyutta: Connected Discourses with the Nuns</h1></div></div>
+<div style="display: flex; gap: 20px; align-items: start;">
+<img alt="pic for POJ" class="img1" src="https://drive.google.com/thumbnail?id=1Wn4AeTYcZEcGXrf41fDnSQ0dw0a7GZ5m&amp;sz=w640" style="width: 320px; height: 320px; flex-shrink: 0;"/>
+<div>
+<p></p>
+</div>
+</div><br/>
+<table>
+<tr>
+<td class="pali-col">(cst6)</td>
+<td class="eng-col">(derived from B. Sujato 2018/12)</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Saṃyutta Nikāya 5</td>
+<td class="eng-col">Linked Discourses 5</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<details class="l24-acc l24-h1" data-l24-acc-id="5..1.." id="5..1.."><summary><span class="l24-acc-twisty">+</span><h1 class="l24-acc-heading"><abbr title="5..1.. - SN 5 vagga 1 Bhikkhunī: Nuns">§</abbr> – SN 5 vagga 1 Bhikkhunī: Nuns</h1><span class="l24-acc-controls"><button class="l24-acc-allbtn" data-l24-expand-all="1" type="button">+ all</button><button class="l24-acc-allbtn" data-l24-collapse-all="1" type="button">- all</button></span></summary><div class="l24-acc-body"><ul class="l24-toc-ul"><li class="l24-toc-li" data-l24-node-id="n-6379a63ca9"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#5.1">5.1 - SN 5.1 Āḷavikā: With Āḷavikā</a></li><li class="l24-toc-li" data-l24-node-id="n-9b7ad88fdd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#5.2">5.2 - SN 5.2 Somā: With Somā</a></li><li class="l24-toc-li" data-l24-node-id="n-7459524548"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#5.3">5.3 - SN 5.3 Kisāgotamī: With Kisāgotamī</a></li><li class="l24-toc-li" data-l24-node-id="n-0c80054417"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#5.4">5.4 - SN 5.4 Vijayā: With Vijayā</a></li><li class="l24-toc-li" data-l24-node-id="n-7b7098addb"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-f6c9860e52">5.5 - SN 5.5 Uppalavaṇṇā: With Uppalavaṇṇā</a></li><li class="l24-toc-li" data-l24-node-id="n-8be7f4db00"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-eafbbda32a">5.6 - SN 5.6 Cālā: With Cālā</a></li><li class="l24-toc-li" data-l24-node-id="n-a633bbccbd"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#5.7">5.7 - SN 5.7 Upacālā: With Upacālā</a></li><li class="l24-toc-li" data-l24-node-id="n-627bcf36de"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-91486a8359">5.8 - SN 5.8 Sīsupacālā: With Sīsupacālā</a></li><li class="l24-toc-li" data-l24-node-id="n-2a561c81ca"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-3ea9ebe4b9">5.9 - SN 5.9 Selā: With Selā</a></li><li class="l24-toc-li" data-l24-node-id="n-99c77c2db4"><span class="l24-toc-spacer"> </span><a class="l24-toc-link" href="#l24h-29d9fb739e">5.10 - SN 5.10 Vajirā: With Vajirā</a></li></ul></div></details>
+<table>
+<tr>
+<td class="pali-col">1. Bhikkhunīvagga</td>
+<td class="eng-col">1. Nuns</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="5.1" id="5.1"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.1 Āḷavikā: With Āḷavikā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">1. Āḷavikāsutta</td>
+<td class="eng-col">1. With Āḷavikā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ me sutaṃ—​</td>
+<td class="eng-col">    So I have heard.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme.</td>
+<td class="eng-col">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āḷavikā bhikkhunī pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">Then the nun Āḷavikā robed up in the morning and, taking her bowl and robe, entered Sāvatthī for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena andhavanaṃ tenupasaṅkami vivekatthinī.</td>
+<td class="eng-col">She wandered for alms in Sāvatthī. After the meal, on her return from alms-round, she went to the Dark Forest seeking seclusion.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā āḷavikāya bhikkhuniyā bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo vivekamhā cāvetukāmo yena āḷavikā bhikkhunī tenupasaṅkami; upasaṅkamitvā āḷavikaṃ bhikkhuniṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Māra the Wicked, wanting to make the nun Āḷavikā feel fear, terror, and goosebumps, wanting to make her fall away from seclusion, went up to her and addressed her in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Natthi nissaraṇaṃ loke,</td>
+<td class="eng-col"> “There’s no escape in the world,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kiṃ vivekena kāhasi;</td>
+<td class="eng-col">so what will seclusion do for you?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bhuñjassu kāmaratiyo,</td>
+<td class="eng-col">Enjoy the delights of sensual pleasure;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">māhu pacchānutāpinī”ti.</td>
+<td class="eng-col">don’t regret it later.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho āḷavikāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">  Then the nun Āḷavikā thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu khvāyaṃ manusso vā amanusso vā gāthaṃ bhāsatī”ti?</td>
+<td class="eng-col">“Who’s speaking this verse, a human or a non-human?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āḷavikāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">Then she thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“māro kho ayaṃ pāpimā mama bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo vivekamhā cāvetukāmo gāthaṃ bhāsatī”ti.</td>
+<td class="eng-col">“This is Māra the Wicked, wanting to make me feel fear, terror, and goosebumps, wanting to make me fall away from seclusion!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho āḷavikā bhikkhunī “māro ayaṃ pāpimā” iti viditvā māraṃ pāpimantaṃ gāthāhi paccabhāsi:</td>
+<td class="eng-col">Then Āḷavikā, knowing that this was Māra the Wicked, replied to him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Atthi nissaraṇaṃ loke,</td>
+<td class="eng-col"> “There is an escape in the world,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">paññāya me suphussitaṃ;</td>
+<td class="eng-col">and I’ve personally experienced it with wisdom.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pamattabandhu pāpima,</td>
+<td class="eng-col">O Wicked One, kinsman of the negligent,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na tvaṃ jānāsi taṃ padaṃ.</td>
+<td class="eng-col">you don’t know that place.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sattisūlūpamā kāmā,</td>
+<td class="eng-col"> Sensual pleasures are like swords and stakes;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khandhāsaṃ adhikuṭṭanā;</td>
+<td class="eng-col">the aggregates are their chopping block.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yaṃ tvaṃ kāmaratiṃ brūsi,</td>
+<td class="eng-col">What you call sensual delight</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">arati mayha sā ahū”ti.</td>
+<td class="eng-col">was never delightful for me.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ āḷavikā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col">  Then Māra the Wicked, thinking, “The nun Āḷavikā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="5.2" id="5.2"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.2 Somā: With Somā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">2. Somāsutta</td>
+<td class="eng-col">2. With Somā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho somā bhikkhunī pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">Then the nun Somā robed up in the morning and, taking her bowl and robe, entered Sāvatthī for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena andhavanaṃ tenupasaṅkami divāvihārāya.</td>
+<td class="eng-col">She wandered for alms in Sāvatthī. After the meal, on her return from alms-round, she went to the Dark Forest,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Andhavanaṃ ajjhogāhetvā aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">plunged deep into it, and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā somāya bhikkhuniyā bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo yena somā bhikkhunī tenupasaṅkami; upasaṅkamitvā somaṃ bhikkhuniṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Māra the Wicked, wanting to make the nun Somā feel fear, terror, and goosebumps, wanting to make her fall away from undistractible-lucidity, went up to her and addressed her in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Yaṃ taṃ isīhi pattabbaṃ,</td>
+<td class="eng-col"> “That state’s very challenging;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ṭhānaṃ durabhisambhavaṃ;</td>
+<td class="eng-col">it’s for the sages to attain.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na taṃ dvaṅgulapaññāya,</td>
+<td class="eng-col">It isn’t possible for a woman,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sakkā pappotumitthiyā”ti.</td>
+<td class="eng-col">with her two-fingered wisdom.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho somāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col"> Then the nun Somā thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu khvāyaṃ manusso vā amanusso vā gāthaṃ bhāsatī”ti?</td>
+<td class="eng-col">“Who’s speaking this verse, a human or a non-human?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho somāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">Then she thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“māro kho ayaṃ pāpimā mama bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo gāthaṃ bhāsatī”ti.</td>
+<td class="eng-col">“This is Māra the Wicked, wanting to make me feel fear, terror, and goosebumps, wanting to make me fall away from undistractible-lucidity!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho somā bhikkhunī “māro ayaṃ pāpimā” iti viditvā māraṃ pāpimantaṃ gāthāhi paccabhāsi:</td>
+<td class="eng-col">Then Somā, knowing that this was Māra the Wicked, replied to him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Itthibhāvo kiṃ kayirā,</td>
+<td class="eng-col">  “What difference does womanhood make</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cittamhi susamāhite;</td>
+<td class="eng-col">when the mind is serene,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ñāṇamhi vattamānamhi,</td>
+<td class="eng-col">and knowledge is present</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sammā dhammaṃ vipassato.</td>
+<td class="eng-col">as you rightly discern the Dhamma.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yassa nūna siyā evaṃ,</td>
+<td class="eng-col"> Surely someone who might think:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Itthāhaṃ purisoti vā;</td>
+<td class="eng-col">‘I am woman’, or ‘I am man’,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kiñci vā pana aññasmi,</td>
+<td class="eng-col">or ‘I am’ anything at all,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Taṃ māro vattumarahatī”ti.</td>
+<td class="eng-col">is fit for Māra to address.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ somā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Somā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="5.3" id="5.3"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.3 Kisāgotamī: With Kisāgotamī</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">3. Kisāgotamīsutta</td>
+<td class="eng-col">3. With Kisāgotamī</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">   At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho kisāgotamī bhikkhunī pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">Then the nun Kisāgotamī robed up in the morning and, taking her bowl and robe, entered Sāvatthī for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena andhavanaṃ tenupasaṅkami, upasaṅkamitvā divāvihārāya.</td>
+<td class="eng-col">She wandered for alms in Sāvatthī. After the meal, on her return from alms-round, she went to the Dark Forest,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Andhavanaṃ ajjhogāhetvā aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">plunged deep into it, and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā kisāgotamiyā bhikkhuniyā bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo yena kisāgotamī bhikkhunī tenupasaṅkami; upasaṅkamitvā kisāgotamiṃ bhikkhuniṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Māra the Wicked, wanting to make the nun Kisāgotamī feel fear, terror, and goosebumps, wanting to make her fall away from undistractible-lucidity, went up to her and addressed her in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu tvaṃ mataputtāva,</td>
+<td class="eng-col"> “Why do you sit alone and cry</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ekamāsi rudammukhī;</td>
+<td class="eng-col">as if your children have died?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Vanamajjhagatā ekā,</td>
+<td class="eng-col">You’ve come to the woods all alone—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">purisaṃ nu gavesasī”ti.</td>
+<td class="eng-col">you must be looking for a man!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho kisāgotamiyā bhikkhuniyā etadahosi:</td>
+<td class="eng-col"> Then the nun Kisāgotamī thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu khvāyaṃ manusso vā amanusso vā gāthaṃ bhāsatī”ti?</td>
+<td class="eng-col">“Who’s speaking this verse, a human or a non-human?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho kisāgotamiyā bhikkhuniyā etadahosi:</td>
+<td class="eng-col">Then she thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“māro kho ayaṃ pāpimā mama bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo gāthaṃ bhāsatī”ti.</td>
+<td class="eng-col">“This is Māra the Wicked, wanting to make me feel fear, terror, and goosebumps, wanting to make me fall away from undistractible-lucidity!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho kisāgotamī bhikkhunī “māro ayaṃ pāpimā” iti viditvā māraṃ pāpimantaṃ gāthāhi paccabhāsi:</td>
+<td class="eng-col"> Then Kisāgotamī, knowing that this was Māra the Wicked, replied to him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Accantaṃ mataputtāmhi,</td>
+<td class="eng-col"> “I’ve got over the death of children,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">purisā etadantikā;</td>
+<td class="eng-col">and I’m finished with men.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na socāmi na rodāmi,</td>
+<td class="eng-col">I don’t grieve or lament,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na taṃ bhāyāmi āvuso.</td>
+<td class="eng-col">and I’m not afraid of you, sir!</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sabbattha vihatā nandī,</td>
+<td class="eng-col">  Relishing is destroyed in every respect,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tamokkhandho padālito;</td>
+<td class="eng-col">and the mass of darkness is shattered.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Jetvāna maccuno senaṃ,</td>
+<td class="eng-col">I’ve defeated the army of death,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">viharāmi anāsavā”ti.</td>
+<td class="eng-col">and live without defilements.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ kisāgotamī bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Kisāgotamī knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="5.4" id="5.4"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.4 Vijayā: With Vijayā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">4. Vijayāsutta</td>
+<td class="eng-col">4. With Vijayā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vijayā bhikkhunī pubbaṇhasamayaṃ nivāsetvā … pe …</td>
+<td class="eng-col">Then the nun Vijayā robed up in the morning …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā vijayāya bhikkhuniyā bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo yena vijayā bhikkhunī tenupasaṅkami; upasaṅkamitvā vijayaṃ bhikkhuniṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Māra the Wicked, wanting to make the nun Vijayā feel fear, terror, and goosebumps, wanting to make her fall away from undistractible-lucidity, went up to her and addressed her in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Daharā tvaṃ rūpavatī,</td>
+<td class="eng-col">  “You’re young and beautiful,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ahañca daharo susu;</td>
+<td class="eng-col">and I’m a youth in my prime.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pañcaṅgikena turiyena,</td>
+<td class="eng-col">Come, my lady, let us enjoy</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ehayyebhiramāmase”ti.</td>
+<td class="eng-col">the music of a five-pieece band.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vijayāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">  Then the nun Vijayā thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu khvāyaṃ manusso vā amanusso vā gāthaṃ bhāsatī”ti?</td>
+<td class="eng-col">“Who’s speaking this verse, a human or a non-human?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vijayāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">Then she thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“māro kho ayaṃ pāpimā mama bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo gāthaṃ bhāsatī”ti.</td>
+<td class="eng-col">“This is Māra the Wicked, wanting to make me feel fear, terror, and goosebumps, wanting to make me fall away from undistractible-lucidity!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vijayā bhikkhunī “māro ayaṃ pāpimā” iti viditvā māraṃ pāpimantaṃ gāthāhi paccabhāsi:</td>
+<td class="eng-col">Then Vijayā, knowing that this was Māra the Wicked, replied to him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Rūpā saddā rasā gandhā,</td>
+<td class="eng-col"> “Sights, sounds, tastes, smells,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">phoṭṭhabbā ca manoramā;</td>
+<td class="eng-col">and touches so delightful.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Niyyātayāmi tuyheva,</td>
+<td class="eng-col">I hand them right back to you, Māra,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">māra nāhaṃ tenatthikā.</td>
+<td class="eng-col">for I have no use for them.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Iminā pūtikāyena,</td>
+<td class="eng-col"> This body is foul,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">bhindanena pabhaṅgunā;</td>
+<td class="eng-col">decaying and fragile.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Aṭṭīyāmi harāyāmi,</td>
+<td class="eng-col">I’m horrified and repelled by it,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kāmataṇhā samūhatā.</td>
+<td class="eng-col">and I’ve eradicated sensual craving.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye ca rūpūpagā sattā,</td>
+<td class="eng-col"> There are beings in the realm of luminous form,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye ca arūpaṭṭhāyino;</td>
+<td class="eng-col">others established in the formless,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Yā ca santā samāpatti,</td>
+<td class="eng-col">and also those peaceful attainments:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbattha vihato tamo”ti.</td>
+<td class="eng-col">I’ve destroyed the darkness regarding all of them.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ vijayā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Vijayā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="5.5"></div> <div class="end-of-section" title="end of section [5.4 - SN 5.4 Vijayā: With Vijayā]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-f6c9860e52" id="l24h-f6c9860e52"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.5 Uppalavaṇṇā: With Uppalavaṇṇā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">5. Uppalavaṇṇāsutta</td>
+<td class="eng-col">5. With Uppalavaṇṇā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho uppalavaṇṇā bhikkhunī pubbaṇhasamayaṃ nivāsetvā … pe …</td>
+<td class="eng-col">Then the nun Uppalavaṇṇā robed up in the morning …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatarasmiṃ supupphitasālarukkhamūle aṭṭhāsi.</td>
+<td class="eng-col">and stood at the root of a sal tree in full flower.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā uppalavaṇṇāya bhikkhuniyā bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo yena uppalavaṇṇā bhikkhunī tenupasaṅkami; upasaṅkamitvā uppalavaṇṇaṃ bhikkhuniṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Māra the Wicked, wanting to make the nun Uppalavaṇṇā feel fear, terror, and goosebumps, wanting to make her fall away from undistractible-lucidity, went up to her and addressed her in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Supupphitaggaṃ upagamma bhikkhuni,</td>
+<td class="eng-col"> “You’ve come to this sal tree all crowned with flowers</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ekā tuvaṃ tiṭṭhasi sālamūle;</td>
+<td class="eng-col">and stand at its root all alone, O nun.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na catthi te dutiyā vaṇṇadhātu,</td>
+<td class="eng-col">Your beauty is second to none;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bāle na tvaṃ bhāyasi dhuttakānan”ti.</td>
+<td class="eng-col">silly girl, aren’t you afraid of rascals?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho uppalavaṇṇāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">   Then the nun Uppalavaṇṇā thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu khvāyaṃ manusso vā amanusso vā gāthaṃ bhāsatī”ti?</td>
+<td class="eng-col">“Who’s speaking this verse, a human or a non-human?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho uppalavaṇṇāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">Then she thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“māro kho ayaṃ pāpimā mama bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo gāthaṃ bhāsatī”ti.</td>
+<td class="eng-col">“This is Māra the Wicked, wanting to make me feel fear, terror, and goosebumps, wanting to make me fall away from undistractible-lucidity!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho uppalavaṇṇā bhikkhunī “māro ayaṃ pāpimā” iti viditvā māraṃ pāpimantaṃ gāthāhi paccabhāsi:</td>
+<td class="eng-col">Then Uppalavaṇṇā, knowing that this was Māra the Wicked, replied to him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Sataṃ sahassānipi dhuttakānaṃ,</td>
+<td class="eng-col"> “Even if 100,000 rascals like you</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Idhāgatā tādisakā bhaveyyuṃ;</td>
+<td class="eng-col">were to come here,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Lomaṃ na iñjāmi na santasāmi,</td>
+<td class="eng-col">I’d stir not a hair nor be alarmed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na māra bhāyāmi tamekikāpi.</td>
+<td class="eng-col">I’m not scared of you, Māra, even alone.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Esā antaradhāyāmi,</td>
+<td class="eng-col"> I’ll vanish,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kucchiṃ vā pavisāmi te;</td>
+<td class="eng-col">or I’ll enter your belly;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pakhumantarikāyampi,</td>
+<td class="eng-col">I could stand between your eyebrows</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tiṭṭhantiṃ maṃ na dakkhasi.</td>
+<td class="eng-col">and you still wouldn’t see me.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Cittasmiṃ vasībhūtāmhi,</td>
+<td class="eng-col"> I’m the master of my own mind,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">iddhipādā subhāvitā;</td>
+<td class="eng-col">I’ve developed the bases of psychic power well.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbabandhanamuttāmhi,</td>
+<td class="eng-col">I’m free from all bonds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">na taṃ bhāyāmi āvuso”ti.</td>
+<td class="eng-col">and I’m not afraid of you, sir!”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ uppalavaṇṇā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col">  Then Māra the Wicked, thinking, “The nun Uppalavaṇṇā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="5.6"></div> <div class="end-of-section" title="end of section [5.5 - SN 5.5 Uppalavaṇṇā: With Uppalavaṇṇā]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-eafbbda32a" id="l24h-eafbbda32a"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.6 Cālā: With Cālā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">6. Cālāsutta</td>
+<td class="eng-col">6. With Cālā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho cālā bhikkhunī pubbaṇhasamayaṃ nivāsetvā … pe …</td>
+<td class="eng-col">Then the nun Cālā robed up in the morning …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā yena cālā bhikkhunī tenupasaṅkami; upasaṅkamitvā cālaṃ bhikkhuniṃ etadavoca:</td>
+<td class="eng-col">Then Māra the Wicked went up to Cālā and said to her:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kiṃ nu tvaṃ, bhikkhuni, na rocesī”ti?</td>
+<td class="eng-col">“Nun, what don’t you approve of?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Jātiṃ khvāhaṃ, āvuso, na rocemī”ti.</td>
+<td class="eng-col">“I don’t approve of rebirth, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu jātiṃ na rocesi,</td>
+<td class="eng-col"> “Why don’t you approve of rebirth?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jāto kāmāni bhuñjati;</td>
+<td class="eng-col">When you’re born, you get to enjoy sensual pleasures.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Ko nu taṃ idamādapayi,</td>
+<td class="eng-col">Who put this idea in your head:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jātiṃ mā roca bhikkhunī”ti.</td>
+<td class="eng-col">‘Nun, don’t approve of rebirth’?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Jātassa maraṇaṃ hoti,</td>
+<td class="eng-col"> “Death comes for those who are born,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jāto dukkhāni phussati;</td>
+<td class="eng-col">when you’re born you undergo sufferings—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Bandhaṃ vadhaṃ pariklesaṃ,</td>
+<td class="eng-col">imprisonment, execution, hardship—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tasmā jātiṃ na rocaye.</td>
+<td class="eng-col">that’s why you shouldn’t approve of rebirth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Buddho dhammamadesesi,</td>
+<td class="eng-col">  The Buddha taught me the Dhamma</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">jātiyā samatikkamaṃ;</td>
+<td class="eng-col">for passing beyond rebirth,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbadukkhappahānāya,</td>
+<td class="eng-col">for giving up all suffering;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">so maṃ sacce nivesayi.</td>
+<td class="eng-col">he settled me in the truth.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Ye ca rūpūpagā sattā,</td>
+<td class="eng-col">  There are beings in the realm of luminous form,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye ca arūpaṭṭhāyino;</td>
+<td class="eng-col">and others established in the formless.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nirodhaṃ appajānantā,</td>
+<td class="eng-col">Not understanding cessation,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">āgantāro punabbhavan”ti.</td>
+<td class="eng-col">they come back in future lives.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ cālā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Cālā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="5.7" id="5.7"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.7 Upacālā: With Upacālā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">7. Upacālāsutta</td>
+<td class="eng-col">7. With Upacālā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho upacālā bhikkhunī pubbaṇhasamayaṃ nivāsetvā … pe …</td>
+<td class="eng-col">Then the nun Upacālā robed up in the morning …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā yena upacālā bhikkhunī tenupasaṅkami; upasaṅkamitvā upacālaṃ bhikkhuniṃ etadavoca:</td>
+<td class="eng-col">Then Māra the Wicked went up to Upacālā and said to her:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kattha nu tvaṃ, bhikkhuni, uppajjitukāmā”ti?</td>
+<td class="eng-col">“Nun, where do you want to be reborn?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na khvāhaṃ, āvuso, katthaci uppajjitukāmā”ti.</td>
+<td class="eng-col">“I don’t want to be reborn anywhere, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tāvatiṃsā ca yāmā ca,</td>
+<td class="eng-col">  “There are the Gods of the Thirty-Three, and those of Yama;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tusitā cāpi devatā;</td>
+<td class="eng-col">also the Joyful Deities,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nimmānaratino devā,</td>
+<td class="eng-col">the Gods Who Love to Create,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye devā vasavattino;</td>
+<td class="eng-col">and the Gods Who Control the Creations of Others.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Tattha cittaṃ paṇidhehi,</td>
+<td class="eng-col">Set your heart on such places,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ratiṃ paccanubhossasī”ti.</td>
+<td class="eng-col">and you’ll undergo delight.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Tāvatiṃsā ca yāmā ca,</td>
+<td class="eng-col"> “The Gods of the Thirty-Three, and those of Yama;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tusitā cāpi devatā;</td>
+<td class="eng-col">also the Joyful Deities,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nimmānaratino devā,</td>
+<td class="eng-col">the Gods Who Love to Create,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">ye devā vasavattino;</td>
+<td class="eng-col">and the Gods Who Control the Creations of Others—</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kāmabandhanabaddhā te,</td>
+<td class="eng-col">they’re bound with the bonds of sensuality;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">enti māravasaṃ puna.</td>
+<td class="eng-col">they fall under your sway again.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sabbo ādīpito loko,</td>
+<td class="eng-col"> All the world is on fire,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbo loko padhūpito;</td>
+<td class="eng-col">all the world is smoldering,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbo pajjālito loko,</td>
+<td class="eng-col">all the world is ablaze,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbo loko pakampito.</td>
+<td class="eng-col">all the world is rocking.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Akampitaṃ apajjalitaṃ,</td>
+<td class="eng-col"> My mind adores that place</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aputhujjanasevitaṃ;</td>
+<td class="eng-col">where Māra cannot go;</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Agati yattha mārassa,</td>
+<td class="eng-col">it’s not shaking or burning,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tattha me nirato mano”ti.</td>
+<td class="eng-col">and not frequented by ordinary people.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ upacālā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Upacālā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="5.8"></div> <div class="end-of-section" title="end of section [5.7 - SN 5.7 Upacālā: With Upacālā]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-91486a8359" id="l24h-91486a8359"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.8 Sīsupacālā: With Sīsupacālā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">8. Sīsupacālāsutta</td>
+<td class="eng-col">8. With Sīsupacālā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">  At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho sīsupacālā bhikkhunī pubbaṇhasamayaṃ nivāsetvā … pe …</td>
+<td class="eng-col">Then the nun Sīsupacālā robed up in the morning …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā yena sīsupacālā bhikkhunī tenupasaṅkami; upasaṅkamitvā sīsupacālaṃ bhikkhuniṃ etadavoca:</td>
+<td class="eng-col">Then Māra the Wicked went up to Sīsupacālā and said to her:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“kassa nu tvaṃ, bhikkhuni, pāsaṇḍaṃ rocesī”ti?</td>
+<td class="eng-col">“Nun, whose creed do you believe in?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“Na khvāhaṃ, āvuso, kassaci pāsaṇḍaṃ rocemī”ti.</td>
+<td class="eng-col">“I don’t believe in anyone’s creed, sir.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kaṃ nu uddissa muṇḍāsi,</td>
+<td class="eng-col"> “In whose name did you shave your head?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Samaṇī viya dissasi;</td>
+<td class="eng-col">You look like an ascetic,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na ca rocesi pāsaṇḍaṃ,</td>
+<td class="eng-col">but you don’t believe in any creed.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kimiva carasi momūhā”ti.</td>
+<td class="eng-col">Why do you live as if lost?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Ito bahiddhā pāsaṇḍā,</td>
+<td class="eng-col"> “Followers of other creeds</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">diṭṭhīsu pasīdanti te;</td>
+<td class="eng-col">are confident in their views.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Na tesaṃ dhammaṃ rocemi,</td>
+<td class="eng-col">But I don’t believe in their teaching,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">te dhammassa akovidā.</td>
+<td class="eng-col">for they’re no experts in the Dhamma.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atthi sakyakule jāto,</td>
+<td class="eng-col">   But there is one born in the Sakyan clan,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">buddho appaṭipuggalo;</td>
+<td class="eng-col">the unrivaled Buddha,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbābhibhū māranudo,</td>
+<td class="eng-col">champion, dispeller of Māra,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbatthamaparājito.</td>
+<td class="eng-col">everywhere undefeated,</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Sabbattha mutto asito,</td>
+<td class="eng-col"> everywhere freed, and unattached,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sabbaṃ passati cakkhumā;</td>
+<td class="eng-col">the all-seeing seer.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sabbakammakkhayaṃ patto,</td>
+<td class="eng-col">He has attained the end of all deeds,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">vimutto upadhisaṅkhaye;</td>
+<td class="eng-col">freed with the ending of attachments.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">So mayhaṃ bhagavā satthā,</td>
+<td class="eng-col">That Blessed One is my Teacher,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">tassa rocemi sāsanan”ti.</td>
+<td class="eng-col">and I believe in his instruction.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ sīsupacālā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Sīsupacālā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="5.9"></div> <div class="end-of-section" title="end of section [5.8 - SN 5.8 Sīsupacālā: With Sīsupacālā]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-3ea9ebe4b9" id="l24h-3ea9ebe4b9"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.9 Selā: With Selā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">9. Selāsutta</td>
+<td class="eng-col">9. With Selā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col"> At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho selā bhikkhunī pubbaṇhasamayaṃ nivāsetvā … pe …</td>
+<td class="eng-col">Then the nun Selā robed up in the morning …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā selāya bhikkhuniyā bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo … pe …</td>
+<td class="eng-col">Then Māra the Wicked, wanting to make the nun Selā feel fear, terror, and goosebumps …</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">selaṃ bhikkhuniṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">addressed her in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kenidaṃ pakataṃ bimbaṃ,</td>
+<td class="eng-col"> “Who created this puppet?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kvanu bimbassa kārako;</td>
+<td class="eng-col">Where is its maker?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kvanu bimbaṃ samuppannaṃ,</td>
+<td class="eng-col">Where has the puppet arisen?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kvanu bimbaṃ nirujjhatī”ti.</td>
+<td class="eng-col">And where does it cease?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho selāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">  Then the nun Selā thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu khvāyaṃ manusso vā amanusso vā gāthaṃ bhāsatī”ti?</td>
+<td class="eng-col">“Who’s speaking this verse, a human or a non-human?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho selāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">Then she thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“māro kho ayaṃ pāpimā mama bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo gāthaṃ bhāsatī”ti.</td>
+<td class="eng-col">“This is Māra the Wicked, wanting to make me feel fear, terror, and goosebumps, wanting to make me fall away from undistractible-lucidity!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho selā bhikkhunī “māro ayaṃ pāpimā” iti viditvā māraṃ pāpimantaṃ gāthāhi paccabhāsi:</td>
+<td class="eng-col">Then Selā, knowing that this was Māra the Wicked, replied to him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Nayidaṃ attakataṃ bimbaṃ,</td>
+<td class="eng-col"> “This puppet isn’t self-made,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nayidaṃ parakataṃ aghaṃ;</td>
+<td class="eng-col">nor is this misery made by another.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hetuṃ paṭicca sambhūtaṃ,</td>
+<td class="eng-col">It comes to be because of a cause,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hetubhaṅgā nirujjhati.</td>
+<td class="eng-col">and ceases when the cause breaks up.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yathā aññataraṃ bījaṃ,</td>
+<td class="eng-col"> It’s like a seed that’s sown</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">khette vuttaṃ virūhati;</td>
+<td class="eng-col">in a field; it grows</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Pathavīrasañcāgamma,</td>
+<td class="eng-col">relying on both the soil’s nutrients</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">sinehañca tadūbhayaṃ.</td>
+<td class="eng-col">as well as moisture.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Evaṃ khandhā ca dhātuyo,</td>
+<td class="eng-col"> In the same way the aggregates and elements</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">cha ca āyatanā ime;</td>
+<td class="eng-col">and these six sense fields</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Hetuṃ paṭicca sambhūtā,</td>
+<td class="eng-col">come to be because of a cause,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hetubhaṅgā nirujjhare”ti.</td>
+<td class="eng-col">and cease when the cause breaks up.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ selā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Selā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<div id="5.10"></div> <div class="end-of-section" title="end of section [5.9 - SN 5.9 Selā: With Selā]"><span class="glyph">❧</span></div>
+<div class="l24-acc l24-leaf l24-h2" data-l24-acc-id="l24h-29d9fb739e" id="l24h-29d9fb739e"><div class="l24-acc-summary"><h2 class="l24-acc-heading">SN 5.10 Vajirā: With Vajirā</h2></div></div>
+<table>
+<tr>
+<td class="pali-col">10. Vajirāsutta</td>
+<td class="eng-col">10. With Vajirā</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthinidānaṃ.</td>
+<td class="eng-col">   At Sāvatthī.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vajirā bhikkhunī pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisi.</td>
+<td class="eng-col">Then the nun Vajirā robed up in the morning and, taking her bowl and robe, entered Sāvatthī for alms.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena andhavanaṃ tenupasaṅkami divāvihārāya.</td>
+<td class="eng-col">She wandered for alms in Sāvatthī. After the meal, on her return from alms-round, she went to the Dark Forest,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Andhavanaṃ ajjhogāhetvā aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi.</td>
+<td class="eng-col">plunged deep into it, and sat at the root of a tree for the day’s meditation.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā vajirāya bhikkhuniyā bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo yena vajirā bhikkhunī tenupasaṅkami; upasaṅkamitvā vajiraṃ bhikkhuniṃ gāthāya ajjhabhāsi:</td>
+<td class="eng-col">Then Māra the Wicked, wanting to make the nun Vajirā feel fear, terror, and goosebumps, wanting to make her fall away from undistractible-lucidity, went up to her and addressed her in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kenāyaṃ pakato satto,</td>
+<td class="eng-col"> “Who created this sentient being?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kuvaṃ sattassa kārako;</td>
+<td class="eng-col">Where is its maker?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Kuvaṃ satto samuppanno,</td>
+<td class="eng-col">Where has the being arisen?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">kuvaṃ satto nirujjhatī”ti.</td>
+<td class="eng-col">And where does it cease?”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho vajirāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col"> Then the nun Vajirā thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“ko nu khvāyaṃ manusso vā amanusso vā gāthaṃ bhāsatī”ti?</td>
+<td class="eng-col">“Who’s speaking this verse, a human or a non-human?”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vajirāya bhikkhuniyā etadahosi:</td>
+<td class="eng-col">Then she thought:</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">“māro kho ayaṃ pāpimā mama bhayaṃ chambhitattaṃ lomahaṃsaṃ uppādetukāmo samādhimhā cāvetukāmo gāthaṃ bhāsatī”ti.</td>
+<td class="eng-col">“This is Māra the Wicked, wanting to make me feel fear, terror, and goosebumps, wanting to make me fall away from undistractible-lucidity!”</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Atha kho vajirā bhikkhunī “māro ayaṃ pāpimā” iti viditvā, māraṃ pāpimantaṃ gāthāhi paccabhāsi:</td>
+<td class="eng-col">Then Vajirā, knowing that this was Māra the Wicked, replied to him in verse:</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">“Kiṃ nu sattoti paccesi,</td>
+<td class="eng-col">  “Why do you believe there’s such a thing as a ‘sentient being’?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">māra diṭṭhigataṃ nu te;</td>
+<td class="eng-col">Māra, is this your theory?</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Suddhasaṅkhārapuñjoyaṃ,</td>
+<td class="eng-col">This is just a pile of conditions,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nayidha sattupalabbhati.</td>
+<td class="eng-col">you won’t find a sentient being here.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Yathā hi aṅgasambhārā,</td>
+<td class="eng-col"> When the parts are assembled</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti saddo ratho iti;</td>
+<td class="eng-col">we use the word ‘chariot’.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Evaṃ khandhesu santesu,</td>
+<td class="eng-col">So too, when the aggregates are present</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">hoti sattoti sammuti.</td>
+<td class="eng-col">‘sentient being’ is the convention we use.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Dukkhameva hi sambhoti,</td>
+<td class="eng-col"> But it’s only suffering that comes to be,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">dukkhaṃ tiṭṭhati veti ca;</td>
+<td class="eng-col">lasts a while, then disappears.</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">Nāññatra dukkhā sambhoti,</td>
+<td class="eng-col">Naught but suffering comes to be,</td>
+<td class="chinese-col"></td>
+</tr>
+<tr>
+<td class="pali-col">nāññaṃ dukkhā nirujjhatī”ti.</td>
+<td class="eng-col">naught but suffering ceases.”</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Atha kho māro pāpimā “jānāti maṃ vajirā bhikkhunī”ti dukkhī dummano tatthevantaradhāyīti.</td>
+<td class="eng-col"> Then Māra the Wicked, thinking, “The nun Vajirā knows me!” miserable and sad, vanished right there.</td>
+<td class="chinese-col"></td>
+</tr>
+</table><br/>
+<br/>
+<table>
+<tr>
+<td class="pali-col">Bhikkhunīsaṃyuttaṃ samattaṃ.</td>
+<td class="eng-col">The Linked Discourses on Nuns are completed.</td>
+<td class="chinese-col"></td>
+</tr>
+</table>
+<script defer="" src="../../../js/utils.js"></script>
+<script defer="" src="../../../js/themes.js"></script>
+<script defer="" src="../../../js/page-init.js"></script>
+</div>
+<div class="end-of-section" title="end of section [5..1.. - SN 5 vagga 1 Bhikkhunī: Nuns]
+end of section [5.10 - SN 5.10 Vajirā: With Vajirā]"><small><i>end of section [5..1.. - SN 5 vagga 1 Bhikkhunī: Nuns]</i></small><span class="glyph">❧</span></div>
+<script id="l24-accordion-script">
+(function(){
+  const NS = "l24_autotoc_v3";
+
+  function keyForDetails(details){
+    const id = details.id || details.getAttribute("data-l24-acc-id") || "";
+    return NS + "|details|" + location.pathname + "|" + id;
+  }
+  function keyForNode(node){
+    const nid = node.getAttribute("data-l24-node-id") || "";
+    // scope by page + (optionally) nearest details id so separate sections don't collide
+    const d = node.closest("details.l24-acc");
+    const did = d ? (d.id || "") : "";
+    return NS + "|node|" + location.pathname + "|" + did + "|" + nid;
+  }
+
+  function restore(){
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      const k = keyForDetails(d);
+      const v = localStorage.getItem(k);
+      if(v === "1"){ d.open = true; }
+      if(v === "0"){ d.open = false; }
+      // twisty
+      const t = d.querySelector(".l24-acc-twisty");
+      if(t) t.textContent = d.open ? "-" : "+";
+    });
+
+    document.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+      const k = keyForNode(li);
+      const v = localStorage.getItem(k);
+      if(v === "c"){ li.classList.add("l24-collapsed"); }
+      if(v === "e"){ li.classList.remove("l24-collapsed"); }
+      const btn = li.querySelector(":scope > button.l24-toc-toggle");
+      if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+    });
+  }
+
+  function saveDetails(d){
+    localStorage.setItem(keyForDetails(d), d.open ? "1":"0");
+    const t = d.querySelector(".l24-acc-twisty");
+    if(t) t.textContent = d.open ? "-" : "+";
+  }
+
+  // Details open/close persistence
+  document.addEventListener("toggle", (ev)=>{
+    const d = ev.target;
+    if(d && d.matches && d.matches("details.l24-acc")){
+      saveDetails(d);
+    }
+  }, true);
+
+  // Node toggle (event delegation)
+  document.addEventListener("click", (ev)=>{
+    const btn = ev.target.closest ? ev.target.closest("button.l24-toc-toggle") : null;
+    if(btn && btn.hasAttribute("data-l24-toc-toggle")){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const li = btn.closest("li[data-l24-node-id]");
+      if(!li) return;
+      li.classList.toggle("l24-collapsed");
+      const collapsed = li.classList.contains("l24-collapsed");
+      btn.textContent = collapsed ? "+" : "-";
+      localStorage.setItem(keyForNode(li), collapsed ? "c":"e");
+      return;
+    }
+
+    // Expand/collapse all controls on top-level headings
+    const ex = ev.target.closest ? ev.target.closest("button[data-l24-expand-all]") : null;
+    const co = ev.target.closest ? ev.target.closest("button[data-l24-collapse-all]") : null;
+    if(ex || co){
+      ev.preventDefault();
+      ev.stopPropagation();
+      const details = (ex||co).closest("details.l24-acc");
+      if(!details) return;
+      const wantExpand = !!ex;
+
+      // 1) Expand/collapse descendant details
+      details.querySelectorAll("details.l24-acc").forEach(d=>{
+        d.open = wantExpand;
+        saveDetails(d);
+      });
+
+      // 2) Expand/collapse all TOC nodes in this section
+      details.querySelectorAll("li[data-l24-node-id]").forEach(li=>{
+        if(wantExpand){
+          li.classList.remove("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"e");
+        }else{
+          li.classList.add("l24-collapsed");
+          localStorage.setItem(keyForNode(li),"c");
+        }
+        const btn = li.querySelector(":scope > button.l24-toc-toggle");
+        if(btn) btn.textContent = li.classList.contains("l24-collapsed") ? "+" : "-";
+      });
+    }
+  }, true);
+
+  // Initialize default: collapsed (unless localStorage says otherwise)
+  // - set all li with children collapsed initially
+  function initDefaults(){
+    document.querySelectorAll("li > ul").forEach(ul=>{
+      const li = ul.parentElement;
+      if(li && li.matches("li[data-l24-node-id]")){
+        if(localStorage.getItem(keyForNode(li)) === null){
+          li.classList.add("l24-collapsed");
+          const btn = li.querySelector(":scope > button.l24-toc-toggle");
+          if(btn) btn.textContent = "+";
+          localStorage.setItem(keyForNode(li),"c");
+        }
+      }
+    });
+
+    document.querySelectorAll("details.l24-acc").forEach(d=>{
+      if(localStorage.getItem(keyForDetails(d)) === null){
+        d.open = false;
+        localStorage.setItem(keyForDetails(d),"0");
+        const t = d.querySelector(".l24-acc-twisty");
+        if(t) t.textContent = "+";
+      }
+    });
+  }
+
+  // Run on DOM ready
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", ()=>{
+      initDefaults();
+      restore();
+    });
+  }else{
+    initDefaults();
+    restore();
+  }
+})();
+</script><script defer="defer" src="../../../js/autotoc-thumbs.js"></script></body></html>
